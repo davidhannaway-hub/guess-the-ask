@@ -1,111 +1,27 @@
-[13:36:09] ie: today's game already exists, left unchanged
-[13:36:09] ie: tomorrow's game already made
-[13:36:09] ie: day after tomorrow's game already made
-[13:36:09] uk: today's game already exists, left unchanged
-[13:36:09] uk: tomorrow's game already made
-[13:36:09] uk: day after tomorrow's game already made
-[13:36:09] ier: today's game already exists, left unchanged
-[13:36:09] ier: tomorrow's game already made
-[13:36:09] ier: day after tomorrow's game already made
-[13:36:09] ukr: today's game already exists, left unchanged
-[13:36:09] ukr: tomorrow's game already made
-[13:36:10] started khadinakbar~rightmove-all-in-one-scraper run vB2eVoyLju2bszieo
-[13:36:10] started khadinakbar~rightmove-all-in-one-scraper run M8ZahZmxx272ZwYIn
-[13:36:10] started khadinakbar~rightmove-all-in-one-scraper run veL58gmUeI5Lx0c4k
-[13:36:10] started khadinakbar~rightmove-all-in-one-scraper run dUHPBrfi4Bxwh0G68
-[13:36:10] started khadinakbar~rightmove-all-in-one-scraper run 2ghlr8xOQbcB2I9nx
-[13:36:31] khadinakbar~rightmove-all-in-one-scraper run dUHPBrfi4Bxwh0G68 finished: SUCCEEDED
-[13:36:31] khadinakbar~rightmove-all-in-one-scraper run 2ghlr8xOQbcB2I9nx finished: SUCCEEDED
-[13:36:41] khadinakbar~rightmove-all-in-one-scraper run M8ZahZmxx272ZwYIn finished: SUCCEEDED
-[13:36:41] khadinakbar~rightmove-all-in-one-scraper run vB2eVoyLju2bszieo finished: SUCCEEDED
-[13:36:41] khadinakbar~rightmove-all-in-one-scraper run veL58gmUeI5Lx0c4k finished: SUCCEEDED
-[13:36:41] started khadinakbar~rightmove-all-in-one-scraper run SU5fg9KsfngsG4YQm
-[13:36:41] started khadinakbar~rightmove-all-in-one-scraper run vbs1Ms9ApN1ZaHHBZ
-[13:36:41] started khadinakbar~rightmove-all-in-one-scraper run 2oDOfRdXPHFQ1ORXs
-[13:36:42] started khadinakbar~rightmove-all-in-one-scraper run 1gGKap6TfK2darDHv
-[13:36:42] started khadinakbar~rightmove-all-in-one-scraper run Mjn5U7cvHB9cj57Nt
-[13:36:52] khadinakbar~rightmove-all-in-one-scraper run SU5fg9KsfngsG4YQm finished: SUCCEEDED
-[13:36:52] khadinakbar~rightmove-all-in-one-scraper run 1gGKap6TfK2darDHv finished: SUCCEEDED
-[13:37:02] khadinakbar~rightmove-all-in-one-scraper run vbs1Ms9ApN1ZaHHBZ finished: SUCCEEDED
-[13:37:02] khadinakbar~rightmove-all-in-one-scraper run Mjn5U7cvHB9cj57Nt finished: SUCCEEDED
-[13:37:12] khadinakbar~rightmove-all-in-one-scraper run 2oDOfRdXPHFQ1ORXs finished: SUCCEEDED
-[13:37:13] started khadinakbar~rightmove-all-in-one-scraper run OZnxk1lmdemQWZf1L
-[13:37:13] started khadinakbar~rightmove-all-in-one-scraper run XgXTuWXQ6PxdYWNfV
-[13:37:13] started khadinakbar~rightmove-all-in-one-scraper run fjTtLthnHsHmheGDm
-[13:37:13] started khadinakbar~rightmove-all-in-one-scraper run IFuwUWnx7eNl5Jrqh
-[13:37:33] khadinakbar~rightmove-all-in-one-scraper run OZnxk1lmdemQWZf1L finished: SUCCEEDED
-[13:37:33] khadinakbar~rightmove-all-in-one-scraper run XgXTuWXQ6PxdYWNfV finished: SUCCEEDED
-[13:37:33] khadinakbar~rightmove-all-in-one-scraper run IFuwUWnx7eNl5Jrqh finished: SUCCEEDED
-[13:37:43] khadinakbar~rightmove-all-in-one-scraper run fjTtLthnHsHmheGDm finished: SUCCEEDED
-[13:37:44] ukr: 168 rows from Apify
-[13:37:44] ukr: 141 usable new listings added to pool
-[13:37:44] ukr: what the 168 rows were {"new":141,"other unusable":16,"bad type flat":9,"bad type studio":1,"already used":1}
-[13:37:44] ukr: house types in the pull {"house":7,"house share":4,"flat":43,"terraced":13,"studio":11,"semi-detached":18,"apartment":64,"not specified":3,"end of terrace":2,"duplex":1,"mews":1,"detached":1}
-[13:37:44] ukr: why listings were kept or skipped {"ok":142,"type house share":4,"other":18,"few photos":4}
-[13:37:44] ukr: rows by seller type {"PER_MONTH":168}
-[13:37:45]   skip photo 2 (0.49, a photo of a bedroom with a bed)
-[13:37:45]   skip photo 3 (0.17, a photo of a bedroom with a bed)
-[13:37:46]   skip photo 4 (0.17, a photo of a shower or bath)
-[13:37:46]   photo 1: #0 0.95 a photo of a bright spacious living room with a sofa
-[13:37:46]   photo 2: #1 0.93 a photo of a modern kitchen
-[13:37:46]   photo 3: #5 0.94 a photo of a period house exterior
-[13:37:47]   skip photo 2 (0.27, a photo of a bedroom with a bed)
-[13:37:47]   photo 1: #0 0.98 a photo of a bright spacious living room with a sofa
-[13:37:47]   photo 2: #1 0.98 a photo of a bright spacious living room with a sofa
-[13:37:47]   photo 3: #3 0.57 a photo of a bedroom with a bed
-[13:37:48]   skip photo 3 (0.25, a photo of a bedroom with a bed)
-[13:37:48]   photo 1: #0 0.96 a photo of a modern kitchen
-[13:37:48]   photo 2: #1 0.94 a photo of a stylish living room
-[13:37:49]   photo 3: #2 0.87 a photo of an apartment building exterior
-[13:37:49] 95951910: area district from the map: Anderston
-[13:37:49]   skip photo 3 (0.43, a photo of an empty room with nothing in it)
-[13:37:50]   photo 1: #5 0.93 a photo of a modern kitchen
-[13:37:50]   photo 2: #0 0.89 a photo of the view from a window or balcony
-[13:37:50]   photo 3: #1 0.80 a photo of the view from a window or balcony
-[13:37:51] 95949222: area district from the map: Grangetown
-[13:37:52]   skip photo 4 (0.09, a photo of a shower or bath)
-[13:37:52]   skip photo 5 (0.00, a photo of a washing machine or utility room)
-[13:37:52]   skip photo 6 (0.46, a photo of a gym or communal room)
-[13:37:52]   skip photo 7 (0.43, a photo of a stylish living room)
-[13:37:52]   skip photo 8 (0.47, a photo of a stylish living room)
-[13:37:53]   photo 1: #9 0.97 a photo of an apartment building exterior
-[13:37:53]   photo 2: #0 0.80 a photo of a bright spacious living room with a sofa
-[13:37:53]   photo 3: #1 0.88 a photo of a bright spacious living room with a sofa
-[13:37:53] 95949732: area district from the map: Toxteth
-[13:37:54]   skip photo 2 (0.15, a photo of a bedroom with a bed)
-[13:37:54]   skip photo 3 (0.20, a photo of a bedroom with a bed)
-[13:37:54]   skip photo 4 (0.42, a photo of a bedroom with a bed)
-[13:37:54]   skip photo 5 (0.12, a photo of a bedroom with a bed)
-[13:37:55]   skip photo 6 (0.22, a photo of a bedroom with a bed)
-[13:37:55]   skip photo 7 (0.35, a photo of a bedroom with a bed)
-[13:37:55]   photo 1: #0 0.94 a photo of a period house exterior
-[13:37:55]   photo 2: #1 0.80 a photo of a garden behind a house
-[13:37:55]   photo 3: #8 0.76 a photo of a modern kitchen
-[13:37:56] 95922393: area district from the map: Oldfield Park
-[13:37:56]   photo 1: #2 0.99 a photo of a garden behind a house
-[13:37:56]   photo 2: #0 0.97 a photo of a period house exterior
-[13:37:56]   photo 3: #1 0.98 a photo of a garden behind a house
-[13:37:57] 95491152: area district from the map: Jericho
-[13:37:57] ukr: game No. 17 for 2026-12-01 written (made ahead), 151 left in pool
-[13:37:57]   Kensington SW5 · 2 bed apartment · 2500 · The front looks great. The front is what they photographed.
-[13:37:57]   Kensington, London · 3 bed house · 9500 · The neighbours own racehorses.
-[13:37:57]   Anderston, Glasgow · 2 bed apartment · 1785 · There's a room that was definitely a nursery and is now "a study".
-[13:37:57]   Grangetown, Cardiff · 1 bed apartment · 1025 · The front door is the most expensive thing in the house.
-[13:37:57]   Toxteth, Liverpool · Studio apartment · 790 · The previous owner loved beige more than people.
-[13:37:57]   Oldfield Park, Bath · 6 bed house · 4800 · The house has been loved. Mostly by the cat.
-[13:37:57]   Jericho, Oxford · 4 bed semi-detached house · 4100 · You'll know the neighbours' names by Friday. And their arguments.
-[13:37:57] usc-nyc: today's game already exists, left unchanged
-[13:37:57] usc-nyc: tomorrow's game already made
-[13:37:57] usc-nyc: day after tomorrow's game already made
-[13:37:57] usc-sf: today's game already exists, left unchanged
-[13:37:57] usc-sf: tomorrow's game already made
-[13:37:57] usc-sf: day after tomorrow's game already made
-[13:37:57] usc-chicago: today's game already exists, left unchanged
-[13:37:57] usc-chicago: tomorrow's game already made
-[13:37:57] usc-chicago: day after tomorrow's game already made
-[13:37:57] usc-seattle: today's game already exists, left unchanged
-[13:37:57] usc-seattle: tomorrow's game already made
-[13:37:57] usc-seattle: day after tomorrow's game already made
-[13:37:57] usc-boston: today's game already exists, left unchanged
-[13:37:57] usc-boston: tomorrow's game already made
-[13:37:57] usc-boston: day after tomorrow's game already made
+[13:47:15] ie: today's game already exists, left unchanged
+[13:47:15] ie: tomorrow's game already made
+[13:47:15] ie: day after tomorrow's game already made
+[13:47:15] uk: today's game already exists, left unchanged
+[13:47:15] uk: tomorrow's game already made
+[13:47:15] uk: day after tomorrow's game already made
+[13:47:15] ier: today's game already exists, left unchanged
+[13:47:15] ier: tomorrow's game already made
+[13:47:15] ier: day after tomorrow's game already made
+[13:47:15] ukr: today's game already exists, left unchanged
+[13:47:15] ukr: tomorrow's game already made
+[13:47:15] ukr: day after tomorrow's game already made
+[13:47:15] usc-nyc: today's game already exists, left unchanged
+[13:47:15] usc-nyc: tomorrow's game already made
+[13:47:15] usc-nyc: day after tomorrow's game already made
+[13:47:15] usc-sf: today's game already exists, left unchanged
+[13:47:15] usc-sf: tomorrow's game already made
+[13:47:15] usc-sf: day after tomorrow's game already made
+[13:47:15] usc-chicago: today's game already exists, left unchanged
+[13:47:15] usc-chicago: tomorrow's game already made
+[13:47:15] usc-chicago: day after tomorrow's game already made
+[13:47:15] usc-seattle: today's game already exists, left unchanged
+[13:47:15] usc-seattle: tomorrow's game already made
+[13:47:15] usc-seattle: day after tomorrow's game already made
+[13:47:15] usc-boston: today's game already exists, left unchanged
+[13:47:15] usc-boston: tomorrow's game already made
+[13:47:16] usc-boston: day after tomorrow's game already made
