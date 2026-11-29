@@ -1,147 +1,148 @@
 {
  "country": "usc-sf",
- "date": "2026-11-28",
- "day": 13,
+ "date": "2026-11-29",
+ "day": 14,
  "v": 3,
  "houses": [
   {
-   "id": "1355719688",
-   "img": "img/usc-sf/2026-11-28-1355719688.jpg",
-   "title": "2 bed condo",
-   "area": "Noe Valley, San Francisco, CA",
+   "id": "2728243000",
+   "img": "img/usc-sf/2026-11-29-2728243000.jpg",
+   "title": "3 bed house",
+   "area": "Bernal Heights, San Francisco, CA",
    "facts": [
+    "1,728 sq ft",
+    "3 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 2395000,
+   "mat": "sidingWhite",
+   "door": "#0B2A4A",
+   "blurb": "The Art of Indoor - Outdoor Living.",
+   "tr": "There are more doors than rooms.",
+   "src": "RedFin",
+   "url": "https://www.realtor.com/realestateandhomes-detail/621-San-Jose-Ave_San-Francisco_CA_94110_M27282-43000"
+  },
+  {
+   "id": "9135827585",
+   "img": "img/usc-sf/2026-11-29-9135827585.jpg",
+   "title": "3 bed condo",
+   "area": "Mission District, San Francisco, CA",
+   "facts": [
+    "1,085 sq ft",
+    "3 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1295000,
+   "mat": "sidingBlue",
+   "door": "#0B2A4A",
+   "blurb": "Victorian character and fresh modern touches meet at 2758 22nd Street, a bright 3 bedroom / 1.5 bathroom condo in the Inner Mission.",
+   "tr": "Freshly staged. The plant is plastic.",
+   "src": "Compass",
+   "url": "https://www.realtor.com/realestateandhomes-detail/2758-22nd-St_San-Francisco_CA_94110_M91358-27585"
+  },
+  {
+   "id": "2583327549",
+   "img": "img/usc-sf/2026-11-29-2583327549.jpg",
+   "title": "2 bed condo",
+   "area": "Bernal Heights, San Francisco, CA",
+   "facts": [
+    "914 sq ft",
     "2 bed",
     "1 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 895000,
-   "mat": "sidingWhite",
-   "door": "#EFEDE6",
-   "blurb": "Charming Noe Valley cottage and single-family alternative!",
-   "tr": "Roses round the door, damp up the wall.",
-   "src": "KW Advisors",
-   "url": "https://www.realtor.com/realestateandhomes-detail/273-29th-St_San-Francisco_CA_94131_M13557-19688"
-  },
-  {
-   "id": "9445406834",
-   "img": "img/usc-sf/2026-11-28-9445406834.jpg",
-   "title": "3 bed house",
-   "area": "Panhandle, San Francisco, CA",
-   "facts": [
-    "1,745 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1919500,
-   "mat": "sidingBlue",
-   "door": "#5B3A2E",
-   "blurb": "Amazing Southern and Western exposure in this very large 3-bed, 2-full-bath, top-floor, full-floor (all on one level) flat.",
-   "tr": "It's all on one level. That's the whole pitch.",
-   "src": "KW Advisors",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1669-Hayes-St_San-Francisco_CA_94117_M94454-06834"
-  },
-  {
-   "id": "2627637091",
-   "img": "img/usc-sf/2026-11-28-2627637091.jpg",
-   "title": "2 bed condo",
-   "area": "Southwest San Francisco, San Francisco, CA",
-   "facts": [
-    "1,090 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1495000,
+   "ask": 875000,
    "mat": "sidingSage",
-   "door": "#D4A017",
-   "blurb": "Bright, top floor condo with lovely views and outlooks.A versatile floor plan features two bedrooms+ an office/nursery and two remodeled bathrooms.",
-   "tr": "Office slash nursery. Pick which one cries more.",
-   "src": "City Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1679-Dolores-St_San-Francisco_CA_94110_M26276-37091"
+   "door": "#1B3A5C",
+   "blurb": "Welcome home to the best of San Francisco.",
+   "tr": "Every room has a TV bracket and no TV.",
+   "src": "Compass",
+   "url": "https://www.realtor.com/realestateandhomes-detail/199-Tiffany-Ave-Apt-311_San-Francisco_CA_94110_M25833-27549"
   },
   {
-   "id": "1146939098",
-   "img": "img/usc-sf/2026-11-28-1146939098.jpg",
-   "title": "4 bed house",
-   "area": "Mission District, San Francisco, CA",
-   "facts": [
-    "3,790 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 4995000,
-   "mat": "sidingYellow",
-   "door": "#2E6B4E",
-   "blurb": "The Art of Private Living.",
-   "tr": "The Art of Private Living. The art is the price.",
-   "src": "Sotheby's International Realty - San Francisco Brokerage",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1076-S-Van-Ness-Ave_San-Francisco_CA_94110_M11469-39098"
-  },
-  {
-   "id": "1558790922",
-   "img": "img/usc-sf/2026-11-28-1558790922.jpg",
-   "title": "3 bed house",
-   "area": "Mission District, San Francisco, CA",
-   "facts": [
-    "1,330 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1198000,
-   "mat": "sidingGray",
-   "door": "#4A2C5A",
-   "blurb": "Right in the heart of the Mission's lively 20th Street corridor, this contemporary home offers flexibility, character, and serious upside in one…",
-   "tr": "Serious upside. Look at the downside first.",
-   "src": "The Canlas Brothers",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2725-20th-St_San-Francisco_CA_94110_M15587-90922"
-  },
-  {
-   "id": "2011483071",
-   "img": "img/usc-sf/2026-11-28-2011483071.jpg",
-   "title": "3 bed house",
+   "id": "2749252981",
+   "img": "img/usc-sf/2026-11-29-2749252981.jpg",
+   "title": "7 bed house",
    "area": "Southwest San Francisco, San Francisco, CA",
    "facts": [
-    "2,485 sq ft",
-    "3 bed",
-    "4 bath"
+    "3,754 sq ft",
+    "7 bed",
+    "6 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 4750000,
-   "mat": "sidingWhite",
-   "door": "#0B2A4A",
-   "blurb": "On a quiet stretch of 23rd Street, two blocks from the cafes, boutiques and farmers market of the 24th Street corridor, this residence offers what…",
-   "tr": "Two blocks from the farmers market. Kale is now your personality.",
-   "src": "Coldwell Banker Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4172-23rd-St_San-Francisco_CA_94114_M20114-83071"
+   "ask": 5800000,
+   "mat": "sidingYellow",
+   "door": "#D4A017",
+   "blurb": "Looking for a showstopping home built for entertaining?",
+   "tr": "The open day will be busy. Bring elbows.",
+   "src": "Compass",
+   "url": "https://www.realtor.com/realestateandhomes-detail/755-Duncan-St_San-Francisco_CA_94131_M27492-52981"
   },
   {
-   "id": "2827595838",
-   "img": "img/usc-sf/2026-11-28-2827595838.jpg",
-   "title": "3 bed house",
-   "area": "Mission District, San Francisco, CA",
+   "id": "1377543899",
+   "img": "img/usc-sf/2026-11-29-1377543899.jpg",
+   "title": "5 bed house",
+   "area": "Southwest San Francisco, San Francisco, CA",
    "facts": [
-    "2,622 sq ft",
-    "3 bed",
-    "4 bath"
+    "3,015 sq ft",
+    "5 bed",
+    "6 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 3650000,
-   "mat": "sidingBlue",
+   "ask": 4295000,
+   "mat": "sidingGray",
+   "door": "#8C1C13",
+   "blurb": "On a lovely, flat, tree-lined street in the warmest part of Noe Valley, 1 block to the Sanchez Slow Street and the J, and a short walk to 24th…",
+   "tr": "You'll need a ladder to change the smoke alarm. And courage.",
+   "src": "COMPASS",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3835-Cesar-Chavez-St_San-Francisco_CA_94131_M13775-43899"
+  },
+  {
+   "id": "2839520940",
+   "img": "img/usc-sf/2026-11-29-2839520940.jpg",
+   "title": "2 bed condo",
+   "area": "Mission District, San Francisco, CA",
+   "facts": [
+    "962 sq ft",
+    "2 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 999000,
+   "mat": "sidingWhite",
    "door": "#0B2A4A",
-   "blurb": "Pre-completion opportunity to secure a restored Victorian at 1446 Florida Street in the heart of the Mission District.",
-   "tr": "Pre-completion. You're buying a Victorian and a builder's promise.",
-   "src": "City Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1446-Florida-St_San-Francisco_CA_94110_M28275-95838"
+   "blurb": "346 Lexington puts the best of San Francisco right outside your door.",
+   "tr": "Bring a tape measure and low expectations.",
+   "src": "Compass",
+   "url": "https://www.realtor.com/realestateandhomes-detail/346-Lexington-St_San-Francisco_CA_94110_M28395-20940"
+  },
+  {
+   "id": "1753688101",
+   "img": "img/usc-sf/2026-11-29-1753688101.jpg",
+   "title": "2 bed condo",
+   "area": "Bernal Heights, San Francisco, CA",
+   "facts": [
+    "998 sq ft",
+    "2 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1095000,
+   "mat": "sidingBlue",
+   "door": "#2E6B4E",
+   "blurb": "This top-floor Victorian flat in Bernal Heights has the gracious proportions of an older San Francisco.",
+   "tr": "The sellers left in a hurry. Ask why.",
+   "src": "Sotheby's International Realty - San Francisco Brokerage",
+   "url": "https://www.realtor.com/realestateandhomes-detail/150-Prospect-Ave_San-Francisco_CA_94110_M17536-88101"
   }
  ]
 }
