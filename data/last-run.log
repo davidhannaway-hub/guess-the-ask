@@ -1,27 +1,141 @@
-[13:36:36] ie: today's game already exists, left unchanged
-[13:36:36] ie: tomorrow's game already made
-[13:36:36] ie: day after tomorrow's game already made
-[13:36:36] uk: today's game already exists, left unchanged
-[13:36:36] uk: tomorrow's game already made
-[13:36:36] uk: day after tomorrow's game already made
-[13:36:36] ier: today's game already exists, left unchanged
-[13:36:36] ier: tomorrow's game already made
-[13:36:36] ier: day after tomorrow's game already made
-[13:36:36] ukr: today's game already exists, left unchanged
-[13:36:36] ukr: tomorrow's game already made
-[13:36:36] ukr: day after tomorrow's game already made
-[13:36:36] usc-nyc: today's game already exists, left unchanged
-[13:36:36] usc-nyc: tomorrow's game already made
-[13:36:36] usc-nyc: day after tomorrow's game already made
-[13:36:36] usc-sf: today's game already exists, left unchanged
-[13:36:36] usc-sf: tomorrow's game already made
-[13:36:36] usc-sf: day after tomorrow's game already made
-[13:36:36] usc-chicago: today's game already exists, left unchanged
-[13:36:36] usc-chicago: tomorrow's game already made
-[13:36:36] usc-chicago: day after tomorrow's game already made
-[13:36:36] usc-seattle: today's game already exists, left unchanged
-[13:36:36] usc-seattle: tomorrow's game already made
-[13:36:36] usc-seattle: day after tomorrow's game already made
-[13:36:36] usc-boston: today's game already exists, left unchanged
-[13:36:36] usc-boston: tomorrow's game already made
-[13:36:36] usc-boston: day after tomorrow's game already made
+[00:06:55] ie: today's game was made ahead, now promoted to latest
+[00:06:55] ie: tomorrow's game already made
+[00:07:00] not the front of the house (0.00) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRoZWFzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6IjBcL2FcLzBhOGY1MTUwLTQxOTgtNGRmOS04ZGY1LTViNmQwMzg4M2ZlOS5KUEVHIn0=?signature=09b668f60455f0b28b4229ad8433916889d0292ab02d89fb16e871eb6337d082
+[00:07:01] not the front of the house (0.26) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRoZWFzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6ImFcLzhcL2E4OTA4ZTZiLTQ3OTctNGM5ZS1iN2Q5LTYwYjg5MWY3YmU0Mi5KUEVHIn0=?signature=dd60ea14c446c615211847b5c139347c0f34088b68032444500a25cf185d1a71
+[00:07:02] ie: game No. 23 for 2026-12-01 written (made ahead), 17 left in pool
+[00:07:02]   Dublin 16, Co. Dublin · 3 bed semi-detached house · 555000 · The agent's adjectives are on loan.
+[00:07:02]   Doughiska, Co. Galway · 4 bed semi-detached house · 375000 · Everything is "just steps" from something.
+[00:07:02]   Navan, Co. Meath · 4 bed detached house · 475000 · Minutes from the motorway. Minutes, not metres. Hopefully.
+[00:07:02]   Mullingar, Co. Westmeath · 5 bed detached house · 650000 · Somebody's granny is very sad about this.
+[00:07:02]   Newcastle West, Co. Limerick · 4 bed detached house · 369000 · Twenty photos. None of the street.
+[00:07:02]   Bray, Co. Wicklow · 4 bed detached house · 820000 · There's a dog next door. You'll meet him at six every morning.
+[00:07:02]   Cong, Co. Mayo · 5 bed detached house · 675000 · A house. With walls. The agent is thrilled.
+[00:07:02] uk: today's game was made ahead, now promoted to latest
+[00:07:02] uk: tomorrow's game already made
+[00:07:03] started khadinakbar~rightmove-all-in-one-scraper run MDjIkuwEretd4Movp
+[00:07:03] started khadinakbar~rightmove-all-in-one-scraper run wkFKniH4otkoP4bad
+[00:07:13] khadinakbar~rightmove-all-in-one-scraper run MDjIkuwEretd4Movp finished: SUCCEEDED
+[00:07:53] khadinakbar~rightmove-all-in-one-scraper run wkFKniH4otkoP4bad finished: SUCCEEDED
+[00:07:53] uk: 16 rows from Apify
+[00:07:54] uk: 13 usable new listings added to pool
+[00:07:54] uk: what the 16 rows were {"bad type block of apartments":1,"new":13,"bad type apartment":2}
+[00:07:54] uk: house types in the pull {"block of apartments":1,"semi-detached":3,"cottage":3,"end of terrace":1,"detached":2,"terraced":3,"character property":1,"apartment":2}
+[00:07:54] not the front of the house (0.06) https://media.rightmove.co.uk/property-photo/8e077db64/95716644/8e077db64b2f18cee47bfbcad85755b2.jpeg
+[00:07:55] not the front of the house (0.40) https://media.rightmove.co.uk/property-photo/3b0ea206e/95469561/3b0ea206e226a25234909ecdb297e42e.jpeg
+[00:07:55] not the front of the house (0.16) https://media.rightmove.co.uk/property-photo/25479312c/95469561/25479312ca8aad9f51675a68687e7abe.jpeg
+[00:07:56] not the front of the house (0.20) https://media.rightmove.co.uk/property-photo/84665eb92/95469561/84665eb92b4306764a3749c543f48543.jpeg
+[00:07:56] not the front of the house (0.06) https://media.rightmove.co.uk/property-photo/b5e291158/95469561/b5e291158d30345ff825aa9972cc605e.jpeg
+[00:07:57] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/d57cd10bb/95469561/d57cd10bb39ac02432d69c9f7346c81a.jpeg
+[00:07:58] not the front of the house (0.06) https://media.rightmove.co.uk/property-photo/b52394b7a/95469561/b52394b7a3cb5a39b77463a4ab9ba55e.jpeg
+[00:07:59] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/5fb613422/95469561/5fb613422904194d580cca8a498a0f02.jpeg
+[00:07:59] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/8ad2b37af/95469561/8ad2b37af685b10ef62731df7e990822.jpeg
+[00:08:00] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/d0d57f765/95469561/d0d57f7658a1505887306be11ffe28a6.jpeg
+[00:08:00] not the front of the house (0.03) https://media.rightmove.co.uk/property-photo/55abcd450/95469561/55abcd4504515da1cc3d3093c129c7b6.jpeg
+[00:08:00] uk: no outside photo for 95469561 (Newmarket Road,
+Cambridge,
+CB5), skipped
+[00:08:01] not the front of the house (0.03) https://media.rightmove.co.uk/property-photo/2df92abc6/92790606/2df92abc67e3b995798af65029f5948e.jpeg
+[00:08:02] not the front of the house (0.21) https://media.rightmove.co.uk/property-photo/9eb512092/92790606/9eb5120920bd4789ec54f368dac09780.jpeg
+[00:08:02] not the front of the house (0.02) https://media.rightmove.co.uk/property-photo/766004a48/92790606/766004a48368f1c1da8ba718481124f3.jpeg
+[00:08:03] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/c07cc490a/92790606/c07cc490ae7106f2243b4fafa871fc35.jpeg
+[00:08:03] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/fd43e5b5f/92790606/fd43e5b5faca5b8ba5ad6ae27ec9c308.jpeg
+[00:08:03] not the front of the house (0.02) https://media.rightmove.co.uk/property-photo/584b7f503/92790606/584b7f503593639812eb3df783892eab.jpeg
+[00:08:04] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/dbcc0ad05/92790606/dbcc0ad05c2544a2f3edb8c92b6efa0a.jpeg
+[00:08:04] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/af2299bdf/92790606/af2299bdfe4cb76390060a27e0a0bdbd.jpeg
+[00:08:05] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/3e75e9cb5/92790606/3e75e9cb5cf410721ae81a81ba95b43e.jpeg
+[00:08:05] not the front of the house (0.06) https://media.rightmove.co.uk/property-photo/29650cdb0/92790606/29650cdb0b9c2b4ae5cdf705b5be9c9d.jpeg
+[00:08:05] uk: no outside photo for 92790606 (Overhill Drive, Brighton, East Sussex, BN1), skipped
+[00:08:07] not the front of the house (0.13) https://media.rightmove.co.uk/property-photo/eecbaea49/95628891/eecbaea49834a327fd884e8ab48ad08b.jpeg
+[00:08:09] 95398944: area district from the map: Hollingdean
+[00:08:09] not the front of the house (0.06) https://media.rightmove.co.uk/property-photo/29f52c9d3/95590773/29f52c9d3eb4600c9934a687792693b4.jpeg
+[00:08:10] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/eb37fe6f1/95590773/eb37fe6f1e52ddb8e091c59531e461b2.jpeg
+[00:08:10] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/910b8b59d/95590773/910b8b59ddf6b03e70ab0add87fa3f81.jpeg
+[00:08:11] not the front of the house (0.10) https://media.rightmove.co.uk/property-photo/85855f507/95590773/85855f5079eec83bdf12a948a9671eb6.jpeg
+[00:08:11] not the front of the house (0.14) https://media.rightmove.co.uk/property-photo/28e1ea024/95590773/28e1ea024fda4838e1ee25e3f2e12e9d.jpeg
+[00:08:12] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/7b6336925/95590773/7b6336925c28990598448dabb15f9c99.jpeg
+[00:08:12] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/f2628f3f7/95590773/f2628f3f7047a40ccf9a2e5b37a17997.jpeg
+[00:08:12] not the front of the house (0.09) https://media.rightmove.co.uk/property-photo/b6452a0f7/95590773/b6452a0f7aa2aebda857c25bfa0df37d.jpeg
+[00:08:13] not the front of the house (0.18) https://media.rightmove.co.uk/property-photo/648a6587a/95590773/648a6587a947044c986b2709d3e4fb91.jpeg
+[00:08:13] not the front of the house (0.29) https://media.rightmove.co.uk/property-photo/e78950f5d/95590773/e78950f5d55fd7f19c7f8407ca9d3064.jpeg
+[00:08:13] uk: no outside photo for 95590773 (Stanhope Mews, London, SW7), skipped
+[00:08:14] uk: game No. 23 for 2026-12-01 written (made ahead), 258 left in pool
+[00:08:14]   Sandford, Devon · 4 bed detached house · 420000 · The house is ready. Your bank isn't.
+[00:08:14]   Yatton Keynell, Cotswolds · 3 bed detached house · 900000 · Somewhere in this listing is a compromise. Find it.
+[00:08:14]   Greendykes, Edinburgh · 2 bed end-of-terrace house · 225000 · Ten out of ten for the photographer.
+[00:08:14]   Brislington, Bristol · 4 bed terraced house · 425000 · Thirty years of somebody's life, now with an asking price.
+[00:08:14]   Swinton, Manchester · 5 bed semi-detached house · 695000 · It's been on the market a while. The market knows something.
+[00:08:14]   Hollingdean, Brighton · 5 bed terraced house · 475000 · Terraced. The bins go through the house.
+[00:08:14]   Hunstanton, Norfolk · 3 bed detached house · 390000 · There's a smell. There's always a smell.
+[00:08:14] ier: today's game was made ahead, now promoted to latest
+[00:08:14] ier: tomorrow's game already made
+[00:08:15]   skip photo 2 (0.25, a photo of a hallway or corridor)
+[00:08:16]   skip photo 3 (0.20, a photo of stairs)
+[00:08:18]   photo 1: #0 0.98 a photo of a period house exterior
+[00:08:18]   photo 2: #1 0.98 a photo of a period house exterior
+[00:08:18]   photo 3: #4 0.70 a photo of a stylish living room
+[00:08:18]   skip photo 0 (0.08, a company logo or advert)
+[00:08:22]   photo 1: #2 0.94 a photo of a bright spacious living room with a sofa
+[00:08:22]   photo 2: #1 0.93 a photo of a bright spacious living room with a sofa
+[00:08:23]   photo 3: #3 0.94 a photo of a bright spacious living room with a sofa
+[00:08:24]   skip photo 2 (0.10, a photo of a hallway or corridor)
+[00:08:26]   skip photo 5 (0.22, a photo of a bedroom with a bed)
+[00:08:27]   skip photo 6 (0.03, a photo of a bathroom with a toilet)
+[00:08:27]   skip photo 7 (0.08, a photo of a bedroom with a bed)
+[00:08:28]   skip photo 8 (0.12, a photo of a washing machine or utility room)
+[00:08:28]   photo 1: #4 0.95 a photo of a bright spacious living room with a sofa
+[00:08:28]   photo 2: #0 0.93 a photo of an apartment building exterior
+[00:08:28]   photo 3: #1 0.94 a photo of a garden behind a house
+[00:08:29]   skip photo 3 (0.47, a photo of an empty room with nothing in it)
+[00:08:29]   skip photo 4 (0.04, a photo of a bathroom with a toilet)
+[00:08:30]   skip photo 5 (0.12, a photo of a bedroom with a bed)
+[00:08:32]   photo 1: #2 0.90 a photo of a modern kitchen
+[00:08:32]   photo 2: #0 0.83 a photo of a bright spacious living room with a sofa
+[00:08:32]   photo 3: #1 0.75 a photo of a bright spacious living room with a sofa
+[00:08:34]   photo 1: #1 0.95 a photo of a garden behind a house
+[00:08:34]   photo 2: #0 0.92 a photo of an apartment building exterior
+[00:08:34]   photo 3: #2 0.79 a photo of a bright spacious living room with a sofa
+[00:08:36]   photo 1: #0 0.97 a photo of a period house exterior
+[00:08:36]   photo 2: #1 0.88 a photo of a modern kitchen
+[00:08:36]   photo 3: #2 0.89 a photo of a modern kitchen
+[00:08:39]   photo 1: #2 0.96 a photo of an apartment building exterior
+[00:08:39]   photo 2: #0 0.88 a photo of an apartment building exterior
+[00:08:39]   photo 3: #1 0.93 a photo of an apartment building exterior
+[00:08:39] ier: game No. 17 for 2026-12-01 written (made ahead), 50 left in pool
+[00:08:39]   Ballsbridge, Dublin 4 · 4 bed house · 11950 · Prestigious. The neighbours will tell you so.
+[00:08:39]   Ardkeen, Co. Waterford · 3 bed apartment · 1850 · Bring a reference from your last three landlords and your granny.
+[00:08:39]   Douglas, Co. Cork · 2 bed apartment · 2200 · Rent review: every Tuesday.
+[00:08:39]   Gorey, Co. Wexford · 2 bed house · 1600 · The landlord will 'get back to you'.
+[00:08:39]   Terenure, Dublin 6W · 3 bed apartment · 4600 · Nobody mentions the stairs until you're carrying a sofa.
+[00:08:39]   Newcastle, Co. Wicklow · 4 bed house · 3000 · One of the doors doesn't close. You'll find out which in winter.
+[00:08:39]   Naas, Co. Kildare · 2 bed apartment · 2600 · Someone was very happy here. Briefly.
+[00:08:39] ukr: today's game was made ahead, now promoted to latest
+[00:08:39] ukr: tomorrow's game already made
+[00:08:40]   skip photo 2 (0.03, a photo of a bathroom with a toilet)
+[00:08:41]   photo 1: #3 0.97 a photo of a bright spacious living room with a sofa
+[00:08:41]   photo 2: #0 0.86 a photo of a modern kitchen
+[00:08:41]   photo 3: #1 0.90 a photo of a modern kitchen
+[00:08:41] 95487642: area district from the map: Brunswick
+[00:08:43]   photo 1: #2 0.96 a photo of a bright spacious living room with a sofa
+[00:08:43]   photo 2: #0 0.93 a photo of an apartment building exterior
+[00:08:43]   photo 3: #1 0.96 a photo of a modern kitchen
+[00:08:44]   skip photo 3 (0.26, a photo of a shower or bath)
+[00:08:45]   photo 1: #2 0.92 a photo of a modern kitchen
+[00:08:46]   photo 2: #1 0.67 a photo of a bright spacious living room with a sofa
+[00:08:46]   photo 3: #4 0.58 a photo of an empty room with nothing in it
+ukr day after tomorrow FAILED: ukr: only 3 houses with photos today
+[00:08:46] usc-nyc: today's game already exists, left unchanged
+[00:08:46] usc-nyc: tomorrow's game already made
+[00:08:46] usc-nyc: day after tomorrow's game already made
+[00:08:46] usc-sf: today's game already exists, left unchanged
+[00:08:46] usc-sf: tomorrow's game already made
+[00:08:46] usc-sf: day after tomorrow's game already made
+[00:08:46] usc-chicago: today's game already exists, left unchanged
+[00:08:46] usc-chicago: tomorrow's game already made
+[00:08:46] usc-chicago: day after tomorrow's game already made
+[00:08:46] usc-seattle: today's game already exists, left unchanged
+[00:08:46] usc-seattle: tomorrow's game already made
+[00:08:46] usc-seattle: day after tomorrow's game already made
+[00:08:46] usc-boston: today's game already exists, left unchanged
+[00:08:46] usc-boston: tomorrow's game already made
+[00:08:46] usc-boston: day after tomorrow's game already made
+1 country/countries failed. Yesterday's houses stay live for them.
