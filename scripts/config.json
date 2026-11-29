@@ -240,6 +240,7 @@
       "maxItems": 12
     },
     "runsPerRefill": 14,
+    "dailyRuns": 2,
     "minPrice": 500,
     "maxPrice": 25000,
     "minImages": 4,
