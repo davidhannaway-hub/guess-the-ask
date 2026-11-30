@@ -1,146 +1,148 @@
 {
  "country": "ie",
- "date": "2026-11-29",
- "day": 21,
+ "date": "2026-11-30",
+ "day": 22,
  "v": 3,
  "houses": [
   {
-   "id": "6706237",
-   "img": "img/ie/2026-11-29-6706237.jpg",
-   "title": "3 bed semi-detached house",
-   "area": "Sligo, Co. Sligo",
+   "id": "6668295",
+   "img": "img/ie/2026-11-30-6668295.jpg",
+   "title": "6 bed detached house",
+   "area": "Renmore, Co. Galway",
    "facts": [
-    "107 m²",
-    "3 bed",
-    "3 bath"
+    "234 m²",
+    "6 bed",
+    "4 bath"
    ],
-   "ber": "A2",
+   "ber": "B",
    "el": "BER",
-   "ask": 320000,
+   "ask": 750000,
    "mat": "pebble",
-   "door": "#8C1C13",
-   "blurb": "Despite its peaceful setting, the property remains within walking distance of Ballisodare Village and all local amenities including shops,…",
-   "tr": "There's one bus a day. It doesn't stop here.",
-   "src": "David Reynolds Auctioneers Ltd",
-   "url": "https://www.daft.ie/for-sale/60-carraig-abhainn-ballisodare-sligo-co-sligo/6706237"
+   "door": "#D4A017",
+   "blurb": "Fully extended and remodelled in 2007, the residence now extends to 234 square metres, offering oceans of living space, generously proportioned…",
+   "tr": "Seaside. The seagulls own the bins.",
+   "src": "Fair Deal Property Ltd -Galway",
+   "url": "https://www.daft.ie/for-sale/1-hawthorn-drive-renmore-co-galway/6668295"
   },
   {
-   "id": "6635505",
-   "img": "img/ie/2026-11-29-6635505.jpg",
-   "title": "3 bed detached house",
-   "area": "Maddockstown, Co. Kilkenny",
+   "id": "6727458",
+   "img": "img/ie/2026-11-30-6727458.jpg",
+   "title": "2 bed end-of-terrace house",
+   "area": "Cork City, Co. Cork",
+   "facts": [
+    "81 m²",
+    "2 bed",
+    "1 bath"
+   ],
+   "ber": "F",
+   "el": "BER",
+   "ask": 275000,
+   "mat": "white",
+   "door": "#1B3A5C",
+   "blurb": "Outside : No 90 enjoys the added benefit of a small enclosed yard area to the side of the residence, ideal for Bin Storage etc.",
+   "tr": "The bin storage gets its own photo.",
+   "src": "Irish & European",
+   "url": "https://www.daft.ie/for-sale/90-friar-street-cork-city-co-cork/6727458"
+  },
+  {
+   "id": "6655029",
+   "img": "img/ie/2026-11-30-6655029.jpg",
+   "title": "4 bed detached house",
+   "area": "Drumcliff, Co. Sligo",
+   "facts": [
+    "129 m²",
+    "4 bed",
+    "2 bath"
+   ],
+   "ber": "D1",
+   "el": "BER",
+   "ask": 395000,
+   "mat": "cream",
+   "door": "#2E6B4E",
+   "blurb": "The property also benefits from a generous detached garage, complete with electricity and plumbing, providing excellent additional storage and…",
+   "tr": "There's a utility room. It's a cupboard with a washing machine.",
+   "src": "Oates Breheny Group",
+   "url": "https://www.daft.ie/for-sale/cartronmore-drumcliff-co-sligo/6655029"
+  },
+  {
+   "id": "6716011",
+   "img": "img/ie/2026-11-30-6716011.jpg",
+   "title": "5 bed detached house",
+   "area": "Foulksmills, Co. Wexford",
+   "facts": [
+    "238 m²",
+    "5 bed",
+    "4 bath"
+   ],
+   "ber": "B",
+   "el": "BER",
+   "ask": 725000,
+   "mat": "red",
+   "door": "#1B3A5C",
+   "blurb": "Coastal Location & Excellent Facilities – Close to Bannow Bay and the South Wexford coastline, with two substantial outbuildings, including a home…",
+   "tr": "Sea air. Sea damp.",
+   "src": "Kehoe & Associates",
+   "url": "https://www.daft.ie/for-sale/loughnageer-foulksmills-co-wexford/6716011"
+  },
+  {
+   "id": "6727356",
+   "img": "img/ie/2026-11-30-6727356.jpg",
+   "title": "3 bed end-of-terrace house",
+   "area": "Bluebell, Dublin 12",
    "facts": [
     "102 m²",
     "3 bed",
     "2 bath"
    ],
-   "ber": "C",
+   "ber": "A2",
    "el": "BER",
-   "ask": 380000,
+   "ask": 515000,
+   "mat": "mixed",
+   "door": "#B03A2E",
+   "blurb": "Behind the main house lies a standout 36-metre (118-foot) landscaped rear garden - a rare find this close to the city centre - complete with a…",
+   "tr": "Close to everything. Including the dual carriageway.",
+   "src": "Howley Souhan Estate Agents",
+   "url": "https://www.daft.ie/for-sale/23-la-touche-drive-bluebell-dublin-12/6727356"
+  },
+  {
+   "id": "6679048",
+   "img": "img/ie/2026-11-30-6679048.jpg",
+   "title": "5 bed detached house",
+   "area": "Kilkenny, Co. Kilkenny",
+   "facts": [
+    "1750 m²",
+    "5 bed",
+    "3 bath"
+   ],
+   "ber": "D",
+   "el": "BER",
+   "ask": 720000,
    "mat": "white",
-   "door": "#2E6B4E",
-   "blurb": "Perfectly positioned in the highly sought-after Dunbell area, the property offers the best of both worlds—peaceful rural surroundings with…",
-   "tr": "Popular area. Popular with the estate agent.",
+   "door": "#8C1C13",
+   "blurb": "10 Newpark Lawn is an exceptionally attractive detached family residence, set within a mature and established residential enclave just off the…",
+   "tr": "Big family home. The queue for the shower starts at six.",
    "src": "Fran Grincell Properties",
-   "url": "https://www.daft.ie/for-sale/dunbell-big-dunbell-maddockstown-co-kilkenny/6635505"
+   "url": "https://www.daft.ie/for-sale/10-newpark-lawn-kilkenny-kilkenny-co-kilkenny/6679048"
   },
   {
-   "id": "6586617",
-   "img": "img/ie/2026-11-29-6586617.jpg",
-   "title": "4 bed detached house",
-   "area": "Roscam, Galway",
+   "id": "6720917",
+   "img": "img/ie/2026-11-30-6720917.jpg",
+   "title": "6 bed detached house",
+   "area": "Termon, Co. Donegal",
    "facts": [
-    "155 m²",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "B",
-   "el": "BER",
-   "ask": 579000,
-   "mat": "cream",
-   "door": "#1B3A5C",
-   "blurb": "For commuters, Galway City Centre is just a 10-minute drive away, with regular bus services serving the area and easy access to the M6 and M18…",
-   "tr": "Easy motorway access. The motorway has easy access to you.",
-   "src": "DNG Leonard & Heaslip",
-   "url": "https://www.daft.ie/for-sale/13-boireann-bheag-roscam-galway/6586617"
-  },
-  {
-   "id": "6726540",
-   "img": "img/ie/2026-11-29-6726540.jpg",
-   "title": "3 bed terraced house",
-   "area": "Tralee, Co. Kerry",
-   "facts": [
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "D2",
-   "el": "BER",
-   "ask": 199000,
-   "mat": "red",
-   "door": "#2E6B4E",
-   "blurb": "3 Bed 2 Bath Home with a great size garden to the rear *South/South-West Orientation to the rear!!",
-   "tr": "The photos skip straight from the hall to the garden.",
-   "src": "Tommy Carmody's Property House",
-   "url": "https://www.daft.ie/for-sale/9-marian-park-tralee-tralee-co-kerry/6726540"
-  },
-  {
-   "id": "6659796",
-   "img": "img/ie/2026-11-29-6659796.jpg",
-   "title": "6 bed terraced house",
-   "area": "Wexford Town, Co. Wexford",
-   "facts": [
-    "214 m²",
+    "248 m²",
     "6 bed",
     "6 bath"
    ],
-   "ber": "",
+   "ber": "E",
    "el": "BER",
-   "ask": 495000,
-   "mat": "mixed",
-   "door": "#1F2A2E",
-   "blurb": "The property also presents an excellent opportunity for further upgrading, including the refurbishment of bathrooms and kitchen, improvement of…",
-   "tr": "Original windows. Bring a jumper.",
-   "src": "Keane Auctioneers",
-   "url": "https://www.daft.ie/for-sale/5-glena-terrace-spawell-road-wexford-town-co-wexford/6659796"
-  },
-  {
-   "id": "6722379",
-   "img": "img/ie/2026-11-29-6722379.jpg",
-   "title": "4 bed semi-detached house",
-   "area": "Maynooth, Co. Kildare",
-   "facts": [
-    "141 m²",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 525000,
-   "mat": "white",
-   "door": "#8C1C13",
-   "blurb": "In addition to the mature and private South Easterly facing Patio and Garden, there is an excellent driveway to the front providing parking for…",
-   "tr": "The extension is where the heat goes to die.",
-   "src": "Brid Feely",
-   "url": "https://www.daft.ie/for-sale/lifestream-15-straffan-way-maynooth-maynooth-co-kildare/6722379"
-  },
-  {
-   "id": "6721673",
-   "img": "img/ie/2026-11-29-6721673.jpg",
-   "title": "3 bed semi-detached house",
-   "area": "Navan, Co. Meath",
-   "facts": [
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "C1",
-   "el": "BER",
-   "ask": 385000,
+   "ask": 399000,
    "mat": "pebble",
-   "door": "#0B2A4A",
-   "blurb": "Outside, is overlooking a nice green area in a quiet cul de sac.",
-   "tr": "Quiet. The nearest shop is a twenty-minute drive.",
-   "src": "T & J Gavigan",
-   "url": "https://www.daft.ie/for-sale/61-canterbrook-trim-road-navan-co-meath/6721673"
+   "door": "#1B3A5C",
+   "blurb": "Combining generous living accommodation, quality finishes and a wonderful rural setting, this property is ideally suited to family living or those…",
+   "tr": "The neighbours are lovely. The neighbours wrote this.",
+   "src": "Glen Estates",
+   "url": "https://www.daft.ie/for-sale/doon-well-termon-co-donegal/6720917"
   }
  ]
 }

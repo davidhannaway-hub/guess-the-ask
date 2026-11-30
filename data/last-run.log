@@ -1,27 +1,175 @@
-[13:47:15] ie: today's game already exists, left unchanged
-[13:47:15] ie: tomorrow's game already made
-[13:47:15] ie: day after tomorrow's game already made
-[13:47:15] uk: today's game already exists, left unchanged
-[13:47:15] uk: tomorrow's game already made
-[13:47:15] uk: day after tomorrow's game already made
-[13:47:15] ier: today's game already exists, left unchanged
-[13:47:15] ier: tomorrow's game already made
-[13:47:15] ier: day after tomorrow's game already made
-[13:47:15] ukr: today's game already exists, left unchanged
-[13:47:15] ukr: tomorrow's game already made
-[13:47:15] ukr: day after tomorrow's game already made
-[13:47:15] usc-nyc: today's game already exists, left unchanged
-[13:47:15] usc-nyc: tomorrow's game already made
-[13:47:15] usc-nyc: day after tomorrow's game already made
-[13:47:15] usc-sf: today's game already exists, left unchanged
-[13:47:15] usc-sf: tomorrow's game already made
-[13:47:15] usc-sf: day after tomorrow's game already made
-[13:47:15] usc-chicago: today's game already exists, left unchanged
-[13:47:15] usc-chicago: tomorrow's game already made
-[13:47:15] usc-chicago: day after tomorrow's game already made
-[13:47:15] usc-seattle: today's game already exists, left unchanged
-[13:47:15] usc-seattle: tomorrow's game already made
-[13:47:15] usc-seattle: day after tomorrow's game already made
-[13:47:15] usc-boston: today's game already exists, left unchanged
-[13:47:15] usc-boston: tomorrow's game already made
-[13:47:16] usc-boston: day after tomorrow's game already made
+[00:07:22] ie: today's game was made ahead, now promoted to latest
+[00:07:22] ie: tomorrow's game already made
+[00:07:23] started memo23~daft-ie-property-scraper run Oj3YfGFoZ25mrdebV
+[00:10:37] memo23~daft-ie-property-scraper run Oj3YfGFoZ25mrdebV finished: SUCCEEDED
+[00:10:38] ie: 128 rows from Apify
+[00:10:38] ie: 45 usable new listings added to pool
+[00:10:38] ie: what the 128 rows were {"new":45,"already used":57,"other unusable":21,"already in pool":5}
+[00:10:38] ie: house types in the pull {"terrace":13,"house":3,"semi-d":29,"detached":64,"end of terrace":11,"houses":4,"townhouse":1,"new homes":3}
+[00:10:41] not the front of the house (0.03) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRod2VzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6IjdcLzhcLzc4MzYxZTRmLWI5MWYtNDkzYi05MGY0LTQzNWIxNTA2ZWY1ZS5KUEVHIn0=?signature=806d72f88c93a657f308ba074a715a4b703daa7fad1a2c34f4c9a747897255a3
+[00:10:42] ie: game No. 24 for 2026-12-02 written (made ahead), 55 left in pool
+[00:10:42]   Kildare, Co. Kildare · 4 bed semi-detached house · 495000 · So airtight you'll need to open a window to sneeze.
+[00:10:42]   Shankill, Dublin 18 · 3 bed detached house · 965000 · You'll get to know the plumber by name.
+[00:10:42]   Douglas, Cork · 4 bed detached house · 895000 · The hot press is the warmest room in the house.
+[00:10:42]   Wicklow Town, Co. Wicklow · 2 bed terraced house · 450000 · The survey will have notes. Many notes.
+[00:10:42]   Citywest, Co. Dublin · 3 bed terraced house · 335000 · You have to see it. They can't describe it.
+[00:10:42]   Kinvara, Co. Galway · 3 bed house · 329000 · Your mortgage adviser just sighed.
+[00:10:42]   Prospect, Co. Limerick · 3 bed end-of-terrace house · 175000 · The guide price is a suggestion. A low one.
+[00:10:42] uk: today's game was made ahead, now promoted to latest
+[00:10:42] uk: tomorrow's game already made
+[00:10:43] started khadinakbar~rightmove-all-in-one-scraper run OnxTiGEcDdw1ateuV
+[00:10:43] started khadinakbar~rightmove-all-in-one-scraper run ZP3wxy0dkRqN78qjP
+[00:11:24] khadinakbar~rightmove-all-in-one-scraper run OnxTiGEcDdw1ateuV finished: SUCCEEDED
+[00:11:44] khadinakbar~rightmove-all-in-one-scraper run ZP3wxy0dkRqN78qjP finished: SUCCEEDED
+[00:11:44] uk: 30 rows from Apify
+[00:11:44] uk: 13 usable new listings added to pool
+[00:11:44] uk: what the 30 rows were {"new":13,"bad type flat":6,"bad type apartment":10,"bad type plot":1}
+[00:11:44] uk: house types in the pull {"house boat":1,"semi-detached":5,"flat":6,"apartment":10,"end of terrace":2,"plot":1,"detached":1,"terraced":4}
+[00:11:47] 95908107: area district from the map: Chesterton
+[00:11:48] not the front of the house (0.15) https://media.rightmove.co.uk/property-photo/7cf495b28/90375567/7cf495b285ed7f065bde5c8c0e199879.jpeg
+[00:11:49] not the front of the house (0.35) https://media.rightmove.co.uk/property-photo/63959a2f0/95858937/63959a2f0c88632eb3a337fd17068bf6.jpeg
+[00:11:49] not the front of the house (0.01) https://media.rightmove.co.uk/property-photo/a7609f9fc/95858937/a7609f9fcb089574ee013222c78265da.jpeg
+[00:11:50] not the front of the house (0.15) https://media.rightmove.co.uk/property-photo/7dc3b3f6e/95858937/7dc3b3f6ed1da7aaaf647b79e02a8a39.jpeg
+[00:11:50] not the front of the house (0.18) https://media.rightmove.co.uk/property-photo/54c3752fa/95858937/54c3752fa3c1e0b3b64dd22347fa83e6.jpeg
+[00:11:51] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/258d37f7b/95858937/258d37f7bf0e004d133746c1f60fb413.jpeg
+[00:11:51] not the front of the house (0.01) https://media.rightmove.co.uk/property-photo/74871acf9/95858937/74871acf9703dc28f966ca13cc6c4343.jpeg
+[00:11:51] uk: no outside photo for 95858937 (Southwell Road, Stoven), skipped
+[00:11:52] 95809305: area district from the map: Osbaldwick
+[00:11:53] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/3e945c148/95953326/3e945c148cfbe8a1d89af4a630b5fcbc.jpeg
+[00:11:53] not the front of the house (0.09) https://media.rightmove.co.uk/property-photo/483b469f2/95953326/483b469f29d291da2c01fddf96281e74.jpeg
+[00:11:54] not the front of the house (0.18) https://media.rightmove.co.uk/property-photo/841425818/95953326/84142581888dfd2624431c629da3f0b3.jpeg
+[00:11:55] not the front of the house (0.12) https://media.rightmove.co.uk/property-photo/57f59be9c/95953326/57f59be9c1237bc0d322715fa3bb940e.jpeg
+[00:11:55] not the front of the house (0.06) https://media.rightmove.co.uk/property-photo/4605a4df5/95953326/4605a4df54076af446ffbeeeb03a1822.jpeg
+[00:11:56] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/90bf15dfb/95953326/90bf15dfb3a6e784a822cd09952b5512.jpeg
+[00:11:56] not the front of the house (0.09) https://media.rightmove.co.uk/property-photo/d4878abf1/95953326/d4878abf10db863eb0d919424172dc61.jpeg
+[00:11:57] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/bae4c2cac/95953326/bae4c2cacfa9b084a7d0468114252985.jpeg
+[00:11:57] not the front of the house (0.29) https://media.rightmove.co.uk/property-photo/8576f03c0/95953326/8576f03c0b62e729e733f62a10a5280b.jpeg
+[00:11:58] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/0060c3f19/95953326/0060c3f1994b275d91a5227e31fcefc8.jpeg
+[00:11:58] uk: no outside photo for 95953326 (St. Katharine Docks, Wapping, E1W), skipped
+[00:11:59] uk: game No. 24 for 2026-12-02 written (made ahead), 262 left in pool
+[00:11:59]   West Moor, Newcastle Upon Tyne · 3 bed semi-detached house · 230000 · The kind of place that's always for sale.
+[00:11:59]   Skipton, Yorkshire Dales · 5 bed detached house · 875000 · Original features. Original wiring too, probably.
+[00:11:59]   Chesterton, Cambridge · 4 bed terraced house · 425000 · The house is calm. The bidding won't be.
+[00:11:59]   Lydiate, Liverpool · 2 bed end-of-terrace house · 235995 · This listing has been edited more than a wedding speech.
+[00:11:59]   Osbaldwick, York · 1 bed bungalow · 270000 · You'll never find all the keys.
+[00:11:59]   Stoke, Devon · 4 bed end-of-terrace house · 450000 · Period features, including period draughts.
+[00:11:59]   Stretford, Manchester · 3 bed semi-detached house · 300000 · The photos aren't doing it any favours.
+[00:11:59] ier: today's game was made ahead, now promoted to latest
+[00:11:59] ier: tomorrow's game already made
+[00:11:59]   skip photo 0 (0.11, a photo of a bedroom with a bed)
+[00:12:03]   photo 1: #5 0.78 a photo of a glass conservatory
+[00:12:03]   photo 2: #1 0.77 a photo of a stylish living room
+[00:12:03]   photo 3: #2 0.58 a photo of a stylish living room
+[00:12:06]   skip photo 3 (0.38, a photo of a bedroom with a bed)
+[00:12:07]   skip photo 4 (0.19, a photo of a bedroom with a bed)
+[00:12:08]   skip photo 5 (0.33, a photo of a bedroom with a bed)
+[00:12:08]   skip photo 6 (0.14, a photo of a shower or bath)
+[00:12:09]   skip photo 7 (0.20, a photo of stairs)
+[00:12:10]   photo 1: #0 0.97 a photo of a period house exterior
+[00:12:10]   photo 2: #1 0.64 a photo of a bright spacious living room with a sofa
+[00:12:10]   photo 3: #2 0.90 a photo of a bright spacious living room with a sofa
+[00:12:11]   skip photo 1 (0.47, a photo of a garden behind a house)
+[00:12:14]   photo 1: #3 0.98 a photo of a period house exterior
+[00:12:14]   photo 2: #0 0.94 a photo of a period house exterior
+[00:12:14]   photo 3: #2 0.59 a photo of a garden behind a house
+[00:12:18]   skip photo 4 (0.45, a photo of a bedroom with a bed)
+[00:12:18]   skip photo 5 (0.07, a photo of a bedroom with a bed)
+[00:12:19]   skip photo 6 (0.07, a photo of a bedroom with a bed)
+[00:12:20]   skip photo 7 (0.03, a photo of a bathroom with a toilet)
+[00:12:21]   skip photo 8 (0.39, a photo of a bedroom with a bed)
+[00:12:21]   photo 1: #2 0.96 a photo of a dining room with a table
+[00:12:21]   photo 2: #0 0.92 a photo of a garden behind a house
+[00:12:21]   photo 3: #1 0.68 a photo of a modern kitchen
+[00:12:21]   skip photo 0 (0.38, a photo of a bedroom with a bed)
+[00:12:22]   skip photo 1 (0.02, a photo of a shower or bath)
+[00:12:23]   skip photo 2 (0.10, a photo of a bathroom with a toilet)
+[00:12:27]   photo 1: #6 0.96 a photo of a dining room with a table
+[00:12:27]   photo 2: #3 0.90 a photo of a modern kitchen
+[00:12:27]   photo 3: #4 0.81 a photo of a modern kitchen
+[00:12:30]   photo 1: #0 0.94 a photo of a garden behind a house
+[00:12:30]   photo 2: #1 0.94 a photo of a bright spacious living room with a sofa
+[00:12:30]   photo 3: #2 0.84 a photo of a bright spacious living room with a sofa
+[00:12:34]   skip photo 4 (0.48, a floor plan)
+[00:12:35]   photo 1: #0 0.93 a photo of a period house exterior
+[00:12:35]   photo 2: #1 0.77 a photo of a garden behind a house
+[00:12:35]   photo 3: #2 0.54 a floor plan
+[00:12:35] ier: game No. 18 for 2026-12-02 written (made ahead), 37 left in pool
+[00:12:35]   Lahinch, Co. Clare · Studio apartment · 867 · The photos are from summer. It is not summer.
+[00:12:35]   Waterloo Road
+Ballsbridge
+Dublin 4, Dublin City · 4 bed house · 14950 · Coving, ceiling roses and a boiler from 1979.
+[00:12:35]   Dublin 16, Co. Dublin · 5 bed house · 9000 · Written by someone who has never been inside.
+[00:12:35]   Sligo, Co. Sligo · 4 bed house · 1800 · Flipped. You can tell by all the grey.
+[00:12:35]   Rahoon, Co. Galway · Studio apartment · 1343 · You'll get used to the noise. Everyone says that.
+[00:12:35]   Cork City Centre, Co. Cork · 5 bed house · 3500 · There's a feature staircase. It features stairs.
+[00:12:35]   Tallanstown, Co. Louth · 4 bed house · 4000 · The kind of house your parents would call "a great investment".
+[00:12:35] ukr: today's game was made ahead, now promoted to latest
+[00:12:35] ukr: tomorrow's game already made
+[00:12:35] started khadinakbar~rightmove-all-in-one-scraper run 9etxIgid7XXxcSN1h
+[00:12:35] started khadinakbar~rightmove-all-in-one-scraper run 5j2YkO0wnlYx9xyQM
+[00:13:06] khadinakbar~rightmove-all-in-one-scraper run 9etxIgid7XXxcSN1h finished: SUCCEEDED
+[00:13:16] khadinakbar~rightmove-all-in-one-scraper run 5j2YkO0wnlYx9xyQM finished: SUCCEEDED
+[00:13:16] ukr: 24 rows from Apify
+[00:13:16] ukr: 10 usable new listings added to pool
+[00:13:16] ukr: what the 24 rows were {"already in pool":8,"already used":2,"new":10,"other unusable":1,"bad type flat share":1,"bad type apartment":1,"bad type flat":1}
+[00:13:16] ukr: house types in the pull {"flat":12,"terraced":3,"house":1,"studio":3,"house share":1,"flat share":1,"apartment":2,"maisonette":1}
+[00:13:16] ukr: why listings were kept or skipped {"ok":20,"type house share":1,"type flat share":1,"few photos":2}
+[00:13:16] ukr: rows by seller type {"PER_MONTH":24}
+[00:13:18]   skip photo 3 (0.24, a photo of a bedroom with a bed)
+[00:13:18]   skip photo 5 (0.46, a photo of a bedroom with a bed)
+[00:13:19]   skip photo 6 (0.05, a photo of a shower or bath)
+[00:13:19]   photo 1: #1 0.97 a photo of a modern kitchen
+[00:13:19]   photo 2: #0 0.89 a photo of a bright spacious living room with a sofa
+[00:13:19]   photo 3: #2 0.96 a photo of an apartment building exterior
+[00:13:20] 95952444: area district from the map: Butetown
+[00:13:21]   skip photo 3 (0.27, a photo of a bedroom with a bed)
+[00:13:21]   skip photo 4 (0.22, a photo of a bedroom with a bed)
+[00:13:22]   photo 1: #1 0.98 a photo of a dining room with a table
+[00:13:22]   photo 2: #0 0.94 a photo of a bright spacious living room with a sofa
+[00:13:22]   photo 3: #2 0.93 a photo of a modern kitchen
+[00:13:25]   skip photo 4 (0.16, a photo of a hallway or corridor)
+[00:13:25]   skip photo 5 (0.35, a photo of an empty room with nothing in it)
+[00:13:25]   photo 1: #0 0.96 a photo of a garden behind a house
+[00:13:26]   photo 2: #1 0.71 a photo of a garden behind a house
+[00:13:26]   photo 3: #2 0.75 a photo of a glass conservatory
+[00:13:26] 93185790: area district from the map: Belle Vale
+[00:13:27]   skip photo 2 (0.44, a photo of a bedroom with a bed)
+[00:13:28]   skip photo 4 (0.30, a photo of a shower or bath)
+[00:13:28]   photo 1: #1 0.98 a photo of a modern kitchen
+[00:13:28]   photo 2: #0 0.94 a photo of a modern kitchen
+[00:13:28]   photo 3: #3 0.54 a photo of a bedroom with a bed
+[00:13:28] 95829576: area district from the map: Maryland
+[00:13:30]   photo 1: #0 0.93 a photo of a period house exterior
+[00:13:30]   photo 2: #1 0.91 a photo of a modern kitchen
+[00:13:30]   photo 3: #2 0.86 a photo of a modern kitchen
+[00:13:31] 94991472: area district from the map: Summertown
+[00:13:33]   photo 1: #0 0.97 a photo of a period house exterior
+[00:13:33]   photo 2: #1 0.92 a photo of a modern kitchen
+[00:13:33]   photo 3: #2 0.89 a photo of a modern kitchen
+[00:13:33] 95944761: area district from the map: Bevendean
+[00:13:36]   photo 1: #1 0.94 a photo of a bright spacious living room with a sofa
+[00:13:36]   photo 2: #0 0.93 a photo of a garden behind a house
+[00:13:36]   photo 3: #2 0.92 a photo of a modern kitchen
+[00:13:36] ukr: game No. 18 for 2026-12-02 written (made ahead), 132 left in pool
+[00:13:36]   Butetown, Cardiff · 1 bed apartment · 1135 · It was the show house once. It still thinks it is.
+[00:13:36]   Holbeck, Leeds · Studio apartment · 950 · You'll spend your weekends in the hardware shop now.
+[00:13:36]   Belle Vale, Liverpool · 2 bed terraced house · 950 · Your friends will say "oh, nice". Then go quiet.
+[00:13:36]   Maryland, London · 2 bed apartment · 2100 · Twenty people will want it. Nineteen will lose.
+[00:13:36]   Summertown, Oxford · 4 bed semi-detached house · 4000 · Every house on the street looks the same. Learn your door colour.
+[00:13:36]   Bevendean, Brighton · 6 bed semi-detached house · 3900 · Nine-month lease. Summer is your problem.
+[00:13:36]   Kensington SW5 · 2 bed apartment · 2500 · The street has a group chat. You're already in it, and in trouble.
+[00:13:36] usc-nyc: today's game already exists, left unchanged
+[00:13:36] usc-nyc: tomorrow's game already made
+[00:13:36] usc-nyc: day after tomorrow's game already made
+[00:13:36] usc-sf: today's game already exists, left unchanged
+[00:13:36] usc-sf: tomorrow's game already made
+[00:13:36] usc-sf: day after tomorrow's game already made
+[00:13:36] usc-chicago: today's game already exists, left unchanged
+[00:13:36] usc-chicago: tomorrow's game already made
+[00:13:36] usc-chicago: day after tomorrow's game already made
+[00:13:36] usc-seattle: today's game already exists, left unchanged
+[00:13:36] usc-seattle: tomorrow's game already made
+[00:13:36] usc-seattle: day after tomorrow's game already made
+[00:13:36] usc-boston: today's game already exists, left unchanged
+[00:13:36] usc-boston: tomorrow's game already made
+[00:13:36] usc-boston: day after tomorrow's game already made
