@@ -641,6 +641,26 @@ function snowLedge(x,y,w,th){const n=Math.max(3,Math.round(w/(th*1.6)));
 function snowArch(cx,cy,r,th){const a0=Math.PI*1.12,a1=Math.PI*1.88;
  const band=(dy)=>{ctx.beginPath();ctx.ellipse(cx,cy+dy,r+th*.25,r+th,0,a0,a1);ctx.arc(cx,cy+dy,r-th*.1,a1,a0,true);ctx.closePath();ctx.fill()};
  ctx.fillStyle='#c3d0dd';band(th*.2);ctx.fillStyle='#fff';band(0)}
+/* a holly wreath with red berries and a bow, centred on (x,y), outer radius r; drawn in the door's own coordinates so it swings with the door */
+function wreath(x,y,r){const ring=r*.72,lw=r*.42;
+ ctx.save();ctx.lineCap='round';
+ ctx.strokeStyle='rgba(0,0,0,.28)';ctx.lineWidth=lw;ctx.beginPath();ctx.arc(x+r*.06,y+r*.1,ring,0,Math.PI*2);ctx.stroke();
+ ctx.strokeStyle='#1f4a2c';ctx.beginPath();ctx.arc(x,y,ring,0,Math.PI*2);ctx.stroke();
+ const N=26,greens=['#2e6b3c','#3d8a4b','#25573a','#4a9a55'];
+ for(let i=0;i<N;i++){const a=i/N*Math.PI*2,j=Math.sin(i*12.9898)*.5,rr=ring+j*lw*.35,lx=x+Math.cos(a)*rr,ly=y+Math.sin(a)*rr;
+  ctx.save();ctx.translate(lx,ly);ctx.rotate(a+Math.PI/2+(i%2?.6:-.6));ctx.fillStyle=greens[i%greens.length];
+  ctx.beginPath();ctx.ellipse(0,0,lw*.42,lw*.2,0,0,Math.PI*2);ctx.fill();ctx.restore()}
+ for(let i=0;i<9;i++){const a=(i/9+.03)*Math.PI*2+Math.sin(i*3.1)*.2,rr=ring+Math.sin(i*7.3)*lw*.25;
+  ctx.fillStyle='#c4202b';ctx.beginPath();ctx.arc(x+Math.cos(a)*rr,y+Math.sin(a)*rr,Math.max(1.4,r*.075),0,Math.PI*2);ctx.fill();
+  ctx.fillStyle='rgba(255,255,255,.55)';ctx.beginPath();ctx.arc(x+Math.cos(a)*rr-r*.025,y+Math.sin(a)*rr-r*.025,Math.max(.6,r*.025),0,Math.PI*2);ctx.fill()}
+ const by=y-ring,bs=r*.34;ctx.fillStyle='#c4202b';
+ ctx.beginPath();ctx.moveTo(x,by);ctx.lineTo(x-bs*.35,by+bs*1.1);ctx.lineTo(x-bs*.1,by+bs*1.05);ctx.closePath();ctx.fill();
+ ctx.beginPath();ctx.moveTo(x,by);ctx.lineTo(x+bs*.35,by+bs*1.1);ctx.lineTo(x+bs*.1,by+bs*1.05);ctx.closePath();ctx.fill();
+ ctx.beginPath();ctx.ellipse(x-bs*.55,by-bs*.05,bs*.55,bs*.32,-.25,0,Math.PI*2);ctx.fill();
+ ctx.beginPath();ctx.ellipse(x+bs*.55,by-bs*.05,bs*.55,bs*.32,.25,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#8e1720';ctx.beginPath();ctx.ellipse(x-bs*.5,by-bs*.05,bs*.25,bs*.13,-.25,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.ellipse(x+bs*.5,by-bs*.05,bs*.25,bs*.13,.25,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#a51a24';ctx.beginPath();ctx.arc(x,by,bs*.22,0,Math.PI*2);ctx.fill();
+ ctx.restore()}
 function snowDoor(g,us){const sx=g.dx-g.pad*1.8,sw=g.dw+g.pad*3.6,th=Math.max(5,g.stepH*.55);
  snowLedge(sx+th*.2,g.dyB,sw-th*.4,th);
  if(us){const t=g.pad*.95,top=g.dy-t*1.5;snowLedge(g.dx-t*1.35,top-t*.7,g.dw+2.7*t,Math.max(5,t*.75));
@@ -755,6 +775,7 @@ function drawDoor(g,col,ap,oa,num){if(ctry()==='us')return drawDoorUS(g,col,ap,o
   for(let r=0;r<3;r++)for(let c=0;c<2;c++){const x=m+c*(cw+m),y=m*.8+r*(rh+m*.8);ctx.fillStyle=shade(col,.82);ctx.fillRect(x,y,cw,rh);ctx.fillStyle='rgba(255,255,255,.22)';ctx.fillRect(x,y+rh-2,cw,2);ctx.fillRect(x+cw-2,y,2,rh);ctx.fillStyle='rgba(0,0,0,.22)';ctx.fillRect(x,y,cw,2);ctx.fillRect(x,y,2,rh)}
   ctx.strokeStyle='#d6ad45';ctx.lineWidth=Math.max(2,dw*.025);ctx.beginPath();ctx.arc(dw/2,dh*.36,dw*.07,0,Math.PI*2);ctx.stroke();
   ctx.fillStyle='#d6ad45';ctx.fillRect(dw*.3,dh*.565,dw*.4,dh*.035);ctx.beginPath();ctx.arc(dw*.84,dh*.5,dw*.04,0,Math.PI*2);ctx.fill();
+  if(SNOW)wreath(dw/2,dh*.36,dw*.22);   // December: the brass knocker sits in the middle of the wreath
   if(oa>0){ctx.fillStyle=`rgba(0,0,0,${.5*Math.sin(oa)})`;ctx.fillRect(0,0,dw,dh)}
   ctx.restore()}
  if(SNOW)snowDoor(g,false);
@@ -785,6 +806,7 @@ function drawDoorUS(g,col,ap,oa,num){
   const py=wy+wh+m*1.3,ph=dh-py-m*.9,pw2=(dw-3*m)/2;
   for(let c=0;c<2;c++){const x=m+c*(pw2+m);ctx.fillStyle=shade(col,.84);ctx.fillRect(x,py,pw2,ph);ctx.fillStyle='rgba(255,255,255,.2)';ctx.fillRect(x,py+ph-2,pw2,2);ctx.fillRect(x+pw2-2,py,2,ph);ctx.fillStyle='rgba(0,0,0,.22)';ctx.fillRect(x,py,pw2,2);ctx.fillRect(x,py,2,ph)}
   ctx.fillStyle='#c9a24a';ctx.fillRect(dw*.8,dh*.5,dw*.05,dh*.07);ctx.fillRect(dw*.72,dh*.52,dw*.12,dh*.014);
+  if(SNOW)wreath(dw/2,dh*.42,dw*.22);   // December wreath on the upper panels
   if(oa>0){ctx.fillStyle=`rgba(0,0,0,${.5*Math.sin(oa)})`;ctx.fillRect(0,0,dw,dh)}
   ctx.restore()}
  if(SNOW)snowDoor(g,true);
