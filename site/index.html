@@ -392,6 +392,17 @@ button:focus-visible,#tape:focus-visible{outline:3px solid var(--ask);outline-of
 #choose button .plaque{margin:0;width:100%;max-width:100%}
 #choose button:nth-child(3) .plaque{transform:rotate(1.5deg)}
 @media (prefers-reduced-motion: reduce){.photo img{animation:none}.knocklbl{animation:none}}
+/* December: snow on the name sign and the For Sale board, plus a light snowfall on the home screen (the door's snow is drawn on the canvas) */
+html.snowy{--snowcap:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath fill='%23c3d0dd' d='M2 20C2 12 8 9 16 10C24 5 36 6 44 9C54 4 68 5 78 8C90 3 104 5 114 8C126 4 140 5 150 9C162 5 176 6 184 10C194 9 199 13 198 20C197 24 190 24 186 23C182 24 178 24 176 23L130 23C127 24 122 24 120 23L70 23C66 24 62 24 60 23L12 23C6 24 2 24 2 20Z'/%3E%3Cpath fill='%23ffffff' d='M2 18C2 10 8 7 16 8C24 3 36 4 44 7C54 2 68 3 78 6C90 1 104 3 114 6C126 2 140 3 150 7C162 3 176 4 184 8C194 7 199 11 198 18C197 22 190 22 186 21C182 23 178 23 176 21L130 21C127 23 122 23 120 21L70 21C66 22 62 22 60 21L12 21C6 22 2 22 2 18Z'/%3E%3C/svg%3E")}
+html.snowy .fp{position:relative}
+html.snowy .fp::before{content:'';position:absolute;left:-5px;right:-5px;top:-13px;height:22px;background:var(--snowcap) 0 0/100% 100% no-repeat;pointer-events:none;z-index:1}
+html.snowy .fp:not(.uk):not(.us){clip-path:polygon(-10px -26px,calc(100% - 30px) -26px,calc(100% - 30px) 0,100% 50%,calc(100% - 30px) 100%,0 100%)}
+html.snowy .fp:not(.uk):not(.us)::before{right:30px}
+html.snowy #mode .board::before{content:'';position:absolute;left:-6px;right:-6px;top:-12px;height:20px;background:var(--snowcap) 0 0/100% 100% no-repeat;transform:translateZ(2px);pointer-events:none}
+#start .flakes{position:absolute;inset:0;overflow:hidden;pointer-events:none!important;z-index:0}
+#start .flakes i{position:absolute;top:-12px;border-radius:50%;background:#fff;box-shadow:0 0 2px rgba(0,0,0,.15);animation:snowfall linear infinite}
+@keyframes snowfall{to{transform:translate3d(var(--dx),calc(100vh + 24px),0)}}
+@media (prefers-reduced-motion: reduce){#start .flakes{display:none}}
 </style>
 </head>
 <body>
@@ -613,6 +624,28 @@ const ROUNDS=7,TIME=20,VMIN=RENT?500:150000,VMAX=RENT?25000:GTA_CITY?10000000:30
 const $=id=>document.getElementById(id);
 const app=$('app'),cv=$('cv'),ctx=cv.getContext('2d');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* December only (by the player's own date): snow on the signs, the door and the step, and a light snowfall on the home screen. ?snow=1 forces it on for a look */
+const SNOW=new Date().getMonth()===11||/[?&]snow=1\b/.test(location.search);
+if(SNOW){document.documentElement.classList.add('snowy');
+ if(!reduce){const fl=document.createElement('div');fl.className='flakes';fl.setAttribute('aria-hidden','true');
+  for(let i=0;i<36;i++){const f=document.createElement('i'),s=2+Math.random()*3.5,d=9+Math.random()*9;
+   f.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;opacity:${.5+Math.random()*.4};--dx:${Math.round((Math.random()-.5)*60)}px;animation-duration:${d}s;animation-delay:${-Math.random()*d}s`;fl.appendChild(f)}
+  $('start').prepend(fl)}}
+/* a lumpy cushion of snow sitting on a ledge whose top edge is at y */
+function snowLedge(x,y,w,th){const n=Math.max(3,Math.round(w/(th*1.6)));
+ const blob=(dy)=>{ctx.beginPath();ctx.moveTo(x-th*.35,y+th*.3+dy);
+  for(let i=0;i<=n;i++){const px=x+w*i/n,b=.7+.3*Math.abs(Math.sin(i*2.17+w));ctx.quadraticCurveTo(px-w/n/2,y-th*b-th*.15+dy,px,y-th*.55+dy)}
+  ctx.quadraticCurveTo(x+w+th*.45,y-th*.2+dy,x+w+th*.35,y+th*.3+dy);ctx.closePath();ctx.fill()};
+ ctx.fillStyle='#c3d0dd';blob(th*.18);ctx.fillStyle='#fff';blob(0)}
+/* snow piled on top of the arch round the fanlight */
+function snowArch(cx,cy,r,th){const a0=Math.PI*1.12,a1=Math.PI*1.88;
+ const band=(dy)=>{ctx.beginPath();ctx.ellipse(cx,cy+dy,r+th*.25,r+th,0,a0,a1);ctx.arc(cx,cy+dy,r-th*.1,a1,a0,true);ctx.closePath();ctx.fill()};
+ ctx.fillStyle='#c3d0dd';band(th*.2);ctx.fillStyle='#fff';band(0)}
+function snowDoor(g,us){const sx=g.dx-g.pad*1.8,sw=g.dw+g.pad*3.6,th=Math.max(5,g.stepH*.55);
+ snowLedge(sx+th*.2,g.dyB,sw-th*.4,th);
+ if(us){const t=g.pad*.95,top=g.dy-t*1.5;snowLedge(g.dx-t*1.35,top-t*.7,g.dw+2.7*t,Math.max(5,t*.75));
+  const lx=g.dx+g.dw+t*1.9,ly=g.dy+g.dh*.2,lw=g.dw*.13,lh=lw*1.8;snowLedge(lx-lw*.15,ly-lh*.18,lw*1.3,Math.max(3,lw*.35))}
+ else snowArch(g.cx,g.dy,g.dw/2+g.pad,Math.max(6,g.dw*.07))}
 let CC=null;const CUR=()=>GTA[CC||(CC=ctry())].cur;
 const euro=n=>CUR()+Math.round(n).toLocaleString('en-GB')+(RENT?'/mo':'');
 const clamp=x=>x<0?0:x>1?1:x;
@@ -724,6 +757,7 @@ function drawDoor(g,col,ap,oa,num){if(ctry()==='us')return drawDoorUS(g,col,ap,o
   ctx.fillStyle='#d6ad45';ctx.fillRect(dw*.3,dh*.565,dw*.4,dh*.035);ctx.beginPath();ctx.arc(dw*.84,dh*.5,dw*.04,0,Math.PI*2);ctx.fill();
   if(oa>0){ctx.fillStyle=`rgba(0,0,0,${.5*Math.sin(oa)})`;ctx.fillRect(0,0,dw,dh)}
   ctx.restore()}
+ if(SNOW)snowDoor(g,false);
  ctx.restore()}
 /* US: square white casing, craftsman door with a row of lights, brass numbers, porch lantern */
 function drawDoorUS(g,col,ap,oa,num){
@@ -753,6 +787,7 @@ function drawDoorUS(g,col,ap,oa,num){
   ctx.fillStyle='#c9a24a';ctx.fillRect(dw*.8,dh*.5,dw*.05,dh*.07);ctx.fillRect(dw*.72,dh*.52,dw*.12,dh*.014);
   if(oa>0){ctx.fillStyle=`rgba(0,0,0,${.5*Math.sin(oa)})`;ctx.fillRect(0,0,dw,dh)}
   ctx.restore()}
+ if(SNOW)snowDoor(g,true);
  ctx.restore()}
 function sizeCanvas(){const r=app.getBoundingClientRect(),dpr=Math.min(2,window.devicePixelRatio||1);cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr);return{W:r.width,H:r.height,dpr}}
 
