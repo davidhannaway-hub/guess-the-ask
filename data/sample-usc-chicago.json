@@ -1,613 +1,94 @@
 [
  {
-  "property_id": "7157866150",
-  "listing_id": "3003920796",
+  "property_id": "8870445802",
+  "listing_id": "3003984318",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/2541-S-Normal-Ave_Chicago_IL_60616_M71578-66150",
-  "list_price": 618000,
-  "last_sold_price": 430000,
-  "last_sold_date": "2018-03-13",
-  "list_date": "2026-11-24T20:30:34Z",
-  "days_on_market": 1,
-  "photo_count": 8,
-  "address_line": "2541 S Normal Ave",
+  "href": "https://www.realtor.com/realestateandhomes-detail/1427-W-105th-St_Chicago_IL_60643_M88704-45802",
+  "list_price": 324999,
+  "last_sold_price": 90000,
+  "last_sold_date": "1993-05-24",
+  "list_date": "2026-11-28T05:31:38Z",
+  "days_on_market": 3,
+  "photo_count": 19,
+  "address_line": "1427 W 105th St",
   "address_city": "Chicago",
   "address_state": "Illinois",
   "address_state_code": "IL",
-  "address_postal_code": "60616",
-  "address_lat": 41.84593,
-  "address_lon": -87.639732,
-  "county_name": "Cook",
-  "county_fips": "17031",
-  "beds": 4,
-  "baths": 3,
-  "baths_full": 2,
-  "baths_half": 1,
-  "baths_consolidated": "2.5",
-  "sqft": 1980,
-  "year_built": 1999,
-  "garage": 2,
-  "property_type": "single_family",
-  "source_name": "MRED",
-  "source_type": "mls",
-  "source_listing_id": "12814943",
-  "primary_agent_name": "Qiankun Chen",
-  "primary_agent_email": "",
-  "primary_agent_phone": "3125154617",
-  "primary_office_name": "Kale Realty",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Qiankun Chen",
-    "email": "",
-    "fulfillment_id": "4027657",
-    "office": {
-     "name": "Kale Realty"
-    },
-    "phones": [
-     {
-      "number": "3125154617",
-      "type": "BUSINESS_MOBILE"
-     }
-    ]
-   }
-  ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/49e698f10f350d96eef9cdc0a9032a4bl-m1141030578s.jpg",
-   "http://ap.rdcpix.com/49e698f10f350d96eef9cdc0a9032a4bl-m4234943180s.jpg",
-   "http://ap.rdcpix.com/49e698f10f350d96eef9cdc0a9032a4bl-m3963133281s.jpg",
-   "http://ap.rdcpix.com/49e698f10f350d96eef9cdc0a9032a4bl-m3590481528s.jpg",
-   "http://ap.rdcpix.com/49e698f10f350d96eef9cdc0a9032a4bl-m1434830718s.jpg",
-   "http://ap.rdcpix.com/49e698f10f350d96eef9cdc0a9032a4bl-m4062509290s.jpg",
-   "http://ap.rdcpix.com/49e698f10f350d96eef9cdc0a9032a4bl-m3548483690s.jpg",
-   "http://ap.rdcpix.com/49e698f10f350d96eef9cdc0a9032a4bl-m2382410569s.jpg"
-  ],
-  "scraped_at": "2026-11-26T08:32:04Z",
-  "price_per_sqft": 312,
-  "address_country": "USA",
-  "neighborhoods": "Bridgeport, South Side",
-  "stories": 3,
-  "description_text": "3-story single family home with attached 2-car garage, located 5 blocks from Chinatown, minutes from downtown, 4 major highways, the Lake, and a 5-minute walk to Healy School. Master Suite on a separate floor with master bath and walk-in closet. 4 bedrooms, Huge living room with cozy fireplace and hardwood floors. Stainless steel appliances with granite counter tops. Dining room has patio doors that lead to the sun deck and backyard.",
-  "tags": [
-   "central_air",
-   "dining_room",
-   "dishwasher",
-   "family_room",
-   "fireplace",
-   "hardwood_floors",
-   "laundry_room",
-   "washer_dryer",
-   "two_or_more_stories",
-   "garage_1_or_more",
-   "garage_2_or_more",
-   "master_suite",
-   "lake",
-   "walk_in_closet",
-   "patio"
-  ],
-  "details": [
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 4",
-     "Bedrooms Possible: 4",
-     "Primary Bedroom Dimensions: 18' x 12'",
-     "Bedroom 2 Dimensions: 12' x 10'",
-     "Bedroom 3 Dimensions: 10' x 10'",
-     "Bedroom 4 Dimensions: 17' x 10'",
-     "Primary Bedroom Level: Third",
-     "Bedroom 2 Level: Third",
-     "Bedroom 3 Level: Third",
-     "Bedroom 4 Level: Main"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 7",
-     "No additional rooms",
-     "Laundry Dimensions: 5' x 7'",
-     "Laundry Level: Second",
-     "Living Room Dimensions: 15' x 20'",
-     "Living Room Level: Second"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 3",
-     "Full Bathrooms: 2",
-     "1/2 Bathrooms: 1"
-    ]
-   },
-   {
-    "category": "Appliances",
-    "text": [
-     "Range",
-     "Microwave",
-     "Dishwasher",
-     "Refrigerator",
-     "Washer",
-     "Dryer",
-     "Disposal"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Cooling Features: Central Air",
-     "Fireplace Features: Attached Fireplace Doors/Screen, Gas Log, Gas Starter",
-     "Heating Features: Gas",
-     "Number of Fireplaces: 1"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Dimensions: 12' x 8'",
-     "Dining Room Level: Second",
-     "Kitchen Dimensions: 12' x 9'",
-     "Kitchen Level: Second"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Flooring: Hardwood",
-     "Window Features: Skylight(s)"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Garage Spaces: 2",
-     "Parking Features: Concrete, Garage Door Opener, Yes, Garage Owned, Attached, Garage",
-     "Parking Total: 2"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Lot Size Dimensions: 1820"
-    ]
-   },
-   {
-    "category": "School Information",
-    "text": [
-     "Elementary School District: 299",
-     "High School District: 299",
-     "School District: 299",
-     "Middle or Junior School District: 299"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Annual Tax Amount: 10331",
-     "Source Listing Status: Active",
-     "County: Cook",
-     "Directions: 26th Street to Normal. North to property.",
-     "Tax Year: 2025",
-     "Ownership: Fee Simple",
-     "Source Property Type: Residential",
-     "Area: CHI - Bridgeport",
-     "Source Neighborhood: CHI - Bridgeport",
-     "Parcel Number: 17281280410000",
-     "Township: South Chicago",
-     "Property Subtype: Detached Single"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 1980",
-     "Year Built: 1999",
-     "Construction Materials: Brick",
-     "Living Area Source: Estimated",
-     "Roof: Asphalt",
-     "Levels or Stories: 3 Stories",
-     "Total Area Sqft: 1980"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Electric: Circuit Breakers",
-     "Sewer: Public Sewer",
-     "Water Source: Lake Michigan, Public"
-    ]
-   },
-   {
-    "category": "Accessibility Features",
-    "text": [
-     "Disabled Access: No"
-    ]
-   },
-   {
-    "category": "Home Features",
-    "text": [
-     "Other Equipment: Central Vacuum"
-    ]
-   }
-  ],
-  "mortgage_monthly_payment": 4544,
-  "assigned_schools": [
-   {
-    "name": "Healy Elementary School",
-    "distance_in_miles": 0.5,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 8
-   },
-   {
-    "name": "St. Jerome School",
-    "distance_in_miles": 0.4,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": null
-   },
-   {
-    "name": "Southside Occupational Academy High School",
-    "distance_in_miles": 0.6,
-    "education_levels": [
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "11",
-     "12"
-    ],
-    "rating": null
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-11-24",
-    "event_name": "Listed",
-    "price": 618000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2025-04-23",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2024-08-27",
-    "event_name": "Price Changed",
-    "price": 508000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2023-06-11",
-    "event_name": "Price Changed",
-    "price": 528000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2023-06-10",
-    "event_name": "Price Changed",
-    "price": 0,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2023-05-18",
-    "event_name": "Price Changed",
-    "price": 528000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2022-11-30",
-    "event_name": "Price Changed",
-    "price": 558000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2022-07-15",
-    "event_name": "Price Changed",
-    "price": 599000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2022-06-20",
-    "event_name": "Listed",
-    "price": 618000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2018-03-15",
-    "event_name": "Sold",
-    "price": 430000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2017-11-27",
-    "event_name": "Price Changed",
-    "price": 439000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2017-10-24",
-    "event_name": "Listed",
-    "price": 445000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2017-09-09",
-    "event_name": "Listing removed",
-    "price": 445000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2017-08-28",
-    "event_name": "Relisted",
-    "price": 445000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2017-08-27",
-    "event_name": "Listing removed",
-    "price": 445000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2017-08-13",
-    "event_name": "Listed",
-    "price": 445000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2017-06-17",
-    "event_name": "Listing removed",
-    "price": 445000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2017-05-30",
-    "event_name": "Listed",
-    "price": 445000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-12-07",
-    "event_name": "Listing removed",
-    "price": 439000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-12-07",
-    "event_name": "Listing removed",
-    "price": 2200,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-11-22",
-    "event_name": "Listed",
-    "price": 439000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-11-22",
-    "event_name": "Listed for rent",
-    "price": 2200,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-11-18",
-    "event_name": "Listing removed",
-    "price": 439000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-10-19",
-    "event_name": "Listing removed",
-    "price": 2500,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-09-19",
-    "event_name": "Listed for rent",
-    "price": 2500,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-09-15",
-    "event_name": "Listed",
-    "price": 439000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-08-11",
-    "event_name": "Listing removed",
-    "price": 449000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-07-12",
-    "event_name": "Price Changed",
-    "price": 449000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2016-05-18",
-    "event_name": "Listed",
-    "price": 459000,
-    "source_name": "MRED"
-   }
-  ],
-  "local_flood_score": 1,
-  "local_flood_severity": "minimal",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 3,
-  "local_heat_severity": "Moderate",
-  "local_wind_score": 2,
-  "local_wind_severity": "Minor",
-  "local_air_score": 4,
-  "local_air_severity": "Moderate",
-  "estimates_current": [
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 678000,
-    "estimate_high": 806800,
-    "estimate_low": 549200,
-    "date": "2026-10-14"
-   },
-   {
-    "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 665609,
-    "estimate_high": 765450,
-    "estimate_low": 565767,
-    "date": "2026-11-18"
-   },
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 703600,
-    "estimate_high": 768700,
-    "estimate_low": 638500,
-    "date": "2026-11-09"
-   }
-  ],
-  "_search": "Bridgeport, Chicago, IL"
- },
- {
-  "property_id": "7001770336",
-  "listing_id": "3003776866",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/1302-W-33rd-St_Chicago_IL_60608_M70017-70336",
-  "list_price": 1120000,
-  "last_sold_price": 830000,
-  "last_sold_date": "2022-06-06",
-  "list_date": "2026-11-19T18:27:23Z",
-  "days_on_market": 6,
-  "photo_count": 23,
-  "address_line": "1302 W 33rd St",
-  "address_city": "Chicago",
-  "address_state": "Illinois",
-  "address_state_code": "IL",
-  "address_postal_code": "60608",
-  "address_lat": 41.834514,
-  "address_lon": -87.658657,
+  "address_postal_code": "60643",
+  "address_lat": 41.702854,
+  "address_lon": -87.658553,
   "county_name": "Cook",
   "county_fips": "17031",
   "beds": 5,
-  "baths": 5,
-  "baths_full": 4,
-  "baths_half": 1,
-  "baths_consolidated": "4.5",
-  "sqft": 4000,
-  "year_built": 2007,
+  "baths": 2,
+  "baths_full": 2,
+  "baths_consolidated": "2",
+  "sqft": 1750,
+  "year_built": 1923,
   "garage": 2,
   "property_type": "single_family",
   "source_name": "MRED",
   "source_type": "mls",
-  "source_listing_id": "12667374",
-  "primary_agent_name": "Autumn Barrett",
-  "primary_agent_email": "900618.lead.100788063@cendant.leadrouter.com",
-  "primary_agent_phone": "7732350300",
-  "primary_office_name": "@properties Bucktown",
+  "source_listing_id": "12816036",
+  "primary_agent_name": "DAVID WILLIAMSON",
+  "primary_agent_email": "",
+  "primary_agent_phone": "(773) 665-2400",
+  "primary_office_name": "Choice Realty Group Inc.",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Autumn Barrett",
-    "email": "900618.lead.100788063@cendant.leadrouter.com",
-    "fulfillment_id": "2000203",
+    "name": "DAVID WILLIAMSON",
+    "email": "",
+    "fulfillment_id": "1241423",
     "office": {
-     "name": "@properties Bucktown"
+     "name": "Choice Realty Group Inc."
     },
     "phones": [
      {
-      "number": "7732350300",
+      "number": "(773) 665-2400",
       "type": "Office"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m956286030s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m2196433458s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m1309414549s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m4152414977s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m4160388307s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m1303952813s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m2016531444s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m1332954417s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m2071089506s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m4248025858s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m4035860858s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m1090092244s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m1528261224s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m3567947011s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m3717817755s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m2828303769s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m2666749031s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m1491162506s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m1903198503s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m1466157833s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m1203102888s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m1269949215s.jpg",
-   "http://ap.rdcpix.com/45edb139e93dfa3d4c35d1b1941b3fe9l-m3595914799s.jpg"
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1632266254s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3447053651s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m4254324437s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m2995491965s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3129446529s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1455878291s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m4149001598s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1522866711s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3479557530s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1383777847s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m2265864355s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1210468631s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m2230621234s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m439555896s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3401114252s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1025984633s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3519325049s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3005242125s.jpg",
+   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3656825546s.jpg"
   ],
-  "scraped_at": "2026-11-26T08:32:06Z",
-  "price_per_sqft": 280,
+  "scraped_at": "2026-12-01T16:36:50Z",
+  "price_per_sqft": 186,
   "address_country": "USA",
-  "neighborhoods": "South Side, Bridgeport",
-  "stories": 3,
-  "description_text": "This beautiful home located in the heart of Bridgeport village neighborhood has many high end updates and is the perfect home for entertaining. The home has hardwood floors though out. The first floor was renovated and has a completely open floor plan. The kitchen has custom cabinets, high end stainless steel appliances, and quartz counter tops. The lower level has a full custom bar, theater, pool table, gym and a four person infrared sauna. The second floor features two bedrooms that share a jack and jill bathroom. The large primary bedroom has tons of sunlight and has his and her custom closets. The forth floor features one bedroom, full bathroom, a walk in closet that has a private balcony. There's a huge recreation room with a wet bar and lots of cabinets. This leads out to a large deck that over looks the downtown sky line. Both decks have trex flooring. The backyard is your own private oasis. The two car garage has epoxy flooring and a \"party door,\" that gives you more indoor outdoor space. The location is key. You're close to the river walk, the Bridgeport and Zhau B art centers, restaurants, bars, grocery stores, and the newly remodeled Ramova theater. Don't miss out on this amazing property!!",
+  "neighborhoods": "Far Southwest Side, Beverly, East Beverly",
+  "stories": 2,
+  "description_text": "Beautiful 5 bed, 2 bath bungalow. The main level features a generous living room, dining room with an updated kitchen with white cabinets with granite countertops. Kitchen includes stainless steel appliances. Two new baths. Two additional bedrooms in the attic. Full basement with full bath and room for additional bedroom. Large back yard and 2 car garage. Show and sell.",
   "tags": [
-   "central_air",
+   "dining_room",
    "family_room",
+   "fireplace",
    "basement",
    "two_or_more_stories",
    "garage_1_or_more",
    "garage_2_or_more",
-   "jack_and_jill_bathroom",
-   "open_floor_plan",
-   "floor_plan",
-   "wet_bar",
-   "open_concept_floor_plan",
-   "walk_in_closet",
-   "balcony",
-   "hardwood_floors",
-   "game_room"
+   "granite_kitchen",
+   "updated_kitchen",
+   "big_yard"
   ],
   "details": [
    {
@@ -615,70 +96,77 @@
     "text": [
      "Bedrooms: 5",
      "Bedrooms Possible: 5",
-     "Primary Bedroom Dimensions: 19' x 17'",
-     "Bedroom 2 Dimensions: 14' x 12'",
-     "Bedroom 3 Dimensions: 11' x 10'",
-     "Bedroom 4 Dimensions: 18' x 12'",
+     "Primary Bedroom Dimensions: 12' x 10'",
+     "Bedroom 2 Dimensions: 11' x 10'",
+     "Bedroom 3 Dimensions: 10' x 10'",
+     "Bedroom 4 Dimensions: 13' x 12'",
      "Bedroom 5 Dimensions: 10' x 10'",
-     "Primary Bedroom Level: Second",
-     "Bedroom 2 Level: Second",
-     "Bedroom 3 Level: Second",
-     "Bedroom 4 Level: Third",
-     "Bedroom 5 Level: Lower"
+     "Primary Bedroom Level: Main",
+     "Bedroom 2 Level: Main",
+     "Bedroom 3 Level: Main",
+     "Bedroom 4 Level: Second",
+     "Bedroom 5 Level: Main"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
-     "Total Rooms: 6",
+     "Total Rooms: 8",
      "Bedroom 5",
-     "Basement Features: Finished, Daylight"
+     "Basement Features: Unfinished, Full",
+     "Living Room Dimensions: 17' x 12'",
+     "Living Room Level: Main"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 5",
-     "Full Bathrooms: 4",
-     "1/2 Bathrooms: 1"
+     "Total Bathrooms: 2",
+     "Full Bathrooms: 2"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Range",
+     "Refrigerator"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
-     "Cooling Features: Central Air",
-     "Heating Features: Gas"
+     "Heating Features: Gas, Radiator(s)",
+     "Number of Fireplaces: 1"
     ]
    },
    {
     "category": "Kitchen and Dining",
     "text": [
-     "Kitchen Dimensions: 18' x 16'",
+     "Dining Room Dimensions: 15' x 12'",
+     "Dining Room Level: Main",
+     "Kitchen Dimensions: 14' x 10'",
      "Kitchen Level: Main"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Flooring: Carpet"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Additional Parcels: No",
+     "Lot Size Dimensions: 36x125"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
      "Garage Spaces: 2",
-     "Parking Features: Yes, Garage Owned, Detached, Garage",
+     "Parking Features: Yes, Detached, Garage",
      "Parking Total: 2"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Lot Size Dimensions: 25 x 125"
-    ]
-   },
-   {
-    "category": "Homeowners Association",
-    "text": [
-     "Association: Yes",
-     "Association Fee: 180",
-     "Association Fee Frequency: Monthly",
-     "Association Fee Includes: Insurance, Lawn Care, Snow Removal",
-     "Calculated Total Monthly Association Fees: 180"
     ]
    },
    {
@@ -693,32 +181,34 @@
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 13264",
+     "Annual Tax Amount: 3740",
      "Source Listing Status: Active",
      "County: Cook",
-     "Directions: 31street to Racine Avenue then to 33rd Street",
-     "Tax Year: 2024",
-     "Ownership: Fee Simple w/ HO Assn.",
+     "Directions: Take Prospect to 105th st, east to the property.",
+     "Tax Year: 2023",
+     "Ownership: Fee Simple",
      "Source Property Type: Residential",
-     "Area: CHI - Bridgeport",
-     "Source Neighborhood: Bridgeport Village",
-     "Parcel Number: 17321190580000",
-     "Subdivision: Bridgeport Village",
-     "Township: South Chicago",
-     "Management Company: The Building group",
+     "Area: CHI - Beverly",
+     "Source Neighborhood: CHI - Beverly",
+     "Parcel Number: 25171120080000",
+     "Township: Lake",
      "Property Subtype: Detached Single"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 4000",
-     "Year Built: 2007",
+     "Total Square Feet Living: 1750",
+     "Year Built: 1923",
      "Construction Materials: Brick",
+     "Foundation Details: Concrete Perimeter",
      "Habitable Residence: Yes",
-     "Living Area Source: Estimated",
-     "Levels or Stories: 3 Stories",
-     "Total Area Sqft: 4000"
+     "Living Area Source: Landlord/Tenant/Seller",
+     "Property Age: 100",
+     "Roof: Asphalt",
+     "Levels or Stories: 2 Stories",
+     "Total Area Sqft: 1750",
+     "Architectural Style: Contemporary"
     ]
    },
    {
@@ -735,11 +225,392 @@
     ]
    }
   ],
-  "hoa_fee": 180,
-  "mortgage_monthly_payment": 7958,
+  "mortgage_monthly_payment": 2262,
   "assigned_schools": [
    {
-    "name": "Armour Elementary School",
+    "name": "Barnard Elementary Comp Math & Science Center",
+    "distance_in_miles": 0.2,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 4
+   },
+   {
+    "name": "Morgan Park High School",
+    "distance_in_miles": 0.8,
+    "education_levels": [
+     "middle",
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 4
+   },
+   {
+    "name": "Stevens Academy Of Life",
+    "distance_in_miles": 0.4,
+    "education_levels": [
+     "elementary",
+     "middle",
+     "high"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": null
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-11-28",
+    "event_name": "Listed",
+    "price": 324999,
+    "source_name": "MRED"
+   },
+   {
+    "date": "1993-05-24",
+    "event_name": "Sold",
+    "price": 90000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "1989-01-01",
+    "event_name": "Sold",
+    "price": 64500,
+    "source_name": "Public Record"
+   }
+  ],
+  "local_flood_score": 1,
+  "local_flood_severity": "minimal",
+  "local_fire_score": 1,
+  "local_fire_severity": "Minimal",
+  "local_heat_score": 3,
+  "local_heat_severity": "Moderate",
+  "local_wind_score": 2,
+  "local_wind_severity": "Minor",
+  "local_air_score": 4,
+  "local_air_severity": "Moderate",
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 262300,
+    "estimate_high": 296000,
+    "estimate_low": 228500,
+    "date": "2026-11-09"
+   },
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 222472,
+    "estimate_high": 286988,
+    "estimate_low": 157955,
+    "date": "2026-11-25"
+   },
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 226000,
+    "estimate_high": 316400,
+    "estimate_low": 135600,
+    "date": "2026-10-14"
+   }
+  ],
+  "_search": "Beverly, Chicago, IL"
+ },
+ {
+  "property_id": "7597499995",
+  "listing_id": "3003759599",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/9550-S-Leavitt-St_Chicago_IL_60643_M75974-99995",
+  "list_price": 345000,
+  "last_sold_price": 215000,
+  "last_sold_date": "2022-11-23",
+  "list_date": "2026-11-26T00:45:25Z",
+  "days_on_market": 5,
+  "photo_count": 21,
+  "address_line": "9550 S Leavitt St",
+  "address_city": "Chicago",
+  "address_state": "Illinois",
+  "address_state_code": "IL",
+  "address_postal_code": "60643",
+  "address_lat": 41.719447,
+  "address_lon": -87.677523,
+  "county_name": "Cook",
+  "county_fips": "17031",
+  "beds": 2,
+  "baths": 2,
+  "baths_full": 2,
+  "baths_consolidated": "2",
+  "sqft": 1232,
+  "lot_sqft": 6199,
+  "year_built": 1939,
+  "garage": 1,
+  "property_type": "single_family",
+  "source_name": "MRED",
+  "source_type": "mls",
+  "source_listing_id": "12811811",
+  "primary_agent_name": "Daniel Springer",
+  "primary_agent_email": "dan.springer@cbrealty.com",
+  "primary_agent_phone": "3122667000",
+  "primary_office_name": "Coldwell Banker Realty",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Daniel Springer",
+    "email": "dan.springer@cbrealty.com",
+    "fulfillment_id": "4119232",
+    "office": {
+     "name": "Coldwell Banker Realty"
+    },
+    "phones": [
+     {
+      "number": "3122667000",
+      "type": "Office"
+     },
+     {
+      "number": "3122667000",
+      "type": "Mobile"
+     }
+    ]
+   },
+   {
+    "type": "co_seller",
+    "name": "Kevin Sullivan",
+    "email": "kevin.sullivan@cbexchange.com",
+    "fulfillment_id": "564004",
+    "office": {
+     "name": "Coldwell Banker Realty"
+    },
+    "phones": [
+     {
+      "number": "3122667000",
+      "type": "Office"
+     },
+     {
+      "number": "7733912084",
+      "type": "Mobile"
+     },
+     {
+      "number": "7816090118",
+      "type": "Fax"
+     }
+    ]
+   }
+  ],
+  "photo_urls": [
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m3702077080s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m4062392456s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m1973341732s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m110702226s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m3950859006s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m3111436180s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m2112000234s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m1379398601s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m3859313418s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m4214792027s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m2509274859s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m2299748222s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m54296333s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m4160197001s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m3941866755s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m90968964s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m701952669s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m266879259s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m1194122149s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m2071603879s.jpg",
+   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m620624513s.jpg"
+  ],
+  "scraped_at": "2026-12-01T16:36:51Z",
+  "price_per_sqft": 280,
+  "address_country": "USA",
+  "neighborhoods": "Far Southwest Side, Beverly",
+  "stories": 2,
+  "description_text": "Beautifully Updated 2-Bedroom, 2-Bath Georgian in Chicago! Welcome to 9550 S. Leavitt, a charming 2-bedroom, 2-bathroom Georgian offering classic character with extensive modern improvements. This home has been thoughtfully updated throughout, combining timeless appeal with today's desired features. The second-floor bathroom has been completely remodeled with elegant white marble flooring, an oversized Kohler cast-iron soaking tub, high-end fixtures, and a heated towel warmer, creating a beautiful spa-inspired retreat. Refinished hardwood floors run throughout the home, adding warmth and character. Major mechanical improvements include updated galvanized plumbing with copper supply lines, a brand-new 1-inch copper water service line replacing the original lead line, and extensive electrical updates with modern copper wiring replacing original cloth wiring. Additional improvements include recently replaced vinyl windows throughout. The finished basement provides valuable additional living space, complete with new flooring and a second full bathroom featuring a walk-in shower. A wonderful opportunity to own a well-maintained and extensively improved Georgian with classic Chicago charm, important infrastructure upgrades, and flexible living space. Don't miss this one!",
+  "tags": [
+   "dining_room",
+   "family_room",
+   "forced_air",
+   "hardwood_floors",
+   "laundry_room",
+   "basement",
+   "two_or_more_stories",
+   "garage_1_or_more",
+   "soaking_tub"
+  ],
+  "details": [
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 2",
+     "Bedrooms Possible: 2",
+     "Primary Bedroom Dimensions: 11' x 21'",
+     "Bedroom 2 Dimensions: 11' x 14'",
+     "Primary Bedroom Level: Second",
+     "Bedroom 2 Level: Second"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 6",
+     "No additional rooms",
+     "Laundry Dimensions: 6' x 7'",
+     "Laundry Level: Basement",
+     "Basement Features: Partially Finished, Full",
+     "Family Room Dimensions: 15' x 20'",
+     "Living Room Dimensions: 15' x 20'",
+     "Family Room Level: Main",
+     "Living Room Level: Main"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 2",
+     "Full Bathrooms: 2"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Range",
+     "Refrigerator"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Heating Features: Gas, Forced Air",
+     "Heating: Yes"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Room Dimensions: 11' x 9'",
+     "Dining Room Level: Main",
+     "Kitchen Dimensions: 12' x 10'",
+     "Kitchen Level: Main"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Flooring: Hardwood, Carpet, Ceramic Tile"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Additional Parcels: No",
+     "Lot Size Acres: 0.1423",
+     "Lot Size Dimensions: 123X50",
+     "Lot Size Square Feet: 6199"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Garage Spaces: 1",
+     "Parking Features: Concrete, Side Driveway, Yes, Garage Owned, Attached, Garage",
+     "Parking Total: 1"
+    ]
+   },
+   {
+    "category": "School Information",
+    "text": [
+     "Elementary School District: 299",
+     "High School District: 299",
+     "School District: 299",
+     "Middle or Junior School District: 299"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Annual Tax Amount: 6246",
+     "Source Listing Status: Active",
+     "County: Cook",
+     "Directions: 95th Steet to Leavitt(2200W) South to 9550",
+     "Tax Year: 2025",
+     "Ownership: Fee Simple",
+     "Source Property Type: Residential",
+     "Area: CHI - Beverly",
+     "Source Neighborhood: CHI - Beverly",
+     "Parcel Number: 25071030420000",
+     "Township: Lake",
+     "Property Subtype: Detached Single"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 1232",
+     "Year Built: 1939",
+     "Construction Materials: Brick",
+     "Living Area Source: Assessor",
+     "Levels or Stories: 2 Stories",
+     "Total Area Sqft: 1232"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Sewer: Public Sewer",
+     "Water Source: Public"
+    ]
+   },
+   {
+    "category": "Accessibility Features",
+    "text": [
+     "Disabled Access: No"
+    ]
+   }
+  ],
+  "mortgage_monthly_payment": 2590,
+  "assigned_schools": [
+   {
+    "name": "Kellogg Elementary School",
     "distance_in_miles": 0.4,
     "education_levels": [
      "elementary",
@@ -757,128 +628,71 @@
      "7",
      "8"
     ],
-    "rating": 7
+    "rating": 6
    },
    {
-    "name": "De La Salle Institute - Lourdes Hall Campus",
-    "distance_in_miles": 0.3,
+    "name": "Morgan Park High School",
+    "distance_in_miles": 2,
     "education_levels": [
-     "high"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": null
-   },
-   {
-    "name": "Juarez Community Academy High School",
-    "distance_in_miles": 1.3,
-    "education_levels": [
+     "middle",
      "high"
     ],
     "funding_type": "public",
     "grades": [
+     "7",
+     "8",
      "9",
      "10",
      "11",
      "12"
     ],
-    "rating": 2
+    "rating": 4
+   },
+   {
+    "name": "Christ The King Elementary School",
+    "distance_in_miles": 0.4,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": null
    }
   ],
   "property_history": [
    {
-    "date": "2026-11-19",
+    "date": "2026-11-26",
     "event_name": "Listed",
-    "price": 1120000,
+    "price": 345000,
     "source_name": "MRED"
    },
    {
-    "date": "2026-09-23",
-    "event_name": "Listing removed",
-    "price": 1150000,
+    "date": "2022-11-18",
+    "event_name": "Sold",
+    "price": 215000,
     "source_name": "MRED"
    },
    {
-    "date": "2026-09-22",
-    "event_name": "Listing removed",
-    "price": 1150000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-09-18",
-    "event_name": "Relisted",
-    "price": 1150000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-08-11",
-    "event_name": "Listing removed",
-    "price": 1200000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-06-15",
+    "date": "2022-10-07",
     "event_name": "Listed",
-    "price": 1200000,
+    "price": 215000,
     "source_name": "MRED"
    },
    {
-    "date": "2024-08-15",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2024-07-11",
-    "event_name": "Price Changed",
-    "price": 1150000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2024-06-20",
-    "event_name": "Price Changed",
-    "price": 1175000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2024-05-22",
-    "event_name": "Listed",
-    "price": 1250000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2022-06-06",
+    "date": "1990-08-09",
     "event_name": "Sold",
-    "price": 830000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "2018-03-27",
-    "event_name": "Sold",
-    "price": 430000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "2012-11-18",
-    "event_name": "Listing removed",
-    "price": 3500,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2012-10-18",
-    "event_name": "Listed for rent",
-    "price": 3500,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2007-04-18",
-    "event_name": "Sold",
-    "price": 690500,
+    "price": 96000,
     "source_name": "Public Record"
    }
   ],
@@ -892,38 +706,6 @@
   "local_wind_severity": "Minor",
   "local_air_score": 4,
   "local_air_severity": "Moderate",
-  "estimates_current": [
-   {
-    "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 1120026,
-    "estimate_high": 1232028,
-    "estimate_low": 1008023,
-    "date": "2026-11-18"
-   },
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 1114400,
-    "estimate_high": 1227000,
-    "estimate_low": 1001800,
-    "date": "2026-11-09"
-   },
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 1890000,
-    "estimate_high": 2249100,
-    "estimate_low": 1530900,
-    "date": "2026-10-14"
-   }
-  ],
-  "_search": "Bridgeport, Chicago, IL"
+  "_search": "Beverly, Chicago, IL"
  }
 ]
