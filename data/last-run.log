@@ -1,174 +1,174 @@
-[21:13:45] ie: today's game already exists, left unchanged
-[21:13:45] ie: tomorrow's game already made
-[21:13:45] ie: day after tomorrow's game already made
-[21:13:45] uk: today's game already exists, left unchanged
-[21:13:45] uk: tomorrow's game already made
-[21:13:45] uk: day after tomorrow's game already made
-[21:13:45] ier: today's game already exists, left unchanged
-[21:13:45] ier: tomorrow's game already made
-[21:13:45] ier: day after tomorrow's game already made
-[21:13:45] ukr: today's game already exists, left unchanged
-[21:13:45] ukr: tomorrow's game already made
-[21:13:45] ukr: day after tomorrow's game already made
-[21:13:45] usc-nyc: today's game already exists, left unchanged
-[21:13:45] usc-nyc: tomorrow's game already made
-[21:13:45] usc-nyc: day after tomorrow's game already made
-[21:13:45] usc-sf: today's game already exists, left unchanged
-[21:13:45] usc-sf: tomorrow's game already made
-[21:13:45] usc-sf search Excelsior, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:08] ie: today's game already exists, left unchanged
+[23:11:08] ie: tomorrow's game already made
+[23:11:08] ie: day after tomorrow's game already made
+[23:11:08] uk: today's game already exists, left unchanged
+[23:11:08] uk: tomorrow's game already made
+[23:11:08] uk: day after tomorrow's game already made
+[23:11:08] ier: today's game already exists, left unchanged
+[23:11:08] ier: tomorrow's game already made
+[23:11:08] ier: day after tomorrow's game already made
+[23:11:08] ukr: today's game already exists, left unchanged
+[23:11:08] ukr: tomorrow's game already made
+[23:11:08] ukr: day after tomorrow's game already made
+[23:11:08] usc-nyc: today's game already exists, left unchanged
+[23:11:08] usc-nyc: tomorrow's game already made
+[23:11:08] usc-nyc: day after tomorrow's game already made
+[23:11:08] usc-sf: today's game already exists, left unchanged
+[23:11:08] usc-sf: tomorrow's game already made
+[23:11:09] usc-sf search Noe Valley, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:45] usc-sf townhomes pull Excelsior, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:09] usc-sf townhomes pull Noe Valley, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf condos pull Excelsior, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:09] usc-sf condos pull Noe Valley, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf: 0 rows from Apify
-[21:13:46] usc-sf: 0 usable new listings added to pool
-[21:13:46] usc-sf: short of houses for 2026-12-03, pulling 50 listings and trying again
-[21:13:46] usc-sf search Potrero Hill, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:09] usc-sf: 0 rows from Apify
+[23:11:09] usc-sf: 0 usable new listings added to pool
+[23:11:09] usc-sf: short of houses for 2026-12-03, pulling 50 listings and trying again
+[23:11:09] usc-sf search Bernal Heights, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf townhomes pull Potrero Hill, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:09] usc-sf townhomes pull Bernal Heights, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf condos pull Potrero Hill, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:09] usc-sf condos pull Bernal Heights, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf: 0 rows from Apify
-[21:13:46] usc-sf: 0 usable new listings added to pool
-[21:13:46] usc-sf: short of houses for 2026-12-03, pulling 60 listings and trying again
-[21:13:46] usc-sf search Glen Park, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:09] usc-sf: 0 rows from Apify
+[23:11:09] usc-sf: 0 usable new listings added to pool
+[23:11:09] usc-sf: short of houses for 2026-12-03, pulling 60 listings and trying again
+[23:11:09] usc-sf search Excelsior, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf townhomes pull Glen Park, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:09] usc-sf townhomes pull Excelsior, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf condos pull Glen Park, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:09] usc-sf condos pull Excelsior, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf: 0 rows from Apify
-[21:13:46] usc-sf: 0 usable new listings added to pool
-[21:13:46] usc-sf: short of houses for 2026-12-03, pulling 70 listings and trying again
-[21:13:46] usc-sf search San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:09] usc-sf: 0 rows from Apify
+[23:11:09] usc-sf: 0 usable new listings added to pool
+[23:11:09] usc-sf: short of houses for 2026-12-03, pulling 70 listings and trying again
+[23:11:09] usc-sf search Potrero Hill, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf townhomes pull San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:09] usc-sf townhomes pull Potrero Hill, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf condos pull San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:10] usc-sf condos pull Potrero Hill, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf: 0 rows from Apify
-[21:13:46] usc-sf: 0 usable new listings added to pool
-[21:13:46] usc-sf: short of houses for 2026-12-03, pulling 80 listings and trying again
-[21:13:46] usc-sf search Sunset District, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:10] usc-sf: 0 rows from Apify
+[23:11:10] usc-sf: 0 usable new listings added to pool
+[23:11:10] usc-sf: short of houses for 2026-12-03, pulling 80 listings and trying again
+[23:11:10] usc-sf search Glen Park, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf townhomes pull Sunset District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:10] usc-sf townhomes pull Glen Park, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf condos pull Sunset District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:10] usc-sf condos pull Glen Park, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:46] usc-sf: 0 rows from Apify
-[21:13:46] usc-sf: 0 usable new listings added to pool
-[21:13:46] usc-sf: short of houses for 2026-12-03, pulling 90 listings and trying again
-[21:13:46] usc-sf search Richmond District, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:10] usc-sf: 0 rows from Apify
+[23:11:10] usc-sf: 0 usable new listings added to pool
+[23:11:10] usc-sf: short of houses for 2026-12-03, pulling 90 listings and trying again
+[23:11:10] usc-sf search San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:47] usc-sf townhomes pull Richmond District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:10] usc-sf townhomes pull San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:47] usc-sf condos pull Richmond District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:10] usc-sf condos pull San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:47] usc-sf: 0 rows from Apify
-[21:13:47] usc-sf: 0 usable new listings added to pool
-[21:13:47] usc-sf: short of houses for 2026-12-03, pulling 100 listings and trying again
-[21:13:47] usc-sf search Mission District, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:10] usc-sf: 0 rows from Apify
+[23:11:10] usc-sf: 0 usable new listings added to pool
+[23:11:10] usc-sf: short of houses for 2026-12-03, pulling 100 listings and trying again
+[23:11:10] usc-sf search Sunset District, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:47] usc-sf townhomes pull Mission District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:10] usc-sf townhomes pull Sunset District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:47] usc-sf condos pull Mission District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
+[23:11:10] usc-sf condos pull Sunset District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
   "error": {
     "type": "platform-feature-disabled",
     "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
   }
 }
-[21:13:47] usc-sf: 0 rows from Apify
-[21:13:47] usc-sf: 0 usable new listings added to pool
+[23:11:10] usc-sf: 0 rows from Apify
+[23:11:10] usc-sf: 0 usable new listings added to pool
 usc-sf day after tomorrow FAILED: usc-sf: only 0 houses with photos today
-[21:13:47] usc-chicago: today's game already exists, left unchanged
-[21:13:47] usc-chicago: tomorrow's game already made
-[21:13:47] usc-chicago: day after tomorrow's game already made
-[21:13:47] usc-seattle: today's game already exists, left unchanged
-[21:13:47] usc-seattle: tomorrow's game already made
-[21:13:47] usc-seattle: day after tomorrow's game already made
-[21:13:47] usc-boston: today's game already exists, left unchanged
-[21:13:47] usc-boston: tomorrow's game already made
-[21:13:47] usc-boston: day after tomorrow's game already made
+[23:11:10] usc-chicago: today's game already exists, left unchanged
+[23:11:10] usc-chicago: tomorrow's game already made
+[23:11:10] usc-chicago: day after tomorrow's game already made
+[23:11:10] usc-seattle: today's game already exists, left unchanged
+[23:11:10] usc-seattle: tomorrow's game already made
+[23:11:10] usc-seattle: day after tomorrow's game already made
+[23:11:10] usc-boston: today's game already exists, left unchanged
+[23:11:10] usc-boston: tomorrow's game already made
+[23:11:10] usc-boston: day after tomorrow's game already made
 1 country/countries failed. Yesterday's houses stay live for them.
