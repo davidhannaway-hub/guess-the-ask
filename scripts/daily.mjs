@@ -25,7 +25,7 @@ const CITY_DEFAULTS = { base: 'us', perPlaceCap: 2, maxSingle: 4, refillWhenBelo
 for (const k of Object.keys(CFG)) if (CFG[k] && CFG[k].city) { CFG[k] = { ...CITY_DEFAULTS, ...CFG[k] }; CFG[k].mix = CFG[k].mix === undefined ? [{ propertyType: 'townhomes', maxItems: 5 }, { propertyType: 'condos', maxItems: 5 }] : [].concat(CFG[k].mix || []); }   // the scraper takes one property type per pull
 const CITIES = Object.keys(CFG).filter(k => CFG[k] && CFG[k].city);   // US city games (usc-chicago ...): the US game, one city only
 // The USA is played by city only: the all-USA game ('us') is no longer built. Cities are usc-*.
-// Irish and UK rentals (ier, ukr) are built nightly. USA rentals (usr) are paused.
+// Irish and UK rentals (ier, ukr) are built nightly. There are no USA rentals.
 const COUNTRIES = ['ie', 'uk', 'ier', 'ukr', ...CITIES];
 const RENTAL = c => !!(CFG[c] && CFG[c].rent);
 const BASE = c => (CFG[c] && CFG[c].base) || (RENTAL(c) ? 'ie' : c);
@@ -240,7 +240,7 @@ function chooseSeven(c, pool, date) {
   const ok = h => (perPlace[place(h)] || 0) < capOf(c, place(h)) && !(cfg.maxSingle && single(h) && nSingle() >= cfg.maxSingle);
   const take = h => { chosen.push(h); const p = place(h); perPlace[p] = (perPlace[p] || 0) + 1; };
   // cfg.bigFirst: the big city's full quota goes in first (UK rentals: 2 London places every day)
-  // cfg.quotas: [{places:[...], count:n}] — at least n listings from those searched places (US rentals: cities and small towns)
+  // cfg.quotas: [{places:[...], count:n}] — at least n listings from those searched places (e.g. cities and small towns)
   for (const q of cfg.quotas || []) { const set = q.places.map(x => x.toLowerCase()); let k = 0; for (const h of shuffled) { if (k >= q.count) break; if (set.includes(placeOf(h)) && ok(h) && !chosen.includes(h)) { take(h); k++; } } }
   if (cfg.bigFirst) { const big = cfg.bigCity.toLowerCase(); for (const h of shuffled) { if ((perPlace[big] || 0) >= capOf(c, big)) break; if (place(h) === big) take(h); } }
   for (let k = 0; k < (cfg.lowCount || 1); k++) { const lo = shuffled.find(h => h.price < cfg.lowBand && ok(h) && !chosen.includes(h)); if (lo) take(lo); }

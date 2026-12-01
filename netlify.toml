@@ -46,11 +46,6 @@
   to = "/#rent-uk"
   status = 302
 
-[[redirects]]
-  from = "/rent-us"
-  to = "/#rent-us"
-  status = 302
-
 # US city games
 [[redirects]]
   from = "/newyork"
