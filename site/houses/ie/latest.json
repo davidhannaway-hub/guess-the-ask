@@ -1,146 +1,147 @@
 {
  "country": "ie",
- "date": "2026-12-01",
- "day": 23,
+ "date": "2026-12-02",
+ "day": 24,
  "v": 3,
  "houses": [
   {
-   "id": "6727771",
-   "img": "img/ie/2026-12-01-6727771.jpg",
-   "title": "3 bed semi-detached house",
-   "area": "Dublin 16, Co. Dublin",
+   "id": "6721296",
+   "img": "img/ie/2026-12-02-6721296.jpg",
+   "title": "4 bed semi-detached house",
+   "area": "Kildare, Co. Kildare",
    "facts": [
+    "160 m²",
+    "4 bed",
+    "3 bath"
+   ],
+   "ber": "A3",
+   "el": "BER",
+   "ask": 495000,
+   "mat": "pebble",
+   "door": "#1B3A5C",
+   "blurb": "New to market with Tony Donnelly of Leonard Wilson Keenan 5 Wavertree is a fantastic 4 bedroom semi-detached family home boasting an exceptional…",
+   "tr": "So airtight you'll need to open a window to sneeze.",
+   "src": "LWK Group",
+   "url": "https://www.daft.ie/for-sale/5-wavertree-kildare-co-kildare/6721296"
+  },
+  {
+   "id": "6721486",
+   "img": "img/ie/2026-12-02-6721486.jpg",
+   "title": "3 bed detached house",
+   "area": "Shankill, Dublin 18",
+   "facts": [
+    "160 m²",
     "3 bed",
     "3 bath"
    ],
-   "ber": "B",
-   "el": "BER",
-   "ask": 555000,
-   "mat": "pebble",
-   "door": "#EFEDE6",
-   "blurb": "Further features include a B-rated BER, gas-fired central heating and bright, well-balanced accommodation designed for modern family living.",
-   "tr": "The agent's adjectives are on loan.",
-   "src": "Mark Kelly & Associates",
-   "url": "https://www.daft.ie/for-sale/13-woodstown-heights-knocklyon-dublin-16-co-dublin/6727771"
-  },
-  {
-   "id": "6691716",
-   "img": "img/ie/2026-12-01-6691716.jpg",
-   "title": "4 bed semi-detached house",
-   "area": "Doughiska, Co. Galway",
-   "facts": [
-    "106 m²",
-    "4 bed",
-    "3 bath"
-   ],
    "ber": "C",
    "el": "BER",
-   "ask": 375000,
+   "ask": 965000,
    "mat": "white",
-   "door": "#8C1C13",
-   "blurb": "1 Fearann Rí to the market, a bright and spacious four-bedroom semi-detached home presented in excellent condition throughout and ideally…",
-   "tr": "Everything is \"just steps\" from something.",
-   "src": "Keane Mahony Smith",
-   "url": "https://www.daft.ie/for-sale/1-fearann-r-doughiska-co-galway/6691716"
+   "door": "#2E6B4E",
+   "blurb": "Shannonlee is a rare opportunity to acquire a detached, architecturally designed residence in one of South County Dublin’s most sought-after…",
+   "tr": "You'll get to know the plumber by name.",
+   "src": "Vincent Finnegan",
+   "url": "https://www.daft.ie/for-sale/shannonlee-shanganagh-road-shankill-dublin-18/6721486"
   },
   {
-   "id": "6685699",
-   "img": "img/ie/2026-12-01-6685699.jpg",
+   "id": "6639686",
+   "img": "img/ie/2026-12-02-6639686.jpg",
    "title": "4 bed detached house",
-   "area": "Navan, Co. Meath",
+   "area": "Douglas, Cork",
    "facts": [
-    "150 m²",
+    "165 m²",
     "4 bed",
+    "4 bath"
+   ],
+   "ber": "B",
+   "el": "BER",
+   "ask": 895000,
+   "mat": "cream",
+   "door": "#0B2A4A",
+   "blurb": "Immaculate 4 bedroom detached house Savills is delighted to introduce no.",
+   "tr": "The hot press is the warmest room in the house.",
+   "src": "Savills",
+   "url": "https://www.daft.ie/for-sale/2-elden-maryborough-hill-douglas-cork/6639686"
+  },
+  {
+   "id": "6731386",
+   "img": "img/ie/2026-12-02-6731386.jpg",
+   "title": "2 bed terraced house",
+   "area": "Wicklow Town, Co. Wicklow",
+   "facts": [
+    "59 m²",
+    "2 bed",
+    "1 bath"
+   ],
+   "ber": "B",
+   "el": "BER",
+   "ask": 450000,
+   "mat": "red",
+   "door": "#5B3A2E",
+   "blurb": "This awe-inspiring reimagined original fisherman’s townhouse will captivate your imagination with its architectural character and quirky cinematic…",
+   "tr": "The survey will have notes. Many notes.",
+   "src": "Dooley Poynton Auctioneers",
+   "url": "https://www.daft.ie/for-sale/25-castle-street-wicklow-town-co-wicklow/6731386"
+  },
+  {
+   "id": "6730576",
+   "img": "img/ie/2026-12-02-6730576.jpg",
+   "title": "3 bed terraced house",
+   "area": "Citywest, Co. Dublin",
+   "facts": [
+    "84 m²",
+    "3 bed",
     "2 bath"
    ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 475000,
-   "mat": "cream",
-   "door": "#8C1C13",
-   "blurb": "Athlumney Abbey is conveniently positioned in Navan town, just minutes from the M3 motorway linking Navan town with Dublin City & Airport.",
-   "tr": "Minutes from the motorway. Minutes, not metres. Hopefully.",
-   "src": "T & J Gavigan",
-   "url": "https://www.daft.ie/for-sale/2-the-mall-athlumney-abbey-navan-co-meath/6685699"
-  },
-  {
-   "id": "6659184",
-   "img": "img/ie/2026-12-01-6659184.jpg",
-   "title": "5 bed detached house",
-   "area": "Mullingar, Co. Westmeath",
-   "facts": [
-    "5 bed",
-    "3 bath"
-   ],
-   "ber": "B3",
-   "el": "BER",
-   "ask": 650000,
-   "mat": "red",
-   "door": "#4A2C5A",
-   "blurb": "Set in a quiet and highly sought-after cul-de-sac in Cullionbeg, Mullingar, this exceptional property offers an impressive combination of space,…",
-   "tr": "Somebody's granny is very sad about this.",
-   "src": "REA McGEE",
-   "url": "https://www.daft.ie/for-sale/cullionbeg-mullingar-mullingar-co-westmeath/6659184"
-  },
-  {
-   "id": "6625111",
-   "img": "img/ie/2026-12-01-6625111.jpg",
-   "title": "4 bed detached house",
-   "area": "Newcastle West, Co. Limerick",
-   "facts": [
-    "130 m²",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 369000,
-   "mat": "mixed",
-   "door": "#4A2C5A",
-   "blurb": "Situated on a beautifully mature and private site extending to approximately 0.61 acres, Algernon House is an impressive four-bedroom detached…",
-   "tr": "Twenty photos. None of the street.",
-   "src": "DNG Declan Woulfe",
-   "url": "https://www.daft.ie/for-sale/moanleana-newcastle-west-co-limerick/6625111"
-  },
-  {
-   "id": "6725204",
-   "img": "img/ie/2026-12-01-6725204.jpg",
-   "title": "4 bed detached house",
-   "area": "Bray, Co. Wicklow",
-   "facts": [
-    "155 m²",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "D1",
-   "el": "BER",
-   "ask": 820000,
-   "mat": "white",
-   "door": "#EFEDE6",
-   "blurb": "84 Deepdales, an exceptional detached family home presented in superb, walk-in condition throughout.",
-   "tr": "There's a dog next door. You'll meet him at six every morning.",
-   "src": "George & Maguire Properties",
-   "url": "https://www.daft.ie/for-sale/84-deepdales-bray-bray-co-wicklow/6725204"
-  },
-  {
-   "id": "6720714",
-   "img": "img/ie/2026-12-01-6720714.jpg",
-   "title": "5 bed detached house",
-   "area": "Cong, Co. Mayo",
-   "facts": [
-    "250 m²",
-    "5 bed",
-    "6 bath"
-   ],
    "ber": "B",
    "el": "BER",
-   "ask": 675000,
+   "ask": 335000,
+   "mat": "mixed",
+   "door": "#0B2A4A",
+   "blurb": "Early viewing is highly recommended to fully appreciate all that this wonderful property has to offer – an excellent opportunity to secure a…",
+   "tr": "You have to see it. They can't describe it.",
+   "src": "Ray Cooke Auctioneers",
+   "url": "https://www.daft.ie/for-sale/34-de-selby-drive-citywest-co-dublin/6730576"
+  },
+  {
+   "id": "6674973",
+   "img": "img/ie/2026-12-02-6674973.jpg",
+   "title": "3 bed house",
+   "area": "Kinvara, Co. Galway",
+   "facts": [
+    "74 m²",
+    "3 bed",
+    "1 bath"
+   ],
+   "ber": "C1",
+   "el": "BER",
+   "ask": 329000,
+   "mat": "white",
+   "door": "#0B2A4A",
+   "blurb": "2 Beal Cuain is a charming 3-bedroom terraced property in the heart of Kinvara village.",
+   "tr": "Your mortgage adviser just sighed.",
+   "src": "DNG Brian MacMahon",
+   "url": "https://www.daft.ie/for-sale/2-beal-cuain-kinvara-co-galway/6674973"
+  },
+  {
+   "id": "6732527",
+   "img": "img/ie/2026-12-02-6732527.jpg",
+   "title": "3 bed end-of-terrace house",
+   "area": "Prospect, Co. Limerick",
+   "facts": [
+    "3 bed",
+    "1 bath"
+   ],
+   "ber": "G",
+   "el": "BER",
+   "ask": 175000,
    "mat": "pebble",
-   "door": "#D4A017",
-   "blurb": "m., set on approximately 10.7 acres in a private and mature setting close to the shores of Lough Corrib.",
-   "tr": "A house. With walls. The agent is thrilled.",
-   "src": "Feerick Property",
-   "url": "https://www.daft.ie/for-sale/oaklands-ballymagibbon-south-cross-cong-co-mayo/6720714"
+   "door": "#0B2A4A",
+   "blurb": "For sale by Rowan Fitzgerald Auctioneers via the iamsold Bidding Platform Please note this property will be offered by online auction (unless sold…",
+   "tr": "The guide price is a suggestion. A low one.",
+   "src": "Rowan Fitzgerald Auctioneers Ltd.",
+   "url": "https://www.daft.ie/for-sale/weston-cottage-rosbrien-road-prospect-co-limerick/6732527"
   }
  ]
 }
