@@ -1,184 +1,134 @@
 [
  {
-  "property_id": "4411519022",
-  "listing_id": "3003768605",
+  "property_id": "3871265911",
+  "listing_id": "3003660674",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/241-K-St_Boston_MA_02127_M44115-19022",
-  "list_price": 1199000,
-  "last_sold_price": 180000,
-  "last_sold_date": "2001-11-28",
-  "list_date": "2026-11-19T13:23:08Z",
-  "days_on_market": 9,
-  "photo_count": 42,
-  "address_line": "241 K St",
+  "href": "https://www.realtor.com/realestateandhomes-detail/33-Cook-St_Boston_MA_02129_M38712-65911",
+  "list_price": 1400000,
+  "last_sold_price": 310500,
+  "last_sold_date": "2012-05-22",
+  "list_date": "2026-11-16T14:55:19Z",
+  "days_on_market": 16,
+  "photo_count": 22,
+  "address_line": "33 Cook St",
   "address_city": "Boston",
   "address_state": "Massachusetts",
   "address_state_code": "MA",
-  "address_postal_code": "02127",
-  "address_lat": 42.335127,
-  "address_lon": -71.037574,
+  "address_postal_code": "02129",
+  "address_lat": 42.380894,
+  "address_lon": -71.063535,
   "county_name": "Suffolk",
   "county_fips": "25025",
-  "beds": 2,
-  "baths": 3,
+  "beds": 3,
+  "baths": 2,
   "baths_full": 2,
-  "baths_half": 1,
-  "baths_consolidated": "2.5",
-  "sqft": 1510,
-  "lot_sqft": 1100,
-  "year_built": 1890,
+  "baths_consolidated": "2",
+  "sqft": 1500,
+  "lot_sqft": 1250,
+  "year_built": 1885,
   "property_type": "single_family",
   "source_name": "MLSPIN",
   "source_type": "mls",
-  "source_listing_id": "73603687",
-  "primary_agent_name": "David Walch",
-  "primary_agent_email": "david@athensstreet.com",
-  "primary_agent_phone": "6179904304",
-  "primary_office_name": "David Walch",
+  "source_listing_id": "73602442",
+  "primary_agent_name": "Sarah Fillmann",
+  "primary_agent_email": "sarah.fillmann@nemoves.com",
+  "primary_agent_phone": "6172420025",
+  "primary_office_name": "Coldwell Banker Realty - Charlestown",
   "advertisers": [
    {
     "type": "seller",
-    "name": "David Walch",
-    "email": "david@athensstreet.com",
-    "fulfillment_id": "100647774",
+    "name": "Sarah Fillmann",
+    "email": "sarah.fillmann@nemoves.com",
+    "fulfillment_id": "3292141",
     "office": {
-     "name": "David Walch"
+     "name": "Coldwell Banker Realty - Charlestown"
     },
     "phones": [
      {
-      "number": "6179904304",
+      "number": "6172420025",
+      "type": "Office"
+     },
+     {
+      "number": "6172420025",
       "type": "Mobile"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1983536275s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3651035006s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1636741833s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1014351869s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3906678439s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1782938843s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m890367713s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1564422801s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m335278529s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m2116694145s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1174088409s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1604489811s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m444537369s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m889828012s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1080199996s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m4263587041s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3671803105s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m806026210s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m310146685s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m2008722932s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m2020963868s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1650041331s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m2574897960s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3082348973s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3167842114s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1522453307s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1444728854s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m601522437s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m95129632s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1637718019s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m23378247s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3014048705s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m2398794980s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3042906855s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m4148622468s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3916493459s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3087640822s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m2493465991s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m2153793192s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m278291801s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m2703441618s.jpg",
-   "http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m2690686021s.jpg"
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m1795531893s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m3030528095s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m3583977911s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m672792040s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m1277653335s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m3539999778s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m3094611403s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m1817586513s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m1501873234s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m932475093s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m2481751312s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m476453546s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m1130006953s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m3955296907s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m3968296297s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m1774192514s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m350566926s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m55441309s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m132173345s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m1386266676s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m1411129451s.jpg",
+   "http://ap.rdcpix.com/bc72cb46e16f37b5e645daa036dcc5c4l-m3362626080s.jpg"
   ],
-  "scraped_at": "2026-11-29T07:37:55Z",
-  "price_per_sqft": 794,
+  "is_pending": true,
+  "scraped_at": "2026-12-02T22:06:34Z",
+  "price_per_sqft": 933,
   "address_country": "USA",
-  "neighborhoods": "South Boston, Telegraph Hill",
-  "description_text": "RARE end-of-row single-family home on South Boston's East Side includes one off-street parking space and a private, fenced paver patio. Gut-renovated down to the studs in 2012, the home received a new gas furnace, central air conditioning, roof, kitchen, appliances, and baths as part of the renovation. The main level features a living room, an eat-in kitchen with direct patio access, and a bath. Upstairs, both bedrooms have walk-in closets. The finished lower level offers a flexible recreation room for a home office, media room, or workout space, plus laundry and an additional bath. Enjoy a K Street address just steps to East Broadway's shops and restaurants, beaches, and public transit!",
+  "neighborhoods": "Thompson Square - Bunker Hill, Charlestown",
+  "description_text": "Beautifully designed and thoughtfully updated, this detached single-family home offers three-plus bedrooms, two full baths, and approximately 1,500 square feet of inviting living space across three finished levels. A wonderful blend of character, comfort, and modern finishes, the home is complemented by sizable, fully fenced in private yard featuring a combination of stone pavers, beautiful landscaping, and grassy space-perfect for outdoor entertaining or everyday enjoyment. The sun-filled main level offers an open and welcoming layout, featuring a corner living room with three windows and custom built-ins, a gracious dining area, and a stylish kitchen appointed with white shaker cabinetry, quartz countertops, marble backsplash, and stainless steel appliances. Upstairs, two generously sized bedrooms showcase vaulted ceilings, skylights (recently replaced), and beautiful pine floors. An additional versatile bedroom provides the perfect opportunity for a home office, nursery, or flex space. The beautifully finished full bathroom features a spacious subway-tiled walk-in shower, custom storage, radiant heated floors, and a heated towel rack. The finished basement adds another dimension to the home, offering a cozy media room with gas fireplace and custom built-ins, along with a second full bathroom featuring a classic clawfoot soaking tub and marble-topped vanity. A newly added heating and cooling zone provides year-round comfort on this lower level, which also includes laundry and ample storage. Additional highlights include central air conditioning throughout and near by rental parking. A truly special home offering flexible living spaces, timeless details, and exceptional indoor-outdoor living.",
   "tags": [
    "central_air",
+   "community_boat_facilities",
    "community_outdoor_space",
    "community_park",
+   "community_tennis_court",
    "dishwasher",
    "fireplace",
    "forced_air",
    "hardwood_floors",
-   "ocean_view",
    "recreation_facilities",
-   "view",
    "washer_dryer",
-   "water_view",
+   "community_swimming_pool",
    "basement",
-   "waterfront",
    "two_or_more_stories",
+   "private_backyard",
+   "vaulted_ceiling",
    "media_room",
-   "beach",
-   "walk_in_closet",
+   "rental_property",
    "home_office",
    "office",
-   "game_room",
-   "exercise_room",
-   "patio",
-   "shopping"
+   "soaking_tub",
+   "vaulted_ceilings",
+   "groundscare"
   ],
   "details": [
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 2",
-     "Primary Bedroom Dimensions: 12.583333333' x 13.25'",
-     "Bedroom 2 Dimensions: 9.5' x 13.25'",
-     "Bedroom 3 Dimensions: 14.5' x 25.083333333'",
-     "Primary Bedroom Sqft: 167",
-     "Bedroom 2 Sqft: 126",
-     "Bedroom 3 Sqft: 364",
-     "Primary Bedroom Level: Third",
-     "Bedroom 2 Level: Third",
-     "Bedroom 3 Level: First"
+     "Bedrooms: 3"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
      "Total Rooms: 6",
-     "Basement Features: Full",
-     "Living Room Dimensions: 11.583333333' x 17.5'",
-     "Living Room Sqft: 203",
-     "Living Room Level: Second"
+     "Basement Features: Finished"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 2.5",
-     "Full Bathrooms: 2",
-     "1/2 Bathrooms: 1",
-     "Bathroom 1 Dimensions: 8' x 9.75'",
-     "Bathroom 2 Dimensions: 3' x 7'",
-     "Bathroom 3 Dimensions: 3.75' x 5.416666666'",
-     "Bathroom 1 Sqft: 78",
-     "Bathroom 2 Sqft: 21",
-     "Bathroom 3 Sqft: 20",
-     "Bathroom 1 Level: Third",
-     "Bathroom 2 Level: Second",
-     "Bathroom 3 Level: First",
-     "Primary Bathroom Features: Yes"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Entry Hall",
-     "Finish - Sheetrock",
-     "Wired for Sound",
-     "Internet Available - Broadband",
-     "Flooring: Wood, Carpet, Laminate"
+     "Total Bathrooms: 2",
+     "Full Bathrooms: 2"
     ]
    },
    {
@@ -203,43 +153,32 @@
     ]
    },
    {
-    "category": "Kitchen and Dining",
+    "category": "Interior Features",
     "text": [
-     "Kitchen Dimensions: 13.75' x 12.583333333'",
-     "Kitchen Level: Second",
-     "Kitchen Sqft: 173"
+     "Flooring: Wood, Tile"
     ]
    },
    {
     "category": "Exterior and Lot Features",
     "text": [
-     "Patio",
-     "Fencing: Fenced/Enclosed",
-     "Patio And Porch Features: Patio",
-     "Road Frontage Type: Public",
+     "Patio - Enclosed",
+     "Fenced Yard",
+     "Fencing: Fenced",
+     "Patio And Porch Features: Enclosed",
      "Patio: Yes"
-    ]
-   },
-   {
-    "category": "Waterfront and Water Access",
-    "text": [
-     "Ocean",
-     "3/10 to 1/2 Mile To Beach"
     ]
    },
    {
     "category": "Land Info",
     "text": [
-     "Lot Description: Zero Lot Line",
-     "Lot Size Acres: 0.0252525",
-     "Lot Size Square Feet: 1100"
+     "Lot Size Acres: 0.0286961",
+     "Lot Size Square Feet: 1250"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
-     "Open Parking: Yes",
-     "Parking Features: Paved Drive, Off Street, Driveway",
+     "Parking Features: Leased",
      "Parking Total: 1"
     ]
    },
@@ -253,24 +192,24 @@
    {
     "category": "Amenities and Community Features",
     "text": [
-     "Community Features: Public Transportation, Shopping, Park, Medical Facility, Highway Access, Public School, T-Station"
+     "Community Features: Public Transportation, Shopping, Pool, Tennis Court(s), Park, Medical Facility, Laundromat, Highway Access, House of Worship, Marina, Public School, T-Station"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 13249",
-     "City Region: South Boston",
-     "Source Listing Status: Active",
+     "Annual Tax Amount: 9031",
+     "City Region: Charlestown",
+     "Source Listing Status: Under Agreement",
      "County: Suffolk",
-     "Directions: Just south of East Broadway.",
+     "Directions: Bunker Hill Street to Cook Street",
      "Tax Year: 2026",
      "Source Property Type: Residential",
      "Home Warranty: No",
-     "Area: South Boston",
-     "Source Neighborhood: South Boston",
-     "Parcel Number: W:06 P:02317 S:000,1411909",
-     "Postal Code Plus 4: 1508",
+     "Area: Charlestown",
+     "Source Neighborhood: Charlestown",
+     "Parcel Number: W:02 P:01695 S:000,1280059",
+     "Postal Code Plus 4: 1909",
      "Zoning: R1",
      "Property Subtype: Single Family Residence"
     ]
@@ -278,77 +217,31 @@
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 1510",
-     "Year Built: 1890",
-     "Above Grade Finished Area: 1080",
-     "BelowGradeFinishedArea: 430",
-     "Building Area Total: 1510",
+     "Total Square Feet Living: 1500",
+     "Year Built: 1885",
+     "Above Grade Finished Area: 1500",
+     "Building Area Total: 1500",
      "Building Area Units: Square Feet",
-     "Construction Materials: Frame, Stone, Cement Board",
-     "Foundation Details: Granite",
-     "Property Age: 136",
-     "Property Attached: Yes",
-     "Roof: Rubber",
-     "Year Built Details: Renovated Since",
-     "Year Built Source: Public Records",
-     "Architectural Style: Colonial"
+     "Foundation Details: Concrete Perimeter",
+     "Property Age: 141",
+     "Year Built Details: Approximate",
+     "Year Built Source: Public Records"
     ]
    },
    {
     "category": "Utilities",
     "text": [
-     "Electric: 110 Volts, 200+ Amp Service",
      "Sewer: Public Sewer",
-     "for Gas Range",
      "Water Source: Public"
     ]
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 7858,
+  "mortgage_monthly_payment": 8743,
   "assigned_schools": [
    {
-    "name": "Joseph P. Tynan Elementary School",
+    "name": "Charlestown High School",
     "distance_in_miles": 0.1,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6"
-    ],
-    "rating": 5
-   },
-   {
-    "name": "Gate of Heaven Elementary School",
-    "distance_in_miles": 0.2,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": null
-   },
-   {
-    "name": "Boston Green Academy Horace Mann Charter School",
-    "distance_in_miles": 0.4,
     "education_levels": [
      "middle",
      "high"
@@ -362,117 +255,111 @@
      "11",
      "12"
     ],
-    "rating": 2
+    "rating": 3
+   },
+   {
+    "name": "Warren-Prescott K-8 School",
+    "distance_in_miles": 0.2,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 8
+   },
+   {
+    "name": "Seaport Academy",
+    "distance_in_miles": 0.8,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": null
    }
   ],
   "property_history": [
    {
-    "date": "2026-11-19",
+    "date": "2026-11-16",
     "event_name": "Listed",
-    "price": 1199000,
+    "price": 1400000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2025-09-01",
-    "event_name": "Listing removed",
-    "price": 562500,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2024-07-24",
-    "event_name": "Listing removed",
-    "price": 4900,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2024-07-15",
-    "event_name": "Listed for rent",
-    "price": 4900,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2023-07-20",
-    "event_name": "Listing removed",
-    "price": 4900,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2023-07-14",
-    "event_name": "Price Changed for rent",
-    "price": 4900,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2023-06-14",
-    "event_name": "Listed for rent",
-    "price": 5000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2017-05-10",
-    "event_name": "Listing removed",
-    "price": 3700,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2017-05-01",
-    "event_name": "Listed for rent",
-    "price": 3700,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2017-04-29",
-    "event_name": "Listing removed",
-    "price": 3700,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2017-04-18",
-    "event_name": "Listed for rent",
-    "price": 3700,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2010-08-08",
-    "event_name": "Listing removed",
-    "price": 562500,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2010-07-27",
-    "event_name": "Relisted",
-    "price": 562500,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2010-07-07",
-    "event_name": "Listing removed",
-    "price": 562500,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2010-06-25",
-    "event_name": "Price Changed",
-    "price": 562500,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2010-06-09",
-    "event_name": "Price Changed",
-    "price": 565000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2010-05-10",
-    "event_name": "Listed",
-    "price": 569000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2001-11-28",
+    "date": "2022-04-22",
     "event_name": "Sold",
-    "price": 180000,
+    "price": 1225000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2022-03-09",
+    "event_name": "Listing removed",
+    "price": 0,
+    "source_name": "LINKBoston"
+   },
+   {
+    "date": "2022-03-03",
+    "event_name": "Listed",
+    "price": 1099000,
+    "source_name": "LINKBoston"
+   },
+   {
+    "date": "2022-03-02",
+    "event_name": "Listed",
+    "price": 1099000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2018-07-30",
+    "event_name": "Sold",
+    "price": 960000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2018-05-10",
+    "event_name": "Listed",
+    "price": 949000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2013-08-29",
+    "event_name": "Sold",
+    "price": 310500,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2012-05-22",
+    "event_name": "Sold",
+    "price": 310500,
     "source_name": "Public Record"
+   },
+   {
+    "date": "2012-01-18",
+    "event_name": "Price Changed",
+    "price": 329000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2011-12-28",
+    "event_name": "Listed",
+    "price": 339000,
+    "source_name": "MLSPIN"
    }
   ],
   "local_flood_score": 1,
@@ -491,176 +378,149 @@
      "name": "Quantarium",
      "type": "quantarium"
     },
-    "estimate": 1193770,
-    "estimate_high": 1301209,
-    "estimate_low": 1086330,
+    "estimate": 1374098,
+    "estimate_high": 1442802,
+    "estimate_low": 1305393,
     "date": "2026-11-25"
-   },
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 991600,
-    "estimate_high": 1095500,
-    "estimate_low": 887800,
-    "date": "2026-11-09"
    },
    {
     "source": {
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 1203000,
-    "estimate_high": 1588000,
-    "estimate_low": 818000,
+    "estimate": 1351000,
+    "estimate_high": 1513100,
+    "estimate_low": 1188900,
     "date": "2026-10-14"
+   },
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 1346500,
+    "estimate_high": 1453200,
+    "estimate_low": 1239700,
+    "date": "2026-11-09"
    }
   ],
-  "_search": "South Boston, Boston, MA"
+  "_search": "Charlestown, Boston, MA"
  },
  {
-  "property_id": "4713042318",
-  "listing_id": "3003454545",
+  "property_id": "3231131145",
+  "listing_id": "3003544770",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/129-I-St_Boston_MA_02127_M47130-42318",
-  "list_price": 1925000,
-  "last_sold_price": 755000,
-  "last_sold_date": "2008-08-06",
-  "list_date": "2026-11-09T16:59:26Z",
-  "days_on_market": 19,
-  "photo_count": 31,
-  "address_line": "129 I St",
+  "href": "https://www.realtor.com/realestateandhomes-detail/68-Franklin-St-2_Charlestown_MA_02129_M32311-31145",
+  "list_price": 1699000,
+  "last_sold_price": 1200000,
+  "last_sold_date": "2020-01-21",
+  "list_date": "2026-11-12T00:09:08Z",
+  "days_on_market": 20,
+  "photo_count": 20,
+  "address_line": "6 Franklin St Unit 2",
   "address_city": "Boston",
   "address_state": "Massachusetts",
   "address_state_code": "MA",
-  "address_postal_code": "02127",
-  "address_lat": 42.333775,
-  "address_lon": -71.040105,
+  "address_postal_code": "02129",
+  "address_lat": 42.37836,
+  "address_lon": -71.06726,
   "county_name": "Suffolk",
   "county_fips": "25025",
-  "beds": 4,
-  "baths": 3,
-  "baths_full": 2,
+  "beds": 3,
+  "baths": 4,
+  "baths_full": 3,
   "baths_half": 1,
-  "baths_consolidated": "2.5",
-  "sqft": 2384,
-  "lot_sqft": 1020,
-  "year_built": 1890,
+  "baths_consolidated": "3.5",
+  "sqft": 2053,
+  "lot_sqft": 2053,
+  "year_built": 1875,
   "property_type": "single_family",
   "source_name": "MLSPIN",
   "source_type": "mls",
-  "source_listing_id": "73600252",
-  "primary_agent_name": "Carlisle Group",
-  "primary_agent_email": "tm330566@mlspin.net",
-  "primary_agent_phone": "6176990033",
-  "primary_office_name": "COMPASS",
+  "source_listing_id": "73601301",
+  "primary_agent_name": "Martha Toti",
+  "primary_agent_email": "martha.toti@nemoves.com",
+  "primary_agent_phone": "6172420025",
+  "primary_office_name": "Coldwell Banker Realty - Charlestown",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Carlisle Group",
-    "email": "tm330566@mlspin.net",
-    "fulfillment_id": "3617048",
+    "name": "Martha Toti",
+    "email": "martha.toti@nemoves.com",
+    "fulfillment_id": "1269347",
     "office": {
-     "name": "COMPASS"
+     "name": "Coldwell Banker Realty - Charlestown"
     },
     "phones": [
      {
-      "number": "6176990033",
-      "type": "Home"
+      "number": "6172420025",
+      "type": "Office"
+     },
+     {
+      "number": "4138836711",
+      "type": "Mobile"
+     },
+     {
+      "number": "6172426655",
+      "type": "Fax"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m3668759829s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m192996915s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m4235662512s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m3203144112s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m2398805683s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m4253277940s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m974836252s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m1695801738s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m3066574347s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m1445495104s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m882184467s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m2060897849s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m3466103319s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m2428759167s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m2476174944s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m1114044548s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m1426061529s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m3724820134s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m2138700718s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m1155066913s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m1171820479s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m2719450776s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m3860763942s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m1215467468s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m3451196228s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m1663273043s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m669888967s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m2602130588s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m2805757011s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m2242101592s.jpg",
-   "http://ap.rdcpix.com/895ec6c911dd7b4bb1a3513f79ed4848l-m766788760s.jpg"
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m994850714s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m4062071989s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m3644186615s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m2073969739s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m3405098940s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m1822100525s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m3856774066s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m3316314173s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m1416491842s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m845603063s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m2080234509s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m978301469s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m2124064966s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m673429714s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m4260429055s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m3428404448s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m1142544219s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m1048105112s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m2326010125s.jpg",
+   "http://ap.rdcpix.com/6b02f44f171b37ac7d91e6a9a36085b3l-m3665097199s.jpg"
   ],
-  "scraped_at": "2026-11-29T07:37:57Z",
-  "price_per_sqft": 807,
+  "scraped_at": "2026-12-02T22:06:39Z",
+  "price_per_sqft": 828,
+  "address_unit": "Unit 2",
   "address_country": "USA",
-  "neighborhoods": "South Boston, Telegraph Hill",
-  "stories": 2,
-  "description_text": "Welcome to this four-level, semi-attached single-family home on a sun-filled corner lot on South Boston's coveted East Side. Corner exposure brings abundant natural light throughout, and side-by-side off-street parking for two cars is a true luxury in this neighborhood. The home offers four bedrooms and two and a half baths spread across four stories. Thoughtful separation between levels gives you room to live, work, and host. The main living level flows easily for everyday life and entertaining, and the bedroom levels offer comfort and privacy. At the top, a private roof deck is an outdoor retreat for morning coffee, summer evenings, and city and sky views. The location puts you a short walk from Castle Island, Pleasure Bay, M Street Beach, and the shoreline paths, along with East Broadway's restaurants, cafes, and shops. Commuting downtown and to the Seaport is easy. A corner single-family on the East Side with two-car side-by-side parking and a roof deck is hard to find. Schedule your showing today.",
+  "neighborhoods": "Thompson Square - Bunker Hill, Charlestown",
+  "description_text": "Set along a charming side street in the heart of Charlestown, this beautifully appointed 3-bedroom, 3.5-bath residence with off-street parking offers the space and privacy of a single-family home paired with the convenience of city living. The main level is thoughtfully designed with an open living and dining area flowing seamlessly into a well-appointed kitchen featuring custom cabinetry, stainless steel appliances, and a Thermador range. Sliding doors extend the living space outdoors to a private, fenced patio, creating an inviting setting for entertaining or relaxing. The lower level adds exceptional versatility, offering a spacious family room, home office or gym, full bath, laundry, and additional storage. Upstairs, the sun-filled primary suite features a walk-in closet and an elegant en-suite bath complete with a soaking tub, oversized frameless glass shower, and double vanity. The top floor has two additional generously sized bedrooms, including one with a built-in Murphy bed and desk, complemented by a renovated full bath with double vanity, as well as a nook perfect for a desk. Hardwood floors, central A/C, and abundant storage further enhance the home's appeal. With its well-designed layout, private outdoor space, and large off-street parking spot, this residence presents a wonderful opportunity to enjoy comfortable, spacious living in the heart of Charlestown.",
   "tags": [
    "central_air",
-   "city_view",
-   "community_boat_facilities",
+   "central_heat",
    "community_outdoor_space",
    "community_park",
-   "community_tennis_court",
-   "corner_lot",
    "dishwasher",
-   "fireplace",
    "hardwood_floors",
-   "ocean_view",
    "recreation_facilities",
-   "view",
    "washer_dryer",
-   "water_view",
+   "community_swimming_pool",
    "basement",
    "two_or_more_stories",
-   "waterfront",
-   "views",
-   "beach",
-   "shopping"
+   "ensuite",
+   "walk_in_closet",
+   "home_office",
+   "office",
+   "den",
+   "spacious_family_room",
+   "family_room",
+   "soaking_tub",
+   "patio"
   ],
   "details": [
    {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 4"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 8",
-     "Basement Features: Finished"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 2.5",
-     "Full Bathrooms: 2",
-     "1/2 Bathrooms: 1",
-     "Primary Bathroom Features: Yes"
-    ]
-   },
-   {
     "category": "Appliances",
     "text": [
-     "Gas Water Heater",
      "Range",
      "Dishwasher",
      "Disposal",
@@ -668,63 +528,85 @@
      "Refrigerator",
      "Freezer",
      "Washer",
-     "Dryer"
+     "Dryer",
+     "Laundry Features: In Basement"
+    ]
+   },
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 3",
+     "Primary Bedroom Level: Second",
+     "Bedroom 2 Level: Third",
+     "Bedroom 3 Level: Third"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Bathroom",
+     "Flooring: Hardwood"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 7",
+     "Family Room Level: Basement",
+     "Living Room Level: First"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 3.5",
+     "Full Bathrooms: 3",
+     "1/2 Bathrooms: 1",
+     "Bathroom 1 Level: Basement",
+     "Bathroom 2 Level: Second",
+     "Bathroom 3 Level: Third",
+     "Primary Bathroom Features: Yes"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
      "Cooling Features: Central Air",
-     "Heating Features: Baseboard, Natural Gas",
-     "Heating: Yes",
-     "Number of Fireplaces: 2"
+     "Heating Features: Central",
+     "Heating: Yes"
     ]
    },
    {
-    "category": "Interior Features",
+    "category": "Kitchen and Dining",
     "text": [
-     "Flooring: Wood, Tile",
-     "Window Features: Insulated Windows"
+     "Dining Room Level: First",
+     "Kitchen Level: First"
     ]
    },
    {
     "category": "Exterior and Lot Features",
     "text": [
-     "Deck - Roof",
-     "Patio And Porch Features: Deck - Roof",
+     "Deck",
+     "Patio - Enclosed",
+     "Patio And Porch Features: Deck, Enclosed",
      "Road Frontage Type: Public",
+     "Patio: Yes",
      "Deck: Yes"
-    ]
-   },
-   {
-    "category": "Waterfront and Water Access",
-    "text": [
-     "Harbor",
-     "Ocean",
-     "0 to 1/10 Mile To Beach",
-     "Beach Ownership(Public)"
     ]
    },
    {
     "category": "Land Info",
     "text": [
-     "Lot Description: Corner Lot, Gentle Sloping",
-     "Lot Size Acres: 0.023416",
-     "Lot Size Square Feet: 1020"
+     "Lot Size Acres: 0.0471304",
+     "Lot Size Square Feet: 2053"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
      "Open Parking: Yes",
-     "Parking Features: Driveway",
-     "Parking Total: 2"
-    ]
-   },
-   {
-    "category": "Home Features",
-    "text": [
-     "View: City View(s), Harbor, Ocean"
+     "Parking Features: Paved Drive, Deeded",
+     "Parking Total: 1"
     ]
    },
    {
@@ -737,68 +619,64 @@
    {
     "category": "Amenities and Community Features",
     "text": [
-     "Community Features: Public Transportation, Shopping, Tennis Court(s), Park, Highway Access, House of Worship, Marina, Private School, Public School, T-Station"
+     "Community Features: Public Transportation, Shopping, Pool, Park, Highway Access, House of Worship, Public School"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 23230",
-     "City Region: South Boston",
+     "Annual Tax Amount: 11409",
+     "City Region: Charlestown",
      "Source Listing Status: Active",
      "County: Suffolk",
-     "Directions: Corner of East 5th",
+     "Directions: Please see map!",
      "Tax Year: 2026",
      "Source Property Type: Residential",
      "Home Warranty: No",
-     "Area: South Boston",
-     "Source Neighborhood: South Boston",
-     "Parcel Number: W:06 P:02125 S:000,1409132",
-     "Postal Code Plus 4: 3054",
-     "Zoning: R1",
+     "Area: Charlestown",
+     "Source Neighborhood: Charlestown",
+     "Parcel Number: W:02 P:00576 S:014,4470800",
+     "Postal Code Plus 4: 3005",
+     "Zoning: CD",
      "Property Subtype: Single Family Residence"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 2384",
-     "Year Built: 1890",
-     "Above Grade Finished Area: 1827",
-     "BelowGradeFinishedArea: 557",
-     "Building Area Total: 2384",
+     "Total Square Feet Living: 2053",
+     "Year Built: 1875",
+     "Above Grade Finished Area: 1599",
+     "BelowGradeFinishedArea: 454",
+     "Building Area Total: 2053",
      "Building Area Units: Square Feet",
-     "Construction Materials: Frame, Brick",
-     "Foundation Details: Stone",
-     "Levels: Multi/Split",
-     "Property Age: 136",
+     "Foundation Details: Concrete Perimeter",
+     "Property Age: 151",
      "Property Attached: Yes",
-     "Roof: Rubber",
-     "Levels or Stories: Multi/Split",
-     "Year Built Details: Approximate",
+     "Year Built Details: Actual",
      "Year Built Source: Public Records"
     ]
    },
    {
     "category": "Utilities",
     "text": [
-     "Electric: 220 Volts",
      "Sewer: Public Sewer",
+     "for Gas Range",
      "Water Source: Public"
     ]
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 12779,
+  "mortgage_monthly_payment": 10648,
   "assigned_schools": [
    {
-    "name": "Gate of Heaven Elementary School",
-    "distance_in_miles": 0.1,
+    "name": "Warren-Prescott K-8 School",
+    "distance_in_miles": 0.2,
     "education_levels": [
      "elementary",
      "middle"
     ],
-    "funding_type": "private",
+    "funding_type": "public",
     "grades": [
      "K",
      "1",
@@ -810,29 +688,11 @@
      "7",
      "8"
     ],
-    "rating": null
+    "rating": 8
    },
    {
-    "name": "Joseph P. Tynan Elementary School",
-    "distance_in_miles": 0.1,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6"
-    ],
-    "rating": 5
-   },
-   {
-    "name": "Boston Green Academy Horace Mann Charter School",
-    "distance_in_miles": 0.2,
+    "name": "Charlestown High School",
+    "distance_in_miles": 0.3,
     "education_levels": [
      "middle",
      "high"
@@ -846,73 +706,100 @@
      "11",
      "12"
     ],
-    "rating": 2
+    "rating": 3
+   },
+   {
+    "name": "Seaport Academy",
+    "distance_in_miles": 0.8,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": null
    }
   ],
   "property_history": [
    {
-    "date": "2026-11-09",
+    "date": "2026-11-12",
     "event_name": "Listed",
-    "price": 1925000,
+    "price": 1699000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2016-11-11",
-    "event_name": "Sold",
-    "price": 1290000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2016-06-17",
+    "date": "2026-11-12",
     "event_name": "Listed",
-    "price": 1350000,
+    "price": 1699000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2013-08-29",
-    "event_name": "Sold",
-    "price": 734000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2012-06-11",
-    "event_name": "Relisted",
-    "price": 749000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2012-05-19",
+    "date": "2026-11-08",
     "event_name": "Listing removed",
-    "price": 749000,
+    "price": 1700000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2012-04-12",
+    "date": "2026-11-08",
+    "event_name": "Listing removed",
+    "price": 1700000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-22",
+    "event_name": "Price Changed",
+    "price": 1700000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-22",
+    "event_name": "Price Changed",
+    "price": 1700000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-08",
+    "event_name": "Price Changed",
+    "price": 1750000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-08",
+    "event_name": "Price Changed",
+    "price": 1750000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-09-24",
     "event_name": "Listed",
-    "price": 749000,
+    "price": 1799000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2008-08-06",
-    "event_name": "Sold",
-    "price": 755000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2008-06-06",
+    "date": "2026-09-24",
     "event_name": "Listed",
-    "price": 799000,
+    "price": 1799000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2004-04-30",
+    "date": "2020-01-21",
     "event_name": "Sold",
-    "price": 440000,
+    "price": 1200000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2004-09-28",
+    "event_name": "Sold",
+    "price": 725000,
     "source_name": "Public Record"
    }
   ],
-  "local_flood_score": 1,
-  "local_flood_severity": "minimal",
+  "local_flood_score": 3,
+  "local_flood_severity": "moderate",
   "local_fire_score": 1,
   "local_fire_severity": "Minimal",
   "local_heat_score": 6,
@@ -924,35 +811,25 @@
   "estimates_current": [
    {
     "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
+     "name": "Cotality™",
+     "type": "corelogic"
     },
-    "estimate": 1932488,
-    "estimate_high": 2067762,
-    "estimate_low": 1797213,
-    "date": "2026-11-25"
+    "estimate": 1698800,
+    "estimate_high": 1831600,
+    "estimate_low": 1565900,
+    "date": "2026-11-09"
    },
    {
     "source": {
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 2056000,
-    "estimate_high": 2734500,
-    "estimate_low": 1377500,
+    "estimate": 1919000,
+    "estimate_high": 2245200,
+    "estimate_low": 1592800,
     "date": "2026-10-14"
-   },
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 1866100,
-    "estimate_high": 2055400,
-    "estimate_low": 1676700,
-    "date": "2026-11-09"
    }
   ],
-  "_search": "South Boston, Boston, MA"
+  "_search": "Charlestown, Boston, MA"
  }
 ]

@@ -1,174 +1,429 @@
-[00:09:47] ie: today's game already exists, left unchanged
-[00:09:47] ie: tomorrow's game already made
-[00:09:47] ie: day after tomorrow's game already made
-[00:09:47] uk: today's game already exists, left unchanged
-[00:09:47] uk: tomorrow's game already made
-[00:09:47] uk: day after tomorrow's game already made
-[00:09:47] ier: today's game already exists, left unchanged
-[00:09:47] ier: tomorrow's game already made
-[00:09:47] ier: day after tomorrow's game already made
-[00:09:47] ukr: today's game already exists, left unchanged
-[00:09:47] ukr: tomorrow's game already made
-[00:09:47] ukr: day after tomorrow's game already made
-[00:09:47] usc-nyc: today's game already exists, left unchanged
-[00:09:47] usc-nyc: tomorrow's game already made
-[00:09:47] usc-nyc: day after tomorrow's game already made
-[00:09:47] usc-sf: today's game already exists, left unchanged
-[00:09:47] usc-sf: tomorrow's game already made
-[00:09:47] usc-sf search San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:47] usc-sf townhomes pull San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:47] usc-sf condos pull San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:47] usc-sf: 0 rows from Apify
-[00:09:47] usc-sf: 0 usable new listings added to pool
-[00:09:47] usc-sf: short of houses for 2026-12-03, pulling 50 listings and trying again
-[00:09:48] usc-sf search Sunset District, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf townhomes pull Sunset District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf condos pull Sunset District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf: 0 rows from Apify
-[00:09:48] usc-sf: 0 usable new listings added to pool
-[00:09:48] usc-sf: short of houses for 2026-12-03, pulling 60 listings and trying again
-[00:09:48] usc-sf search Richmond District, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf townhomes pull Richmond District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf condos pull Richmond District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf: 0 rows from Apify
-[00:09:48] usc-sf: 0 usable new listings added to pool
-[00:09:48] usc-sf: short of houses for 2026-12-03, pulling 70 listings and trying again
-[00:09:48] usc-sf search Mission District, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf townhomes pull Mission District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf condos pull Mission District, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf: 0 rows from Apify
-[00:09:48] usc-sf: 0 usable new listings added to pool
-[00:09:48] usc-sf: short of houses for 2026-12-03, pulling 80 listings and trying again
-[00:09:48] usc-sf search Noe Valley, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf townhomes pull Noe Valley, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf condos pull Noe Valley, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf: 0 rows from Apify
-[00:09:48] usc-sf: 0 usable new listings added to pool
-[00:09:48] usc-sf: short of houses for 2026-12-03, pulling 90 listings and trying again
-[00:09:48] usc-sf search Bernal Heights, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf townhomes pull Bernal Heights, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf condos pull Bernal Heights, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf: 0 rows from Apify
-[00:09:48] usc-sf: 0 usable new listings added to pool
-[00:09:48] usc-sf: short of houses for 2026-12-03, pulling 100 listings and trying again
-[00:09:48] usc-sf search Excelsior, San Francisco, CA failed: Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf townhomes pull Excelsior, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf condos pull Excelsior, San Francisco, CA failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $19.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[00:09:48] usc-sf: 0 rows from Apify
-[00:09:48] usc-sf: 0 usable new listings added to pool
-usc-sf day after tomorrow FAILED: usc-sf: only 0 houses with photos today
-[00:09:48] usc-chicago: today's game already exists, left unchanged
-[00:09:48] usc-chicago: tomorrow's game already made
-[00:09:48] usc-chicago: day after tomorrow's game already made
-[00:09:48] usc-seattle: today's game already exists, left unchanged
-[00:09:48] usc-seattle: tomorrow's game already made
-[00:09:48] usc-seattle: day after tomorrow's game already made
-[00:09:48] usc-boston: today's game already exists, left unchanged
-[00:09:48] usc-boston: tomorrow's game already made
-[00:09:48] usc-boston: day after tomorrow's game already made
+[21:40:48] ie: today's game already exists, left unchanged
+[21:40:48] ie: tomorrow's game already made
+[21:40:48] ie: day after tomorrow's game already made
+[21:40:48] uk: today's game already exists, left unchanged
+[21:40:48] uk: tomorrow's game already made
+[21:40:48] uk: day after tomorrow's game already made
+[21:40:48] ier: today's game already exists, left unchanged
+[21:40:48] ier: tomorrow's game already made
+[21:40:48] ier: day after tomorrow's game already made
+[21:40:48] ukr: today's game already exists, left unchanged
+[21:40:48] ukr: tomorrow's game already made
+[21:40:48] ukr: day after tomorrow's game already made
+[21:40:48] usc-nyc: today's game was made ahead, now promoted to latest
+[21:40:48] usc-nyc: tomorrow's game already made
+[21:40:49] not the front of the house (0.10) http://ap.rdcpix.com/6f74ff8f36870337ed06914122753d08l-m2701308322s.jpg
+[21:40:49] not the front of the house (0.04) http://ap.rdcpix.com/6f74ff8f36870337ed06914122753d08l-m466319723s.jpg
+[21:40:50] not the front of the house (0.10) http://ap.rdcpix.com/6f74ff8f36870337ed06914122753d08l-m1185577383s.jpg
+[21:40:51] not the front of the house (0.40) http://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m3963421925s.jpg
+[21:40:51] image too small (576px) https://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m706770240od-w1024_h768.jpg
+[21:40:51] image too small (576px) https://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m706770240rd-w1024_h768.jpg
+[21:40:51] image too small (120px) http://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m706770240s.jpg
+[21:40:52] not the front of the house (0.05) http://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m246979847s.jpg
+[21:40:52] not the front of the house (0.04) http://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m2418701587s.jpg
+[21:40:52] not the front of the house (0.03) http://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m103651911s.jpg
+[21:40:53] not the front of the house (0.01) http://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m1028570483s.jpg
+[21:40:53] image too small (573px) https://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m1230880465od-w1024_h768.jpg
+[21:40:53] image too small (573px) https://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m1230880465rd-w1024_h768.jpg
+[21:40:53] image too small (120px) http://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m1230880465s.jpg
+[21:40:53] image too small (573px) https://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m510541468od-w1024_h768.jpg
+[21:40:53] image too small (573px) https://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m510541468rd-w1024_h768.jpg
+[21:40:54] image too small (120px) http://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m510541468s.jpg
+[21:40:54] image too small (573px) https://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m4016463297od-w1024_h768.jpg
+[21:40:54] image too small (573px) https://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m4016463297rd-w1024_h768.jpg
+[21:40:54] image too small (120px) http://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m4016463297s.jpg
+[21:40:54] not the front of the house (0.01) http://ap.rdcpix.com/08c5a88202eeaef43a663ebb73bb98fbl-m1208058729s.jpg
+[21:40:54] usc-nyc: no outside photo for 4221264096 (31-32 Union St Unit 4C, Flushing, NY), skipped
+[21:40:55] not the front of the house (0.17) http://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m392286150s.jpg
+[21:40:56] not the front of the house (0.09) http://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m2105738563s.jpg
+[21:40:56] not the front of the house (0.05) http://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m1006174724s.jpg
+[21:40:56] not the front of the house (0.13) http://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m2089836248s.jpg
+[21:40:56] not the front of the house (0.07) http://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m2586032299s.jpg
+[21:40:57] not the front of the house (0.08) http://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m3729884396s.jpg
+[21:40:57] not the front of the house (0.08) http://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m3639634309s.jpg
+[21:40:57] not the front of the house (0.10) http://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m2582539491s.jpg
+[21:40:58] not the front of the house (0.04) http://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m3157562050s.jpg
+[21:40:58] image too small (511px) https://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m2034224190od-w1024_h768.jpg
+[21:40:58] image too small (511px) https://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m2034224190rd-w1024_h768.jpg
+[21:40:58] image too small (120px) http://ap.rdcpix.com/38232435a2dd0d5d036151bb20b9fadbl-m2034224190s.jpg
+[21:40:58] usc-nyc: no outside photo for 3967552912 (3064 Coney Island Ave Apt 403, Brooklyn, NY), skipped
+[21:40:58] not the front of the house (0.22) http://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m1737640325s.jpg
+[21:40:59] not the front of the house (0.03) http://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m3425206386s.jpg
+[21:40:59] not the front of the house (0.07) http://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m2423882170s.jpg
+[21:40:59] image too small (576px) https://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m1851137327od-w1024_h768.jpg
+[21:40:59] image too small (576px) https://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m1851137327rd-w1024_h768.jpg
+[21:40:59] image too small (120px) http://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m1851137327s.jpg
+[21:41:00] not the front of the house (0.03) http://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m1603812237s.jpg
+[21:41:00] image too small (512px) https://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m132830277od-w1024_h768.jpg
+[21:41:00] image too small (512px) https://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m132830277rd-w1024_h768.jpg
+[21:41:00] image too small (120px) http://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m132830277s.jpg
+[21:41:01] not the front of the house (0.08) http://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m3087427533s.jpg
+[21:41:01] image too small (512px) https://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m3634693682od-w1024_h768.jpg
+[21:41:01] image too small (512px) https://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m3634693682rd-w1024_h768.jpg
+[21:41:01] image too small (120px) http://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m3634693682s.jpg
+[21:41:01] image too small (520px) https://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m3524973364od-w1024_h768.jpg
+[21:41:01] image too small (520px) https://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m3524973364rd-w1024_h768.jpg
+[21:41:02] image too small (120px) http://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m3524973364s.jpg
+[21:41:02] image too small (499px) https://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m1991200081od-w1024_h768.jpg
+[21:41:02] image too small (499px) https://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m1991200081rd-w1024_h768.jpg
+[21:41:02] image too small (120px) http://ap.rdcpix.com/47915eb5cbae7463b5bacb4758353e41l-m1991200081s.jpg
+[21:41:02] usc-nyc: no outside photo for 9772106397 (216 Union St Unit 2, Brooklyn, NY), skipped
+[21:41:02] image too small (513px) https://ap.rdcpix.com/45557381e1fa09dd1409d7478cc56d29l-m4127281768od-w1024_h768.jpg
+[21:41:02] image too small (513px) https://ap.rdcpix.com/45557381e1fa09dd1409d7478cc56d29l-m4127281768rd-w1024_h768.jpg
+[21:41:02] image too small (120px) http://ap.rdcpix.com/45557381e1fa09dd1409d7478cc56d29l-m4127281768s.jpg
+[21:41:03] not the front of the house (0.06) http://ap.rdcpix.com/45557381e1fa09dd1409d7478cc56d29l-m912700046s.jpg
+[21:41:03] image too small (513px) https://ap.rdcpix.com/45557381e1fa09dd1409d7478cc56d29l-m1308635215od-w1024_h768.jpg
+[21:41:03] image too small (513px) https://ap.rdcpix.com/45557381e1fa09dd1409d7478cc56d29l-m1308635215rd-w1024_h768.jpg
+[21:41:03] image too small (120px) http://ap.rdcpix.com/45557381e1fa09dd1409d7478cc56d29l-m1308635215s.jpg
+[21:41:04] not the front of the house (0.03) http://ap.rdcpix.com/45557381e1fa09dd1409d7478cc56d29l-m1755803461s.jpg
+[21:41:04] not the front of the house (0.32) http://ap.rdcpix.com/45557381e1fa09dd1409d7478cc56d29l-m405841093s.jpg
+[21:41:04] not the front of the house (0.06) http://ap.rdcpix.com/45557381e1fa09dd1409d7478cc56d29l-m773926049s.jpg
+[21:41:04] usc-nyc: no outside photo for 9994905468 (1430 Nostrand Ave, Brooklyn, NY), skipped
+[21:41:06] usc-nyc: game No. 19 for 2026-12-04 written (made ahead), 77 left in pool
+[21:41:06]   East New York, Brooklyn, NY · 2 bed house · 620000 · Close to the highway. Close enough to hear it.
+[21:41:06]   Riverdale, Bronx, NY · 3 bed house · 1500000 · The deck is original. That's not a compliment.
+[21:41:06]   Marine Park, Brooklyn, NY · 3 bed house · 728000 · Granite countertops. It's still 2009 in here.
+[21:41:06]   Southwestern Queens, Ozone Park, NY · 2 bed house · 579900 · Brand-new HVAC. The rest of the house is jealous.
+[21:41:06]   North Shore, Staten Island, NY · 3 bed house · 700000 · Close to transit. You'll hear the transit.
+[21:41:06]   Kew Gardens Hills, Flushing, NY · 3 bed house · 920000 · Ask why they're selling. Watch their face.
+[21:41:06]   Dyker Heights, Brooklyn, NY · 3 bed house · 1275000 · The previous owners had taste. Very specific taste.
+[21:41:06] usc-sf: today's game was made ahead, now promoted to latest
+[21:41:07] started solidcode~realtorcom-scraper run TQPFJpAhNFOYZJK73
+[21:41:57] solidcode~realtorcom-scraper run TQPFJpAhNFOYZJK73 finished: SUCCEEDED
+[21:41:57] started solidcode~realtorcom-scraper run JyMCCosSDEprMFibt
+[21:42:17] solidcode~realtorcom-scraper run JyMCCosSDEprMFibt finished: SUCCEEDED
+[21:42:17] usc-sf: townhomes pull for Potrero Hill, San Francisco, CA gave 0 listings
+[21:42:17] started solidcode~realtorcom-scraper run AHgivYyye1wWiKqrE
+[21:42:57] solidcode~realtorcom-scraper run AHgivYyye1wWiKqrE finished: SUCCEEDED
+[21:42:58] usc-sf: condos pull for Potrero Hill, San Francisco, CA gave 5 listings
+[21:42:58] usc-sf: 13 rows from Apify
+[21:42:58] usc-sf: 0 usable new listings added to pool
+[21:42:58] usc-sf: what the 13 rows were {"already used":13}
+[21:42:58] usc-sf: house types in the pull {"single family":8,"condos":5}
+[21:42:58] usc-sf: short of houses for 2026-12-03, pulling 50 listings and trying again
+[21:42:58] started solidcode~realtorcom-scraper run QrCR2YStq2dOxKsrr
+[21:43:28] solidcode~realtorcom-scraper run QrCR2YStq2dOxKsrr finished: SUCCEEDED
+[21:43:28] started solidcode~realtorcom-scraper run qdsPecAcDIdeLdJnE
+[21:44:18] solidcode~realtorcom-scraper run qdsPecAcDIdeLdJnE finished: SUCCEEDED
+[21:44:18] usc-sf: townhomes pull for Glen Park, San Francisco, CA gave 0 listings
+[21:44:19] started solidcode~realtorcom-scraper run AkvrmFzIyivfGxB5T
+[21:45:09] solidcode~realtorcom-scraper run AkvrmFzIyivfGxB5T finished: SUCCEEDED
+[21:45:09] usc-sf: condos pull for Glen Park, San Francisco, CA gave 0 listings
+[21:45:09] usc-sf: 2 rows from Apify
+[21:45:09] usc-sf: 0 usable new listings added to pool
+[21:45:09] usc-sf: what the 2 rows were {"already used":2}
+[21:45:09] usc-sf: house types in the pull {"single family":2}
+[21:45:09] usc-sf: short of houses for 2026-12-03, pulling 60 listings and trying again
+[21:45:09] started solidcode~realtorcom-scraper run X7ka2jOEQBquSt2ew
+[21:49:40] solidcode~realtorcom-scraper run X7ka2jOEQBquSt2ew finished: SUCCEEDED
+[21:49:40] started solidcode~realtorcom-scraper run cJJ80ejzSa8OSDhXN
+[21:50:31] solidcode~realtorcom-scraper run cJJ80ejzSa8OSDhXN finished: SUCCEEDED
+[21:50:31] usc-sf: townhomes pull for San Francisco, CA gave 5 listings
+[21:50:31] started solidcode~realtorcom-scraper run IOy9LsO3Q7oUmYZu2
+[21:51:11] solidcode~realtorcom-scraper run IOy9LsO3Q7oUmYZu2 finished: SUCCEEDED
+[21:51:11] usc-sf: condos pull for San Francisco, CA gave 5 listings
+[21:51:11] usc-sf: 70 rows from Apify
+[21:51:11] usc-sf: 10 usable new listings added to pool
+[21:51:11] usc-sf: what the 70 rows were {"new":10,"already used":57,"over max price":3}
+[21:51:11] usc-sf: house types in the pull {"single family":60,"townhomes":5,"condos":5}
+[21:51:11] not the front of the house (0.03) http://ap.rdcpix.com/146f3ab2ce2a5f9f46b4fe3c2d8b56bcl-m49397269s.jpg
+[21:51:11] not the front of the house (0.05) http://ap.rdcpix.com/146f3ab2ce2a5f9f46b4fe3c2d8b56bcl-m3053240102s.jpg
+[21:51:12] not the front of the house (0.11) http://ap.rdcpix.com/146f3ab2ce2a5f9f46b4fe3c2d8b56bcl-m3561243246s.jpg
+[21:51:12] not the front of the house (0.10) http://ap.rdcpix.com/146f3ab2ce2a5f9f46b4fe3c2d8b56bcl-m3265521639s.jpg
+[21:51:12] not the front of the house (0.05) http://ap.rdcpix.com/146f3ab2ce2a5f9f46b4fe3c2d8b56bcl-m200043955s.jpg
+[21:51:12] not the front of the house (0.07) http://ap.rdcpix.com/146f3ab2ce2a5f9f46b4fe3c2d8b56bcl-m1789826472s.jpg
+[21:51:12] not the front of the house (0.11) http://ap.rdcpix.com/146f3ab2ce2a5f9f46b4fe3c2d8b56bcl-m1014974826s.jpg
+[21:51:13] not the front of the house (0.06) http://ap.rdcpix.com/146f3ab2ce2a5f9f46b4fe3c2d8b56bcl-m280137426s.jpg
+[21:51:13] not the front of the house (0.04) http://ap.rdcpix.com/146f3ab2ce2a5f9f46b4fe3c2d8b56bcl-m1377577162s.jpg
+[21:51:13] not the front of the house (0.05) http://ap.rdcpix.com/146f3ab2ce2a5f9f46b4fe3c2d8b56bcl-m3022920044s.jpg
+[21:51:13] usc-sf: no outside photo for 1079101017 (1788 Clay St Apt 503, San Francisco, CA), skipped
+[21:51:14] not the front of the house (0.04) http://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m2725882946s.jpg
+[21:51:14] not the front of the house (0.13) http://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m2550636418s.jpg
+[21:51:14] not the front of the house (0.04) http://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m1214769408s.jpg
+[21:51:15] not the front of the house (0.04) http://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m1353192656s.jpg
+[21:51:15] image too small (512px) https://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m4233104179od-w1024_h768.jpg
+[21:51:15] image too small (512px) https://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m4233104179rd-w1024_h768.jpg
+[21:51:15] image too small (120px) http://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m4233104179s.jpg
+[21:51:15] not the front of the house (0.03) http://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m1057241238s.jpg
+[21:51:16] image too small (570px) https://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m3811259481od-w1024_h768.jpg
+[21:51:16] image too small (570px) https://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m3811259481rd-w1024_h768.jpg
+[21:51:16] image too small (120px) http://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m3811259481s.jpg
+[21:51:16] not the front of the house (0.09) http://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m2262801378s.jpg
+[21:51:16] not the front of the house (0.05) http://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m4162776089s.jpg
+[21:51:17] not the front of the house (0.05) http://ap.rdcpix.com/28c53e6a75b740a1cd2ef8f2e556658fl-m2115993133s.jpg
+[21:51:17] usc-sf: no outside photo for 9762140459 (960 Market St Unit 917, San Francisco, CA), skipped
+[21:51:17] not the front of the house (0.09) http://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m2862639050s.jpg
+[21:51:18] image too small (576px) https://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m3676568224od-w1024_h768.jpg
+[21:51:18] image too small (576px) https://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m3676568224rd-w1024_h768.jpg
+[21:51:18] image too small (120px) http://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m3676568224s.jpg
+[21:51:18] image too small (576px) https://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m3421435911od-w1024_h768.jpg
+[21:51:18] image too small (576px) https://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m3421435911rd-w1024_h768.jpg
+[21:51:18] image too small (120px) http://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m3421435911s.jpg
+[21:51:18] not the front of the house (0.03) http://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m1213620443s.jpg
+[21:51:19] image too small (576px) https://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m1746515995od-w1024_h768.jpg
+[21:51:19] image too small (576px) https://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m1746515995rd-w1024_h768.jpg
+[21:51:19] image too small (120px) http://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m1746515995s.jpg
+[21:51:19] image too small (576px) https://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m23831438od-w1024_h768.jpg
+[21:51:19] image too small (576px) https://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m23831438rd-w1024_h768.jpg
+[21:51:19] image too small (120px) http://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m23831438s.jpg
+[21:51:19] not the front of the house (0.09) http://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m917790614s.jpg
+[21:51:20] not the front of the house (0.11) http://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m3931635630s.jpg
+[21:51:20] not the front of the house (0.05) http://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m403967904s.jpg
+[21:51:21] not the front of the house (0.10) http://ap.rdcpix.com/a5673235f9dec62a8e807b787277580bl-m1114868031s.jpg
+[21:51:21] usc-sf: no outside photo for 9297406392 (1201 Sutter St Unit 210, San Francisco, CA), skipped
+[21:51:21] not the front of the house (0.17) http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3773260624s.jpg
+[21:51:23] not the front of the house (0.08) http://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m3979009211s.jpg
+[21:51:23] image too small (434px) https://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m2357021938od-w1024_h768.jpg
+[21:51:23] image too small (434px) https://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m2357021938rd-w1024_h768.jpg
+[21:51:23] image too small (120px) http://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m2357021938s.jpg
+[21:51:23] image too small (576px) https://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m1701494472od-w1024_h768.jpg
+[21:51:23] image too small (576px) https://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m1701494472rd-w1024_h768.jpg
+[21:51:23] image too small (120px) http://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m1701494472s.jpg
+[21:51:23] image too small (576px) https://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m124461087od-w1024_h768.jpg
+[21:51:23] image too small (576px) https://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m124461087rd-w1024_h768.jpg
+[21:51:23] image too small (120px) http://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m124461087s.jpg
+[21:51:24] image too small (576px) https://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m2016725850od-w1024_h768.jpg
+[21:51:24] image too small (576px) https://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m2016725850rd-w1024_h768.jpg
+[21:51:24] image too small (120px) http://ap.rdcpix.com/e3c1e3722c06c8088b4c841a966d16dbl-m2016725850s.jpg
+[21:51:24] usc-sf: no outside photo for 2765129895 (331 Shields St, San Francisco, CA), skipped
+[21:51:24] not the front of the house (0.17) http://ap.rdcpix.com/2166a27fda4def048d6a200a922225ebl-m4109528425s.jpg
+[21:51:24] not the front of the house (0.16) http://ap.rdcpix.com/2166a27fda4def048d6a200a922225ebl-m2280782912s.jpg
+[21:51:24] not the front of the house (0.10) http://ap.rdcpix.com/2166a27fda4def048d6a200a922225ebl-m3015310872s.jpg
+[21:51:25] not the front of the house (0.11) http://ap.rdcpix.com/2166a27fda4def048d6a200a922225ebl-m2374689867s.jpg
+[21:51:25] not the front of the house (0.05) http://ap.rdcpix.com/2166a27fda4def048d6a200a922225ebl-m3740070241s.jpg
+[21:51:25] not the front of the house (0.08) http://ap.rdcpix.com/2166a27fda4def048d6a200a922225ebl-m874119213s.jpg
+[21:51:25] not the front of the house (0.08) http://ap.rdcpix.com/2166a27fda4def048d6a200a922225ebl-m3437176335s.jpg
+[21:51:25] not the front of the house (0.05) http://ap.rdcpix.com/2166a27fda4def048d6a200a922225ebl-m3345823356s.jpg
+[21:51:25] not the front of the house (0.04) http://ap.rdcpix.com/2166a27fda4def048d6a200a922225ebl-m1955199098s.jpg
+[21:51:26] not the front of the house (0.09) http://ap.rdcpix.com/2166a27fda4def048d6a200a922225ebl-m1453379246s.jpg
+[21:51:26] usc-sf: no outside photo for 1114824079 (646 16th Ave, San Francisco, CA), skipped
+[21:51:26] not the front of the house (0.30) http://ap.rdcpix.com/8714726600239b2e5710e809a8fdd46bl-m2272580733s.jpg
+[21:51:27] not the front of the house (0.21) http://ap.rdcpix.com/8714726600239b2e5710e809a8fdd46bl-m2979760381s.jpg
+[21:51:27] not the front of the house (0.20) http://ap.rdcpix.com/8714726600239b2e5710e809a8fdd46bl-m4047124895s.jpg
+[21:51:27] not the front of the house (0.12) http://ap.rdcpix.com/8714726600239b2e5710e809a8fdd46bl-m2895961180s.jpg
+[21:51:28] not the front of the house (0.09) http://ap.rdcpix.com/8714726600239b2e5710e809a8fdd46bl-m2599493006s.jpg
+[21:51:28] not the front of the house (0.07) http://ap.rdcpix.com/8714726600239b2e5710e809a8fdd46bl-m132451024s.jpg
+[21:51:29] usc-sf: short of houses for 2026-12-03, pulling 70 listings and trying again
+[21:51:29] started solidcode~realtorcom-scraper run CjeMtiDbIyLcld8se
+[21:54:29] solidcode~realtorcom-scraper run CjeMtiDbIyLcld8se finished: SUCCEEDED
+[21:54:30] started solidcode~realtorcom-scraper run v8xzaAyvE6AamXCmn
+[21:55:00] solidcode~realtorcom-scraper run v8xzaAyvE6AamXCmn finished: SUCCEEDED
+[21:55:00] usc-sf: townhomes pull for Sunset District, San Francisco, CA gave 5 listings
+[21:55:00] started solidcode~realtorcom-scraper run NtghtUhNRmX6ffb9o
+[21:55:51] solidcode~realtorcom-scraper run NtghtUhNRmX6ffb9o finished: SUCCEEDED
+[21:55:51] usc-sf: condos pull for Sunset District, San Francisco, CA gave 5 listings
+[21:55:51] usc-sf: 80 rows from Apify
+[21:55:51] usc-sf: 1 usable new listings added to pool
+[21:55:51] usc-sf: what the 80 rows were {"already used":76,"over max price":3,"new":1}
+[21:55:51] usc-sf: house types in the pull {"single family":70,"townhomes":5,"condos":5}
+[21:55:51] usc-sf: short of houses for 2026-12-03, pulling 80 listings and trying again
+[21:55:51] started solidcode~realtorcom-scraper run yLipVznHXHKjOtmHd
+[22:00:12] solidcode~realtorcom-scraper run yLipVznHXHKjOtmHd finished: SUCCEEDED
+[22:00:13] started solidcode~realtorcom-scraper run YRCNvsFky4RAEh2WB
+[22:01:03] solidcode~realtorcom-scraper run YRCNvsFky4RAEh2WB finished: SUCCEEDED
+[22:01:03] usc-sf: townhomes pull for Richmond District, San Francisco, CA gave 5 listings
+[22:01:03] started solidcode~realtorcom-scraper run Cide2ipxwzUDC6YKe
+[22:01:34] solidcode~realtorcom-scraper run Cide2ipxwzUDC6YKe finished: SUCCEEDED
+[22:01:34] usc-sf: condos pull for Richmond District, San Francisco, CA gave 5 listings
+[22:01:34] usc-sf: 90 rows from Apify
+[22:01:34] usc-sf: 1 usable new listings added to pool
+[22:01:34] usc-sf: what the 90 rows were {"already used":86,"over max price":3,"new":1}
+[22:01:34] usc-sf: house types in the pull {"single family":80,"townhomes":5,"condos":5}
+[22:01:34] not the front of the house (0.37) http://ap.rdcpix.com/08103aeda79c4465e8b5cbae6442137dl-m1067083374s.jpg
+[22:01:34] not the front of the house (0.15) http://ap.rdcpix.com/08103aeda79c4465e8b5cbae6442137dl-m3192102675s.jpg
+[22:01:35] not the front of the house (0.17) http://ap.rdcpix.com/08103aeda79c4465e8b5cbae6442137dl-m4060583923s.jpg
+[22:01:35] not the front of the house (0.11) http://ap.rdcpix.com/08103aeda79c4465e8b5cbae6442137dl-m3173555776s.jpg
+[22:01:36] not the front of the house (0.15) http://ap.rdcpix.com/08103aeda79c4465e8b5cbae6442137dl-m1274021155s.jpg
+[22:01:36] not the front of the house (0.14) http://ap.rdcpix.com/08103aeda79c4465e8b5cbae6442137dl-m2892358560s.jpg
+[22:01:36] not the front of the house (0.10) http://ap.rdcpix.com/08103aeda79c4465e8b5cbae6442137dl-m4031374632s.jpg
+[22:01:37] not the front of the house (0.12) http://ap.rdcpix.com/08103aeda79c4465e8b5cbae6442137dl-m4188344790s.jpg
+[22:01:37] not the front of the house (0.17) http://ap.rdcpix.com/08103aeda79c4465e8b5cbae6442137dl-m3507817423s.jpg
+[22:01:38] not the front of the house (0.06) http://ap.rdcpix.com/08103aeda79c4465e8b5cbae6442137dl-m3041413750s.jpg
+[22:01:38] usc-sf: no outside photo for 1446077893 (1269 Vallejo St, San Francisco, CA), skipped
+[22:01:38] usc-sf: short of houses for 2026-12-03, pulling 90 listings and trying again
+[22:01:38] started solidcode~realtorcom-scraper run RFeUcIc9VTzkAdnzQ
+[22:02:48] solidcode~realtorcom-scraper run RFeUcIc9VTzkAdnzQ finished: SUCCEEDED
+[22:02:48] started solidcode~realtorcom-scraper run rbkBKEwSru41kpNnR
+[22:02:59] solidcode~realtorcom-scraper run rbkBKEwSru41kpNnR finished: SUCCEEDED
+[22:02:59] usc-sf: townhomes pull for Mission District, San Francisco, CA gave 0 listings
+[22:02:59] started solidcode~realtorcom-scraper run CCosqdF4EsvFTaS7h
+[22:03:29] solidcode~realtorcom-scraper run CCosqdF4EsvFTaS7h finished: SUCCEEDED
+[22:03:29] usc-sf: condos pull for Mission District, San Francisco, CA gave 5 listings
+[22:03:29] usc-sf: 22 rows from Apify
+[22:03:29] usc-sf: 0 usable new listings added to pool
+[22:03:29] usc-sf: what the 22 rows were {"already used":22}
+[22:03:29] usc-sf: house types in the pull {"single family":17,"condos":5}
+[22:03:29] usc-sf: short of houses for 2026-12-03, pulling 100 listings and trying again
+[22:03:29] started solidcode~realtorcom-scraper run cKgn1Yvvocj8bR048
+[22:04:40] solidcode~realtorcom-scraper run cKgn1Yvvocj8bR048 finished: SUCCEEDED
+[22:04:40] started solidcode~realtorcom-scraper run MmP6WsPyTma1rQCua
+[22:05:10] solidcode~realtorcom-scraper run MmP6WsPyTma1rQCua finished: SUCCEEDED
+[22:05:10] usc-sf: townhomes pull for Noe Valley, San Francisco, CA gave 0 listings
+[22:05:10] started solidcode~realtorcom-scraper run TEjxJ3jI6QAWDADzL
+[22:06:01] solidcode~realtorcom-scraper run TEjxJ3jI6QAWDADzL finished: SUCCEEDED
+[22:06:01] usc-sf: condos pull for Noe Valley, San Francisco, CA gave 5 listings
+[22:06:01] usc-sf: 12 rows from Apify
+[22:06:01] usc-sf: 3 usable new listings added to pool
+[22:06:01] usc-sf: what the 12 rows were {"already used":8,"over max price":1,"new":3}
+[22:06:01] usc-sf: house types in the pull {"single family":7,"condos":5}
+[22:06:01] not the front of the house (0.12) http://ap.rdcpix.com/32bff96ab3019e7d7b69cc3996f46acbl-m2848320463s.jpg
+usc-sf tomorrow FAILED: usc-sf: only 3 houses with photos today
+[22:06:03] usc-chicago: today's game was made ahead, now promoted to latest
+[22:06:03] usc-chicago: tomorrow's game already made
+[22:06:03] usc-chicago: thin pool (55 houses, 3 places), older listings added back
+[22:06:04] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m1775475488od-w1024_h768.jpg
+[22:06:04] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m1775475488rd-w1024_h768.jpg
+[22:06:04] image too small (120px) http://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m1775475488s.jpg
+[22:06:04] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m4029056751od-w1024_h768.jpg
+[22:06:04] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m4029056751rd-w1024_h768.jpg
+[22:06:04] image too small (120px) http://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m4029056751s.jpg
+[22:06:05] image too small (519px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m3706922806od-w1024_h768.jpg
+[22:06:05] image too small (519px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m3706922806rd-w1024_h768.jpg
+[22:06:05] image too small (120px) http://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m3706922806s.jpg
+[22:06:05] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m2695419278od-w1024_h768.jpg
+[22:06:05] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m2695419278rd-w1024_h768.jpg
+[22:06:05] image too small (120px) http://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m2695419278s.jpg
+[22:06:05] image too small (432px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m1622558299od-w1024_h768.jpg
+[22:06:05] image too small (432px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m1622558299rd-w1024_h768.jpg
+[22:06:05] image too small (120px) http://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m1622558299s.jpg
+[22:06:06] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m943214521od-w1024_h768.jpg
+[22:06:06] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m943214521rd-w1024_h768.jpg
+[22:06:06] image too small (120px) http://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m943214521s.jpg
+[22:06:07] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m583681816od-w1024_h768.jpg
+[22:06:07] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m583681816rd-w1024_h768.jpg
+[22:06:07] image too small (120px) http://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m583681816s.jpg
+[22:06:07] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m360325258od-w1024_h768.jpg
+[22:06:07] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m360325258rd-w1024_h768.jpg
+[22:06:07] image too small (120px) http://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m360325258s.jpg
+[22:06:08] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m2543689752od-w1024_h768.jpg
+[22:06:08] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m2543689752rd-w1024_h768.jpg
+[22:06:08] image too small (120px) http://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m2543689752s.jpg
+[22:06:08] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m2904405776od-w1024_h768.jpg
+[22:06:08] image too small (576px) https://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m2904405776rd-w1024_h768.jpg
+[22:06:08] image too small (120px) http://ap.rdcpix.com/8299949939730bc648940078ee5b460el-m2904405776s.jpg
+[22:06:08] usc-chicago: no outside photo for 8372845748 (2841 S Union St, Chicago, IL), skipped
+[22:06:08] image too small (432px) https://ap.rdcpix.com/d4a256980226dd03e43a0bc07188f5c2l-m1328393110od-w1024_h768.jpg
+[22:06:08] image too small (432px) https://ap.rdcpix.com/d4a256980226dd03e43a0bc07188f5c2l-m1328393110rd-w1024_h768.jpg
+[22:06:08] image too small (120px) http://ap.rdcpix.com/d4a256980226dd03e43a0bc07188f5c2l-m1328393110s.jpg
+[22:06:08] usc-chicago: no outside photo for 8915012201 (2921 S Throop St, Chicago, IL), skipped
+[22:06:11] usc-chicago: game No. 19 for 2026-12-04 written (made ahead), 47 left in pool
+[22:06:11]   Far Southwest Side, Chicago, IL · 4 bed house · 530000 · There's a mystery switch. It does nothing. Or everything.
+[22:06:11]   Far Southwest Side, Chicago, IL · 4 bed house · 399900 · Every room has a TV bracket and no TV.
+[22:06:11]   Bridgeport, Chicago, IL · 3 bed townhouse · 739000 · There are more doors than rooms.
+[22:06:11]   Logan Square, Chicago, IL · 4 bed house · 2450000 · There's a bonus room. The bonus is higher taxes.
+[22:06:11]   Far Southwest Side, Chicago, IL · 4 bed house · 300000 · The listing says "boasts". The house is not boasting.
+[22:06:11]   Bridgeport, Chicago, IL · 3 bed house · 580000 · The throw cushions are doing a lot of work.
+[22:06:11]   Logan Square, Chicago, IL · 6 bed house · 1999000 · The HOA has opinions about your mailbox.
+[22:06:11] usc-seattle: today's game was made ahead, now promoted to latest
+[22:06:11] usc-seattle: tomorrow's game already made
+[22:06:13] not the front of the house (0.17) http://ap.rdcpix.com/08a8285beb95ea85227f8ebb2298de44l-m3889994836s.jpg
+[22:06:14] not the front of the house (0.01) http://ap.rdcpix.com/08a8285beb95ea85227f8ebb2298de44l-m2166525059s.jpg
+[22:06:14] not the front of the house (0.02) http://ap.rdcpix.com/08a8285beb95ea85227f8ebb2298de44l-m183282929s.jpg
+[22:06:15] not the front of the house (0.01) http://ap.rdcpix.com/08a8285beb95ea85227f8ebb2298de44l-m2202066104s.jpg
+[22:06:15] not the front of the house (0.02) http://ap.rdcpix.com/08a8285beb95ea85227f8ebb2298de44l-m1838459575s.jpg
+[22:06:15] not the front of the house (0.01) http://ap.rdcpix.com/08a8285beb95ea85227f8ebb2298de44l-m2819333096s.jpg
+[22:06:16] not the front of the house (0.04) http://ap.rdcpix.com/08a8285beb95ea85227f8ebb2298de44l-m2238020356s.jpg
+[22:06:16] not the front of the house (0.12) http://ap.rdcpix.com/08a8285beb95ea85227f8ebb2298de44l-m3962535512s.jpg
+[22:06:17] not the front of the house (0.04) http://ap.rdcpix.com/08a8285beb95ea85227f8ebb2298de44l-m1951902430s.jpg
+[22:06:17] not the front of the house (0.01) http://ap.rdcpix.com/08a8285beb95ea85227f8ebb2298de44l-m2162055044s.jpg
+[22:06:17] usc-seattle: no outside photo for 9595038503 (640 W Barrett St, Seattle, WA), skipped
+[22:06:17] not the front of the house (0.04) http://ap.rdcpix.com/4aa0fd4ec337189a2c71a13892610d7fl-m2108144987s.jpg
+[22:06:18] not the front of the house (0.39) http://ap.rdcpix.com/4aa0fd4ec337189a2c71a13892610d7fl-m166593098s.jpg
+[22:06:19] usc-seattle: game No. 19 for 2026-12-04 written (made ahead), 33 left in pool
+[22:06:19]   Queen Anne, Seattle, WA · 5 bed house · 869950 · A very good camera and a very good imagination.
+[22:06:19]   Queen Anne, Seattle, WA · 3 bed house · 1250000 · Needs updating. The wiring remembers dial-up.
+[22:06:19]   Ballard, Seattle, WA · 3 bed house · 1230000 · It's very clean. Suspiciously clean.
+[22:06:19]   Queen Anne, Seattle, WA · 3 bed house · 899000 · Be the envy of your friends. Until they see the mortgage.
+[22:06:19]   Queen Anne, Seattle, WA · 4 bed house · 3399000 · Nobody looks this happy in their own house. That's the staging.
+[22:06:19]   Capitol Hill, Seattle, WA · 5 bed house · 2095000 · A rare chance to own something you'll pay off at retirement.
+[22:06:19]   Capitol Hill, Seattle, WA · 4 bed house · 2655000 · A real head-turner. Mostly because of the price.
+[22:06:19] usc-boston: today's game was made ahead, now promoted to latest
+[22:06:19] usc-boston: tomorrow's game already made
+[22:06:20] started solidcode~realtorcom-scraper run gycMumZD3anXg7oQi
+[22:07:20] solidcode~realtorcom-scraper run gycMumZD3anXg7oQi finished: SUCCEEDED
+[22:07:20] started solidcode~realtorcom-scraper run yeAPtyAJuUf8CD1nq
+[22:07:40] solidcode~realtorcom-scraper run yeAPtyAJuUf8CD1nq finished: SUCCEEDED
+[22:07:40] usc-boston: townhomes pull for Charlestown, Boston, MA gave 0 listings
+[22:07:40] started solidcode~realtorcom-scraper run DAbIacKmngUKKer59
+[22:08:11] solidcode~realtorcom-scraper run DAbIacKmngUKKer59 finished: SUCCEEDED
+[22:08:11] usc-boston: condos pull for Charlestown, Boston, MA gave 5 listings
+[22:08:11] usc-boston: 16 rows from Apify
+[22:08:11] usc-boston: 12 usable new listings added to pool
+[22:08:11] usc-boston: what the 16 rows were {"already used":4,"new":12}
+[22:08:11] usc-boston: house types in the pull {"single family":11,"condos":5}
+[22:08:13] not the front of the house (0.02) http://ap.rdcpix.com/d71e27b04535dfa602b891e3dac824a1l-m1676048739s.jpg
+[22:08:14] not the front of the house (0.42) http://ap.rdcpix.com/8378429805d3f4a99402ff5fa90290f1l-m1633660015s.jpg
+[22:08:14] not the front of the house (0.04) http://ap.rdcpix.com/8378429805d3f4a99402ff5fa90290f1l-m4271645022s.jpg
+[22:08:15] not the front of the house (0.16) http://ap.rdcpix.com/8378429805d3f4a99402ff5fa90290f1l-m3834017469s.jpg
+[22:08:15] not the front of the house (0.08) http://ap.rdcpix.com/8378429805d3f4a99402ff5fa90290f1l-m3601550585s.jpg
+[22:08:16] not the front of the house (0.08) http://ap.rdcpix.com/8378429805d3f4a99402ff5fa90290f1l-m2442564188s.jpg
+[22:08:16] not the front of the house (0.22) http://ap.rdcpix.com/8378429805d3f4a99402ff5fa90290f1l-m2338993563s.jpg
+[22:08:16] not the front of the house (0.03) http://ap.rdcpix.com/8378429805d3f4a99402ff5fa90290f1l-m2532183596s.jpg
+[22:08:17] not the front of the house (0.02) http://ap.rdcpix.com/8378429805d3f4a99402ff5fa90290f1l-m4091667016s.jpg
+[22:08:17] not the front of the house (0.02) http://ap.rdcpix.com/8378429805d3f4a99402ff5fa90290f1l-m2168201521s.jpg
+[22:08:17] not the front of the house (0.01) http://ap.rdcpix.com/8378429805d3f4a99402ff5fa90290f1l-m171576420s.jpg
+[22:08:17] usc-boston: no outside photo for 9386050850 (804 E 7th St Unit 101, Boston, MA), skipped
+[22:08:18] not the front of the house (0.07) http://ap.rdcpix.com/4a7ec287fa054b82e7c0eb43acbe514dl-m2014114727s.jpg
+[22:08:18] not the front of the house (0.11) http://ap.rdcpix.com/4a7ec287fa054b82e7c0eb43acbe514dl-m1270182495s.jpg
+[22:08:19] not the front of the house (0.03) http://ap.rdcpix.com/4a7ec287fa054b82e7c0eb43acbe514dl-m3465610641s.jpg
+[22:08:19] not the front of the house (0.07) http://ap.rdcpix.com/4a7ec287fa054b82e7c0eb43acbe514dl-m893753819s.jpg
+[22:08:19] not the front of the house (0.06) http://ap.rdcpix.com/4a7ec287fa054b82e7c0eb43acbe514dl-m1285626558s.jpg
+[22:08:19] not the front of the house (0.06) http://ap.rdcpix.com/4a7ec287fa054b82e7c0eb43acbe514dl-m2323320682s.jpg
+[22:08:20] not the front of the house (0.07) http://ap.rdcpix.com/4a7ec287fa054b82e7c0eb43acbe514dl-m3108541156s.jpg
+[22:08:20] not the front of the house (0.08) http://ap.rdcpix.com/4a7ec287fa054b82e7c0eb43acbe514dl-m3293712670s.jpg
+[22:08:21] not the front of the house (0.02) http://ap.rdcpix.com/4a7ec287fa054b82e7c0eb43acbe514dl-m2779266074s.jpg
+[22:08:21] not the front of the house (0.13) http://ap.rdcpix.com/4a7ec287fa054b82e7c0eb43acbe514dl-m3797619723s.jpg
+[22:08:21] usc-boston: no outside photo for 4399519389 (58 Thomas Park, Boston, MA), skipped
+[22:08:22] not the front of the house (0.18) http://ap.rdcpix.com/781910ebd66642b068436a327ffa5e72l-m2141456758s.jpg
+[22:08:22] not the front of the house (0.13) http://ap.rdcpix.com/781910ebd66642b068436a327ffa5e72l-m2980940833s.jpg
+[22:08:23] not the front of the house (0.10) http://ap.rdcpix.com/781910ebd66642b068436a327ffa5e72l-m133120989s.jpg
+[22:08:23] not the front of the house (0.06) http://ap.rdcpix.com/781910ebd66642b068436a327ffa5e72l-m2235651387s.jpg
+[22:08:23] not the front of the house (0.08) http://ap.rdcpix.com/781910ebd66642b068436a327ffa5e72l-m817215445s.jpg
+[22:08:24] not the front of the house (0.10) http://ap.rdcpix.com/781910ebd66642b068436a327ffa5e72l-m4065837145s.jpg
+[22:08:24] not the front of the house (0.05) http://ap.rdcpix.com/781910ebd66642b068436a327ffa5e72l-m465510057s.jpg
+[22:08:25] not the front of the house (0.11) http://ap.rdcpix.com/781910ebd66642b068436a327ffa5e72l-m1148683307s.jpg
+[22:08:25] not the front of the house (0.03) http://ap.rdcpix.com/781910ebd66642b068436a327ffa5e72l-m2204330618s.jpg
+[22:08:26] not the front of the house (0.17) http://ap.rdcpix.com/7ee63e5fa5bd30a1a81085d418a67448l-m3601118522s.jpg
+[22:08:26] not the front of the house (0.06) http://ap.rdcpix.com/7ee63e5fa5bd30a1a81085d418a67448l-m386908889s.jpg
+[22:08:26] not the front of the house (0.10) http://ap.rdcpix.com/7ee63e5fa5bd30a1a81085d418a67448l-m1534396260s.jpg
+[22:08:27] not the front of the house (0.08) http://ap.rdcpix.com/7ee63e5fa5bd30a1a81085d418a67448l-m2609318770s.jpg
+[22:08:27] not the front of the house (0.08) http://ap.rdcpix.com/7ee63e5fa5bd30a1a81085d418a67448l-m133091455s.jpg
+[22:08:28] not the front of the house (0.12) http://ap.rdcpix.com/7ee63e5fa5bd30a1a81085d418a67448l-m2894867613s.jpg
+[22:08:28] not the front of the house (0.11) http://ap.rdcpix.com/7ee63e5fa5bd30a1a81085d418a67448l-m1926090505s.jpg
+[22:08:28] not the front of the house (0.11) http://ap.rdcpix.com/7ee63e5fa5bd30a1a81085d418a67448l-m1986283061s.jpg
+[22:08:29] not the front of the house (0.06) http://ap.rdcpix.com/7ee63e5fa5bd30a1a81085d418a67448l-m2958605362s.jpg
+[22:08:29] not the front of the house (0.08) http://ap.rdcpix.com/7ee63e5fa5bd30a1a81085d418a67448l-m1162326823s.jpg
+[22:08:29] usc-boston: no outside photo for 4850963571 (61 Baxter St Unit 61, Boston, MA), skipped
+[22:08:29] image too small (506px) https://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1983536275od-w1024_h768.jpg
+[22:08:29] image too small (506px) https://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1983536275rd-w1024_h768.jpg
+[22:08:29] image too small (120px) http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1983536275s.jpg
+[22:08:30] not the front of the house (0.10) http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3651035006s.jpg
+[22:08:30] not the front of the house (0.13) http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1636741833s.jpg
+[22:08:31] not the front of the house (0.10) http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1014351869s.jpg
+[22:08:31] not the front of the house (0.10) http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m3906678439s.jpg
+[22:08:32] not the front of the house (0.13) http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1782938843s.jpg
+[22:08:32] not the front of the house (0.18) http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m890367713s.jpg
+[22:08:33] not the front of the house (0.28) http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m1564422801s.jpg
+[22:08:33] not the front of the house (0.18) http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m335278529s.jpg
+[22:08:34] not the front of the house (0.04) http://ap.rdcpix.com/b9388bc24fb92ced7e121e55068285bal-m2116694145s.jpg
+[22:08:34] usc-boston: no outside photo for 4411519022 (241 K St, Boston, MA), skipped
+[22:08:34] not the front of the house (0.10) http://ap.rdcpix.com/f9ba4afd284a3845be7ceab70d74b601l-m2151494368s.jpg
+[22:08:35] not the front of the house (0.14) http://ap.rdcpix.com/f9ba4afd284a3845be7ceab70d74b601l-m1231610801s.jpg
+[22:08:35] not the front of the house (0.06) http://ap.rdcpix.com/f9ba4afd284a3845be7ceab70d74b601l-m234546026s.jpg
+[22:08:35] not the front of the house (0.09) http://ap.rdcpix.com/f9ba4afd284a3845be7ceab70d74b601l-m3357334555s.jpg
+[22:08:36] not the front of the house (0.10) http://ap.rdcpix.com/f9ba4afd284a3845be7ceab70d74b601l-m1437531987s.jpg
+[22:08:36] not the front of the house (0.12) http://ap.rdcpix.com/f9ba4afd284a3845be7ceab70d74b601l-m3853994684s.jpg
+[22:08:37] not the front of the house (0.09) http://ap.rdcpix.com/f9ba4afd284a3845be7ceab70d74b601l-m1549135441s.jpg
+[22:08:37] not the front of the house (0.12) http://ap.rdcpix.com/f9ba4afd284a3845be7ceab70d74b601l-m1571102540s.jpg
+[22:08:37] not the front of the house (0.11) http://ap.rdcpix.com/f9ba4afd284a3845be7ceab70d74b601l-m4229453430s.jpg
+[22:08:38] not the front of the house (0.22) http://ap.rdcpix.com/f9ba4afd284a3845be7ceab70d74b601l-m2069763831s.jpg
+[22:08:38] usc-boston: no outside photo for 3461101203 (302 Wachusett St, Boston, MA), skipped
+[22:08:39] usc-boston: game No. 19 for 2026-12-04 written (made ahead), 22 left in pool
+[22:08:39]   West Roxbury, Boston, MA · 4 bed house · 825000 · A nice house in a sea of nice houses.
+[22:08:39]   Thompson Square - Bunker Hill, Boston, MA · 3 bed house · 2625000 · You'll want it. That's how they get you.
+[22:08:39]   Charlestown, Boston, MA · 4 bed house · 2595000 · You will repaint every room. You know this already.
+[22:08:39]   Roslindale, Boston, MA · 4 bed house · 825000 · Every adjective in this listing is doing overtime.
+[22:08:39]   Thompson Square - Bunker Hill, Boston, MA · 2 bed condo · 725000 · The wallpaper has a pattern. The pattern has a pattern.
+[22:08:39]   West Roxbury, Boston, MA · 3 bed house · 725000 · Staged with furniture nobody owns.
+[22:08:39]   Roslindale, Boston, MA · 4 bed house · 1250000 · The outside is lovely. The inside is a conversation.
 1 country/countries failed. Yesterday's houses stay live for them.
