@@ -335,7 +335,7 @@ button:focus-visible,#tape:focus-visible{outline:3px solid var(--ask);outline-of
 .acts button{height:34px;padding:0 12px;border-radius:17px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-weight:700;font-size:13px}
 .acts button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .hmsg{font-size:13px;color:var(--mute);min-height:0}
-.extp{display:flex;align-items:center;gap:14px;position:relative;margin:16px 0 4px;padding:16px 44px 16px 16px;border-radius:16px;background:#0b0b0d;color:#fff;text-decoration:none}
+.extp{display:flex;align-items:center;gap:14px;position:relative;margin:14px 0 14px;padding:16px 44px 16px 16px;border-radius:16px;background:#0b0b0d;color:#fff;text-decoration:none}
 .extp[hidden]{display:none}
 .extp .e{flex:none;width:44px;height:44px;border-radius:12px;background:#000;border:1px solid #333;display:grid;place-items:center;font:600 26px/1 Inter,system-ui,sans-serif;letter-spacing:-.02em}
 .extp b{display:block;font-size:15px;line-height:1.25}
@@ -498,6 +498,12 @@ Closest wins. Full listings at the end.</p>
 
   <section id="end" class="screen" hidden aria-label="Your result">
     <div class="endin gut">
+      <a class="extp" id="extp" href="https://www.playextinction.com/?ref=gta" target="_blank" rel="noopener" hidden>
+        <span class="nb">NEW</span>
+        <span class="e" aria-hidden="true">E</span>
+        <span><b>New daily game from the same maker</b><span class="s">Extinction: every answer buys or burns the world's time. You decide how long it lasts.</span><span class="go2">Play today's &rarr;</span></span>
+        <button class="x" id="extx" type="button" aria-label="Dismiss">&times;</button>
+      </a>
       <div class="card" id="card"><button class="homeb" id="homeb" type="button" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2 2.6 11.1a1 1 0 0 0 1.3 1.5l.6-.5V20a1 1 0 0 0 1 1h4.5v-5.5h4V21h4.5a1 1 0 0 0 1-1v-7.9l.6.5a1 1 0 0 0 1.3-1.5z"/></svg></button>
         <div class="top"><div class="t">Guess the <b>Ask</b><span class="rtag">Rent</span></div><div class="no" id="streakpill">Ireland · No. 112</div></div>
         <div class="tot"><div class="s" id="tot">0<small>/700</small></div><div class="v"><span class="band" id="band"></span><div id="verdict" style="margin-top:6px"></div></div></div>
@@ -524,12 +530,6 @@ Closest wins. Full listings at the end.</p>
       </div>
       <div class="copied" id="copied" aria-live="polite"></div>
 
-      <a class="extp" id="extp" href="https://www.playextinction.com/?ref=gta" target="_blank" rel="noopener" hidden>
-        <span class="nb">NEW</span>
-        <span class="e" aria-hidden="true">E</span>
-        <span><b>New daily game from the same maker</b><span class="s">Extinction: every answer buys or burns the world's time. You decide how long it lasts.</span><span class="go2">Play today's &rarr;</span></span>
-        <button class="x" id="extx" type="button" aria-label="Dismiss">&times;</button>
-      </a>
 
       <div class="sec" id="lgsec">Your leagues</div>
       <div class="lg" id="lg"><p class="fine" style="text-align:left">Loading your leagues…</p></div>
