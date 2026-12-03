@@ -1,117 +1,118 @@
-[02:27:11] ie: today's game already exists, left unchanged
-[02:27:11] ie: tomorrow's game already made
-[02:27:11] ie: day after tomorrow's game already made
-[02:27:11] uk: today's game already exists, left unchanged
-[02:27:11] uk: tomorrow's game already made
-[02:27:11] uk: day after tomorrow's game already made
-[02:27:11] ier: today's game already exists, left unchanged
-[02:27:11] ier: tomorrow's game already made
-[02:27:11] ier: day after tomorrow's game already made
-[02:27:11] ukr: today's game already exists, left unchanged
-[02:27:11] ukr: tomorrow's game already made
-[02:27:11] ukr: day after tomorrow's game already made
-[02:27:11] usc-nyc: today's game already exists, left unchanged
-[02:27:11] usc-nyc: tomorrow's game already made
-[02:27:11] usc-nyc: day after tomorrow's game already made
-[02:27:11] usc-sf: today's game already exists, left unchanged
-[02:27:11] started solidcode~realtorcom-scraper run 0TxaCVQbb1RpLSP5q
-[02:30:16] solidcode~realtorcom-scraper run 0TxaCVQbb1RpLSP5q finished: SUCCEEDED
-[02:30:16] started solidcode~realtorcom-scraper run kvghTSe8InFqcROHq
-[02:31:18] solidcode~realtorcom-scraper run kvghTSe8InFqcROHq finished: SUCCEEDED
-[02:31:18] usc-sf: townhomes pull for Sunset District, San Francisco, CA gave 5 listings
-[02:31:19] started solidcode~realtorcom-scraper run hdsAnlbVUG0yHZDJ4
-[02:32:41] solidcode~realtorcom-scraper run hdsAnlbVUG0yHZDJ4 finished: SUCCEEDED
-[02:32:41] usc-sf: condos pull for Sunset District, San Francisco, CA gave 5 listings
-[02:32:41] usc-sf: 50 rows from Apify
-[02:32:41] usc-sf: 0 usable new listings added to pool
-[02:32:41] usc-sf: what the 50 rows were {"already used":48,"over max price":2}
-[02:32:41] usc-sf: house types in the pull {"single family":40,"townhomes":5,"condos":5}
-[02:32:41] usc-sf: short of houses for 2026-12-03, pulling 50 listings and trying again
-[02:32:41] started solidcode~realtorcom-scraper run N1dxJ0bU8PpN7sDA8
-[02:36:06] solidcode~realtorcom-scraper run N1dxJ0bU8PpN7sDA8 finished: SUCCEEDED
-[02:36:07] started solidcode~realtorcom-scraper run 30aXvE6Fzidsble0Y
-[02:36:58] solidcode~realtorcom-scraper run 30aXvE6Fzidsble0Y finished: SUCCEEDED
-[02:36:58] usc-sf: townhomes pull for Richmond District, San Francisco, CA gave 5 listings
-[02:36:59] started solidcode~realtorcom-scraper run E7nlM0pmA9WqOc9yY
-[02:37:40] solidcode~realtorcom-scraper run E7nlM0pmA9WqOc9yY finished: SUCCEEDED
-[02:37:40] usc-sf: condos pull for Richmond District, San Francisco, CA gave 5 listings
-[02:37:40] usc-sf: 60 rows from Apify
-[02:37:40] usc-sf: 0 usable new listings added to pool
-[02:37:40] usc-sf: what the 60 rows were {"already used":58,"over max price":2}
-[02:37:40] usc-sf: house types in the pull {"single family":50,"townhomes":5,"condos":5}
-[02:37:40] usc-sf: short of houses for 2026-12-03, pulling 60 listings and trying again
-[02:37:40] started solidcode~realtorcom-scraper run NM3OPqb1uy6xhOwos
-[02:39:02] solidcode~realtorcom-scraper run NM3OPqb1uy6xhOwos finished: SUCCEEDED
-[02:39:03] started solidcode~realtorcom-scraper run 5lh9cBm5goXdKGC37
-[02:39:33] solidcode~realtorcom-scraper run 5lh9cBm5goXdKGC37 finished: SUCCEEDED
-[02:39:33] usc-sf: townhomes pull for Mission District, San Francisco, CA gave 0 listings
-[02:39:34] started solidcode~realtorcom-scraper run xLOBQ7h4XRQiTBaaY
-[02:40:05] solidcode~realtorcom-scraper run xLOBQ7h4XRQiTBaaY finished: SUCCEEDED
-[02:40:05] usc-sf: condos pull for Mission District, San Francisco, CA gave 5 listings
-[02:40:05] usc-sf: 22 rows from Apify
-[02:40:05] usc-sf: 0 usable new listings added to pool
-[02:40:05] usc-sf: what the 22 rows were {"already used":22}
-[02:40:05] usc-sf: house types in the pull {"single family":17,"condos":5}
-[02:40:05] usc-sf: short of houses for 2026-12-03, pulling 70 listings and trying again
-[02:40:05] started solidcode~realtorcom-scraper run a2zluxU5utfHhhMr1
-[02:40:36] solidcode~realtorcom-scraper run a2zluxU5utfHhhMr1 finished: SUCCEEDED
-[02:40:36] started solidcode~realtorcom-scraper run XSRmPLGJDqtWJB7QH
-[02:41:48] solidcode~realtorcom-scraper run XSRmPLGJDqtWJB7QH finished: SUCCEEDED
-[02:41:48] usc-sf: townhomes pull for Noe Valley, San Francisco, CA gave 0 listings
-[02:41:48] started solidcode~realtorcom-scraper run 2lob38nUWcBtA4BqE
-[02:43:10] solidcode~realtorcom-scraper run 2lob38nUWcBtA4BqE finished: SUCCEEDED
-[02:43:11] usc-sf: condos pull for Noe Valley, San Francisco, CA gave 5 listings
-[02:43:11] usc-sf: 12 rows from Apify
-[02:43:11] usc-sf: 0 usable new listings added to pool
-[02:43:11] usc-sf: what the 12 rows were {"already used":11,"over max price":1}
-[02:43:11] usc-sf: house types in the pull {"single family":7,"condos":5}
-[02:43:11] usc-sf: short of houses for 2026-12-03, pulling 80 listings and trying again
-[02:43:11] started solidcode~realtorcom-scraper run OXg2dakHN1buuvzoz
-[02:44:43] solidcode~realtorcom-scraper run OXg2dakHN1buuvzoz finished: SUCCEEDED
-[02:44:44] started solidcode~realtorcom-scraper run K1xHGm7PDUwoGhPdx
-[02:45:04] solidcode~realtorcom-scraper run K1xHGm7PDUwoGhPdx finished: SUCCEEDED
-[02:45:04] usc-sf: townhomes pull for Bernal Heights, San Francisco, CA gave 0 listings
-[02:45:05] started solidcode~realtorcom-scraper run MQC5v6AjC5h5ia65H
-[02:45:46] solidcode~realtorcom-scraper run MQC5v6AjC5h5ia65H finished: SUCCEEDED
-[02:45:46] usc-sf: condos pull for Bernal Heights, San Francisco, CA gave 2 listings
-[02:45:46] usc-sf: 21 rows from Apify
-[02:45:46] usc-sf: 0 usable new listings added to pool
-[02:45:46] usc-sf: what the 21 rows were {"already used":21}
-[02:45:46] usc-sf: house types in the pull {"single family":19,"condos":2}
-[02:45:46] usc-sf: short of houses for 2026-12-03, pulling 90 listings and trying again
-[02:45:46] started solidcode~realtorcom-scraper run eBOCTN2hFBauP09c9
-[02:46:48] solidcode~realtorcom-scraper run eBOCTN2hFBauP09c9 finished: SUCCEEDED
-[02:46:48] started solidcode~realtorcom-scraper run LEwACUXDdRkGexWDl
-[02:47:09] solidcode~realtorcom-scraper run LEwACUXDdRkGexWDl finished: SUCCEEDED
-[02:47:09] usc-sf: townhomes pull for Excelsior, San Francisco, CA gave 0 listings
-[02:47:09] started solidcode~realtorcom-scraper run RewJVPn8d179v1gbn
-[02:47:30] solidcode~realtorcom-scraper run RewJVPn8d179v1gbn finished: SUCCEEDED
-[02:47:30] usc-sf: condos pull for Excelsior, San Francisco, CA gave 1 listings
-[02:47:30] usc-sf: 9 rows from Apify
-[02:47:30] usc-sf: 0 usable new listings added to pool
-[02:47:30] usc-sf: what the 9 rows were {"already used":9}
-[02:47:30] usc-sf: house types in the pull {"single family":8,"condos":1}
-[02:47:30] usc-sf: short of houses for 2026-12-03, pulling 100 listings and trying again
-[02:47:30] started solidcode~realtorcom-scraper run VALtx28kjcejcg7J7
-[02:48:11] solidcode~realtorcom-scraper run VALtx28kjcejcg7J7 finished: SUCCEEDED
-[02:48:12] started solidcode~realtorcom-scraper run Hhfhzz0bqKR8cVHYO
-[02:48:53] solidcode~realtorcom-scraper run Hhfhzz0bqKR8cVHYO finished: SUCCEEDED
-[02:48:53] usc-sf: townhomes pull for Potrero Hill, San Francisco, CA gave 0 listings
-[02:48:53] started solidcode~realtorcom-scraper run PZsaQ8dkVQI43V4Bh
-[02:49:13] solidcode~realtorcom-scraper run PZsaQ8dkVQI43V4Bh finished: SUCCEEDED
-[02:49:13] usc-sf: condos pull for Potrero Hill, San Francisco, CA gave 5 listings
-[02:49:13] usc-sf: 13 rows from Apify
-[02:49:14] usc-sf: 0 usable new listings added to pool
-[02:49:14] usc-sf: what the 13 rows were {"already used":13}
-[02:49:14] usc-sf: house types in the pull {"single family":8,"condos":5}
+[04:20:16] ie: today's game already exists, left unchanged
+[04:20:16] ie: tomorrow's game already made
+[04:20:16] ie: day after tomorrow's game already made
+[04:20:16] uk: today's game already exists, left unchanged
+[04:20:16] uk: tomorrow's game already made
+[04:20:16] uk: day after tomorrow's game already made
+[04:20:16] ier: today's game already exists, left unchanged
+[04:20:16] ier: tomorrow's game already made
+[04:20:16] ier: day after tomorrow's game already made
+[04:20:16] ukr: today's game already exists, left unchanged
+[04:20:16] ukr: tomorrow's game already made
+[04:20:16] ukr: day after tomorrow's game already made
+[04:20:16] usc-nyc: today's game already exists, left unchanged
+[04:20:16] usc-nyc: tomorrow's game already made
+[04:20:16] usc-nyc: day after tomorrow's game already made
+[04:20:16] usc-sf: today's game already exists, left unchanged
+[04:20:17] started solidcode~realtorcom-scraper run cqhEMqIeeY1n4DdaX
+[04:20:58] solidcode~realtorcom-scraper run cqhEMqIeeY1n4DdaX finished: SUCCEEDED
+[04:20:58] started solidcode~realtorcom-scraper run FrBjHNZVfzAegQu7a
+[04:21:18] solidcode~realtorcom-scraper run FrBjHNZVfzAegQu7a finished: SUCCEEDED
+[04:21:18] usc-sf: townhomes pull for Glen Park, San Francisco, CA gave 0 listings
+[04:21:19] started solidcode~realtorcom-scraper run rekWoFYy7aNNB9bqa
+[04:21:59] solidcode~realtorcom-scraper run rekWoFYy7aNNB9bqa finished: SUCCEEDED
+[04:21:59] usc-sf: condos pull for Glen Park, San Francisco, CA gave 0 listings
+[04:21:59] usc-sf: 2 rows from Apify
+[04:21:59] usc-sf: 0 usable new listings added to pool
+[04:21:59] usc-sf: what the 2 rows were {"already used":2}
+[04:21:59] usc-sf: house types in the pull {"single family":2}
+[04:21:59] usc-sf: short of houses for 2026-12-03, pulling 50 listings and trying again
+[04:22:00] started solidcode~realtorcom-scraper run ZO7hjY31HDqMEgU4G
+[04:24:43] solidcode~realtorcom-scraper run ZO7hjY31HDqMEgU4G finished: SUCCEEDED
+[04:24:43] started solidcode~realtorcom-scraper run Hub70wvOfPMt0wNhm
+[04:25:14] solidcode~realtorcom-scraper run Hub70wvOfPMt0wNhm finished: SUCCEEDED
+[04:25:14] usc-sf: townhomes pull for San Francisco, CA gave 5 listings
+[04:25:14] started solidcode~realtorcom-scraper run ZEWEZZxppdx0N8LAh
+[04:25:55] solidcode~realtorcom-scraper run ZEWEZZxppdx0N8LAh finished: SUCCEEDED
+[04:25:55] usc-sf: condos pull for San Francisco, CA gave 5 listings
+[04:25:55] usc-sf: 60 rows from Apify
+[04:25:55] usc-sf: 1 usable new listings added to pool
+[04:25:55] usc-sf: what the 60 rows were {"already used":57,"over max price":2,"new":1}
+[04:25:55] usc-sf: house types in the pull {"single family":50,"townhomes":5,"condos":5}
+[04:25:56] not the front of the house (0.42) http://ap.rdcpix.com/cc99bfc12b6b4f3b542241ec60e85e5fl-m2133476238s.jpg
+[04:25:56] usc-sf: short of houses for 2026-12-03, pulling 60 listings and trying again
+[04:25:57] started solidcode~realtorcom-scraper run Z94PAEZLtZRRMwqET
+[04:28:39] solidcode~realtorcom-scraper run Z94PAEZLtZRRMwqET finished: SUCCEEDED
+[04:28:40] started solidcode~realtorcom-scraper run dTxGV2ze6zcM8wbeA
+[04:29:10] solidcode~realtorcom-scraper run dTxGV2ze6zcM8wbeA finished: SUCCEEDED
+[04:29:11] usc-sf: townhomes pull for Sunset District, San Francisco, CA gave 5 listings
+[04:29:11] started solidcode~realtorcom-scraper run 3PooNBRD4dCvSdE8P
+[04:30:02] solidcode~realtorcom-scraper run 3PooNBRD4dCvSdE8P finished: SUCCEEDED
+[04:30:02] usc-sf: condos pull for Sunset District, San Francisco, CA gave 5 listings
+[04:30:02] usc-sf: 70 rows from Apify
+[04:30:02] usc-sf: 0 usable new listings added to pool
+[04:30:02] usc-sf: what the 70 rows were {"already used":67,"over max price":3}
+[04:30:02] usc-sf: house types in the pull {"single family":60,"townhomes":5,"condos":5}
+[04:30:02] usc-sf: short of houses for 2026-12-03, pulling 70 listings and trying again
+[04:30:02] started solidcode~realtorcom-scraper run f9gQELosT932Fm0bZ
+[04:33:15] solidcode~realtorcom-scraper run f9gQELosT932Fm0bZ finished: SUCCEEDED
+[04:33:16] started solidcode~realtorcom-scraper run PV1beQ8YrMYQFD455
+[04:34:27] solidcode~realtorcom-scraper run PV1beQ8YrMYQFD455 finished: SUCCEEDED
+[04:34:27] usc-sf: townhomes pull for Richmond District, San Francisco, CA gave 5 listings
+[04:34:27] started solidcode~realtorcom-scraper run 8CI2nU2R7a8KUVMaN
+[04:34:58] solidcode~realtorcom-scraper run 8CI2nU2R7a8KUVMaN finished: SUCCEEDED
+[04:34:58] usc-sf: condos pull for Richmond District, San Francisco, CA gave 5 listings
+[04:34:58] usc-sf: 80 rows from Apify
+[04:34:58] usc-sf: 0 usable new listings added to pool
+[04:34:58] usc-sf: what the 80 rows were {"already used":77,"over max price":3}
+[04:34:58] usc-sf: house types in the pull {"single family":70,"townhomes":5,"condos":5}
+[04:34:58] usc-sf: short of houses for 2026-12-03, pulling 80 listings and trying again
+[04:34:58] started solidcode~realtorcom-scraper run GqCp070fSxUJDSyVh
+[04:36:09] solidcode~realtorcom-scraper run GqCp070fSxUJDSyVh finished: SUCCEEDED
+[04:36:10] started solidcode~realtorcom-scraper run leR5PeERAWfsGMALn
+[04:36:40] solidcode~realtorcom-scraper run leR5PeERAWfsGMALn finished: SUCCEEDED
+[04:36:40] usc-sf: townhomes pull for Mission District, San Francisco, CA gave 0 listings
+[04:36:41] started solidcode~realtorcom-scraper run H4tQZBQeE6VegfIkl
+[04:37:01] solidcode~realtorcom-scraper run H4tQZBQeE6VegfIkl finished: SUCCEEDED
+[04:37:01] usc-sf: condos pull for Mission District, San Francisco, CA gave 5 listings
+[04:37:01] usc-sf: 22 rows from Apify
+[04:37:01] usc-sf: 0 usable new listings added to pool
+[04:37:01] usc-sf: what the 22 rows were {"already used":22}
+[04:37:01] usc-sf: house types in the pull {"single family":17,"condos":5}
+[04:37:01] usc-sf: short of houses for 2026-12-03, pulling 90 listings and trying again
+[04:37:02] started solidcode~realtorcom-scraper run VH2CdsJxTybWVqPOc
+[04:38:03] solidcode~realtorcom-scraper run VH2CdsJxTybWVqPOc finished: SUCCEEDED
+[04:38:03] started solidcode~realtorcom-scraper run i1jJ4mviwithAHySf
+[04:38:23] solidcode~realtorcom-scraper run i1jJ4mviwithAHySf finished: SUCCEEDED
+[04:38:23] usc-sf: townhomes pull for Noe Valley, San Francisco, CA gave 0 listings
+[04:38:25] started solidcode~realtorcom-scraper run etqdkwg4KFQDYavLr
+[04:39:06] solidcode~realtorcom-scraper run etqdkwg4KFQDYavLr finished: SUCCEEDED
+[04:39:06] usc-sf: condos pull for Noe Valley, San Francisco, CA gave 5 listings
+[04:39:06] usc-sf: 12 rows from Apify
+[04:39:06] usc-sf: 1 usable new listings added to pool
+[04:39:06] usc-sf: what the 12 rows were {"already used":10,"over max price":1,"new":1}
+[04:39:06] usc-sf: house types in the pull {"single family":7,"condos":5}
+[04:39:07] usc-sf: short of houses for 2026-12-03, pulling 100 listings and trying again
+[04:39:07] started solidcode~realtorcom-scraper run 40WJ3Cu4kknf9VW0u
+[04:39:58] solidcode~realtorcom-scraper run 40WJ3Cu4kknf9VW0u finished: SUCCEEDED
+[04:39:58] started solidcode~realtorcom-scraper run DA7276obU80y4MdUs
+[04:40:49] solidcode~realtorcom-scraper run DA7276obU80y4MdUs finished: SUCCEEDED
+[04:40:49] usc-sf: townhomes pull for Bernal Heights, San Francisco, CA gave 0 listings
+[04:40:49] started solidcode~realtorcom-scraper run YhcG3Q0vyJf4aiyno
+[04:41:10] solidcode~realtorcom-scraper run YhcG3Q0vyJf4aiyno finished: SUCCEEDED
+[04:41:10] usc-sf: condos pull for Bernal Heights, San Francisco, CA gave 2 listings
+[04:41:10] usc-sf: 21 rows from Apify
+[04:41:10] usc-sf: 0 usable new listings added to pool
+[04:41:10] usc-sf: what the 21 rows were {"already used":21}
+[04:41:10] usc-sf: house types in the pull {"single family":19,"condos":2}
 usc-sf tomorrow FAILED: usc-sf: only 0 houses with photos today
-[02:49:14] usc-chicago: today's game already exists, left unchanged
-[02:49:14] usc-chicago: tomorrow's game already made
-[02:49:14] usc-chicago: day after tomorrow's game already made
-[02:49:14] usc-seattle: today's game already exists, left unchanged
-[02:49:14] usc-seattle: tomorrow's game already made
-[02:49:14] usc-seattle: day after tomorrow's game already made
-[02:49:14] usc-boston: today's game already exists, left unchanged
-[02:49:14] usc-boston: tomorrow's game already made
-[02:49:14] usc-boston: day after tomorrow's game already made
+[04:41:10] usc-chicago: today's game already exists, left unchanged
+[04:41:10] usc-chicago: tomorrow's game already made
+[04:41:10] usc-chicago: day after tomorrow's game already made
+[04:41:10] usc-seattle: today's game already exists, left unchanged
+[04:41:10] usc-seattle: tomorrow's game already made
+[04:41:10] usc-seattle: day after tomorrow's game already made
+[04:41:10] usc-boston: today's game already exists, left unchanged
+[04:41:10] usc-boston: tomorrow's game already made
+[04:41:10] usc-boston: day after tomorrow's game already made
 1 country/countries failed. Yesterday's houses stay live for them.
