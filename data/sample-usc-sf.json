@@ -134,7 +134,7 @@
    "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1259168015s.jpg"
   ],
   "is_new_construction": true,
-  "scraped_at": "2026-12-02T23:44:01Z",
+  "scraped_at": "2026-12-03T00:28:31Z",
   "price_per_sqft": 1202,
   "address_country": "USA",
   "neighborhoods": "Inner Richmond, Northwest San Francisco",
@@ -376,16 +376,6 @@
    },
    {
     "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 1243507,
-    "estimate_high": 1492208,
-    "estimate_low": 994805,
-    "date": "2026-11-25"
-   },
-   {
-    "source": {
      "name": "Collateral Analytics",
      "type": "collateral"
     },
@@ -393,9 +383,19 @@
     "estimate_high": 2944200,
     "estimate_low": 1261800,
     "date": "2026-10-14"
+   },
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 1243507,
+    "estimate_high": 1492208,
+    "estimate_low": 994805,
+    "date": "2026-11-25"
    }
   ],
-  "_search": "Richmond District, San Francisco, CA"
+  "_search": "San Francisco, CA"
  },
  {
   "property_id": "2000497841",
@@ -406,7 +406,7 @@
   "last_sold_price": 4520000,
   "last_sold_date": "2022-02-22",
   "list_date": "2026-12-02T00:26:39Z",
-  "days_on_market": 0,
+  "days_on_market": 1,
   "photo_count": 43,
   "address_line": "102 3rd Ave",
   "address_city": "San Francisco",
@@ -510,7 +510,7 @@
    "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m808654828s.jpg",
    "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2901682758s.jpg"
   ],
-  "scraped_at": "2026-12-02T23:44:02Z",
+  "scraped_at": "2026-12-03T00:28:32Z",
   "price_per_sqft": 2095,
   "address_country": "USA",
   "neighborhoods": "Presidio Terrace, Northwest San Francisco",
@@ -736,16 +736,6 @@
    },
    {
     "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 5085000,
-    "estimate_high": 5847800,
-    "estimate_low": 4322300,
-    "date": "2026-10-14"
-   },
-   {
-    "source": {
      "name": "Cotality™",
      "type": "corelogic"
     },
@@ -753,8 +743,18 @@
     "estimate_high": 6016900,
     "estimate_low": 3394000,
     "date": "2026-11-09"
+   },
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 5085000,
+    "estimate_high": 5847800,
+    "estimate_low": 4322300,
+    "date": "2026-10-14"
    }
   ],
-  "_search": "Richmond District, San Francisco, CA"
+  "_search": "San Francisco, CA"
  }
 ]
