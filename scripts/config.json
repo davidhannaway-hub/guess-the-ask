@@ -428,17 +428,26 @@
     "name": "San Francisco",
     "launch": "2026-11-16",
     "locations": [
-      "San Francisco, CA",
-      "Sunset District, San Francisco, CA",
-      "Richmond District, San Francisco, CA",
-      "Mission District, San Francisco, CA",
-      "Noe Valley, San Francisco, CA",
-      "Bernal Heights, San Francisco, CA",
-      "Excelsior, San Francisco, CA",
-      "Potrero Hill, San Francisco, CA",
-      "Glen Park, San Francisco, CA"
+      "94110",
+      "94112",
+      "94114",
+      "94116",
+      "94122",
+      "94127",
+      "94131",
+      "94134",
+      "94117",
+      "94118",
+      "94121",
+      "94107",
+      "94124",
+      "94132",
+      "94115",
+      "94123",
+      "94109",
+      "94133"
     ],
-    "runsPerRefill": 1,
+    "runsPerRefill": 3,
     "input": {
       "listingStatus": "for_sale",
       "maxItems": 40,
@@ -452,7 +461,17 @@
     "perPlaceCap": 2,
     "poolPerPlace": 120,
     "refillWhenBelow": 33,
-    "maxSingle": 4
+    "maxSingle": 4,
+    "mix": [
+      {
+        "propertyType": "townhomes",
+        "maxItems": 10
+      },
+      {
+        "propertyType": "condos",
+        "maxItems": 5
+      }
+    ]
   },
   "usc-chicago": {
     "tz": "America/Chicago",
