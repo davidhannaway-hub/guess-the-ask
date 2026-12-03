@@ -337,11 +337,11 @@ button:focus-visible,#tape:focus-visible{outline:3px solid var(--ask);outline-of
 .hmsg{font-size:13px;color:var(--mute);min-height:0}
 .extp{display:flex;align-items:center;gap:14px;position:relative;margin:14px 0 14px;padding:16px 44px 16px 16px;border-radius:16px;background:#0b0b0d;color:#fff;text-decoration:none}
 .extp[hidden]{display:none}
-.extp .e{flex:none;width:44px;height:44px;border-radius:12px;background:#000;border:1px solid #333;display:grid;place-items:center;font:600 26px/1 Inter,system-ui,sans-serif;letter-spacing:-.02em}
+.extp .e{flex:none;width:58px;height:58px;display:block}
 .extp b{display:block;font-size:15px;line-height:1.25}
 .extp span.s{display:block;margin-top:3px;font-size:13px;line-height:1.35;color:#b8b8c0}
-.extp .go2{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:#fff;border-bottom:2px solid #ff4d2e}
-.extp .nb{position:absolute;top:-9px;left:14px;padding:3px 9px;border-radius:999px;background:#ff4d2e;color:#fff;font:800 11px/1.2 Inter,system-ui,sans-serif;letter-spacing:.08em}
+.extp .go2{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:#fff;border-bottom:2px solid #b6ff1a}
+.extp .nb{position:absolute;top:-11px;left:14px;padding:4px 11px;border-radius:999px;background:#b6ff1a;color:#0b0b0d;font:800 12px/1.2 Inter,system-ui,sans-serif;letter-spacing:.1em;box-shadow:0 0 0 3px #0b0b0d,0 0 18px 2px rgba(182,255,26,.6)}
 .extp .x{position:absolute;top:6px;right:6px;width:32px;height:32px;border:0;background:none;color:#8a8a92;font-size:20px;line-height:1;cursor:pointer}
 
 .alt{height:50px;border:2px solid var(--ink);border-radius:14px;background:var(--paper);color:var(--ink);font-size:16px;font-weight:700}
@@ -500,7 +500,7 @@ Closest wins. Full listings at the end.</p>
     <div class="endin gut">
       <a class="extp" id="extp" href="https://www.playextinction.com/?ref=gta" target="_blank" rel="noopener" hidden>
         <span class="nb">NEW</span>
-        <span class="e" aria-hidden="true">E</span>
+        <img class="e" src="/img/extinction-earth.png" alt="" width="58" height="58">
         <span><b>New daily game from the same maker</b><span class="s">Extinction: every answer buys or burns the world's time. You decide how long it lasts.</span><span class="go2">Play today's &rarr;</span></span>
         <button class="x" id="extx" type="button" aria-label="Dismiss">&times;</button>
       </a>
