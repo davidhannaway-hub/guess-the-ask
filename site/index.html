@@ -1375,8 +1375,11 @@ getJSON(GHK+'houses/'+DKEY+'/'+TODAY_+'.json').then(d=>d&&d.date===TODAY_&&d.hou
 })();
 
 (function(){var k='gta-ext-promo',a=document.getElementById('extp'),x=document.getElementById('extx'),end=document.getElementById('end');if(!a||!end)return;
- function show(){if(end.hidden||a.dataset.done)return;a.dataset.done='1';var d=new Date().toISOString().slice(0,10),seen=null;try{seen=localStorage.getItem(k)}catch(e){}
-  if(seen===d)return;a.hidden=false;try{localStorage.setItem(k,d)}catch(e){}try{track('extinction_promo_shown')}catch(e){}}
+ // Launch week: show on every results screen until 10 Dec, then drop back to once a day.
+ var LAUNCH_UNTIL='2026-12-10';
+ function show(){if(end.hidden)return;var d=new Date().toISOString().slice(0,10);
+  if(d>LAUNCH_UNTIL){var seen=null;try{seen=localStorage.getItem(k)}catch(e){}if(seen===d)return;try{localStorage.setItem(k,d)}catch(e){}}
+  a.hidden=false;try{track('extinction_promo_shown')}catch(e){}}
  new MutationObserver(show).observe(end,{attributes:true,attributeFilter:['hidden']});show();
  a.addEventListener('click',function(e){if(e.target===x){e.preventDefault();a.hidden=true;try{track('extinction_promo_dismissed')}catch(z){}return}try{track('extinction_promo_clicked')}catch(z){}});
 })();
