@@ -1,256 +1,117 @@
-[00:08:33] ie: today's game was made ahead, now promoted to latest
-[00:08:33] ie: tomorrow's game already made
-[00:08:36] ie: game No. 27 for 2026-12-05 written (made ahead), 33 left in pool
-[00:08:36]   Passage West, Co. Cork · 4 bed detached house · 560000 · Absolutely immaculate. Don't touch anything.
-[00:08:36]   Bunratty, Co. Clare · 3 bed end-of-terrace house · 245000 · The doorbell plays a tune. You'll learn to hate it.
-[00:08:36]   Limerick, Co. Limerick · 4 bed semi-detached house · 475000 · They knocked through a wall. Hope it wasn't that one.
-[00:08:36]   Castleinch, Co. Kilkenny · 3 bed detached house · 350000 · The radiators are mostly for show.
-[00:08:36]   Claremorris, Co. Mayo · 4 bed detached house · 595000 · It's got wow factor. The wow is the price.
-[00:08:36]   Renmore, Galway · 3 bed semi-detached house · 385000 · The kitchen is older than you.
-[00:08:36]   Kilbride Lane, Co. Wicklow · 4 bed detached house · 735000 · Every shelf was put up by someone confident.
-[00:08:36] uk: today's game was made ahead, now promoted to latest
-[00:08:36] uk: tomorrow's game already made
-[00:08:36] started khadinakbar~rightmove-all-in-one-scraper run BZLSBLjW2R8VDe5BD
-[00:08:36] started khadinakbar~rightmove-all-in-one-scraper run DgdQFpcYUqJUlb64z
-[00:09:27] khadinakbar~rightmove-all-in-one-scraper run BZLSBLjW2R8VDe5BD finished: SUCCEEDED
-[00:09:27] khadinakbar~rightmove-all-in-one-scraper run DgdQFpcYUqJUlb64z finished: SUCCEEDED
-[00:09:27] uk: 30 rows from Apify
-[00:09:27] uk: 26 usable new listings added to pool
-[00:09:27] uk: what the 30 rows were {"new":26,"bad type park home":1,"bad type apartment":1,"bad type block of apartments":1,"bad type ground flat":1}
-[00:09:27] uk: house types in the pull {"terraced":10,"end of terrace":7,"semi-detached":2,"detached bungalow":1,"house":2,"park home":1,"barn conversion":1,"apartment":1,"block of apartments":1,"detached":3,"ground flat":1}
-[00:09:28] not the front of the house (0.30) https://media.rightmove.co.uk/property-photo/a286f6b81/96094041/a286f6b816af2eac507a3385e37ce2d7.jpeg
-[00:09:28] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/0ceed69e1/96094041/0ceed69e14b2a5a00ba47280bac55666.png
-[00:09:29] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/203dc83a3/96094041/203dc83a39acb694a2a0432c6c728d1e.png
-[00:09:29] not the front of the house (0.03) https://media.rightmove.co.uk/property-photo/823a49c75/96094041/823a49c755c82222e3362aa3a50df3c6.png
-[00:09:30] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/51dd737cb/96094041/51dd737cb85726c74363d300f7f39c16.png
-[00:09:30] not the front of the house (0.09) https://media.rightmove.co.uk/property-photo/8e6cd02b8/96094041/8e6cd02b88598d1ba04f2251af3b38b4.png
-[00:09:30] not the front of the house (0.03) https://media.rightmove.co.uk/property-photo/880bf8d2f/96094041/880bf8d2f75a50291a2dbe47c63f8f29.png
-[00:09:30] uk: no outside photo for 96094041 (Kemeneth,
-19 Hillfort Road,
-
-Bodmin,
-PL31 2XG), skipped
-[00:09:32] 95361873: area district from the map: Blackbird Leys
-[00:09:34] not the front of the house (0.11) https://media.rightmove.co.uk/property-photo/1f7c50ba4/96097317/1f7c50ba4bf611c1ac5851fcd2628176.jpeg
-[00:09:34] not the front of the house (0.24) https://media.rightmove.co.uk/property-photo/aa6a93fdf/96097317/aa6a93fdf9911277b9c9d3f44d97ffd8.jpeg
-[00:09:34] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/0cb9d2539/96097317/0cb9d2539fe929e021eb2b9d07308e85.jpeg
-[00:09:35] not the front of the house (0.12) https://media.rightmove.co.uk/property-photo/bc7b6ef5a/96097317/bc7b6ef5a725a97e3989ca576245b953.jpeg
-[00:09:35] uk: no outside photo for 96097317 (Exeter, Devon), skipped
-[00:09:35] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/9f0abcf37/95755692/9f0abcf3731a9e6ee974fa8542446a98.jpeg
-[00:09:35] 95755692: area district from the map: Radyr and Morganstown
-[00:09:36] uk: game No. 27 for 2026-12-05 written (made ahead), 254 left in pool
-[00:09:36]   West Didsbury, Manchester · 3 bed end-of-terrace house · 650000 · It's small. They know it's small.
-[00:09:36]   Richmond, London · 3 bed semi-detached house · 1950000 · The utility room is bigger than your flat.
-[00:09:36]   Blackbird Leys, Oxford · 2 bed terraced house · 285000 · There's a tree out front that will cost you money.
-[00:09:36]   Kirknewton, Edinburgh · 2 bed semi-detached house · 220000 · The neighbours are lovely. The neighbours wrote this.
-[00:09:36]   Saltdean, Brighton · 3 bed semi-detached house · 450000 · Spacious in the way a phone box is spacious.
-[00:09:36]   Leyburn, Yorkshire Dales · 2 bed cottage · 260000 · Has potential. Like a kid with a drum kit.
-[00:09:36]   Radyr and Morganstown, Cardiff · 6 bed detached house · 795000 · Every room has a purpose. Nobody knows what it is.
-[00:09:36] ier: today's game was made ahead, now promoted to latest
-[00:09:36] ier: tomorrow's game already made
-[00:09:38]   skip photo 3 (0.05, a photo of a bedroom with a bed)
-[00:09:39]   skip photo 4 (0.21, a photo of a bedroom with a bed)
-[00:09:40]   skip photo 6 (0.03, a photo of a bathroom with a toilet)
-[00:09:40]   photo 1: #1 0.97 a photo of a bright spacious living room with a sofa
-[00:09:40]   photo 2: #0 0.90 a photo of a period house exterior
-[00:09:40]   photo 3: #2 0.92 a photo of a modern kitchen
-[00:09:44]   skip photo 4 (0.18, a photo of stairs)
-[00:09:44]   skip photo 5 (0.32, a photo of a bedroom with a bed)
-[00:09:45]   skip photo 6 (0.16, a photo of a bathroom with a toilet)
-[00:09:46]   skip photo 7 (0.09, a photo of a bathroom with a toilet)
-[00:09:46]   skip photo 8 (0.02, a photo of a shower or bath)
-[00:09:46]   photo 1: #2 0.94 a photo of a modern kitchen
-[00:09:46]   photo 2: #0 0.94 a photo of a bright spacious living room with a sofa
-[00:09:46]   photo 3: #1 0.92 a photo of a modern kitchen
-[00:09:49]   skip photo 4 (0.36, a photo of a bedroom with a bed)
-[00:09:50]   skip photo 5 (0.28, a photo of a bedroom with a bed)
-[00:09:51]   skip photo 6 (0.03, a photo of a bathroom with a toilet)
-[00:09:52]   skip photo 7 (0.10, a photo of a shower or bath)
-[00:09:52]   skip photo 8 (0.04, a photo of a bathroom with a toilet)
-[00:10:05]   photo 1: #3 0.98 a photo of a dining room with a table
-[00:10:05]   photo 2: #0 0.85 a photo of a garden behind a house
-[00:10:05]   photo 3: #1 0.97 a photo of a bright spacious living room with a sofa
-[00:10:08]   photo 1: #3 0.91 a photo of a bright spacious living room with a sofa
-[00:10:08]   photo 2: #0 0.77 a photo of a bright spacious living room with a sofa
-[00:10:08]   photo 3: #1 0.83 a photo of a bright spacious living room with a sofa
-[00:10:12]   photo 1: #1 0.97 a photo of a bright spacious living room with a sofa
-[00:10:12]   photo 2: #0 0.96 a photo of an apartment building exterior
-[00:10:12]   photo 3: #2 0.95 a photo of a bright spacious living room with a sofa
-[00:10:15]   skip photo 4 (0.29, a floor plan)
-[00:10:15]   photo 1: #0 0.96 a photo of a garden behind a house
-[00:10:16]   photo 2: #1 0.93 a photo of a period house exterior
-[00:10:16]   photo 3: #2 0.93 a photo of a period house exterior
-[00:10:16]   skip photo 1 (0.09, a photo of stairs)
-[00:10:19]   skip photo 4 (0.03, a photo of a bathroom with a toilet)
-[00:10:20]   skip photo 5 (0.33, a photo of an empty room with nothing in it)
-[00:10:20]   skip photo 6 (0.23, a photo of a bedroom with a bed)
-[00:10:21]   skip photo 7 (0.18, a photo of a bathroom with a toilet)
-[00:10:22]   skip photo 8 (0.04, a photo of a bathroom with a toilet)
-[00:10:22]   photo 1: #2 0.94 a photo of a bright spacious living room with a sofa
-[00:10:22]   photo 2: #0 0.75 a photo of a garden behind a house
-[00:10:22]   photo 3: #3 0.92 a photo of a modern kitchen
-[00:10:23] ier: game No. 21 for 2026-12-05 written (made ahead), 16 left in pool
-[00:10:23]   Killaloe, Co. Clare · 2 bed apartment · 1600 · Every press door sticks.
-[00:10:23]   Cork City Centre, Co. Cork · 3 bed house · 2300 · Some lucky tenant is already packing.
-[00:10:23]   Bray, Co. Wicklow · 2 bed apartment · 2400 · The window doesn't open. It's a feature.
-[00:10:23]   Rathmines, Dublin 6 · Studio apartment · 1450 · Viewings strictly by queue down the street.
-[00:10:23]   Grand Canal Dock, Co. Dublin · 1 bed apartment · 2450 · The 'utility room' is a press.
-[00:10:23]   Ballymoneen, Co. Galway · 4 bed house · 3250 · Good luck at the viewing. You'll need it.
-[00:10:23]   Leixlip, Co. Kildare · 4 bed house · 3300 · Three hundred applications by lunch.
-[00:10:25] ukr: today's game was made ahead, now promoted to latest
-[00:10:25] ukr: tomorrow's game already made
-[00:10:25] started khadinakbar~rightmove-all-in-one-scraper run c3NgF95yeBdktQzdY
-[00:10:25] started khadinakbar~rightmove-all-in-one-scraper run iO0sBIhDFeNkik2OR
-[00:11:26] khadinakbar~rightmove-all-in-one-scraper run c3NgF95yeBdktQzdY finished: SUCCEEDED
-[00:12:17] khadinakbar~rightmove-all-in-one-scraper run iO0sBIhDFeNkik2OR finished: SUCCEEDED
-[00:12:17] ukr: 24 rows from Apify
-[00:12:17] ukr: 23 usable new listings added to pool
-[00:12:17] ukr: what the 24 rows were {"new":23,"already in pool":1}
-[00:12:17] ukr: house types in the pull {"apartment":13,"flat":4,"terraced":4,"not specified":1,"detached":1,"semi-detached":1}
-[00:12:17] ukr: why listings were kept or skipped {"ok":24}
-[00:12:17] ukr: rows by seller type {"PER_MONTH":24}
-[00:12:20]   photo 1: #2 0.96 a photo of a bright spacious living room with a sofa
-[00:12:20]   photo 2: #0 0.92 a photo of a modern kitchen
-[00:12:20]   photo 3: #1 0.96 a photo of a modern kitchen
-[00:12:20] 95946657: area district from the map: Round Hill
-[00:12:21]   skip photo 4 (0.06, a photo of a shower or bath)
-[00:12:21]   skip photo 5 (0.29, a photo of a bedroom with a bed)
-[00:12:21]   skip photo 6 (0.27, a photo of a bedroom with a bed)
-[00:12:22]   photo 1: #0 0.96 a photo of a modern kitchen
-[00:12:22]   photo 2: #1 0.95 a photo of a bright spacious living room with a sofa
-[00:12:22]   photo 3: #2 0.94 a photo of a bright spacious living room with a sofa
-[00:12:22] 95951412: area district from the map: Butetown
-[00:12:23]   skip photo 2 (0.44, a photo of an empty room with nothing in it)
-[00:12:24]   skip photo 5 (0.17, a photo of a bathroom with a toilet)
-[00:12:24]   photo 1: #3 0.89 a photo of a stylish living room
-[00:12:25]   photo 2: #0 0.58 a photo of a bright spacious living room with a sofa
-[00:12:25]   photo 3: #1 0.83 a photo of a stylish living room
-[00:12:26]   skip photo 2 (0.20, a photo of a bedroom with a bed)
-[00:12:26]   skip photo 3 (0.45, a photo of a bathroom with a toilet)
-[00:12:27]   skip photo 6 (0.12, a floor plan)
-[00:12:27]   photo 1: #4 0.95 a photo of a period house exterior
-[00:12:27]   photo 2: #0 0.83 a photo of a bright spacious living room with a sofa
-[00:12:27]   photo 3: #1 0.92 a photo of a bright spacious living room with a sofa
-[00:12:29]   photo 1: #0 0.97 a photo of a bright spacious living room with a sofa
-[00:12:29]   photo 2: #1 0.92 a photo of a modern kitchen
-[00:12:29]   photo 3: #2 0.94 a photo of a bright spacious living room with a sofa
-[00:12:30]   photo 1: #1 0.94 a photo of a dining room with a table
-[00:12:30]   photo 2: #0 0.60 a photo of a bedroom with a bed
-[00:12:30]   photo 3: #2 0.85 a photo of a stylish living room
-[00:12:30]   skip photo 0 (0.33, a company logo or advert)
-[00:12:32]   photo 1: #3 0.97 a photo of a bright spacious living room with a sofa
-[00:12:32]   photo 2: #1 0.96 a photo of a modern kitchen
-[00:12:32]   photo 3: #2 0.96 a photo of a modern kitchen
-[00:12:32] ukr: game No. 21 for 2026-12-05 written (made ahead), 130 left in pool
-[00:12:32]   Round Hill, Brighton · 4 bed terraced house · 2860 · The cooker is older than the tenant.
-[00:12:32]   Butetown, Cardiff · 2 bed apartment · 1585 · Cosy. Like a lift.
-[00:12:32]   Chapel Allerton, Leeds · 1 bed apartment · 900 · Every cupboard door sticks.
-[00:12:32]   Cowley, Oxford · 1 bed apartment · 1300 · Rent review: every Tuesday.
-[00:12:32]   Chelsea, London · 3 bed apartment · 7500 · The landlord will 'get back to you'.
-[00:12:32]   Kensington, London · Studio apartment · 2250 · Bills not included. The cold is free.
-[00:12:32]   The Priory Queensway, Birmingham · 1 bed apartment · 1070 · Gone by Tuesday. It's Monday.
-[00:12:32] usc-nyc: today's game already exists, left unchanged
-[00:12:32] usc-nyc: tomorrow's game already made
-[00:12:32] usc-nyc: day after tomorrow's game already made
-[00:12:32] usc-sf: today's game already exists, left unchanged
-[00:12:33] started solidcode~realtorcom-scraper run 9FFrNzIlmXuBAFQN3
-[00:14:55] solidcode~realtorcom-scraper run 9FFrNzIlmXuBAFQN3 finished: SUCCEEDED
-[00:14:56] started solidcode~realtorcom-scraper run vzi19xyelEgPP0TSO
-[00:16:07] solidcode~realtorcom-scraper run vzi19xyelEgPP0TSO finished: SUCCEEDED
-[00:16:07] usc-sf: townhomes pull for Mission District, San Francisco, CA gave 0 listings
-[00:16:07] started solidcode~realtorcom-scraper run saAs3jOGn4qfwn48X
-[00:16:48] solidcode~realtorcom-scraper run saAs3jOGn4qfwn48X finished: SUCCEEDED
-[00:16:48] usc-sf: condos pull for Mission District, San Francisco, CA gave 5 listings
-[00:16:48] usc-sf: 22 rows from Apify
-[00:16:48] usc-sf: 0 usable new listings added to pool
-[00:16:48] usc-sf: what the 22 rows were {"already used":22}
-[00:16:48] usc-sf: house types in the pull {"single family":17,"condos":5}
-[00:16:48] usc-sf: short of houses for 2026-12-03, pulling 50 listings and trying again
-[00:16:49] started solidcode~realtorcom-scraper run f9M9lhdJSpnssnGIT
-[00:18:00] solidcode~realtorcom-scraper run f9M9lhdJSpnssnGIT finished: SUCCEEDED
-[00:18:00] started solidcode~realtorcom-scraper run EguoDq99LJwl6NKE0
-[00:18:10] solidcode~realtorcom-scraper run EguoDq99LJwl6NKE0 finished: SUCCEEDED
-[00:18:10] usc-sf: townhomes pull for Noe Valley, San Francisco, CA gave 0 listings
-[00:18:11] started solidcode~realtorcom-scraper run QYKaZ7SQv1r1vahKh
-[00:18:51] solidcode~realtorcom-scraper run QYKaZ7SQv1r1vahKh finished: SUCCEEDED
-[00:18:52] usc-sf: condos pull for Noe Valley, San Francisco, CA gave 5 listings
-[00:18:52] usc-sf: 12 rows from Apify
-[00:18:52] usc-sf: 0 usable new listings added to pool
-[00:18:52] usc-sf: what the 12 rows were {"already used":11,"over max price":1}
-[00:18:52] usc-sf: house types in the pull {"single family":7,"condos":5}
-[00:18:52] usc-sf: short of houses for 2026-12-03, pulling 60 listings and trying again
-[00:18:52] started solidcode~realtorcom-scraper run kn9n9FLxHZTyOMBJ7
-[00:20:44] solidcode~realtorcom-scraper run kn9n9FLxHZTyOMBJ7 finished: SUCCEEDED
-[00:20:44] started solidcode~realtorcom-scraper run eqVRf4HwlyMBJswoO
-[00:21:15] solidcode~realtorcom-scraper run eqVRf4HwlyMBJswoO finished: SUCCEEDED
-[00:21:15] usc-sf: townhomes pull for Bernal Heights, San Francisco, CA gave 0 listings
-[00:21:15] started solidcode~realtorcom-scraper run f1kK14Mb3tKfgqOpJ
-[00:21:56] solidcode~realtorcom-scraper run f1kK14Mb3tKfgqOpJ finished: SUCCEEDED
-[00:21:56] usc-sf: condos pull for Bernal Heights, San Francisco, CA gave 2 listings
-[00:21:56] usc-sf: 21 rows from Apify
-[00:21:56] usc-sf: 0 usable new listings added to pool
-[00:21:56] usc-sf: what the 21 rows were {"already used":21}
-[00:21:56] usc-sf: house types in the pull {"single family":19,"condos":2}
-[00:21:56] usc-sf: short of houses for 2026-12-03, pulling 70 listings and trying again
-[00:21:56] started solidcode~realtorcom-scraper run SpdHGlXhnjGet8evQ
-[00:22:37] solidcode~realtorcom-scraper run SpdHGlXhnjGet8evQ finished: SUCCEEDED
-[00:22:37] started solidcode~realtorcom-scraper run fsZ3wodTjNQUD9Fc5
-[00:22:47] solidcode~realtorcom-scraper run fsZ3wodTjNQUD9Fc5 finished: SUCCEEDED
-[00:22:48] usc-sf: townhomes pull for Excelsior, San Francisco, CA gave 0 listings
-[00:22:48] started solidcode~realtorcom-scraper run 6zZxg1CASedCPElZm
-[00:23:28] solidcode~realtorcom-scraper run 6zZxg1CASedCPElZm finished: SUCCEEDED
-[00:23:28] usc-sf: condos pull for Excelsior, San Francisco, CA gave 1 listings
-[00:23:28] usc-sf: 9 rows from Apify
-[00:23:28] usc-sf: 0 usable new listings added to pool
-[00:23:28] usc-sf: what the 9 rows were {"already used":9}
-[00:23:28] usc-sf: house types in the pull {"single family":8,"condos":1}
-[00:23:28] usc-sf: short of houses for 2026-12-03, pulling 80 listings and trying again
-[00:23:29] started solidcode~realtorcom-scraper run dahKYyCZ2EEtPtqQk
-[00:24:30] solidcode~realtorcom-scraper run dahKYyCZ2EEtPtqQk finished: SUCCEEDED
-[00:24:30] started solidcode~realtorcom-scraper run MdSgUam1UP8l9hzuS
-[00:25:31] solidcode~realtorcom-scraper run MdSgUam1UP8l9hzuS finished: SUCCEEDED
-[00:25:31] usc-sf: townhomes pull for Potrero Hill, San Francisco, CA gave 0 listings
-[00:25:32] started solidcode~realtorcom-scraper run BEfW1ES9ReAmWzqbg
-[00:25:52] solidcode~realtorcom-scraper run BEfW1ES9ReAmWzqbg finished: SUCCEEDED
-[00:25:52] usc-sf: condos pull for Potrero Hill, San Francisco, CA gave 5 listings
-[00:25:52] usc-sf: 13 rows from Apify
-[00:25:52] usc-sf: 0 usable new listings added to pool
-[00:25:52] usc-sf: what the 13 rows were {"already used":13}
-[00:25:52] usc-sf: house types in the pull {"single family":8,"condos":5}
-[00:25:52] usc-sf: short of houses for 2026-12-03, pulling 90 listings and trying again
-[00:25:52] started solidcode~realtorcom-scraper run H5ZaonCAEbj8Fb8RT
-[00:26:23] solidcode~realtorcom-scraper run H5ZaonCAEbj8Fb8RT finished: SUCCEEDED
-[00:26:23] started solidcode~realtorcom-scraper run GbDp4c1RFxVBIdSh0
-[00:26:33] solidcode~realtorcom-scraper run GbDp4c1RFxVBIdSh0 finished: SUCCEEDED
-[00:26:34] usc-sf: townhomes pull for Glen Park, San Francisco, CA gave 0 listings
-[00:26:34] started solidcode~realtorcom-scraper run TGFGkgkzndmrea5Yt
-[00:27:15] solidcode~realtorcom-scraper run TGFGkgkzndmrea5Yt finished: SUCCEEDED
-[00:27:15] usc-sf: condos pull for Glen Park, San Francisco, CA gave 0 listings
-[00:27:15] usc-sf: 2 rows from Apify
-[00:27:15] usc-sf: 0 usable new listings added to pool
-[00:27:15] usc-sf: what the 2 rows were {"already used":2}
-[00:27:15] usc-sf: house types in the pull {"single family":2}
-[00:27:15] usc-sf: short of houses for 2026-12-03, pulling 100 listings and trying again
-[00:27:15] started solidcode~realtorcom-scraper run zneaEIrupTEmnYuSt
-[00:34:02] solidcode~realtorcom-scraper run zneaEIrupTEmnYuSt finished: SUCCEEDED
-[00:34:03] started solidcode~realtorcom-scraper run swhfEYNJ0SitNsbos
-[00:35:34] solidcode~realtorcom-scraper run swhfEYNJ0SitNsbos finished: SUCCEEDED
-[00:35:34] usc-sf: townhomes pull for San Francisco, CA gave 5 listings
-[00:35:34] started solidcode~realtorcom-scraper run bdHf6G3SlaLnbIYq9
-[00:36:15] solidcode~realtorcom-scraper run bdHf6G3SlaLnbIYq9 finished: SUCCEEDED
-[00:36:15] usc-sf: condos pull for San Francisco, CA gave 5 listings
-[00:36:15] usc-sf: 110 rows from Apify
-[00:36:15] usc-sf: 0 usable new listings added to pool
-[00:36:15] usc-sf: what the 110 rows were {"already used":107,"over max price":3}
-[00:36:15] usc-sf: house types in the pull {"single family":100,"townhomes":5,"condos":5}
+[02:27:11] ie: today's game already exists, left unchanged
+[02:27:11] ie: tomorrow's game already made
+[02:27:11] ie: day after tomorrow's game already made
+[02:27:11] uk: today's game already exists, left unchanged
+[02:27:11] uk: tomorrow's game already made
+[02:27:11] uk: day after tomorrow's game already made
+[02:27:11] ier: today's game already exists, left unchanged
+[02:27:11] ier: tomorrow's game already made
+[02:27:11] ier: day after tomorrow's game already made
+[02:27:11] ukr: today's game already exists, left unchanged
+[02:27:11] ukr: tomorrow's game already made
+[02:27:11] ukr: day after tomorrow's game already made
+[02:27:11] usc-nyc: today's game already exists, left unchanged
+[02:27:11] usc-nyc: tomorrow's game already made
+[02:27:11] usc-nyc: day after tomorrow's game already made
+[02:27:11] usc-sf: today's game already exists, left unchanged
+[02:27:11] started solidcode~realtorcom-scraper run 0TxaCVQbb1RpLSP5q
+[02:30:16] solidcode~realtorcom-scraper run 0TxaCVQbb1RpLSP5q finished: SUCCEEDED
+[02:30:16] started solidcode~realtorcom-scraper run kvghTSe8InFqcROHq
+[02:31:18] solidcode~realtorcom-scraper run kvghTSe8InFqcROHq finished: SUCCEEDED
+[02:31:18] usc-sf: townhomes pull for Sunset District, San Francisco, CA gave 5 listings
+[02:31:19] started solidcode~realtorcom-scraper run hdsAnlbVUG0yHZDJ4
+[02:32:41] solidcode~realtorcom-scraper run hdsAnlbVUG0yHZDJ4 finished: SUCCEEDED
+[02:32:41] usc-sf: condos pull for Sunset District, San Francisco, CA gave 5 listings
+[02:32:41] usc-sf: 50 rows from Apify
+[02:32:41] usc-sf: 0 usable new listings added to pool
+[02:32:41] usc-sf: what the 50 rows were {"already used":48,"over max price":2}
+[02:32:41] usc-sf: house types in the pull {"single family":40,"townhomes":5,"condos":5}
+[02:32:41] usc-sf: short of houses for 2026-12-03, pulling 50 listings and trying again
+[02:32:41] started solidcode~realtorcom-scraper run N1dxJ0bU8PpN7sDA8
+[02:36:06] solidcode~realtorcom-scraper run N1dxJ0bU8PpN7sDA8 finished: SUCCEEDED
+[02:36:07] started solidcode~realtorcom-scraper run 30aXvE6Fzidsble0Y
+[02:36:58] solidcode~realtorcom-scraper run 30aXvE6Fzidsble0Y finished: SUCCEEDED
+[02:36:58] usc-sf: townhomes pull for Richmond District, San Francisco, CA gave 5 listings
+[02:36:59] started solidcode~realtorcom-scraper run E7nlM0pmA9WqOc9yY
+[02:37:40] solidcode~realtorcom-scraper run E7nlM0pmA9WqOc9yY finished: SUCCEEDED
+[02:37:40] usc-sf: condos pull for Richmond District, San Francisco, CA gave 5 listings
+[02:37:40] usc-sf: 60 rows from Apify
+[02:37:40] usc-sf: 0 usable new listings added to pool
+[02:37:40] usc-sf: what the 60 rows were {"already used":58,"over max price":2}
+[02:37:40] usc-sf: house types in the pull {"single family":50,"townhomes":5,"condos":5}
+[02:37:40] usc-sf: short of houses for 2026-12-03, pulling 60 listings and trying again
+[02:37:40] started solidcode~realtorcom-scraper run NM3OPqb1uy6xhOwos
+[02:39:02] solidcode~realtorcom-scraper run NM3OPqb1uy6xhOwos finished: SUCCEEDED
+[02:39:03] started solidcode~realtorcom-scraper run 5lh9cBm5goXdKGC37
+[02:39:33] solidcode~realtorcom-scraper run 5lh9cBm5goXdKGC37 finished: SUCCEEDED
+[02:39:33] usc-sf: townhomes pull for Mission District, San Francisco, CA gave 0 listings
+[02:39:34] started solidcode~realtorcom-scraper run xLOBQ7h4XRQiTBaaY
+[02:40:05] solidcode~realtorcom-scraper run xLOBQ7h4XRQiTBaaY finished: SUCCEEDED
+[02:40:05] usc-sf: condos pull for Mission District, San Francisco, CA gave 5 listings
+[02:40:05] usc-sf: 22 rows from Apify
+[02:40:05] usc-sf: 0 usable new listings added to pool
+[02:40:05] usc-sf: what the 22 rows were {"already used":22}
+[02:40:05] usc-sf: house types in the pull {"single family":17,"condos":5}
+[02:40:05] usc-sf: short of houses for 2026-12-03, pulling 70 listings and trying again
+[02:40:05] started solidcode~realtorcom-scraper run a2zluxU5utfHhhMr1
+[02:40:36] solidcode~realtorcom-scraper run a2zluxU5utfHhhMr1 finished: SUCCEEDED
+[02:40:36] started solidcode~realtorcom-scraper run XSRmPLGJDqtWJB7QH
+[02:41:48] solidcode~realtorcom-scraper run XSRmPLGJDqtWJB7QH finished: SUCCEEDED
+[02:41:48] usc-sf: townhomes pull for Noe Valley, San Francisco, CA gave 0 listings
+[02:41:48] started solidcode~realtorcom-scraper run 2lob38nUWcBtA4BqE
+[02:43:10] solidcode~realtorcom-scraper run 2lob38nUWcBtA4BqE finished: SUCCEEDED
+[02:43:11] usc-sf: condos pull for Noe Valley, San Francisco, CA gave 5 listings
+[02:43:11] usc-sf: 12 rows from Apify
+[02:43:11] usc-sf: 0 usable new listings added to pool
+[02:43:11] usc-sf: what the 12 rows were {"already used":11,"over max price":1}
+[02:43:11] usc-sf: house types in the pull {"single family":7,"condos":5}
+[02:43:11] usc-sf: short of houses for 2026-12-03, pulling 80 listings and trying again
+[02:43:11] started solidcode~realtorcom-scraper run OXg2dakHN1buuvzoz
+[02:44:43] solidcode~realtorcom-scraper run OXg2dakHN1buuvzoz finished: SUCCEEDED
+[02:44:44] started solidcode~realtorcom-scraper run K1xHGm7PDUwoGhPdx
+[02:45:04] solidcode~realtorcom-scraper run K1xHGm7PDUwoGhPdx finished: SUCCEEDED
+[02:45:04] usc-sf: townhomes pull for Bernal Heights, San Francisco, CA gave 0 listings
+[02:45:05] started solidcode~realtorcom-scraper run MQC5v6AjC5h5ia65H
+[02:45:46] solidcode~realtorcom-scraper run MQC5v6AjC5h5ia65H finished: SUCCEEDED
+[02:45:46] usc-sf: condos pull for Bernal Heights, San Francisco, CA gave 2 listings
+[02:45:46] usc-sf: 21 rows from Apify
+[02:45:46] usc-sf: 0 usable new listings added to pool
+[02:45:46] usc-sf: what the 21 rows were {"already used":21}
+[02:45:46] usc-sf: house types in the pull {"single family":19,"condos":2}
+[02:45:46] usc-sf: short of houses for 2026-12-03, pulling 90 listings and trying again
+[02:45:46] started solidcode~realtorcom-scraper run eBOCTN2hFBauP09c9
+[02:46:48] solidcode~realtorcom-scraper run eBOCTN2hFBauP09c9 finished: SUCCEEDED
+[02:46:48] started solidcode~realtorcom-scraper run LEwACUXDdRkGexWDl
+[02:47:09] solidcode~realtorcom-scraper run LEwACUXDdRkGexWDl finished: SUCCEEDED
+[02:47:09] usc-sf: townhomes pull for Excelsior, San Francisco, CA gave 0 listings
+[02:47:09] started solidcode~realtorcom-scraper run RewJVPn8d179v1gbn
+[02:47:30] solidcode~realtorcom-scraper run RewJVPn8d179v1gbn finished: SUCCEEDED
+[02:47:30] usc-sf: condos pull for Excelsior, San Francisco, CA gave 1 listings
+[02:47:30] usc-sf: 9 rows from Apify
+[02:47:30] usc-sf: 0 usable new listings added to pool
+[02:47:30] usc-sf: what the 9 rows were {"already used":9}
+[02:47:30] usc-sf: house types in the pull {"single family":8,"condos":1}
+[02:47:30] usc-sf: short of houses for 2026-12-03, pulling 100 listings and trying again
+[02:47:30] started solidcode~realtorcom-scraper run VALtx28kjcejcg7J7
+[02:48:11] solidcode~realtorcom-scraper run VALtx28kjcejcg7J7 finished: SUCCEEDED
+[02:48:12] started solidcode~realtorcom-scraper run Hhfhzz0bqKR8cVHYO
+[02:48:53] solidcode~realtorcom-scraper run Hhfhzz0bqKR8cVHYO finished: SUCCEEDED
+[02:48:53] usc-sf: townhomes pull for Potrero Hill, San Francisco, CA gave 0 listings
+[02:48:53] started solidcode~realtorcom-scraper run PZsaQ8dkVQI43V4Bh
+[02:49:13] solidcode~realtorcom-scraper run PZsaQ8dkVQI43V4Bh finished: SUCCEEDED
+[02:49:13] usc-sf: condos pull for Potrero Hill, San Francisco, CA gave 5 listings
+[02:49:13] usc-sf: 13 rows from Apify
+[02:49:14] usc-sf: 0 usable new listings added to pool
+[02:49:14] usc-sf: what the 13 rows were {"already used":13}
+[02:49:14] usc-sf: house types in the pull {"single family":8,"condos":5}
 usc-sf tomorrow FAILED: usc-sf: only 0 houses with photos today
-[00:36:15] usc-chicago: today's game already exists, left unchanged
-[00:36:15] usc-chicago: tomorrow's game already made
-[00:36:15] usc-chicago: day after tomorrow's game already made
-[00:36:15] usc-seattle: today's game already exists, left unchanged
-[00:36:15] usc-seattle: tomorrow's game already made
-[00:36:15] usc-seattle: day after tomorrow's game already made
-[00:36:15] usc-boston: today's game already exists, left unchanged
-[00:36:15] usc-boston: tomorrow's game already made
-[00:36:15] usc-boston: day after tomorrow's game already made
+[02:49:14] usc-chicago: today's game already exists, left unchanged
+[02:49:14] usc-chicago: tomorrow's game already made
+[02:49:14] usc-chicago: day after tomorrow's game already made
+[02:49:14] usc-seattle: today's game already exists, left unchanged
+[02:49:14] usc-seattle: tomorrow's game already made
+[02:49:14] usc-seattle: day after tomorrow's game already made
+[02:49:14] usc-boston: today's game already exists, left unchanged
+[02:49:14] usc-boston: tomorrow's game already made
+[02:49:14] usc-boston: day after tomorrow's game already made
 1 country/countries failed. Yesterday's houses stay live for them.

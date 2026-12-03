@@ -1,568 +1,184 @@
 [
  {
-  "property_id": "2379678806",
-  "listing_id": "3004071230",
+  "property_id": "9906395008",
+  "listing_id": "3003902210",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/239-11th-Ave_San-Francisco_CA_94118_M23796-78806",
-  "list_price": 3099000,
-  "list_date": "2026-12-02T08:31:26Z",
-  "days_on_market": 0,
-  "photo_count": 80,
-  "address_line": "239-241 11th Ave",
+  "href": "https://www.realtor.com/realestateandhomes-detail/1107-Rhode-Island-St_San-Francisco_CA_94107_M99063-95008",
+  "list_price": 1225000,
+  "list_date": "2026-11-24T01:55:45Z",
+  "days_on_market": 9,
+  "photo_count": 19,
+  "address_line": "1107 Rhode Island St",
   "address_city": "San Francisco",
   "address_state": "California",
   "address_state_code": "CA",
-  "address_postal_code": "94118",
-  "address_lat": 37.783793,
-  "address_lon": -122.470168,
+  "address_postal_code": "94107",
+  "address_lat": 37.755736,
+  "address_lon": -122.401379,
   "county_name": "San Francisco",
   "county_fips": "06075",
-  "beds": 4,
-  "baths": 5,
-  "baths_full": 4,
-  "baths_half": 1,
-  "baths_consolidated": "4.5",
-  "sqft": 2579,
-  "lot_sqft": 2996,
-  "year_built": 1905,
-  "garage": 1,
+  "beds": 2,
+  "baths": 2,
+  "baths_full": 2,
+  "baths_consolidated": "2",
+  "lot_sqft": 2496,
+  "year_built": 1900,
   "property_type": "single_family",
-  "source_name": "MLSListings",
+  "source_name": "SanFrancisco",
   "source_type": "mls",
-  "source_listing_id": "ML82068128",
-  "primary_agent_name": "Kelly Zhen",
-  "primary_agent_email": "kellyzhenjiayu@gmail.com",
-  "primary_agent_phone": "6506273700",
-  "primary_office_name": "COMPASS",
+  "source_listing_id": "426177750",
+  "primary_agent_name": "Najeen Sorrentino",
+  "primary_agent_email": "najeensorrentino@yahoo.com",
+  "primary_agent_phone": "4153100102",
+  "primary_office_name": "Corcoran Icon Properties",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Kelly Zhen",
-    "email": "kellyzhenjiayu@gmail.com",
-    "fulfillment_id": "3986789",
+    "name": "Najeen Sorrentino",
+    "email": "najeensorrentino@yahoo.com",
+    "fulfillment_id": "797843",
     "office": {
-     "name": "COMPASS"
+     "name": "Corcoran Icon Properties"
     },
     "phones": [
      {
-      "number": "6506273700",
-      "type": "BUSINESS_PHONE"
+      "number": "4153100102",
+      "type": "Other"
+     },
+     {
+      "number": "4153100102",
+      "type": "Mobile"
+     },
+     {
+      "number": "6507570888",
+      "type": "Office"
+     },
+     {
+      "number": "6507571338",
+      "type": "Fax"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3773260624s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2127124306s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2728432722s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3261945283s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3790441465s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1984424448s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1710857686s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3556410838s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3172529602s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m23357990s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2454899348s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2956674251s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3503162317s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3129883967s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1783852243s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2536834967s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3609053369s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m672749407s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1387745933s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1926188013s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m804501086s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3775810081s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1938568782s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m4128054701s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m788144575s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1674840846s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3404082851s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3479168037s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2138658179s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2521637333s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2288234844s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3888550642s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m4256924557s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2589808897s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2913620937s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3490093327s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3846364369s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2186988758s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3541131110s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m4198217244s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1182776620s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3575212736s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2856252169s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2375234913s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m688299391s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m481724556s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1499893544s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3042720728s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m39160501s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m953012885s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3116226544s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3069012311s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m4021033046s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m651583310s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1744113347s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m546349306s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m609044610s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m4069457553s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m336377471s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1162359810s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3710427716s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1761644106s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2557437203s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m234549337s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m710811754s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m375409936s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1125847794s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1565819519s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2166606191s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2560059797s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2190945538s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1917240869s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1205962585s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m2016450317s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1332910022s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m121619320s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m4212009087s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m156674970s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m3419850040s.jpg",
-   "http://ap.rdcpix.com/d3f9dec8a2e498d625963b40a3811f6el-m1259168015s.jpg"
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m1166276322s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m3944180734s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m2578313526s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m1007668370s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m2545402080s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m3079508356s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m3907528787s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m1635495150s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m2551147633s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m1918291156s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m3409346207s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m1460996155s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m2599232523s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m1545286677s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m1094071795s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m3771931253s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m1978470155s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m979682378s.jpg",
+   "http://ap.rdcpix.com/b123c0d61e9c228be39578052b752c39l-m1822239471s.jpg"
   ],
-  "is_new_construction": true,
-  "scraped_at": "2026-12-03T00:28:31Z",
-  "price_per_sqft": 1202,
+  "scraped_at": "2026-12-03T02:47:43Z",
   "address_country": "USA",
-  "neighborhoods": "Inner Richmond, Northwest San Francisco",
-  "stories": 3,
-  "description_text": "Parisian Elegance Meets Modern Luxury in the Heart of San Francisco! Welcome to 239241 11th Avenue, a stunning, newly renovated duplex where timeless European charm meets contemporary sophistication. Thoughtfully reimagined with a chic Parisian Modern aesthetic, this exceptional property offers 4 bedrooms, 4.5 bathrooms, and a versatile den/office across two beautifully appointed residences, ideal for owner-occupants, multigenerational living, or investors. 239 11th Avenue features 2 bedrooms, 2 bathrooms, inviting living and dining spaces, a stylish kitchen, and a balcony. 241 11th Avenue offers 2 bedrooms, 2.5 bathrooms, a flexible den/home office, and elegant living spaces. Thoughtfully curated interiors showcase premium Thermador appliances, a built-in coffee machine, and a luxurious walk-in wardrobe, blending everyday comfort with refined design. Both residences feature in-unit laundry, while major improvements include a new roof and upgraded electrical panel. A spacious, flat backyard provides the perfect setting for outdoor entertaining, relaxation, or gardening. An exceptional opportunity to experience timeless elegance, modern functionality, and sophisticated San Francisco living.",
+  "neighborhoods": "Potrero Hill, Southeast San Francisco",
+  "description_text": "Exceptional upside potential in Potrero Hill. This home sits on a huge 5,800 sq. ft. parcel along with the adjacent property located at 1101 Rhode Island St (APN# 4159-051). Both properties must be sold together. 1101 Rhode Island is listed separately with Listing Price $1,275,000. These two detached homes with separate addresses and separate APNs offer a rare opportunity for developers, contractors, investors, owner-users, multi-generational living, or buyers with vision seeking long-term value creation. This spacious home features 2 bedrooms, 2 baths, a living room, kitchen, family room, and a rear narrow room, all conveniently located on a single level. Additional features include very high ceilings, tall windows, abundant natural light, a rear patio, an unfinished basement, and views toward Sutro Tower. Both homes (1107 and 1101 Rhode Island St) are in livable condition but would benefit from cosmetic updating for owner-occupants. These homes are ideally located within walking distance of Zuckerberg San Francisco General Hospital, Muni transit, and with convenient access to Whole Foods, restaurants, Downtown SF, and Highways 101 and 280, providing easy access East Bay and South Bay. This is a once-in-a-lifetime opportunity. Buyers are advised to conduct their own investigations regarding development potential and the highest and best use of the property. Build or Renovate and They Will Come.",
   "tags": [
-   "fireplace",
-   "new_construction",
-   "pets_allowed",
-   "two_or_more_stories",
-   "garage_1_or_more",
-   "big_yard",
-   "new_roof",
-   "walk_in_closet",
-   "balcony",
-   "home_office",
-   "office",
-   "den_or_office",
-   "den",
-   "groundscare"
+   "city_view",
+   "community_outdoor_space",
+   "community_security_features",
+   "view",
+   "washer_dryer",
+   "basement",
+   "single_story",
+   "high_ceiling",
+   "views",
+   "family_room",
+   "patio",
+   "medicalcare"
   ],
   "details": [
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 4"
+     "Bedrooms: 2"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 5",
+     "Family Room Level: Main",
+     "Living Room Level: Main",
+     "Living Room Features: View",
+     "Basement Description: Unfinished"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Full Bathrooms: 4",
-     "1/2 Bathrooms: 1"
+     "Total Bathrooms: 2",
+     "Full Bathrooms: 2",
+     "Primary Bathroom Features: Tub, Window",
+     "Bathroom 1 Features: Tub, Window"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Dryer"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
-     "Fireplace Features: LivingRoom",
-     "Heating Features: Gas",
-     "Number of Fireplaces: 1"
+     "Heating Features: Gas, Wall Furnace",
+     "Heating: Yes"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Flooring: Carpet, Linoleum"
     ]
    },
    {
     "category": "Kitchen and Dining",
     "text": [
-     "Dining Room Description: DiningAreainLivingRoom"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Family Room Description: SeparateFamilyRoom"
+     "Kitchen Level: Main"
     ]
    },
    {
     "category": "Land Info",
     "text": [
-     "Lot Size Acres: 0.0687787",
-     "Lot Size Source: Assessor",
-     "Lot Size Square Feet: 2996"
+     "Shape Regular",
+     "Lot Description: Shape Regular",
+     "Lot Size Acres: 0.0573",
+     "Topography: Lot Sloped, Upslope",
+     "Lot Size Square Feet: 2496"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Fencing: Fenced",
+     "Patio And Porch Features: Uncovered Patio",
+     "Patio: Yes"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
-     "Garage Spaces: 1",
-     "Parking Features: AttachedGarage"
+     "Open Parking: No"
     ]
    },
    {
-    "category": "Homeowners Association",
+    "category": "Home Features",
     "text": [
-     "Association: No",
-     "Calculated Total Monthly Association Fees: 0"
-    ]
-   },
-   {
-    "category": "School Information",
-    "text": [
-     "Elementary School: SanFranciscoUnified",
-     "Elementary School District: SanFranciscoUnified",
-     "High School: SanFranciscoUnified",
-     "High School District: SanFranciscoUnified"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Standard",
-     "Source Listing Status: Active",
-     "County: SanFrancisco",
-     "Cross Street: California",
-     "Source Property Type: Residential",
-     "Area: InnerRichmond",
-     "Source Neighborhood: InnerRichmond",
-     "Parcel Number: 1422-008",
-     "Postal City: SanFrancisco",
-     "Zoning: RM1"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 2579",
-     "Year Built: 1905",
-     "Foundation Details: Slab",
-     "New Construction: Yes",
-     "Property Age: 121",
-     "Roof: Bitumen",
-     "Levels or Stories: 3",
-     "Year Built Details: 2",
-     "Year Built Source: Assessor"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Sewer: PublicSewer",
-     "PublicUtilities",
-     "WaterPublic",
-     "Water Source: Public"
-    ]
-   }
-  ],
-  "hoa_fee": 0,
-  "mortgage_monthly_payment": 20911,
-  "assigned_schools": [
-   {
-    "name": "Sutro Elementary School",
-    "distance_in_miles": 0.1,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5"
-    ],
-    "rating": 7
-   },
-   {
-    "name": "Olympia Institute",
-    "distance_in_miles": 0.1,
-    "education_levels": [
-     "middle",
-     "high"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "6",
-     "7",
-     "8",
-     "9",
-     "10",
-     "11"
-    ],
-    "rating": null
-   },
-   {
-    "name": "Roosevelt Middle School",
-    "distance_in_miles": 0.6,
-    "education_levels": [
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 8
-   },
-   {
-    "name": "S.F. County Special Education School",
-    "distance_in_miles": 0.9,
-    "education_levels": [
-     "elementary",
-     "middle",
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": null
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-12-02",
-    "event_name": "Listed",
-    "price": 3099000,
-    "source_name": "MLSListings"
-   },
-   {
-    "date": "1971-07-15",
-    "event_name": "Sold",
-    "price": 43500,
-    "source_name": "Public Record"
-   }
-  ],
-  "local_flood_score": 1,
-  "local_flood_severity": "minimal",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 2,
-  "local_heat_severity": "Minor",
-  "local_wind_score": 1,
-  "local_wind_severity": "Minimal",
-  "local_air_score": 7,
-  "local_air_severity": "Severe",
-  "estimates_current": [
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 1476300,
-    "estimate_high": 1757200,
-    "estimate_low": 1195500,
-    "date": "2026-11-09"
-   },
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 2103000,
-    "estimate_high": 2944200,
-    "estimate_low": 1261800,
-    "date": "2026-10-14"
-   },
-   {
-    "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 1243507,
-    "estimate_high": 1492208,
-    "estimate_low": 994805,
-    "date": "2026-11-25"
-   }
-  ],
-  "_search": "San Francisco, CA"
- },
- {
-  "property_id": "2000497841",
-  "listing_id": "3004062796",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/102-3rd-Ave_San-Francisco_CA_94118_M20004-97841",
-  "list_price": 5500000,
-  "last_sold_price": 4520000,
-  "last_sold_date": "2022-02-22",
-  "list_date": "2026-12-02T00:26:39Z",
-  "days_on_market": 1,
-  "photo_count": 43,
-  "address_line": "102 3rd Ave",
-  "address_city": "San Francisco",
-  "address_state": "California",
-  "address_state_code": "CA",
-  "address_postal_code": "94118",
-  "address_lat": 37.786614,
-  "address_lon": -122.461181,
-  "county_name": "San Francisco",
-  "county_fips": "06075",
-  "beds": 4,
-  "baths": 5,
-  "baths_full": 3,
-  "baths_half": 2,
-  "baths_consolidated": "3.5+",
-  "sqft": 2625,
-  "lot_sqft": 2065,
-  "year_built": 1902,
-  "property_type": "single_family",
-  "source_name": "SanFrancisco",
-  "source_type": "mls",
-  "source_listing_id": "426175941",
-  "primary_agent_name": "Ted Bartlett",
-  "primary_agent_email": "ted@bartlettre.com",
-  "primary_agent_phone": "4152500711",
-  "primary_office_name": "Compass",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Ted Bartlett",
-    "email": "ted@bartlettre.com",
-    "fulfillment_id": "1366260",
-    "office": {
-     "name": "Compass"
-    },
-    "phones": [
-     {
-      "number": "4152500711",
-      "type": "Office"
-     }
-    ]
-   },
-   {
-    "type": "co_seller",
-    "name": "Ted Bartlett",
-    "email": "ted@bartlettre.com",
-    "fulfillment_id": "1366260",
-    "office": {
-     "name": "Compass"
-    },
-    "phones": [
-     {
-      "number": "4152500711",
-      "type": "Office"
-     }
-    ]
-   }
-  ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m1666099436s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3770069317s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3568242933s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3482773274s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m480481662s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m957589909s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3795034621s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3608358782s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m1022161957s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3650462448s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m596349273s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2064765782s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m515216532s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2332353886s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m1107210631s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3599340224s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2602081690s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2965123101s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m1154338701s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m160050313s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3255050841s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m496491667s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3969225418s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m1717078773s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3546769666s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2621817489s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2816673212s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3128173288s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2806343231s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3151147671s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2027448736s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2050851293s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2290047504s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m570094133s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3129691770s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2906494802s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2496407220s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2889276895s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m4055549581s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m280348324s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m3116128121s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m808654828s.jpg",
-   "http://ap.rdcpix.com/0c61c9e325f46479b480fc483e0a3dfel-m2901682758s.jpg"
-  ],
-  "scraped_at": "2026-12-03T00:28:32Z",
-  "price_per_sqft": 2095,
-  "address_country": "USA",
-  "neighborhoods": "Presidio Terrace, Northwest San Francisco",
-  "description_text": "First Showing TODAY 4-5pm ONLY. Perfectly positioned at the intersection of San Francisco's coveted Lake Street District and Presidio Heights neighborhoods, 102 3rd Avenue offers the best of both worlds: completely taken down to the studs and thoughtfully rebuilt in 2021, this exceptional residence seamlessly blends timeless San Francisco character with the craftsmanship, comfort, and the modern conveniences of new construction. The bright, open floor plan is designed for both effortless everyday living and entertaining. At its heart is a chef-inspired kitchen featuring a Sub-Zero refrigerator, Wolf range, and exquisite Calacatta Italian marble surfaces. Custom cabinetry and closets provide beautiful, functional storage throughout, while herringbone white oak floors with radiant heating bring warmth and elegance to the home. Premium Marvin windows and doors complete the thoughtfully curated finishes. The upper level features three bedrooms, including a luxurious primary suite, along with a patio with views of Twin Peaks an ideal layout that keeps the home's main sleeping quarters together. The lower level offers exceptional flexibility, with a fourth en-suite bedroom, additional living space, and a kitchenette, perfect for guests, extended family, or a private retreat. This level opens directly onto a charming outdoor patio, creating a seamless connection between indoor and outdoor living. Beyond its beautiful finishes, the home was extensively rebuilt with a new foundation, roof, sewer, and electrical system, offering turnkey modern construction in one of San Francisco's most established neighborhoods. Additional upgrades include a tankless water heater, CAT 5 wiring, electric vehicle charger, and whole-house fire sprinkler system. A rare opportunity to enjoy the character of a classic San Francisco home, the quality of a comprehensive modern rebuild, and an exceptional location where vibrant neighborhood living meets the natural beauty of the Presidio.",
-  "tags": [
-   "garage_1_or_more",
-   "two_or_more_stories",
-   "open_floor_plan",
-   "floor_plan",
-   "ensuite",
-   "views",
-   "lake",
-   "chefs_kitchen",
-   "open_concept_floor_plan",
-   "den",
-   "patio"
-  ],
-  "details": [
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 4"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 7"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 5",
-     "Full Bathrooms: 3",
-     "1/2 Bathrooms: 2"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Attached Garage: Yes",
-     "Open Parking: No",
-     "Parking Features: Attached, Inside Entrance, Independent, On Site (Single Family Only)",
-     "Parking Total: 1"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Lot Size Acres: 0.0474",
-     "Lot Size Square Feet: 2065"
+     "View: City Lights",
+     "Security Features: Carbon Monoxide Detector(s), Smoke Detector(s)"
     ]
    },
    {
@@ -585,14 +201,14 @@
     "text": [
      "Source Listing Status: Active",
      "County: San Francisco",
-     "Cross Street: Lake Street",
+     "Cross Street: 23rd St",
      "Disclaimer: Information is not verified or guaranteed and is subject to change. Offers of compensation are made exclusively to Participants of the MLS and their data-share partners where the subject listing is filed. Copyright (C)2026 SFAR MLS and Rapattoni Corp. All rights reserved.",
-     "List Price Low: 5500000",
+     "List Price Low: 1225000",
      "Source Property Type: Residential",
-     "Area: SF District 1",
-     "MLS Area Minor: Lake Street",
-     "Source Neighborhood: SF District 1",
-     "Parcel Number: 1362039",
+     "Area: SF District 9",
+     "MLS Area Minor: Potrero Hill",
+     "Source Neighborhood: SF District 9",
+     "Parcel Number: 4159050A",
      "Property Subtype: Single Family Residence"
     ]
    },
@@ -605,27 +221,36 @@
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 2625",
-     "Year Built: 1902",
-     "Building Area Source: Graphic Artist",
-     "Building Area Total: 2625",
+     "Total Square Feet Living: 0",
+     "Year Built: 1900",
+     "Building Area Source: Not Available",
      "Building Area Units: Square Feet",
+     "Construction Materials: Vinyl Siding",
      "Entry Level: 0",
-     "Living Area Source: Graphic Artist",
+     "Living Area Source: Not Available",
      "Living Area Units: Square Feet",
-     "Property Age: 124",
+     "Property Age: 126",
+     "Property Attached: No",
      "Levels or Stories: 0",
      "Elevation Units: Feet",
      "Year Built Source: Assessor Auto-Fill"
     ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Sewer: Public Sewer",
+     "Public",
+     "Water Source: Public"
+    ]
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 37113,
+  "mortgage_monthly_payment": 8297,
   "assigned_schools": [
    {
-    "name": "Sutro Elementary School",
-    "distance_in_miles": 0.6,
+    "name": "King (Starr) Elementary School",
+    "distance_in_miles": 0.2,
     "education_levels": [
      "elementary"
     ],
@@ -638,27 +263,44 @@
      "4",
      "5"
     ],
-    "rating": 7
+    "rating": 6
    },
    {
-    "name": "Presidio Hill School",
+    "name": "Seneca Center",
     "distance_in_miles": 0.3,
+    "education_levels": [
+     "elementary",
+     "middle",
+     "high"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Mission Preparatory School",
+    "distance_in_miles": 0.4,
     "education_levels": [
      "elementary",
      "middle"
     ],
-    "funding_type": "private",
-    "grades": null,
-    "rating": null
-   },
-   {
-    "name": "Roosevelt Middle School",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "middle"
-    ],
     "funding_type": "public",
     "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
      "6",
      "7",
      "8"
@@ -666,8 +308,8 @@
     "rating": 8
    },
    {
-    "name": "Wallenberg (Raoul) Traditional High School",
-    "distance_in_miles": 0.9,
+    "name": "Downtown High School",
+    "distance_in_miles": 0.4,
     "education_levels": [
      "high"
     ],
@@ -678,38 +320,433 @@
      "11",
      "12"
     ],
-    "rating": 7
+    "rating": 1
    }
   ],
   "property_history": [
    {
-    "date": "2026-12-02",
+    "date": "2026-11-24",
     "event_name": "Listed",
-    "price": 5500000,
+    "price": 1225000,
     "source_name": "SanFrancisco"
    },
    {
-    "date": "2022-02-22",
-    "event_name": "Sold",
-    "price": 4520000,
+    "date": "2026-05-28",
+    "event_name": "Listing removed",
+    "price": 0,
     "source_name": "SanFrancisco"
    },
    {
-    "date": "2022-01-28",
+    "date": "2026-05-27",
     "event_name": "Listed",
-    "price": 4250000,
+    "price": 1275000,
+    "source_name": "SanFrancisco"
+   }
+  ],
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 2423000,
+    "estimate_high": 2883400,
+    "estimate_low": 1962600,
+    "date": "2026-10-14"
+   }
+  ],
+  "_search": "Potrero Hill, San Francisco, CA"
+ },
+ {
+  "property_id": "2600459919",
+  "listing_id": "3003577116",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/1027-Rhode-Island-St_San-Francisco_CA_94107_M26004-59919",
+  "list_price": 1550000,
+  "last_sold_price": 333000,
+  "last_sold_date": "1989-06-27",
+  "list_date": "2026-11-12T21:04:16Z",
+  "days_on_market": 20,
+  "photo_count": 71,
+  "address_line": "1027 Rhode Island St",
+  "address_city": "San Francisco",
+  "address_state": "California",
+  "address_state_code": "CA",
+  "address_postal_code": "94107",
+  "address_lat": 37.756053,
+  "address_lon": -122.401409,
+  "county_name": "San Francisco",
+  "county_fips": "06075",
+  "beds": 3,
+  "baths": 2,
+  "baths_full": 2,
+  "baths_consolidated": "2",
+  "sqft": 2218,
+  "lot_sqft": 2496,
+  "year_built": 1913,
+  "garage": 1,
+  "property_type": "single_family",
+  "source_name": "SanFrancisco",
+  "source_type": "mls",
+  "source_listing_id": "426176009",
+  "primary_agent_name": "Cheryl Bower",
+  "primary_agent_email": "cheryl@cbower.com",
+  "primary_agent_phone": "4159993450",
+  "primary_office_name": "Compass",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Cheryl Bower",
+    "email": "cheryl@cbower.com",
+    "fulfillment_id": "921695",
+    "office": {
+     "name": "Compass"
+    },
+    "phones": [
+     {
+      "number": "4159993450",
+      "type": "Mobile"
+     }
+    ]
+   }
+  ],
+  "photo_urls": [
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2840100902s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1530029518s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2511500407s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1740419101s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2216183780s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m3573485276s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1652903056s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2146537516s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m51995609s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1087539216s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2739375000s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m3792450007s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2495875362s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m780363105s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1821577777s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m209040452s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1461825816s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1238174936s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m129077002s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m952127561s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1881977350s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1702002427s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1572508615s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m3758007232s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2340049036s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m625168071s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1392975504s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1171907162s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m212757975s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2343484996s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2820181832s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m269639524s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1136464319s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2695264847s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m3765274119s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m175458182s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1385156144s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1121916220s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2532696690s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2933323290s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1407360091s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m257379977s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2751831348s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2724428751s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m659803825s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m3111979499s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2608907510s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1722682684s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2598850378s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2963917982s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m3259955726s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m339650846s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2440521766s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m3145445759s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m4269116485s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2408522413s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m3295401313s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m161962147s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1011691653s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2411278715s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2888094109s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1587872547s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2191104644s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m4026801891s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2093273849s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1972767076s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m2060191923s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m1154852869s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m610799824s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m460257701s.jpg",
+   "http://ap.rdcpix.com/4eab9c940cbbc1109a29bf1b72726eb9l-m3092044569s.jpg"
+  ],
+  "scraped_at": "2026-12-03T02:47:44Z",
+  "price_per_sqft": 699,
+  "address_country": "USA",
+  "neighborhoods": "Potrero Hill, Southeast San Francisco",
+  "stories": 3,
+  "description_text": "Enjoy Potrero Hill living in this charming home with western and southern city views, classic architectural details, and a versatile multi-level floor plan. The main level features two street-facing bedrooms with city views, a beautifully renovated bathroom with soaring ceilings and skylight & an inviting living room with an adjacent dining room. The spacious kitchen offers modern appliances, a peninsula with seating, an adjoining casual dining are and laundry closet. A flat rear yard and expansive deck offer easy indoor-outdoor living. There is an upper attic suite unwarranted with additional city views , skylights, and a spacious bathroom with a soaking tub. The lower level offers an unwarranted guest space with a separate entrance, kitchenette, and bathroom. Interior stairs connect this level to the main residence, offering flexibility for a variety of uses. A separate basement storage area and dedicated workshop room add exceptional utility. A one-car garage completes the home. Enjoy convenient access to restaurants, cafs, and shops along 18th Street, plus nearby Whole Foods Market. Explore Dogpatch, catch events at Chase Center, and reach UCSF Mission Bay with ease. Nearby Muni, Caltrain, BART, and Highways 101 and 280 provide connections throughout San Francisco, the Peninsula, SFO, and the greater Bay Area.",
+  "tags": [
+   "city_view",
+   "community_outdoor_space",
+   "dining_room",
+   "dishwasher",
+   "fireplace",
+   "laundry_room",
+   "view",
+   "basement",
+   "two_or_more_stories",
+   "garage_1_or_more",
+   "modern_kitchen",
+   "large_kitchen",
+   "high_ceiling",
+   "big_bathroom",
+   "floor_plan",
+   "views",
+   "den",
+   "soaking_tub",
+   "shopping"
+  ],
+  "details": [
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 3"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 8",
+     "Attic",
+     "Bathroom",
+     "Bonus Room",
+     "Dining Room",
+     "Guest Quarters",
+     "Living Room",
+     "Storage",
+     "Workshop",
+     "Living Room Level: Main",
+     "Living Room Features: Deck Attached",
+     "Basement Description: Partial"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 2",
+     "Full Bathrooms: 2"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Dishwasher",
+     "Free-Standing Gas Range",
+     "Free-Standing Refrigerator",
+     "Microwave",
+     "Laundry Features: In Kitchen, Laundry Closet"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Breakfast Area",
+     "Skylight(s)",
+     "Dining Room Level: Main",
+     "Kitchen Features: Breakfast Area,Skylight(s)",
+     "Kitchen Level: Main"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Fireplace Features: Living Room",
+     "Number of Fireplaces: 1"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Fencing: Back Yard",
+     "Patio And Porch Features: Uncovered Deck",
+     "Deck: Yes"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Covered Spaces: 1",
+     "Garage Spaces: 1",
+     "Open Parking: No",
+     "Parking Features: Size Limited, Independent, On Site (Single Family Only)",
+     "Parking Total: 1"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Size Acres: 0.0573",
+     "Lot Size Square Feet: 2496"
+    ]
+   },
+   {
+    "category": "Home Features",
+    "text": [
+     "View: City, San Francisco"
+    ]
+   },
+   {
+    "category": "Rental Info",
+    "text": [
+     "Existing Lease Type: Net",
+     "Leasable Area Units: Square Feet"
+    ]
+   },
+   {
+    "category": "Homeowners Association",
+    "text": [
+     "Association: No",
+     "Calculated Total Monthly Association Fees: 0",
+     "Senior Community: No"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Source Listing Status: Active",
+     "County: San Francisco",
+     "Cross Street: 22nd St.",
+     "Disclaimer: Information is not verified or guaranteed and is subject to change. Offers of compensation are made exclusively to Participants of the MLS and their data-share partners where the subject listing is filed. Copyright (C)2026 SFAR MLS and Rapattoni Corp. All rights reserved.",
+     "List Price Low: 1550000",
+     "Source Property Type: Residential",
+     "Area: SF District 9",
+     "MLS Area Minor: Potrero Hill",
+     "Source Neighborhood: SF District 9",
+     "Parcel Number: 4159054",
+     "Property Subtype: Single Family Residence"
+    ]
+   },
+   {
+    "category": "Farm Info",
+    "text": [
+     "Irrigation Water Rights: No"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 2218",
+     "Year Built: 1913",
+     "Building Area Source: Graphic Artist",
+     "Building Area Total: 2218",
+     "Building Area Units: Square Feet",
+     "Entry Level: 0",
+     "Living Area Source: Graphic Artist",
+     "Living Area Units: Square Feet",
+     "Property Age: 113",
+     "Property Attached: Yes",
+     "Property Condition: Updated/Remodeled",
+     "Levels or Stories: 3",
+     "Elevation Units: Feet",
+     "Year Built Source: Assessor Auto-Fill"
+    ]
+   }
+  ],
+  "hoa_fee": 0,
+  "mortgage_monthly_payment": 10499,
+  "assigned_schools": [
+   {
+    "name": "King (Starr) Elementary School",
+    "distance_in_miles": 0.2,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "rating": 6
+   },
+   {
+    "name": "Seneca Center",
+    "distance_in_miles": 0.3,
+    "education_levels": [
+     "elementary",
+     "middle",
+     "high"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Downtown High School",
+    "distance_in_miles": 0.4,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 1
+   },
+   {
+    "name": "S.F. International High School",
+    "distance_in_miles": 0.4,
+    "education_levels": [
+     "middle",
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 2
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-11-12",
+    "event_name": "Listed",
+    "price": 1550000,
     "source_name": "SanFrancisco"
    },
    {
-    "date": "2020-07-31",
+    "date": "1989-06-27",
     "event_name": "Sold",
-    "price": 1575000,
+    "price": 333000,
     "source_name": "Public Record"
    },
    {
-    "date": "1980-01-01",
+    "date": "1979-01-01",
     "event_name": "Sold",
-    "price": 129000,
+    "price": 87500,
     "source_name": "Public Record"
    }
   ],
@@ -721,7 +758,7 @@
   "local_heat_severity": "Minor",
   "local_wind_score": 1,
   "local_wind_severity": "Minimal",
-  "local_air_score": 7,
+  "local_air_score": 8,
   "local_air_severity": "Severe",
   "estimates_current": [
    {
@@ -729,32 +766,32 @@
      "name": "Quantarium",
      "type": "quantarium"
     },
-    "estimate": 5590090,
-    "estimate_high": 6372702,
-    "estimate_low": 4807477,
+    "estimate": 1480356,
+    "estimate_high": 1746820,
+    "estimate_low": 1213891,
     "date": "2026-11-25"
-   },
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 4705400,
-    "estimate_high": 6016900,
-    "estimate_low": 3394000,
-    "date": "2026-11-09"
    },
    {
     "source": {
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 5085000,
-    "estimate_high": 5847800,
-    "estimate_low": 4322300,
+    "estimate": 1673000,
+    "estimate_high": 2158200,
+    "estimate_low": 1187800,
     "date": "2026-10-14"
+   },
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 1438000,
+    "estimate_high": 1785200,
+    "estimate_low": 1090800,
+    "date": "2026-11-09"
    }
   ],
-  "_search": "San Francisco, CA"
+  "_search": "Potrero Hill, San Francisco, CA"
  }
 ]
