@@ -1,205 +1,197 @@
 [
  {
-  "id": "95916051",
-  "url": "https://www.rightmove.co.uk/properties/95916051",
-  "channel": "RENT",
-  "propertyTitle": "1 bedroom apartment",
-  "displayAddress": "The Mount, LS9",
-  "postcode": "LS9 8GS",
-  "outcode": "LS9",
-  "price": 895,
-  "priceCurrency": "GBP",
-  "priceFrequency": "PER_MONTH",
-  "priceDisplay": "£895 pcm",
-  "priceQualifier": null,
-  "propertyType": "Apartment",
-  "propertySubType": "Apartment",
-  "bedrooms": 1,
-  "bathrooms": 0,
-  "tenure": null,
-  "sizeSqFt": null,
-  "latitude": 53.79405,
-  "longitude": -1.52585,
-  "listingStatus": "AVAILABLE",
-  "listedDate": "2026-11-27",
-  "listingUpdateReason": "new",
-  "listingUpdateDate": "2026-11-27T13:05:06Z",
-  "addedOrReduced": "Added on 27/11/2026",
-  "availableFrom": "2026-11-27T00:00:00Z",
-  "soldDate": null,
-  "description": "Welcome to your new home! This stunning fully furnished modern apartment is now available for rent. Featuring 1 spacious bedroom, this apartment is perfect for professionals or individuals looking for comfort and convenience.\n\nKey Features:\nAbundant Natural Light: Enjoy bright and airy living spaces throughout the apartment, thanks to large windows that invite the sunshine in.\n\nOpen Plan Living: The contemporary design includes a built-in kitchen seamlessly integrated into the living area, creating a perfect space for entertaining or relaxing.\n\nFully Furnished: Move in hassle-free with stylish furniture and modern appliances already in place.\n\nPrime Location: Located just a short distance from Leeds city centre, you’ll have easy access to shops, restaurants, and local amenities.\n\nDon’t miss out on this fantastic opportunity to live in a beautifully designed apartment in a vibrant area! Schedule a viewing today! Council Tax Band:  Holding Deposit: £206.00",
-  "keyFeatures": [
-   "FULLY FURNISHED OR UNFURNISHED",
-   "WALKING DISTANCE TO THE CITY CENTRE",
-   "SPACIOUS, LIGHT-FILLED LIVING AREA",
-   "INTEGRATED KITCHEN APPLIANCES",
-   "SECURE ENTRY SYSTEM",
-   "PET-FRIENDLY"
-  ],
-  "images": [
-   "https://media.rightmove.co.uk/property-photo/6fa704e1e/95916051/6fa704e1e3a1b687a7e22add440bac91.png",
-   "https://media.rightmove.co.uk/property-photo/9916054e7/95916051/9916054e719307049d24623e25e0b880.png",
-   "https://media.rightmove.co.uk/property-photo/dc1f73deb/95916051/dc1f73deb43295c190e14413d37ef380.png",
-   "https://media.rightmove.co.uk/property-photo/debd20a07/95916051/debd20a071dbf62b6bf413dcf66ac2ea.png"
-  ],
-  "floorplans": [],
-  "imageCount": 4,
-  "floorplanCount": 0,
-  "isPremiumListing": false,
-  "isFeaturedListing": true,
-  "isAuction": false,
-  "isNewHome": false,
-  "isStudent": false,
-  "agentName": "William H. Brown Lettings, Headingley",
-  "agentBranchName": "Headingley",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/William-H-Brown-Lettings/Headingley-50819.html",
-  "agentLogoUrl": null,
-  "agentPhone": "0113 519 0728",
-  "councilTaxIncluded": false,
-  "nearestStations": [
-   {
-    "name": "Leeds Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 0.87
-   },
-   {
-    "name": "Burley Park Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 2.47
-   },
-   {
-    "name": "Cottingley Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 3.12
-   }
-  ],
-  "propertyFeatures": {},
-  "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/ls9-8gs.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E787&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
-  "scrapedAt": "2026-12-03T00:10:59.993Z",
-  "_search": "Leeds"
- },
- {
-  "id": "96098670",
-  "url": "https://www.rightmove.co.uk/properties/96098670",
+  "id": "96132330",
+  "url": "https://www.rightmove.co.uk/properties/96132330",
   "channel": "RENT",
   "propertyTitle": "1 bedroom flat",
-  "displayAddress": "8 Holly Bank, Leeds",
-  "postcode": "LS6 4DJ",
-  "outcode": "LS6",
-  "price": 925,
+  "displayAddress": "St Michaels Place, Brighton, East Sussex",
+  "postcode": "BN1 3FU",
+  "outcode": "BN1",
+  "price": 1250,
   "priceCurrency": "GBP",
   "priceFrequency": "PER_MONTH",
-  "priceDisplay": "£925 pcm",
+  "priceDisplay": "£1,250 pcm",
   "priceQualifier": null,
   "propertyType": "Flat",
   "propertySubType": "Flat",
   "bedrooms": 1,
-  "bathrooms": 1,
+  "bathrooms": null,
   "tenure": null,
   "sizeSqFt": null,
-  "latitude": 53.824207,
-  "longitude": -1.58003,
+  "latitude": 50.82806,
+  "longitude": -0.1497,
   "listingStatus": "AVAILABLE",
-  "listedDate": "2026-12-03T00:00:14Z",
+  "listedDate": "2026-12-03T18:10:01Z",
   "listingUpdateReason": "new",
-  "listingUpdateDate": "2026-12-03T00:06:07Z",
-  "addedOrReduced": "Added today",
-  "availableFrom": "2026-12-07T00:00:00Z",
+  "listingUpdateDate": "2026-12-03T18:15:07Z",
+  "addedOrReduced": "Added yesterday",
+  "availableFrom": "2027-01-23T00:00:00Z",
   "soldDate": null,
-  "description": "Available NOW - A VERY SOUGHT-AFTER and GOOD SIZED ONE BEDROOMED GARDEN APARTMENT IN A SUBSTANTIAL & CHARACTERFUL STONE PROPERTY IN PRIME CENTRAL HEADINGLEY!\r\n\r\nSituated in a truly fantastic position, with numerous local amenities, shopping, bars & restaurants right on the doorstep! It is highly convenient for easy access to the City Centre and the ring road & major road networks. If offers a light & airy apartment with a private entrance, comes fully furnished and has with shared communal parking to the rear. In brief comprises; an open plan living kitchen/lounge, a double bedroom and a spacious modern bathroom and wc.\r\n\r\nThe flat is due to be upgraded in between tenancies to include new floors, and brand new PIV ventilation unit and new bathroom tiles or shower boards.  \r\n\r\nIdeal for all professionals, single or couples and WE STRONGLY URGE EARLY INTERNAL INSPECTION TO AVOID DISAPPOINTMENT!\r\n\r\nPlease note the flat is furnished apart from there is no mattress or bed provided.\r\n\r\nA deposit of £1000 will be required which has to be registered with an approved Scheme within 30 days of initial payment. A holding deposit of £100 is required when making an application. If the application is approved, the holding deposit will go towards the first month's rent payment.",
+  "description": "The property comprises a bay fronted west facing lounge/diner, separate kitchen with appliances, double bedroom and bathroom with shower.\r\n\r\nSome furnishings negotiable.",
   "keyFeatures": [
-   "Available NOW ",
-   "Spacious, Light &amp; Airy Garden Apartment ",
-   "One Bedroomed in Beautiful Stone Conversion  ",
-   "'Prime' Central Headingley Location  ",
-   "Shared Parking &amp; Mostly Furnished ",
-   "Ideal for Single or Couples",
-   "EPC RATING C"
+   "One bedroom flat",
+   "2nd floor flat",
+   "Close to Seven Dials",
+   "Lounge - Separate kitchen",
+   "Double bedroom",
+   "Bathroom with Shower",
+   "Available to rent from 23rd January"
   ],
   "images": [
-   "https://media.rightmove.co.uk/property-photo/cb699e8af/96098670/cb699e8af4fccd7348fa7166988921af.jpeg",
-   "https://media.rightmove.co.uk/property-photo/f8d1b4b33/96098670/f8d1b4b33c2424c6f6fdb2c66378c6d0.jpeg",
-   "https://media.rightmove.co.uk/property-photo/a93bb3da1/96098670/a93bb3da1f3975eabaefa98e8306b255.jpeg",
-   "https://media.rightmove.co.uk/property-photo/694305e46/96098670/694305e467a860175a18d162512a941f.jpeg",
-   "https://media.rightmove.co.uk/property-photo/36b253cfc/96098670/36b253cfc030f11f41dd9a7ae7a2a1f7.jpeg",
-   "https://media.rightmove.co.uk/property-photo/495a08975/96098670/495a0897587c38d0af5e185223edea3b.jpeg",
-   "https://media.rightmove.co.uk/property-photo/8061ada23/96098670/8061ada238db0f38447285cf54a49d15.jpeg",
-   "https://media.rightmove.co.uk/property-photo/9cebfd0b6/96098670/9cebfd0b65b97b7d363d20661498b721.jpeg",
-   "https://media.rightmove.co.uk/property-photo/154d3505f/96098670/154d3505fcfbc5cff6609d701f1b0002.jpeg",
-   "https://media.rightmove.co.uk/property-photo/5f72e5daf/96098670/5f72e5daf3b1db846ae681fb66e87dbe.jpeg",
-   "https://media.rightmove.co.uk/property-photo/08bb8cc60/96098670/08bb8cc6096b56abae271519547b2e4e.jpeg"
+   "https://media.rightmove.co.uk/property-photo/53b796c2b/96132330/53b796c2b8b7d8798629012d8f87ea0c.jpeg",
+   "https://media.rightmove.co.uk/property-photo/8f6d2a328/96132330/8f6d2a328635a1d4a1bde0f493b1fd38.jpeg",
+   "https://media.rightmove.co.uk/property-photo/9ad4e3678/96132330/9ad4e3678579f2d2a1ff4676ae5068e0.jpeg",
+   "https://media.rightmove.co.uk/property-photo/f0dd12ed6/96132330/f0dd12ed692b58b313c9892af68a4191.jpeg",
+   "https://media.rightmove.co.uk/property-photo/a98cd304d/96132330/a98cd304d927708cc881876aeed25901.jpeg",
+   "https://media.rightmove.co.uk/property-photo/3c8c164a7/96132330/3c8c164a7628ce91c1273ddf36d17a77.jpeg",
+   "https://media.rightmove.co.uk/property-photo/a2f667cc1/96132330/a2f667cc10095e8f2caef42231d8a2fa.jpeg",
+   "https://media.rightmove.co.uk/property-photo/c4ea74bbb/96132330/c4ea74bbb6e2befd131abd4410f4582f.jpeg",
+   "https://media.rightmove.co.uk/property-photo/f64bcb40a/96132330/f64bcb40a5efc79ec20abc12e483b109.jpeg"
   ],
   "floorplans": [],
-  "imageCount": 11,
+  "imageCount": 9,
   "floorplanCount": 0,
   "isPremiumListing": false,
   "isFeaturedListing": false,
   "isAuction": false,
   "isNewHome": false,
   "isStudent": false,
-  "agentName": "Castlehill, Headingley",
-  "agentBranchName": "Headingley",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Castlehill/Headingley-3309.html",
+  "agentName": "Clifford Sales & Lettings, Hove",
+  "agentBranchName": "Hove",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Clifford-Sales-and-Lettings/Hove-272000.html",
   "agentLogoUrl": null,
-  "agentPhone": "0113 519 8315",
-  "councilTaxBand": "A",
+  "agentPhone": "01273 110524",
+  "councilTaxBand": "B",
   "councilTaxIncluded": false,
   "nearestStations": [
    {
-    "name": "Headingley Station",
+    "name": "Brighton Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 0.72
+    "distanceMiles": 0.38
    },
    {
-    "name": "Burley Park Station",
+    "name": "London Road (Brighton) Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 0.85
+    "distanceMiles": 0.83
    },
    {
-    "name": "Kirkstall Forge Station",
+    "name": "Hove Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 1.73
+    "distanceMiles": 1.05
+   }
+  ],
+  "propertyFeatures": {},
+  "isSharedOwnership": false,
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/bn1-3fu.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E93554&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
+  "scrapedAt": "2026-12-04T00:09:54.556Z",
+  "_search": "Brighton"
+ },
+ {
+  "id": "96133731",
+  "url": "https://www.rightmove.co.uk/properties/96133731",
+  "channel": "RENT",
+  "propertyTitle": "2 bedroom terraced house",
+  "displayAddress": "Redvers Road, Brighton",
+  "postcode": "BN2 4BG",
+  "outcode": "BN2",
+  "price": 1650,
+  "priceCurrency": "GBP",
+  "priceFrequency": "PER_MONTH",
+  "priceDisplay": "£1,650 pcm",
+  "priceQualifier": null,
+  "propertyType": "Terraced",
+  "propertySubType": "Terraced",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "tenure": null,
+  "sizeSqFt": 0.01,
+  "latitude": 50.84077,
+  "longitude": -0.11908,
+  "listingStatus": "AVAILABLE",
+  "listedDate": "2026-12-03T19:54:36Z",
+  "listingUpdateReason": "new",
+  "listingUpdateDate": "2026-12-03T20:00:10Z",
+  "addedOrReduced": "Added yesterday",
+  "availableFrom": "2027-01-27T00:00:00Z",
+  "soldDate": null,
+  "description": "AVAILABLE LATE JANUARY 2027!!  Spacious centrally located two bedroom terraced house.  The property is split over two floors and consists of a spacious main living room, further dining room, two double bedrooms, tiled bathroom, modern kitchen, double glazing and GFCH throughout.  PRIVATE REAR GARDEN!!  Located off the main Lewes Road with direct bus links to both Universities and within walking distance of the City Centre, North Laines, Seafront and all amenities.  EPC – C.  Council Tax - C.",
+  "keyFeatures": [],
+  "images": [
+   "https://media.rightmove.co.uk/property-photo/5474f7da3/96133731/5474f7da309fbae34117d42e4397d11f.jpeg",
+   "https://media.rightmove.co.uk/property-photo/838665671/96133731/838665671bcfb5ffde7354744d53cd49.jpeg",
+   "https://media.rightmove.co.uk/property-photo/8b03d2661/96133731/8b03d26617716b8a6224cb3f17f43a56.jpeg",
+   "https://media.rightmove.co.uk/property-photo/cdebd5dc1/96133731/cdebd5dc198d3c19c0e540114ecabafe.jpeg",
+   "https://media.rightmove.co.uk/property-photo/883ee5ec9/96133731/883ee5ec952c9984360f5d725ff8c8c4.jpeg",
+   "https://media.rightmove.co.uk/property-photo/0233eb28d/96133731/0233eb28dcb92733b8d163017f0df8c0.jpeg",
+   "https://media.rightmove.co.uk/property-photo/bdaeac012/96133731/bdaeac0122ffffb5141efd1d3e2ed53c.jpeg"
+  ],
+  "floorplans": [],
+  "imageCount": 7,
+  "floorplanCount": 0,
+  "isPremiumListing": false,
+  "isFeaturedListing": false,
+  "isAuction": false,
+  "isNewHome": false,
+  "isStudent": false,
+  "agentName": "ISTED LETTINGS, Hove",
+  "agentBranchName": "Hove",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/ISTED-LETTINGS/Hove-287540.html",
+  "agentLogoUrl": null,
+  "agentPhone": "01273 092194",
+  "councilTaxBand": "C",
+  "councilTaxIncluded": false,
+  "nearestStations": [
+   {
+    "name": "Moulsecoomb Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 0.39
+   },
+   {
+    "name": "London Road (Brighton) Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 0.81
+   },
+   {
+    "name": "Brighton Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 1.28
    }
   ],
   "brochures": [
    {
-    "caption": "Property Brochure",
-    "url": "https://media.rightmove.co.uk/property-brochure/e030157ca/96098670/e030157cadf9969b9172b8a73fba1238.pdf"
+    "caption": "Redvers Road, Brighton",
+    "url": "https://media.rightmove.co.uk/property-brochure/bffc3f91e/96133731/bffc3f91ef433533224fcebbb5f5c3f2.pdf"
    },
    {
-    "caption": "Full Details",
-    "url": "http://www.castlehill.co.uk/index.php?option=com_eapow&format=html&task=property.getProp&pid=343322b4-3c0d-4775-80a4-f98606c34186&aid={68cb94d9-bd38-4616-9da1-993eb5de1b71}"
+    "caption": "Brochure",
+    "url": "https://www.vebra.com/details/property/35091601"
    }
   ],
   "epcGraphUrls": [
-   "https://media.rightmove.co.uk/property-epc/2a1c98d3a/96098670/2a1c98d3a55f331fa852f83ea24e9d17.pdf"
+   "https://media.rightmove.co.uk/property-epc/99c6b8d41/96133731/99c6b8d41a734c5cdf29e0e2f644f003.png"
   ],
   "propertyFeatures": {
-   "parking": [
-    "Yes"
-   ],
    "garden": [
     "Yes"
    ]
   },
   "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/ls6-4dj.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E787&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
-  "scrapedAt": "2026-12-03T00:11:02.295Z",
-  "_search": "Leeds"
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/bn2-4bg.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E93554&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
+  "scrapedAt": "2026-12-04T00:09:54.497Z",
+  "_search": "Brighton"
  }
 ]

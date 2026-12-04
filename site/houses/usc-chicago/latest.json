@@ -1,147 +1,146 @@
 {
  "country": "usc-chicago",
- "date": "2026-12-02",
- "day": 17,
+ "date": "2026-12-03",
+ "day": 18,
  "v": 3,
  "houses": [
   {
-   "id": "7789919280",
-   "img": "img/usc-chicago/2026-12-02-7789919280.jpg",
-   "title": "6 bed house",
-   "area": "Bridgeport, Chicago, IL",
+   "id": "8680679215",
+   "img": "img/usc-chicago/2026-12-03-8680679215.jpg",
+   "title": "2 bed house",
+   "area": "Far Southwest Side, Chicago, IL",
    "facts": [
-    "2,100 sq ft",
-    "6 bed",
-    "3 bath"
+    "1,470 sq ft",
+    "2 bed",
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 579000,
+   "ask": 189000,
    "mat": "sidingWhite",
-   "door": "#8C1C13",
-   "blurb": "of living space with 6 bedrooms, 3 full bathrooms, a finished lower level, and a 2-car detached garage, this home provides exceptional space and…",
-   "tr": "A forever home, until the kids leave.",
-   "src": "Century 21 Realty Associates",
-   "url": "https://www.realtor.com/realestateandhomes-detail/510-W-32nd-St_Chicago_IL_60616_M77899-19280"
+   "door": "#1F2A2E",
+   "blurb": "SOUGHT AFTER BEVERLY*** 2 story colonial style, all brick, full unfinished basement.",
+   "tr": "Price per square foot: don't do the math.",
+   "src": "Kuno Real Estate",
+   "url": "https://www.realtor.com/realestateandhomes-detail/9601-S-Charles-St_Chicago_IL_60643_M86806-79215"
   },
   {
-   "id": "7205280441",
-   "img": "img/usc-chicago/2026-12-02-7205280441.jpg",
+   "id": "9395135327",
+   "img": "img/usc-chicago/2026-12-03-9395135327.jpg",
+   "title": "4 bed house",
+   "area": "Logan Square, Chicago, IL",
+   "facts": [
+    "2,866 sq ft",
+    "4 bed",
+    "4 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1575000,
+   "mat": "sidingBlue",
+   "door": "#1B3A5C",
+   "blurb": "Completed in 2021, this extra-wide (30') 4-bedroom, 3.5-bath single-family residence occupies a quiet, tree-lined Logan Square block 0.3 miles…",
+   "tr": "A starter home with a finisher's price.",
+   "src": "Jameson Sotheby's International Realty",
+   "url": "https://www.realtor.com/realestateandhomes-detail/2205-N-Talman-Ave_Chicago_IL_60647_M93951-35327"
+  },
+  {
+   "id": "8559142778",
+   "img": "img/usc-chicago/2026-12-03-8559142778.jpg",
    "title": "2 bed condo",
    "area": "Logan Square, Chicago, IL",
    "facts": [
     "2 bed",
-    "1 bath"
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 309000,
-   "mat": "sidingBlue",
-   "door": "#1B3A5C",
-   "blurb": "Bright , Sunny, pet friendly, 2- Bedroom condo with parking, new Furnace, and kitchen backsplash.",
-   "tr": "A perfect blank canvas. The canvas is beige.",
-   "src": "CENTURY 21 Circle",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3560-W-Palmer-St-Apt-1A_Chicago_IL_60647_M72052-80441"
+   "ask": 524999,
+   "mat": "sidingSage",
+   "door": "#1F2A2E",
+   "blurb": "Welcome to 3022 W Palmer, where timeless Chicago architecture meets modern sophistication along one of Logan Square's most picturesque, tree lined…",
+   "tr": "The basement floods once a year. They call it seasonal.",
+   "src": "Chicago Properties Firm",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3022-W-Palmer-Blvd-102_Chicago_IL_60647_M85591-42778"
   },
   {
-   "id": "8233212187",
-   "img": "img/usc-chicago/2026-12-02-8233212187.jpg",
+   "id": "9430170591",
+   "img": "img/usc-chicago/2026-12-03-9430170591.jpg",
    "title": "3 bed house",
    "area": "Bridgeport, Chicago, IL",
    "facts": [
-    "2,164 sq ft",
+    "4,000 sq ft",
     "3 bed",
     "4 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 650000,
-   "mat": "sidingSage",
+   "ask": 437500,
+   "mat": "sidingYellow",
    "door": "#EFEDE6",
-   "blurb": "What an amazing home, so many extras you will not find in many homes.",
-   "tr": "You'll find somebody's old post for years.",
-   "src": "New West Realty Partners LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3438-S-Normal-Ave_Chicago_IL_60616_M82332-12187"
+   "blurb": "",
+   "tr": "The neighbors are lovely. The neighbors wrote this.",
+   "src": "GORDON REALTY CO.",
+   "url": "https://www.realtor.com/realestateandhomes-detail/Chicago_IL_60609_M94301-70591"
   },
   {
-   "id": "7520879474",
-   "img": "img/usc-chicago/2026-12-02-7520879474.jpg",
-   "title": "3 bed house",
-   "area": "Logan Square, Chicago, IL",
+   "id": "8311358869",
+   "img": "img/usc-chicago/2026-12-03-8311358869.jpg",
+   "title": "2 bed house",
+   "area": "Bridgeport, Chicago, IL",
    "facts": [
-    "2,135 sq ft",
-    "3 bed",
+    "2,200 sq ft",
+    "2 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 598000,
+   "mat": "sidingGray",
+   "door": "#4A2C5A",
+   "blurb": "Welcome to this beautifully updated and thoughtfully designed 3-bedroom, 3-bath home in the desirable Bridgeport neighborhood.",
+   "tr": "The photos were taken at golden hour. So was the price.",
+   "src": "Mango Realty Group",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3619-S-Parnell-Ave_Chicago_IL_60609_M83113-58869"
+  },
+  {
+   "id": "7978507694",
+   "img": "img/usc-chicago/2026-12-03-7978507694.jpg",
+   "title": "4 bed house",
+   "area": "Bridgeport, Chicago, IL",
+   "facts": [
+    "1,343 sq ft",
+    "4 bed",
     "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 534000,
-   "mat": "sidingYellow",
-   "door": "#0B2A4A",
-   "blurb": "Welcome to this charming 3-bedroom, 2+bath home nestled in the heart of Chicago's highly sought-after Logan Square neighborhood, offering a…",
-   "tr": "It looks expensive because it is.",
-   "src": "@properties Christie's International Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2702-N-California-Ave_Chicago_IL_60647_M75208-79474"
-  },
-  {
-   "id": "9496550699",
-   "img": "img/usc-chicago/2026-12-02-9496550699.jpg",
-   "title": "3 bed house",
-   "area": "Bridgeport, Chicago, IL",
-   "facts": [
-    "1,638 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 580000,
-   "mat": "sidingGray",
-   "door": "#5B3A2E",
-   "blurb": "Experience modern city living in this brand-new construction condo located in the heart of Bridgeport, one of Chicago's most desirable and rapidly…",
-   "tr": "The best thing about it is the address.",
-   "src": "Kale Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/545-W-31st-St-2_Chicago_IL_60616_M94965-50699"
-  },
-  {
-   "id": "9978638695",
-   "img": "img/usc-chicago/2026-12-02-9978638695.jpg",
-   "title": "3 bed house",
-   "area": "Bridgeport, Chicago, IL",
-   "facts": [
-    "1,638 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 580000,
+   "ask": 399900,
    "mat": "sidingWhite",
    "door": "#1B3A5C",
-   "blurb": "Experience modern city living in this brand-new construction condo located in the heart of Bridgeport, one of Chicago's most desirable and rapidly…",
-   "tr": "You're paying for the area. The house is a bonus.",
-   "src": "Kale Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/541-W-31st-St-4_Chicago_IL_60616_M99786-38695"
+   "blurb": "Welcome to this spacious 4-bedroom, 2-bathroom split-level home featuring a functional layout.",
+   "tr": "Nice house. The listing is doing a lot of heavy lifting.",
+   "src": "Komar Real Estate",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3618-S-Parnell-Ave_Chicago_IL_60609_M79785-07694"
   },
   {
-   "id": "7840727984",
-   "img": "img/usc-chicago/2026-12-02-7840727984.jpg",
-   "title": "6 bed house",
-   "area": "Logan Square, Chicago, IL",
+   "id": "9844094983",
+   "img": "img/usc-chicago/2026-12-03-9844094983.jpg",
+   "title": "4 bed house",
+   "area": "Far Southwest Side, Chicago, IL",
    "facts": [
-    "6,500 sq ft",
-    "6 bed",
-    "6 bath"
+    "4 bed",
+    "1 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 3750000,
+   "ask": 275000,
    "mat": "sidingBlue",
-   "door": "#EFEDE6",
-   "blurb": "Award winning, sunny Bucktown home ideally situated on an extra-wide, corner lot and built with superior RT4 zoning.",
-   "tr": "The house number is the only thing that's new.",
-   "src": "COMPASS",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1801-N-Hermitage-Ave_Chicago_IL_60622_M78407-27984"
+   "door": "#1B3A5C",
+   "blurb": "Opportunity awaits you in East Beverly!",
+   "tr": "The agent has never used the word \"small\" in their life.",
+   "src": "Keller Williams ONEChicago",
+   "url": "https://www.realtor.com/realestateandhomes-detail/10055-S-Wood-St_Chicago_IL_60643_M98440-94983"
   }
  ]
 }

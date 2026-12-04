@@ -1,148 +1,148 @@
 {
  "country": "usc-seattle",
- "date": "2026-12-02",
- "day": 17,
+ "date": "2026-12-03",
+ "day": 18,
  "v": 3,
  "houses": [
   {
-   "id": "1958075439",
-   "img": "img/usc-seattle/2026-12-02-1958075439.jpg",
+   "id": "1034346762",
+   "img": "img/usc-seattle/2026-12-03-1034346762.jpg",
+   "title": "3 bed house",
+   "area": "Stevens, Seattle, WA",
+   "facts": [
+    "1,020 sq ft",
+    "3 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 895000,
+   "mat": "sidingWhite",
+   "door": "#0B2A4A",
+   "blurb": "Single-family living in North Capitol Hill offers a rare combination of privacy, space and exceptional city access.",
+   "tr": "Fine house. Nobody writes a poem about fine.",
+   "src": "Windermere RE Greenwood",
+   "url": "https://www.realtor.com/realestateandhomes-detail/607-23rd-Ave-E_Seattle_WA_98112_M10343-46762"
+  },
+  {
+   "id": "2676142645",
+   "img": "img/usc-seattle/2026-12-03-2676142645.jpg",
+   "title": "3 bed house",
+   "area": "Ballard, Seattle, WA",
+   "facts": [
+    "1,800 sq ft",
+    "3 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 995000,
+   "mat": "sidingBlue",
+   "door": "#1F2A2E",
+   "blurb": "Beach club membership not required.",
+   "tr": "You'll love it. Your inspection won't.",
+   "src": "WRE Seattle-Eastlake",
+   "url": "https://www.realtor.com/realestateandhomes-detail/647-NW-51st-St_Seattle_WA_98107_M26761-42645"
+  },
+  {
+   "id": "9639655949",
+   "img": "img/usc-seattle/2026-12-03-9639655949.jpg",
    "title": "2 bed townhouse",
    "area": "Queen Anne, Seattle, WA",
    "facts": [
-    "2,668 sq ft",
+    "1,087 sq ft",
     "2 bed",
-    "3 bath"
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1799950,
-   "mat": "sidingWhite",
-   "door": "#8C1C13",
-   "blurb": "Welcome to the Leona Condomiums, a hidden gem in Historic Queen Anne.",
-   "tr": "Hardwood floors under the carpet. Probably.",
-   "src": "Ewing & Clark, Mercer Island",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1-Ward-St-Unit-1_Seattle_WA_98109_M19580-75439"
+   "ask": 759050,
+   "mat": "sidingSage",
+   "door": "#1B3A5C",
+   "blurb": "Located in North Queen Anne and just a walk across the bridge to Fremont - This is the quality of build buyers have been waiting for!",
+   "tr": "The drone shot is doing a lot of work here.",
+   "src": "Real Property Associates",
+   "url": "https://www.realtor.com/realestateandhomes-detail/270-Fulton-St_Seattle_WA_98109_M96396-55949"
   },
   {
-   "id": "1657664956",
-   "img": "img/usc-seattle/2026-12-02-1657664956.jpg",
+   "id": "2939812303",
+   "img": "img/usc-seattle/2026-12-03-2939812303.jpg",
+   "title": "4 bed house",
+   "area": "Queen Anne, Seattle, WA",
+   "facts": [
+    "2,820 sq ft",
+    "4 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1499000,
+   "mat": "sidingYellow",
+   "door": "#8C1C13",
+   "blurb": "Don't just dream about your quintessential Queen Anne experience, live it.",
+   "tr": "Every room is grey. Even the outside.",
+   "src": "Compass - Seattle WA",
+   "url": "https://www.realtor.com/realestateandhomes-detail/2575-5th-Ave-W_Seattle_WA_98119_M29398-12303"
+  },
+  {
+   "id": "1356576960",
+   "img": "img/usc-seattle/2026-12-03-1356576960.jpg",
+   "title": "3 bed house",
+   "area": "Queen Anne, Seattle, WA",
+   "facts": [
+    "1,780 sq ft",
+    "3 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 799000,
+   "mat": "sidingGray",
+   "door": "#B03A2E",
+   "blurb": "sweet Queen Anne classic abode!",
+   "tr": "It ticks every box on a form nobody filled in.",
+   "src": "Windermere RE Mercer Island",
+   "url": "https://www.realtor.com/realestateandhomes-detail/626-W-Emerson-St_Seattle_WA_98119_M13565-76960"
+  },
+  {
+   "id": "1973136567",
+   "img": "img/usc-seattle/2026-12-03-1973136567.jpg",
+   "title": "4 bed house",
+   "area": "Capitol Hill, Seattle, WA",
+   "facts": [
+    "7,303 sq ft",
+    "4 bed",
+    "6 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 4950000,
+   "mat": "sidingWhite",
+   "door": "#D4A017",
+   "blurb": "Tucked along one of Broadmoor's most coveted streets, this grand mid-century home is a rare glimpse into an era when architecture was designed to…",
+   "tr": "Nothing wrong with it that money can't fix.",
+   "src": "COMPASS",
+   "url": "https://www.realtor.com/realestateandhomes-detail/2222-Waverly-Way-E_Seattle_WA_98112_M19731-36567"
+  },
+  {
+   "id": "2146203976",
+   "img": "img/usc-seattle/2026-12-03-2146203976.jpg",
    "title": "4 bed house",
    "area": "Ballard, Seattle, WA",
    "facts": [
-    "1,950 sq ft",
+    "2,540 sq ft",
     "4 bed",
-    "3 bath"
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 947000,
+   "ask": 1225000,
    "mat": "sidingBlue",
-   "door": "#1B3A5C",
-   "blurb": "Soaring ceilings, graceful arches and sunshine - this 1910 Craftsman knows how to make an entrance!",
-   "tr": "You'll be paying for it every month until you're sixty.",
+   "door": "#2E6B4E",
+   "blurb": "Views, charm, livability, convenience, all in one attractive home.",
+   "tr": "Feature wall. There's always a feature wall.",
    "src": "Windermere Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1132-NW-56th-St_Seattle_WA_98107_M16576-64956"
-  },
-  {
-   "id": "2182146534",
-   "img": "img/usc-seattle/2026-12-02-2182146534.jpg",
-   "title": "5 bed house",
-   "area": "Queen Anne, Seattle, WA",
-   "facts": [
-    "3,510 sq ft",
-    "5 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 2375000,
-   "mat": "sidingSage",
-   "door": "#8C1C13",
-   "blurb": "Built in 1924 & upgraded from the inside out, this gorgeous Dutch Colonial delivers spectacular views of downtown, Lake Union, and the Cascades.",
-   "tr": "Someone put a lot of thought into this. Then stopped.",
-   "src": "Windermere Real Estate Midtown",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1603-Bigelow-Ave-N_Seattle_WA_98109_M21821-46534"
-  },
-  {
-   "id": "2961836475",
-   "img": "img/usc-seattle/2026-12-02-2961836475.jpg",
-   "title": "5 bed house",
-   "area": "Capitol Hill, Seattle, WA",
-   "facts": [
-    "3,306 sq ft",
-    "5 bed",
-    "5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 2850000,
-   "mat": "sidingYellow",
-   "door": "#8C1C13",
-   "blurb": "Thoughtfully designed for both everyday comfort and elevated entertaining, the open concept main living area showcases a spacious chef inspired…",
-   "tr": "It has a story. Ask the neighbors, they'll tell you.",
-   "src": "Pellego, Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/336-25th-Ave-E_Seattle_WA_98112_M29618-36475"
-  },
-  {
-   "id": "1239788308",
-   "img": "img/usc-seattle/2026-12-02-1239788308.jpg",
-   "title": "3 bed house",
-   "area": "Capitol Hill, Seattle, WA",
-   "facts": [
-    "2,820 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1400000,
-   "mat": "sidingGray",
-   "door": "#EFEDE6",
-   "blurb": "This 1903 Craftsman jewel box with mountain, city skyline and Space Needle views is on an excellent one-way Capitol Hill block directed away from…",
-   "tr": "Everything works. Ask what \"works\" means.",
-   "src": "Windermere Real Estate Co. ",
-   "url": "https://www.realtor.com/realestateandhomes-detail/925-12th-Ave-E_Seattle_WA_98102_M12397-88308"
-  },
-  {
-   "id": "1945873978",
-   "img": "img/usc-seattle/2026-12-02-1945873978.jpg",
-   "title": "3 bed house",
-   "area": "Queen Anne, Seattle, WA",
-   "facts": [
-    "2,620 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1450000,
-   "mat": "sidingWhite",
-   "door": "#EFEDE6",
-   "blurb": "Craftsman charm meets effortless Queen Anne living in this beautifully appointed home, ideally positioned in the heart of one of Seattle's most…",
-   "tr": "The listing says \"move-in ready\". Your moving truck disagrees.",
-   "src": "Engel & Volkers Seattle Downtown",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1625-3rd-Ave-W_Seattle_WA_98119_M19458-73978"
-  },
-  {
-   "id": "2019735259",
-   "img": "img/usc-seattle/2026-12-02-2019735259.jpg",
-   "title": "3 bed house",
-   "area": "Ballard, Seattle, WA",
-   "facts": [
-    "1,680 sq ft",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 864000,
-   "mat": "sidingBlue",
-   "door": "#5B3A2E",
-   "blurb": "Storybook Tudor Charm in the Heart of Ballard.",
-   "tr": "The agent says it won't last. Neither will your savings.",
-   "src": "COMPASS Bellevue",
-   "url": "https://www.realtor.com/realestateandhomes-detail/824-NW-57th-St_Seattle_WA_98107_M20197-35259"
+   "url": "https://www.realtor.com/realestateandhomes-detail/5807-3rd-Ave-NW_Seattle_WA_98107_M21462-03976"
   }
  ]
 }
