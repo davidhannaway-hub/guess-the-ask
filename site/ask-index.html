@@ -188,7 +188,7 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
     <p>The typical guess was 26.5% <b>below</b> the asking price. Players went under the ask on 25 of 27 homes.</p>
    </div>
   </div>
-  <div class="strip"><span class="k" style="margin:0">All 98 homes</span><b>−2.7%</b><span><b style="font-size:inherit">Early read.</b> 1,848 guesses, with at least 10 on each home. Expect these to move.</span></div>
+  <div class="strip"><span class="k" style="margin:0">All 98 homes</span><b>−2.7%</b><span>Across every home, the typical guess landed just under the ask. The split at around £500k is the story.</span></div>
   <section>
    <h2>Where the guesses landed</h2>
    <p class="sub">Ask Gap: the typical player guess compared with the asking price.</p>
@@ -215,7 +215,7 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
     <p>The typical guess was 14.1% <b>below</b> the asking rent. Players went under on 19 of 25 rentals.</p>
    </div>
   </div>
-  <div class="strip"><span class="k" style="margin:0">All 64 rentals</span><b>+5.5%</b><span><b style="font-size:inherit">Early read.</b> 513 guesses, with at least 5 on each rental. Expect these to move.</span></div>
+  <div class="strip"><span class="k" style="margin:0">All 64 rentals</span><b>+5.5%</b><span>Across every rental, the typical guess landed just over the asking rent. The split at around £2,000 a month is the story.</span></div>
   <section>
    <h2>Where the guesses landed</h2>
    <p class="sub">Ask Gap: the typical player guess compared with the asking rent.</p>
@@ -233,7 +233,7 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
   <div class="ghost" aria-hidden="true"><div style="width:62%"></div><div style="width:40%"></div><div style="width:28%"></div><div style="width:75%"></div><div style="width:48%"></div></div>
   <div class="over">
    <b>Every price band, county early signals and the full data</b>
-   <span>Coming to Ask Index Pro.</span>
+   <span id="lk">Coming to Ask Index Pro.</span>
    <a class="btn" href="#pro">Get early access</a>
   </div>
  </div>
@@ -245,6 +245,23 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
 </div></div>
 
 <main class="wrap">
+ <section id="uk-paid" hidden>
+  <h2>For agents, landlords and anyone who prices property</h2>
+  <p class="sub">Two ways to put the Ask Index to work, coming to the UK.</p>
+  <div class="duo" style="padding:0">
+   <div class="prod">
+    <span class="tag" style="align-self:flex-start;background:var(--tape)">Price Check · Coming soon</span>
+    <b>One home. What the public thinks it's worth.</b>
+    <span>Put a home for sale or to rent into the game and get a report on how players' guesses compared with your asking price.</span>
+   </div>
+   <div class="prod">
+    <span class="tag" style="align-self:flex-start">Ask Index Pro · Coming soon</span>
+    <b>The whole market, every month.</b>
+    <span>Every price band, area and trend for homes for sale and to rent.</span>
+   </div>
+  </div>
+ </section>
+
  <section id="products">
   <h2>For agents, landlords and anyone who prices property</h2>
   <p class="sub">Two ways to put the Ask Index to work.</p>
@@ -348,8 +365,8 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
   <div class="cols">
    <div>
     <h2 style="font-size:26px">How we work it out</h2>
-    <p>For each home we take the median of all player guesses and compare it with the asking price. A home counts only once it has at least 100 guesses. Guesses where the timer ran out are left out, and so are homes asking under €200k, because the game's slider starts at €150k. Rentals use the same method, counting from 30 guesses each, while the Rental Edition grows.</p>
-    <p>UK figures are an early read: a home for sale counts from 10 guesses and a rental from 5. This is a game panel, not a valuation. Players are not a representative sample of buyers, guesses are made against a short clock from a photo and a few facts, and an asking price is not a sale price. Guesses are anonymous.</p>
+    <p id="iem">For each home we take the median of all player guesses and compare it with the asking price. A home counts only once it has at least 100 guesses. Guesses where the timer ran out are left out, and so are homes asking under €200k, because the game's slider starts at €150k. Rentals use the same method, counting from 30 guesses each, while the Rental Edition grows.</p>
+    <p><span id="ukm" hidden>For each home we take the median of all player guesses and compare it with the asking price. A home for sale counts from 10 guesses and a rental from 5. Guesses where the timer ran out are left out, and so are homes for sale asking under £200k.</span> This is a game panel, not a valuation. Players are not a representative sample of buyers, guesses are made against a short clock from a photo and a few facts, and an asking price is not a sale price. Guesses are anonymous.</p>
    </div>
    <div class="press">
     <div class="k">For journalists</div>
@@ -373,8 +390,10 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
   $('c-ie').setAttribute('aria-pressed',!uk);$('c-uk').setAttribute('aria-pressed',uk);
   $('t-sale').setAttribute('aria-pressed',!rent);$('t-rent').setAttribute('aria-pressed',rent);
   $('p-sale').hidden=uk||rent;$('p-rent').hidden=uk||!rent;$('p-uk').hidden=!uk||rent;$('p-ukr').hidden=!uk||!rent;
-  /* no paid tiers on the UK view */
-  [].forEach.call(document.querySelectorAll('.locked,#products,#price-check,#pro'),function(e){e.style.display=uk?'none':''});
+  /* UK: the paid features show as coming soon, with nothing to sign up to or buy */
+  [].forEach.call(document.querySelectorAll('#price-check,#pro,#products,.locked .over a'),function(e){e.style.display=uk?'none':''});
+  $('uk-paid').hidden=!uk;$('ukm').hidden=!uk;$('iem').hidden=uk;
+  $('lk').textContent=uk?'Coming soon to the UK.':'Coming to Ask Index Pro.';
   $('h1').innerHTML=uk?(rent?'Britain thinks cheap rents are a <span class="o">steal</span> and dear ones are a <span class="u">rip-off</span>.':'Britain thinks expensive homes are a <span class="u">rip-off</span>.'):h;
   $('ledep').innerHTML=uk?'Every day, Guess the Ask players guess the price of real UK homes and rentals. This first UK read compares their typical guess with what the agent is actually asking.':l;
   $('bnat').textContent=uk?'UK':'Irish';$('bplay').href=$('hplay').href=uk?(rent?'/#rent-uk':'/#uk'):'/#ie';
