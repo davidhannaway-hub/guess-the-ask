@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Ask Index: what Ireland thinks homes are worth · Guess the Ask</title>
+<meta name="description" content="The Ask Index compares what Guess the Ask players think real Irish homes are worth with what the agent is asking. First look: homes under €500k are guessed 8.9% over the ask, homes over €500k 15.2% under.">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Ask Index: Ireland thinks cheap homes are a steal and dear ones are a rip-off">
+<meta property="og:description" content="Homes under €500k: players guessed 8.9% over the ask. €500k and up: 15.2% under.">
+<meta property="og:url" content="https://guesstheask.com/ask-index">
+<meta property="og:image" content="https://guesstheask.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<style>
+/* The Ask Index. Numbers are typed into this page by hand each month: run `node scripts/ask-index.mjs` for them. */
+:root{--ink:#121212;--mute:#5f5f5f;--line:#e7e5e1;--soft:#f4f3f0;--ask:#00A651;--over:#00804A;--under:#C2410C;--tape:#F4C300;--font:"Bricolage Grotesque",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}
+a{color:var(--ink)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ask);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{border-bottom:3px solid var(--ink)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.logo{text-decoration:none;font-size:22px;font-weight:800;letter-spacing:-.02em}
+.logo b{color:var(--ask)}
+.btn{display:inline-block;text-decoration:none;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:800;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.green{background:var(--ask)}
+.tag{display:inline-block;border:3px solid var(--ink);border-radius:8px;padding:5px 11px;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;transform:rotate(-1deg)}
+.hero{padding:48px 0 28px;display:flex;flex-direction:column;gap:16px}
+h1{margin:0;font-size:clamp(36px,6vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1.02;max-width:900px;text-wrap:balance}
+h1 .o{color:var(--over)}h1 .u{color:var(--under)}
+.lede{margin:0;font-size:19px;line-height:1.5;color:#3d3d3d;max-width:640px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;padding:12px 0 18px}
+.card{border:3px solid var(--ink);border-radius:16px;box-shadow:7px 7px 0 var(--ink);padding:22px;display:flex;flex-direction:column;gap:6px}
+.k{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.big{font-size:clamp(72px,11vw,104px);font-weight:800;letter-spacing:-.05em;line-height:.95;font-variant-numeric:tabular-nums}
+.big.o{color:var(--over)}.big.u{color:var(--under)}
+.card p{margin:4px 0 0;font-size:16px;line-height:1.45;color:#3d3d3d}
+.strip{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;background:var(--soft);border-radius:14px;padding:16px 20px;margin:10px 0 0;font-size:16px}
+.strip b{font-size:26px;letter-spacing:-.02em}
+section{padding:44px 0 0}
+h2{margin:0 0 6px;font-size:32px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.sub{margin:0 0 20px;font-size:17px;color:#4d4d4d;line-height:1.45}
+.bars{border:3px solid var(--ink);border-radius:16px;padding:18px 22px}
+.ends{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--mute);padding-bottom:8px;border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:140px minmax(0,1fr) 64px;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid #efedea}
+.row:last-child{border-bottom:0}
+.row .n{font-weight:700;font-size:16px}
+.row .t{display:flex;height:30px}
+.row .t span{flex:1 1 0;display:flex}
+.row .t span:first-child{justify-content:flex-end;border-right:2px solid var(--ink)}
+.row .t i{display:block;height:100%}
+.row .v{font-weight:800;font-size:18px;text-align:right;font-variant-numeric:tabular-nums}
+.locked{position:relative;margin-top:16px;border:3px dashed #b9b5ad;border-radius:16px;padding:18px 22px;overflow:hidden}
+.locked .ghost{filter:blur(5px);opacity:.55;pointer-events:none;user-select:none}
+.locked .ghost div{height:26px;border-radius:4px;margin:12px 0;background:#d8d4cc}
+.locked .over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px;background:rgba(255,255,255,.55)}
+.locked .over b{font-size:20px;letter-spacing:-.01em}
+.band{background:var(--ink);color:#fff;margin-top:52px}
+.band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-top:40px;padding-bottom:40px}
+.band h2{color:#fff;margin:0}
+.band p{margin:6px 0 0;color:#cfcfcf;font-size:17px}
+.pro{display:flex;flex-wrap:wrap;gap:28px}
+.pro .copy{flex:999 1 380px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.pro ul{margin:0;padding-left:20px;font-size:17px;line-height:1.7}
+.pro form{flex:1 1 320px;border:3px solid var(--ink);border-radius:16px;box-shadow:7px 7px 0 var(--ink);padding:22px;display:flex;flex-direction:column;gap:12px}
+label{display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:700}
+input,select{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;border:1.5px solid #d9d7d2;border-radius:12px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus{outline:0;border-color:var(--ink)}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.ok{display:none;background:#eef7f0;color:#14532d;padding:14px 16px;border-radius:12px;font-size:15px}
+.cols{display:flex;flex-wrap:wrap;gap:28px}
+.cols>div{flex:1 1 300px;min-width:0}
+.cols p{margin:0 0 12px;font-size:16px;line-height:1.6;color:#3d3d3d}
+.press{background:var(--soft);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+footer{border-top:3px solid var(--ink);margin-top:56px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:18px;padding-bottom:28px;font-size:14px;color:var(--mute)}
+@media (max-width:560px){.row{grid-template-columns:96px minmax(0,1fr) 56px;gap:10px}.row .n{font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="logo" href="/">Guess the <b>Ask</b></a>
+ <a class="btn" href="/#ie">Play today's game</a>
+</div></header>
+
+<main class="wrap">
+ <div class="hero">
+  <span class="tag" style="align-self:flex-start">The Ask Index · First look · 17 Nov – 4 Dec 2026</span>
+  <h1>Ireland thinks cheap homes are a <span class="o">steal</span> and dear ones are a <span class="u">rip-off</span>.</h1>
+  <p class="lede">Every day, Guess the Ask players guess the asking price of real Irish homes. The Ask Index compares their typical guess with what the agent is actually asking.</p>
+ </div>
+
+ <div class="duo">
+  <div class="card">
+   <div class="k">Homes under €500k</div>
+   <div class="big o">+8.9%</div>
+   <p>The typical guess was 8.9% <b>above</b> the asking price. Players went over the ask on 50 of 72 homes.</p>
+  </div>
+  <div class="card">
+   <div class="k">Homes €500k and up</div>
+   <div class="big u">−15.2%</div>
+   <p>The typical guess was 15.2% <b>below</b> the asking price. Players went under the ask on 26 of 31 homes.</p>
+  </div>
+ </div>
+
+ <div class="strip"><span class="k" style="margin:0">All 103 homes</span><b>+2.7%</b><span>Across every home, the typical guess landed just above the ask. The split at around €500k is the story.</span></div>
+
+ <section>
+  <h2>Where the guesses landed</h2>
+  <p class="sub">Ask Gap: the typical player guess compared with the asking price.</p>
+  <div class="bars" role="img" aria-label="Homes under €500k guessed 8.9% over asking; €500k and up guessed 15.2% under; all homes 2.7% over.">
+   <div class="ends"><span>◀ Guessed under the ask</span><span>Guessed over the ask ▶</span></div>
+   <div class="row"><div class="n">Under €500k</div><div class="t"><span></span><span><i style="width:44.5%;background:#00A651;border-radius:0 4px 4px 0"></i></span></div><div class="v" style="color:var(--over)">+8.9%</div></div>
+   <div class="row"><div class="n">€500k and up</div><div class="t"><span><i style="width:76%;background:#F7941D;border-radius:4px 0 0 4px"></i></span><span></span></div><div class="v" style="color:var(--under)">−15.2%</div></div>
+   <div class="row"><div class="n">All homes</div><div class="t"><span></span><span><i style="width:13.5%;background:#7fcfa5;border-radius:0 4px 4px 0"></i></span></div><div class="v">+2.7%</div></div>
+  </div>
+
+  <div class="locked">
+   <div class="ghost" aria-hidden="true"><div style="width:62%"></div><div style="width:40%"></div><div style="width:28%"></div><div style="width:75%"></div><div style="width:48%"></div></div>
+   <div class="over">
+    <b>Four price bands, county early signals and the full data</b>
+    <span>Coming to Ask Index Pro.</span>
+    <a class="btn" href="#pro">Join the founding list</a>
+   </div>
+  </div>
+ </section>
+</main>
+
+<div class="band"><div class="wrap">
+ <div><h2>Think you'd do better?</h2><p>Seven real Irish houses. 20 seconds each. Closest wins.</p></div>
+ <a class="btn green" href="/#ie" style="font-size:19px;padding:16px 26px">Play today's game</a>
+</div></div>
+
+<main class="wrap">
+ <section id="pro">
+  <div class="pro">
+   <div class="copy">
+    <span class="tag" style="align-self:flex-start;background:var(--tape)">Ask Index Pro · Founding list</span>
+    <h2>See what the public thinks your homes are worth</h2>
+    <p class="sub" style="margin:0">For agents, brokers, developers and anyone who prices property for a living.</p>
+    <ul>
+     <li>Every price band, county and property type as the data grows</li>
+     <li>Date ranges and trends, month by month</li>
+     <li>A monthly Pro report, starting with the first full month</li>
+     <li>Founding members lock in their price for life</li>
+    </ul>
+   </div>
+   <form name="pro-waitlist" method="POST" action="/ask-index?joined=1#pro" data-netlify="true" netlify-honeypot="company" id="pf">
+    <input type="hidden" name="form-name" value="pro-waitlist">
+    <p class="hp"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+    <div class="ok" id="ok" role="status">You're on the founding list. We'll be in touch before Pro opens.</div>
+    <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+    <label>Your email<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+    <label>What do you do?
+     <select name="role">
+      <option>Estate agent</option>
+      <option>Mortgage broker</option>
+      <option>Developer or builder</option>
+      <option>Valuer or surveyor</option>
+      <option>Journalist</option>
+      <option>Investor</option>
+      <option>Buying or selling a home</option>
+      <option>Just curious</option>
+     </select>
+    </label>
+    <label>Which area matters most to you?<input name="area" maxlength="80" placeholder="e.g. Dublin 6, Galway city"></label>
+    <label>What would Pro be worth to you a month?
+     <select name="price">
+      <option>€19</option>
+      <option>€39</option>
+      <option>€79</option>
+      <option>€149</option>
+      <option>Nothing, I'd only use the free index</option>
+     </select>
+    </label>
+    <button class="btn" type="submit" style="height:54px;font-size:17px">Join the founding list</button>
+    <span style="font-size:13px;color:var(--mute)">No payment now. We'll only email you about Pro. <a href="/privacy.html">Privacy</a></span>
+   </form>
+  </div>
+ </section>
+
+ <section>
+  <div class="cols">
+   <div>
+    <h2 style="font-size:26px">How we work it out</h2>
+    <p>For each home we take the median of all player guesses and compare it with the asking price. A home counts only once it has at least 100 guesses. Guesses where the timer ran out are left out, and so are homes asking under €200k, because the game's slider starts at €150k.</p>
+    <p>This is a game panel, not a valuation. Players are not a representative sample of buyers, guesses are made in 20 seconds from a photo and a few facts, and an asking price is not a sale price. Guesses are anonymous.</p>
+   </div>
+   <div class="press">
+    <div class="k">For journalists</div>
+    <p style="margin:0;font-size:17px;line-height:1.45">Charts, the full method and comment are available on request. Please credit "Guess the Ask" and link to this page.</p>
+    <a class="btn" href="/contact.html" style="text-align:center">Contact us</a>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">
+ <span>Guess the Ask · Full December Ask Index: early January 2027</span>
+ <span>A game, not financial or valuation advice.</span>
+</div></footer>
+
+<script>
+if(/[?&]joined=1/.test(location.search)){var o=document.getElementById('ok');if(o)o.style.display='block'}
+</script>
+</body>
+</html>
