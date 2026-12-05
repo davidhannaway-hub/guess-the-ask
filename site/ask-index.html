@@ -106,12 +106,17 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
 
 <main class="wrap">
  <div class="hero">
-  <span class="tag" style="align-self:flex-start">The Ask Index · First look · 17 Nov – 4 Dec 2026</span>
-  <h1>Ireland thinks cheap homes are a <span class="o">steal</span> and dear ones are a <span class="u">rip-off</span>.</h1>
-  <p class="lede">Every day, Guess the Ask players guess the asking price of real Irish homes. The Ask Index compares their typical guess with what the agent is actually asking. Homes for sale and homes to rent tell the same story.</p>
+  <span class="tag" id="period" style="align-self:flex-start">The Ask Index · First look · 17 Nov – 4 Dec 2026</span>
+  <h1 id="h1">Ireland thinks cheap homes are a <span class="o">steal</span> and dear ones are a <span class="u">rip-off</span>.</h1>
+  <p class="lede" id="ledep">Every day, Guess the Ask players guess the asking price of real Irish homes. The Ask Index compares their typical guess with what the agent is actually asking. Homes for sale and homes to rent tell the same story.</p>
  </div>
 
- <div class="tog" role="group" aria-label="Choose an edition">
+ <div class="tog" role="group" aria-label="Choose a country" style="margin-bottom:10px">
+  <button type="button" id="c-ie" aria-pressed="true">Ireland</button>
+  <button type="button" id="c-uk" aria-pressed="false">UK</button>
+ </div>
+ <br id="brk">
+ <div class="tog" id="kind" role="group" aria-label="Choose an edition">
   <button type="button" id="t-sale" aria-pressed="true">Homes for sale</button>
   <button type="button" id="t-rent" aria-pressed="false">Homes to rent</button>
  </div>
@@ -168,6 +173,15 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
    </div>
   </section>
   <a class="btn green playl" href="/#rent">Play today's rentals →</a>
+ </div>
+
+ <div id="p-uk" hidden>
+  <div class="card" style="align-items:flex-start;gap:14px;margin:6px 0 18px">
+   <span class="tag" style="background:var(--tape)">Coming soon</span>
+   <h2>The UK Ask Index is on the way</h2>
+   <p style="margin:0">Every UK guess counts towards it. Play today's homes and help build the first one.</p>
+   <a class="btn green playl" href="/#uk" style="margin-top:4px">Play today's UK houses →</a>
+  </div>
  </div>
 
  <div class="locked">
@@ -285,7 +299,7 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
   </div>
  </section>
 
- <section>
+ <section id="how">
   <div class="cols">
    <div>
     <h2 style="font-size:26px">How we work it out</h2>
@@ -308,9 +322,23 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
 </div></footer>
 
 <script>
-(function(){var s=document.getElementById('t-sale'),r=document.getElementById('t-rent');
- function show(rent){s.setAttribute('aria-pressed',!rent);r.setAttribute('aria-pressed',rent);document.getElementById('p-sale').hidden=rent;document.getElementById('p-rent').hidden=!rent;if(history.replaceState)history.replaceState(null,'',rent?'#rent':location.pathname+location.search)}
- s.onclick=function(){show(false)};r.onclick=function(){show(true)};if(location.hash==='#rent')show(true)})();
+(function(){function $(i){return document.getElementById(i)}
+ var uk=false,rent=false,h=$('h1').innerHTML,l=$('ledep').innerHTML,d=$('period').textContent;
+ function show(){
+  $('c-ie').setAttribute('aria-pressed',!uk);$('c-uk').setAttribute('aria-pressed',uk);
+  $('t-sale').setAttribute('aria-pressed',!rent);$('t-rent').setAttribute('aria-pressed',rent);
+  $('kind').style.display=$('brk').style.display=uk?'none':'';
+  $('p-uk').hidden=!uk;$('p-sale').hidden=uk||rent;$('p-rent').hidden=uk||!rent;
+  /* nothing to sell on the UK view, and no Irish figures under a UK heading */
+  [].forEach.call(document.querySelectorAll('.locked,.band,#products,#price-check,#pro,#how'),function(e){e.style.display=uk?'none':''});
+  $('h1').innerHTML=uk?'What does Britain think homes are worth?':h;
+  $('ledep').innerHTML=uk?'The Ask Index compares what players guess with what the agent is asking.':l;
+  $('period').textContent=uk?'The Ask Index \u00b7 UK':d;
+  document.querySelector('header .btn').href=uk?'/#uk':'/#ie';
+  if(history.replaceState)history.replaceState(null,'',uk?'#uk':rent?'#rent':location.pathname+location.search)}
+ $('c-ie').onclick=function(){uk=false;show()};$('c-uk').onclick=function(){uk=true;show()};
+ $('t-sale').onclick=function(){rent=false;show()};$('t-rent').onclick=function(){rent=true;show()};
+ uk=location.hash==='#uk';rent=location.hash==='#rent';show()})();
 if(/[?&]joined=1/.test(location.search)){var o=document.getElementById('ok');if(o)o.style.display='block'}
 if(/[?&]asked=1/.test(location.search)){var o2=document.getElementById('ok2');if(o2)o2.style.display='block'}
 </script>
