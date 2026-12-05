@@ -925,10 +925,10 @@ function showHouse(){
 $('trbtn').addEventListener('click',()=>{$('tr').hidden=false;$('trbtn').hidden=true});
 $('peek').addEventListener('click',()=>{const p=$('photo');p.classList.toggle('full');$('peek').textContent=p.classList.contains('full')?'Back to close-up':'See whole photo'});
 let GI=0,GL=[];
-function gshow(){$('pic').src=GL[GI];$('picbg').src=GL[GI];$('pcount').textContent=(GI+1)+' / '+GL.length+(GSW?'':'  ·  Swipe ⇆');[...$('pdots').children].forEach((d,i)=>d.className=i===GI?'on':'')}
+function gshow(){$('pic').src=GL[GI];$('pic').alt='Property photograph '+(GI+1)+' of '+GL.length;$('picbg').src=GL[GI];$('pcount').textContent=(GI+1)+' / '+GL.length+(GSW?'':'  ·  Swipe ⇆');[...$('pdots').children].forEach((d,i)=>d.className=i===GI?'on':'')}
 function gallery(h){GL=(h.imgs&&h.imgs.length?h.imgs:[h.img]);GI=0;const many=GL.length>1;['pprev','pnext','pdots','pcount'].forEach(id=>$(id).hidden=!many);const pc=$('pic');pc.style.transition='none';pc.style.translate='0px 0';
- $('pdots').innerHTML=GL.map(()=>'<i></i>').join('');GL.slice(1).forEach(u=>{const im=new Image();im.src=u});gshow()}
-function gstep(d){if(GL.length<2)return;GI=(GI+d+GL.length)%GL.length;gshow();try{tick()}catch(e){}}
+ $('pic').fetchPriority='high';$('pdots').innerHTML=GL.map(()=>'<i></i>').join('');GL.slice(1).forEach(u=>{const im=new Image();im.fetchPriority='low';im.src=u});gshow()}
+function gstep(d){if(GL.length<2)return;GI=(GI+d+GL.length)%GL.length;gshow();track('carousel_navigated',{photo_position:GI+1,photo_count:GL.length,property_id:deck[round]?.id});try{tick()}catch(e){}}
 let GSW=false;
 function gslide(d){if(GL.length<2)return;GSW=true;const pic=$('pic'),w=$('photo').clientWidth;pic.style.transition='translate .14s ease-in';pic.style.translate=(d>0?-w:w)+'px 0';
  setTimeout(()=>{gstep(d);pic.style.transition='none';pic.style.translate=(d>0?w:-w)+'px 0';requestAnimationFrame(()=>requestAnimationFrame(()=>{pic.style.transition='translate .22s ease-out';pic.style.translate='0px 0'}))},140)}
@@ -1212,7 +1212,7 @@ if(POSTHOG_KEY){
 try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:consent()=="yes"?"localStorage":"memory"});posthog.register({game_day:window.GAMENO_||0,country:(location.hash||'').slice(1)||null})}catch(e){}
 }
 function track(ev,props){try{if(POSTHOG_KEY&&window.posthog)posthog.capture(ev,props||{})}catch(e){}}
-document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-l]");if(a)track("listing_clicked",{area:a.getAttribute("data-l"),from:"results"})});
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-l]");if(a)track("listing_clicked",{area:a.getAttribute("data-l"),agency_domain:new URL(a.href,location.href).hostname,from:"results"})});
 
 
 /* boot: today's houses come from houses/<country>/latest.json, written nightly */

@@ -14,6 +14,7 @@ const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'scripts/config.json'),
 const TOKEN = process.env.APIFY_TOKEN;
 const args = process.argv.slice(2);
 const only = args.includes('--country') ? args[args.indexOf('--country') + 1] : null;
+if (process.env.IRISH_ENGINE_ENABLED === 'true' && only === 'ie') throw new Error('Irish sales is owned by the private property engine');
 const FORCE = args.includes('--force-refill');
 const FIX = args.includes('--fix-photos');   // re-check the photos in today's and the next two days' games
 const AHEAD = args.includes('--ahead-only');  // with --fix-photos: leave today's live game alone, fix only the days ahead
@@ -26,7 +27,7 @@ for (const k of Object.keys(CFG)) if (CFG[k] && CFG[k].city) { CFG[k] = { ...CIT
 const CITIES = Object.keys(CFG).filter(k => CFG[k] && CFG[k].city);   // US city games (usc-chicago ...): the US game, one city only
 // The USA is played by city only: the all-USA game ('us') is no longer built. Cities are usc-*.
 // Irish and UK rentals (ier, ukr) are built nightly. USA rentals (usr) are paused.
-const COUNTRIES = ['ie', 'uk', 'ier', 'ukr', ...CITIES];
+const COUNTRIES = ['ie', 'uk', 'ier', 'ukr', ...CITIES].filter(c => c !== 'ie' || process.env.IRISH_ENGINE_ENABLED !== 'true');
 const RENTAL = c => !!(CFG[c] && CFG[c].rent);
 const BASE = c => (CFG[c] && CFG[c].base) || (RENTAL(c) ? 'ie' : c);
 const dateIn = c => new Date().toLocaleDateString('en-CA', { timeZone: CFG[c].tz || 'Europe/London' });
@@ -642,7 +643,7 @@ if (VARY) {
 const SWAP = args.includes('--swap');
 if (SWAP) {
   const plan = await readJSON('data/swap-plan.json', {});
-  for (const c of (only ? [only] : Object.keys(plan))) {
+  for (const c of (only ? [only] : Object.keys(plan)).filter(c => c !== 'ie' || process.env.IRISH_ENGINE_ENABLED !== 'true')) {
     const spList = [].concat(plan[c] || []); if (!spList.length || !CFG[c]) continue;
   for (const sp of spList) {
     TODAY = sp.date || dateIn(c);

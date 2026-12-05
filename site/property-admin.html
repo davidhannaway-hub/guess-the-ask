@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="robots" content="noindex,nofollow" /><title>
+    Guess the Ask · Private administration
+  </title>
+  <style>
+    body {
+      font: 16px system-ui;
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #faf8f3;
+      color: #20242a;
+    }
+    input,
+    button,
+    textarea {
+      font: inherit;
+      padding: 10px;
+      margin: 5px;
+    }
+    button {
+      cursor: pointer;
+    }
+    article {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 16px 0;
+    }
+    .photos {
+      display: flex;
+      gap: 8px;
+    }
+    .photos img {
+      width: 32%;
+      height: 220px;
+      object-fit: contain;
+    }
+    textarea {
+      width: 90%;
+    }
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    summary {
+      cursor: pointer;
+    }
+    #status {
+      font-weight: bold;
+    }
+  </style>
+  <h1>Private property administration</h1>
+  <p>Future games and original listing content require authentication.</p>
+  <form id="login">
+    <label
+      >Administrator token
+      <input
+        id="token"
+        type="password"
+        autocomplete="off"
+        required
+        minlength="32" /></label
+    ><button>Connect</button>
+  </form>
+  <p id="status" role="status"></p>
+  <main id="content" hidden>
+    <button data-command="pause">Pause automation</button
+    ><button data-command="resume">Resume automation</button
+    ><button data-command="replenish">Replenish reserve</button
+    ><button id="refresh">Refresh</button><button id="logout">Sign out</button>
+    <section id="overview"></section>
+    <section id="properties"></section>
+    <details>
+      <summary>Agencies, permission evidence and representation</summary>
+      <pre id="agencies"></pre>
+    </details>
+    <details>
+      <summary>Rejections and quarantine</summary>
+      <pre id="quarantine"></pre>
+    </details>
+    <details>
+      <summary>Execution history and audit log</summary>
+      <pre id="history"></pre>
+    </details>
+    <details>
+      <summary>Approve or configure a source</summary>
+      <p>
+        Submit a source object using its PSRA ID. Active sources must include
+        verified permission evidence and a tested adapter mapping. Commands are
+        validated by the worker.
+      </p>
+      <textarea
+        id="source"
+        rows="10"
+        aria-label="Source configuration JSON"
+      ></textarea
+      ><button id="source-save">Queue source update</button>
+    </details>
+  </main>
+  <script type="module" src="property-admin.mjs"></script>
+</html>

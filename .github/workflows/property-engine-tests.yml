@@ -1,0 +1,28 @@
+name: Property engine tests
+on:
+  pull_request:
+    paths:
+      - "scripts/engine/**"
+      - "tests/**"
+      - "site/index.html"
+      - "site/property-admin*"
+      - "netlify/functions/property-admin.mjs"
+      - "package*.json"
+      - ".github/workflows/property-engine*.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: node --test tests/*.test.mjs
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser-check.mjs
