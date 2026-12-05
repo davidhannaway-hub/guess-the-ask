@@ -533,6 +533,9 @@ Closest wins. Full listings at the end.</p>
       <div class="ladder"><table id="ladder"></table></div>
 
       <div class="socials">
+        <div id="chres" hidden style="grid-column:1/-1;font-weight:800;font-size:22px;text-align:center;padding:14px;border-radius:14px;background:#121212;color:#fff"></div>
+        <input id="chname" maxlength="16" autocomplete="given-name" placeholder="Your first name (optional)" aria-label="Your first name (optional)" style="grid-column:1/-1;font:inherit;font-size:16px;padding:13px 14px;border:2px solid #121212;border-radius:12px;width:100%;box-sizing:border-box;background:#fff;color:#121212">
+        <a class="go" id="chbtn" href="https://wa.me/" target="_blank" rel="noopener" style="grid-column:1/-1;display:block;text-align:center;text-decoration:none;box-sizing:border-box;padding:18px 14px;font-size:19px;background:#F4C300;color:#121212"></a>
         <a class="wa" id="wa" href="https://wa.me/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Send to WhatsApp</a>
         <button class="go lgb" id="lgb" type="button" hidden>Start a league for your group chat<small>Daily and weekly tables. Settle it properly.</small></button>
         <button class="alt" id="share" type="button">Share</button>
@@ -977,7 +980,7 @@ function lockIn(){
   if(p<1)requestAnimationFrame(run);else{$('askn').textContent=euro(to);
    st.className='stamp show';thud(tier.k==='bang');buzz(tier.k==='bang'?[30,40,60]:40);
    $('photo').classList.add('shake');setTimeout(()=>$('photo').classList.remove('shake'),320);
-   $('quip').textContent=timedOut?(g?"Time's up. You didn't lock in, so we took your guess as it stood.":"Time's up. No guess, no points."):!g?'No guess. No points.':pickGuessLine(err>0?tier.q.o:tier.q.u);const run=results.reduce((a,r)=>a+r.pts,0);$('ptsline').innerHTML=`<span class="pts" style="background:${tier.col}">+${pts} points</span><span>out of 100 for this house</span><span>Total <b>${run}</b> of ${ROUNDS*100}</span>`;$('next').style.visibility='visible';bricksHud()}})(t0);
+   $('quip').textContent=timedOut?(g?"Time's up. You didn't lock in, so we took your guess as it stood.":"Time's up. No guess, no points."):!g?'No guess. No points.':pickGuessLine(err>0?tier.q.o:tier.q.u);const run=results.reduce((a,r)=>a+r.pts,0);$('ptsline').innerHTML=`<span class="pts" style="background:${tier.col}">+${pts} points</span><span>out of 100 for this house</span><span>Total <b>${run}</b> of ${ROUNDS*100}</span>`;$('next').style.visibility='visible';chRound();bricksHud()}})(t0);
 }
 $('lock').addEventListener('click',lockIn);
 $('next').addEventListener('click',()=>{
@@ -994,6 +997,9 @@ $('next').addEventListener('click',()=>{
 const BANDS=[{lo:600,name:'Auctioneer',c:'#00A651',d:'You could run the viewing. Frightening.'},{lo:475,name:'Bidding war',c:'#7C5CE0',d:'Sharp. You have been doom-scrolling listings.'},{lo:325,name:'Sale agreed',c:'#B38600',d:'Solid. You know roughly what things cost.'},{lo:175,name:'First-time buyer',c:'#E56A14',d:'Some reality checks pending.'},{lo:0,name:'Window shopper',c:'#E0243A',d:'Stay renting a bit longer.'}];
 const bandOf=t=>BANDS.find(b=>t>=b.lo);
 function verdict(s){if(RENT)return s>=630?'Letting agent material. Suspiciously so.':s>=490?'You know the market. Annoyingly.':s>=350?'Has refreshed Daft at 2am.':s>=210?'Still thinks it is 2012.':'Stay at home. Seriously.';return s>=630?'Auctioneer material. Suspiciously so.':s>=490?'You know the market. Annoyingly.':s>=350?'Has scrolled listings at 2am.':s>=210?'Still thinks it is 2012.':'Should probably keep renting.'}
+
+/* demo builds on Netlify previews: no tracking, no scores saved */
+const PREVIEW=/^(deploy-preview-\d+|challenge-demo)--/.test(location.hostname);
 
 /* today's players: real scores from /api/scores */
 function playerId(){try{let v=localStorage.getItem('gta-pid');if(!v){v=(crypto.randomUUID?crypto.randomUUID():String(Math.random()).slice(2)+Date.now());localStorage.setItem('gta-pid',v)}return v}catch(e){return String(Math.random()).slice(2)+Date.now()}}
@@ -1022,7 +1028,7 @@ function drawCompare(d,total){
 }
 function renderCompare(total){
  const c=DK();let posted=false;try{posted=localStorage.getItem('gta-posted-'+c+'-'+TODAY)==='1'}catch(e){}
- const req=(!restored&&!posted)?fetch('/api/scores',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({country:c,score:total,id:playerId()})}).then(r=>{if(r.ok){try{localStorage.setItem('gta-posted-'+c+'-'+TODAY,'1')}catch(e){}}return r})
+ const req=(!PREVIEW&&!restored&&!posted)?fetch('/api/scores',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({country:c,score:total,id:playerId()})}).then(r=>{if(r.ok){try{localStorage.setItem('gta-posted-'+c+'-'+TODAY,'1')}catch(e){}}return r})
   :fetch('/api/scores?country='+c,{cache:'no-store'});
  return req.then(r=>r.ok?r.json():null).catch(()=>null).then(d=>drawCompare(d,total));
 }
@@ -1047,6 +1053,7 @@ function showEnd(){
  const wk=$('week');wk.innerHTML='';const DL=['S','M','T','W','T','F','S'];
  for(let i=6;i>=0;i--){const d=new Date(Date.now()-i*864e5),key=d.toISOString().slice(0,10),e=document.createElement('div');e.textContent=DL[d.getDay()];if(s.days.includes(key))e.className='on';if(i===0)e.classList.add('today');wk.appendChild(e)}
 
+ try{chEnd(total)}catch(e){}
  lgScore=total;renderCompare(total).then(loadLeagues,loadLeagues);
 
  /* the houses, to look at again */
@@ -1112,7 +1119,7 @@ $('lbx').addEventListener('click',()=>{$('lb').hidden=true});
 const SLG={ABC:'ABCDEFGHJKMNPQRSTUVWXYZ23456789',
  code(){let c=null;try{c=localStorage.getItem('gta-share-lg')}catch(e){}if(!c){c=[...crypto.getRandomValues(new Uint8Array(6))].map(x=>this.ABC[x%this.ABC.length]).join('');try{localStorage.setItem('gta-share-lg',c)}catch(e){}}return c},
  made(){try{return localStorage.getItem('gta-share-lg-ok')==='1'}catch(e){return false}},
- make(){if(this.made())return;const code=this.code(),nick=LG.nick()||'Host';
+ make(){if(PREVIEW||this.made())return;const code=this.code(),nick=LG.nick()||'Host';
   try{fetch('/api/league',{method:'POST',keepalive:true,headers:{'content-type':'application/json'},body:JSON.stringify({action:'create',id:playerId(),code,nick,name:LG.nick()?(LG.nick()+"'s league"):'Group chat league'})})
    .then(r=>r.ok?r.json():null).then(v=>{if(!v||!v.code)return;try{localStorage.setItem('gta-share-lg',v.code);localStorage.setItem('gta-share-lg-ok','1')}catch(e){}if(!LG.get().includes(v.code))LG.set(LG.get().concat(v.code));track('league_created',{via:'share'})}).catch(()=>{})}catch(e){}}};
 function shareText(ref){const total=results.reduce((a,r)=>a+r.pts,0),head=`Guess the Ask ${RENT?'Rental Edition'+({uk:' UK',us:' USA'}[ctry()]||''):GTA_CITY?CITY[GTA_CITY].n:GTA[ctry()].n} No. ${GAMENO}: ${bandOf(total).name}\n${results.map(r=>r.tier.emo).join('')} ${total}/700\n`;
@@ -1124,6 +1131,23 @@ const IS_US=()=>ctry()==='us';
 const waHref=()=>IS_US()?'sms:?&body='+encodeURIComponent(shareText('sms')).replace(/'/g,'%27'):'https://wa.me/?text='+encodeURIComponent(shareText('wa')).replace(/'/g,'%27');
 $('wa').addEventListener('click',e=>{try{e.currentTarget.href=waHref()}catch(x){}try{track('result_shared',{to:IS_US()?'text':'whatsapp'})}catch(x){}try{SLG.make()}catch(x){}});
 $('share').addEventListener('click',()=>{try{track('result_shared',{to:'native'})}catch(x){}try{SLG.make()}catch(x){}const t=shareText('share');if(navigator.share){navigator.share({text:t}).catch(e=>{if(!e||e.name!=='AbortError')copyIt('Copied. Paste it wherever you like.')})}else copyIt('Copied. Paste it wherever you like.')});
+/* ---------- beat me: a dare in a link. Score and per-house points travel in the URL, nothing is stored ---------- */
+const chKey=()=>RENT?RENT_HASH[ctry()]:GTA_CITY?GTA_CITY:ctry();
+const CH=(function(){try{const q=new URLSearchParams(location.search),p=(q.get('beat')||'').split('.').map(Number);
+ if(p.length!==ROUNDS||!p.every(n=>Number.isInteger(n)&&n>=0&&n<=100)||q.get('c')!==chKey())return null;
+ return{p,total:p.reduce((a,b)=>a+b,0),name:(q.get('n')||'').replace(/[<>]/g,'').trim().slice(0,16)||'Your mate',live:q.get('d')===TODAY}}catch(e){return null}})();
+function chStart(){if(!CH)return;$('lede').textContent=!CH.live?`${CH.name}'s dare was for an earlier day. Play today's and send one back.`:window.GTA_DONE?`You've played today. Open the door to see if you beat ${CH.name}.`:`${CH.name} scored ${CH.total}/700. Think you can beat that?`;track('challenge_opened',{live:CH.live,target:CH.total})}
+function chRound(){if(!CH||!CH.live)return;const n=results.length,me=results.reduce((a,r)=>a+r.pts,0),them=CH.p.slice(0,n).reduce((a,b)=>a+b,0),d=me-them,e=document.createElement('span');
+ e.style.cssText='flex-basis:100%;font-weight:800;color:'+(d>0?'#00804A':d<0?'#C2410C':'inherit');e.textContent=d>0?`You're ${d} ahead of ${CH.name}`:d<0?`You're ${-d} behind ${CH.name}`:`Level with ${CH.name}`;$('ptsline').appendChild(e)}
+function chLink(){const n=$('chname').value.replace(/[<>]/g,'').trim().slice(0,16),q=new URLSearchParams({beat:results.map(r=>r.pts).join('.'),c:chKey(),d:TODAY,s:'beat'});if(n)q.set('n',n);return location.origin+'/?'+q+'#'+chKey()}
+function chText(){const total=results.reduce((a,r)=>a+r.pts,0);return`I got ${total}/700 guessing today's ${RENT?'rents':'house prices'}. Beat me 👉 ${chLink()}`}
+function chHref(){const t=encodeURIComponent(chText()).replace(/'/g,'%27');return IS_US()?'sms:?&body='+t:'https://wa.me/?text='+t}
+function chEnd(total){const live=CH&&CH.live,r=$('chres');r.hidden=!live;
+ if(live){const d=total-CH.total;r.textContent=d>0?`You beat ${CH.name} by ${d}`:d<0?`${CH.name} still has you by ${-d}`:`Dead heat with ${CH.name}`;if(!restored)track('challenge_finished',{margin:d,won:d>0})}
+ if(!$('chname').value)$('chname').value=LG.nick();$('chbtn').textContent=live?(total>CH.total?'Rub it in: send it back':'Challenge someone else'):'Challenge a mate';if(IS_US())$('chbtn').removeAttribute('target');$('chbtn').href=chHref()}
+$('chname').addEventListener('input',()=>{$('chbtn').href=chHref()});
+$('chbtn').addEventListener('click',e=>{e.currentTarget.href=chHref();track('challenge_sent',{reply:!!CH})});
+
 /* ---------- private leagues: /l/CODE links, tables for today and the week ---------- */
 const LG={get(){try{const v=JSON.parse(localStorage.getItem('gta-leagues')||'[]');return Array.isArray(v)?v:[]}catch(e){return[]}},
  set(l){try{localStorage.setItem('gta-leagues',JSON.stringify([...new Set(l)]))}catch(e){}},
@@ -1223,7 +1247,7 @@ setInterval(countdown,30000);
 
 
 /* tracking (PostHog, EU) */
-var POSTHOG_KEY="phc_t2MgYXthAfUMNUy4VCZpE3dsirqakkio6ic4V7ykUuia";
+var POSTHOG_KEY=PREVIEW?"":"phc_t2MgYXthAfUMNUy4VCZpE3dsirqakkio6ic4V7ykUuia";
 function consent(v){try{if(v===undefined)return localStorage.getItem("gta_c");localStorage.setItem("gta_c",v)}catch(e){return null}}
 if(POSTHOG_KEY){
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -1294,6 +1318,7 @@ function start(data){
  const same=sv&&(!sv.ids||sv.ids.join('|')===deck.map(h=>h.id||h.title).join('|'));
  if(sv&&sv.g&&sv.g.length&&same&&(!sv.no||sv.no===GAMENO)){sv.g.forEach((g,i)=>{results[i]=rebuild(g,i)});round=results.length;
   if(sv.done||round>=ROUNDS){restored=true;window.GTA_DONE=true;app.classList.add('done-door');$('knocklbl').textContent='\u2713 Played \u00b7 See results';$('knock').setAttribute('aria-label','See your results');$('lede').textContent=`You've played today's ${RENT?'rentals':'houses'}. Try another country or the ${RENT?'house game':'Rental Edition'}.`}else{$('lede').textContent=`Welcome back. You're on house ${round+1} of ${ROUNDS}.`;track('game_resumed',{round:round+1})}}
+ chStart();
  function boot(){if(phase==='end')return;drawStart()}
  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(boot);else boot();
  setTimeout(()=>{if(!startWall)boot()},800);
