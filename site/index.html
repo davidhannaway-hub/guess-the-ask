@@ -27,9 +27,10 @@
 #mode .mhint{position:absolute;bottom:100%;right:0;font-size:12px;margin-bottom:8px;white-space:nowrap;color:#fff;font-weight:700;font-size:13px;text-shadow:0 1px 3px rgba(0,0,0,.85);animation:nudge 1.6s ease-in-out infinite}
 @media (prefers-reduced-motion: reduce){#mode{animation:none}#mode .board{transition:none}}
 #rider{display:none}
-#aixs{margin-top:10px;display:inline-block;padding:7px 14px;border-radius:16px;background:#F4C300;color:#121212;border:2px solid #121212;box-shadow:2px 2px 0 #121212;font-size:13px;font-weight:800;text-decoration:none;text-underline-offset:3px;transition:opacity .25s}
+#aixs{position:absolute;top:calc(max(14px,env(safe-area-inset-top,0px)) + 21px);left:max(14px,env(safe-area-inset-left,0px));z-index:2;pointer-events:auto;white-space:nowrap;display:inline-block;padding:7px 14px;border-radius:16px;background:#F4C300;color:#121212;border:2px solid #121212;box-shadow:2px 2px 0 #121212;font-size:13px;font-weight:800;text-decoration:none;text-underline-offset:3px;transition:opacity .25s}
 #aixs:hover{text-decoration:underline}
 #aixs[hidden]{display:none}
+#aixs.pk{top:max(14px,env(safe-area-inset-top,0px))}
 .rent #rider{display:block;position:relative;z-index:1;left:-15px;margin:-14px 0 -4px;background:#E56A14;color:#fff;font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:7px 14px 6px;border:3px solid #fff;border-radius:4px;box-shadow:0 8px 16px rgba(0,0,0,.4);transform:rotate(-1deg);transition:opacity .25s}
 .lede::first-line{font-weight:800}
 .rtag{display:none}
@@ -439,7 +440,7 @@ html.snowy #mode .board::before{content:'';position:absolute;left:-6px;right:-6p
     <p class="lede" id="lede">7 real Irish houses. 20 seconds each.
 Guess the asking price. Beat the clock.
 Closest wins. Full listings at the end.</p>
-    <a id="aixs" href="/ask-index" hidden>New: <span id="aixst">what Ireland thinks homes are worth</span> →</a>
+    <a id="aixs" href="/ask-index" hidden>New: Ask Index →</a>
     <div id="cityswap" hidden><span class="lbl" id="ctlbl">City</span><button type="button" id="ctbtn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="ctlbl ctbtn"><span id="ctnm">Pick a city</span><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul id="ctmenu" role="listbox" aria-labelledby="ctlbl" hidden></ul></div>
     <div id="swap"><span class="lbl" id="clbl">Country</span>
       <button type="button" id="cbtn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="clbl cbtn"><span class="fl" id="cfl" aria-hidden="true"><svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#169B62"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#FF883E"/></svg></span><span id="cnm">Ireland</span><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -878,13 +879,12 @@ function drawStart(){
  const md=$('mode'),x0=g.dx+g.dw+g.pad+6,space=s.W-x0,bw=Math.max(76,Math.min(124,space-14)),top=g.dy+g.dh*.18,bh=bw*.8;
  md.style.setProperty('--bw',bw+'px');md.style.setProperty('--ph',Math.max(40,g.dyB-top-bh)+'px');md.style.left=(x0+Math.max(0,(space-bw)/2))+'px';md.style.top=top+'px';md.classList.add('placed');app.classList.add('ready');
  fitSign(md);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>fitSign(md));
- placeAixs(g.dy-g.dw/2);
+ placeAixs();
 }
-/* Ask Index sticker under the welcome text: Irish games only, and only where it clears the door */
-function placeAixs(doorTop){const a=$('aixs');if(!a)return;if(ctry()!=='ie'||!$('choose').hidden||$('lede').hidden){a.hidden=true;return}
- if(RENT){a.href='/ask-index#rent';$('aixst').textContent='what Ireland thinks rents are worth'}
- a.style.visibility='hidden';a.hidden=false;const fits=a.getBoundingClientRect().bottom<doorTop-18;a.style.visibility='';a.hidden=!fits;
- if(fits&&!a.dataset.t){a.dataset.t='1';track('ask_index_teaser_shown',{from:'start',rent:RENT});a.addEventListener('click',()=>track('ask_index_clicked',{from:'start'}))}}
+/* Ask Index sticker, top-left: on the country picker and on Irish games */
+function placeAixs(){const a=$('aixs');if(!a)return;const pk=!$('choose').hidden;if(!pk&&(ctry()!=='ie'||$('lede').hidden)){a.hidden=true;return}
+ a.classList.toggle('pk',pk);if(RENT&&!pk)a.href='/ask-index#rent';a.hidden=false;
+ if(!a.dataset.t){a.dataset.t='1';track('ask_index_teaser_shown',{from:'start',rent:RENT});a.addEventListener('click',()=>track('ask_index_clicked',{from:'start'}))}}
 /* sign text never spills past the board, whatever font the phone ends up using */
 function fitSign(md){md.querySelectorAll('.face').forEach(f=>{f.style.fontSize='';const pad=12;let fs=parseFloat(getComputedStyle(f).fontSize),n=0;
  const over=()=>{let w=0;f.childNodes.forEach(c=>{if(c.nodeType===3&&c.textContent.trim()){const r=document.createRange();r.selectNodeContents(c);w=Math.max(w,r.getBoundingClientRect().width)}});return w>f.clientWidth-pad||f.scrollHeight>f.clientHeight};
@@ -1329,7 +1329,7 @@ getJSON(GHK+'houses/'+DKEY+'/'+TODAY_+'.json').then(d=>d&&d.date===TODAY_&&d.hou
    document.addEventListener('click',e=>{if(!m.hidden&&!w.contains(e.target)){m.hidden=true;b.setAttribute('aria-expanded',false)}})}}
  const dd=c=>new Date(gtaDate(c)+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'}).replace(/\./g,'');
  document.querySelectorAll('.fp .dd').forEach(e=>{const pl=e.closest('.plaque');e.textContent=dd(pl.classList.contains('us')?'us':pl.classList.contains('uk')?'uk':'ie')});
- function choose(){['plaque','lede','knock','knocklbl','swap','aixs'].forEach(id=>$(id).hidden=true);$('choose').hidden=false}
+ function choose(){['plaque','lede','knock','knocklbl','swap'].forEach(id=>$(id).hidden=true);$('choose').hidden=false}
  // from the rentals, picking the UK or USA opens that country with its sign already on To Let / For Rent (coming soon)
  // from the rentals, a country with rentals opens its rentals; the others open with the sign on To Let / For Rent (coming soon)
  const go=c=>{try{localStorage.setItem('gta-country',c);if(GTA_MODE==='rent'&&!RENT_KEY[c])sessionStorage.setItem('gta-soon','1')}catch(e){}location.hash=(GTA_MODE==='rent'&&RENT_KEY[c])?RENT_HASH[c]:c;location.reload()};
