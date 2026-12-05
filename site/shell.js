@@ -21,15 +21,20 @@ const saved=k=>{const rent=k==='ier'||k==='ukr',key=/^usc-/.test(k)?'gta-day-'+k
  try{return JSON.parse(localStorage.getItem(key)||'null')}catch(e){return null}};
 const cityKey=h=>CITY[h].k;
 
-/* switch edition: the game picks its country and mode from the address when it loads */
+/* switch edition: the game picks its country and mode from the address when it loads.
+   Either way the player goes straight into the game (or to their results if already played). */
+const flag=()=>{try{sessionStorage.setItem('gta-open','1')}catch(e){}};
 function openGame(k,city){
  const key=city?cityKey(city):k;
  track('edition_chosen',{to:key});
- const done=saved(key)&&saved(key).done;
- if(key===now()&&!(api().ctry()==='us'&&window.GTA_NOCITY)){hidePage();if($('start').hidden){location.reload();return}$('knock').click();return}
+ if(key===now()&&!(api().ctry()==='us'&&window.GTA_NOCITY)){
+  hidePage();
+  if(!$('start').hidden){$('knock').click();return}
+  if(window.GTA_DONE||!$('end').hidden&&saved(key)&&saved(key).done)return;
+  flag();location.reload();return}
  const rent=k==='ier'||k==='ukr',c=rent?(k==='ier'?'ie':'uk'):city?'us':k;
  ls('gta-chosen','1');ls('gta-country',c);ls('gta-mode',rent?'rent':'buy');
- if(done)try{sessionStorage.setItem('gta-open','1')}catch(e){}
+ flag();
  history.replaceState(null,'',location.pathname+'#'+(rent?RENT_HASH[c]:city||c));
  location.reload();
 }
@@ -126,8 +131,8 @@ function sync(){
 function cityChips(){
  if(GTA_MODE!=='buy'||api().ctry()!=='us'||!$('choose').hidden)return;
  const w=$('hcities');w.innerHTML='';w.hidden=false;
- CITIES.forEach(([h,n])=>{const b=btn(null,n==='San Francisco'?'SF':n,()=>{if(window.GTA_CITY!==h)openGame('us',h)});b.setAttribute('aria-pressed',window.GTA_CITY===h);w.appendChild(b)});
- if(!window.GTA_CITY){app.classList.add('locked');$('hcard').hidden=true;$('knock').hidden=true;$('lede').textContent='Pick your city to play.'}
+ CITIES.forEach(([h,n])=>{const b=btn(null,n==='San Francisco'?'SF':n,()=>openGame('us',h));b.setAttribute('aria-pressed',window.GTA_CITY===h);w.appendChild(b)});
+ if(!window.GTA_CITY){app.classList.add('locked');$('knock').hidden=true;$('lede').textContent='Pick your city to play.';$('hcard').addEventListener('click',()=>openGame('us','us-boston'))}
 }
 cityChips();
 sync();
@@ -135,6 +140,6 @@ sync();
 (function(){let want=null;try{const q=new URLSearchParams(location.search);want=q.get('tab');if(want){q.delete('tab');history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash)}}catch(e){}
  if(['editions','leagues','stats'].includes(want))show(want);
  let open=false;try{open=sessionStorage.getItem('gta-open')==='1';sessionStorage.removeItem('gta-open')}catch(e){}
- if(open){let n=0;const t=setInterval(()=>{if(window.GTA_DONE&&app.classList.contains('ready')){clearInterval(t);$('knock').click()}else if(++n>60)clearInterval(t)},100)}
+ if(open){let n=0;const t=setInterval(()=>{if(app.classList.contains('ready')&&!window.GTA_NOCITY){clearInterval(t);setTimeout(()=>{if(!$('start').hidden&&tab==='play')$('knock').click()},350)}else if(++n>100)clearInterval(t)},100)}
 })();
 })();

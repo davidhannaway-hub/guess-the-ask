@@ -889,7 +889,8 @@ function drawStart(){
 }
 function homeCard(h){const locked=!!window.GTA_NOCITY,im=$('himg'),ld=$('lede');
  if(!window.GTA_DONE&&ld.textContent===GTA[ctry()].lede)ld.textContent=ld.textContent.split('\n')[0];
- $('hcard').hidden=locked||!$('choose').hidden;
+ if(locked){lockedCard();return}
+ $('hcard').hidden=!$('choose').hidden;
  /* rental listings often lead with a room, so the home card uses a fixed outside shot */
  const src=RENT?'/ed/'+DK()+'.jpg':h.img;
  if(src&&im.getAttribute('src')!==src)im.src=src;im.alt=RENT?'A house to rent':h.title+' in '+h.area;
@@ -897,6 +898,14 @@ function homeCard(h){const locked=!!window.GTA_NOCITY,im=$('himg'),ld=$('lede');
  $('hsub').textContent=RENT?'7 real rentals \u00b7 30 seconds each':[h.area].concat((h.facts||[]).filter(f=>/bed|m\u00b2|sq ft/i.test(f)).slice(0,2)).join(' \u00b7 ');
  const l=$('knocklbl');if(!window.GTA_DONE&&!locked)l.textContent=results.length?'Carry on: '+(RENT?'rental ':'house ')+(round+1)+' of '+ROUNDS+' \u2192':RENT?'Guess the rent \u2192':'Guess the price \u2192'}
 $('hcard').addEventListener('click',()=>$('knock').click());
+/* the USA with no city picked yet: still show a real house, today's first from Boston */
+let lockedSet=false;
+function lockedCard(){$('hcard').hidden=false;$('hq').textContent='What are they asking?';$('hsub').textContent='Boston \u00b7 tap to play';
+ if(lockedSet)return;lockedSet=true;const im=$('himg'),k='usc-boston',B=gtaRaw(k),d=gtaDate('us'),get=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+ im.src='/ed/boston.jpg';im.alt='A house for sale in Boston';
+ get(B+'houses/'+k+'/'+d+'.json').then(x=>x&&x.houses?x:get(B+'houses/'+k+'/latest.json?d='+d)).then(x=>{const h=x&&x.houses&&x.houses[0];if(!h||!h.img)return;
+  im.onerror=()=>{im.onerror=null;im.src='/ed/boston.jpg'};im.src=/^(https?:|data:)/.test(h.img)?h.img:B+h.img;im.alt=h.title+' in '+h.area;$('hsub').textContent=h.area.split(' - ')[0].replace(/, Boston.*$/,'')+', Boston \u00b7 tap to play';
+  if(x.day)document.querySelectorAll('#plaque .gno').forEach(e=>e.textContent='No. '+x.day)})}
 /* Ask Index sticker, top-left: on the country picker and on Irish games */
 function placeAixs(){const a=$('aixs');if(!a)return;const pk=!$('choose').hidden;const uk=!pk&&ctry()==='uk';if(!pk&&((ctry()!=='ie'&&!uk)||$('lede').hidden)){a.hidden=true;return}
  a.classList.toggle('pk',pk);a.href=uk?(RENT?'/ask-index#uk-rent':'/ask-index#uk'):(RENT&&!pk)?'/ask-index#rent':'/ask-index';a.hidden=false;

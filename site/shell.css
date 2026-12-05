@@ -31,8 +31,9 @@ html.strip{--striph:42px}
 #hcities[hidden],#hcard[hidden]{display:none}
 #hcities button{height:36px;padding:0 12px;border-radius:18px;border:2px solid #121212;background:#fbfbf8;color:#121212;font:700 13px var(--font)}
 #hcities button[aria-pressed=true]{background:#121212;color:#fff}
-#app.locked #hcities{margin-top:auto}
-#app.locked #start #lede{margin-bottom:auto}
+#app.locked #hcities button{height:40px;background:#F4C300}
+#app.locked #start #lede{order:3;margin-top:14px}
+#app.locked #start #hcard{margin-top:22px}
 #cv.busy{z-index:7}
 
 /* Ask Index strip, home only */
@@ -103,3 +104,5 @@ html.playing .cbar{bottom:0!important}
 .ixcard{display:flex;flex-direction:column;gap:4px;margin-top:22px;padding:16px;border-radius:18px;background:#F4C300;color:#121212;text-decoration:none}
 .ixcard b{font-size:17px}.ixcard span{font-size:13px;font-weight:600}
 .plinks{margin:22px 0 0;text-align:center;font-size:12px;color:#5d646b}.plinks a{color:inherit}
+#app.locked #hcities{flex-wrap:nowrap;gap:5px;width:100%;justify-content:center}
+#app.locked #hcities button{padding:0 9px;font-size:12px;white-space:nowrap}
