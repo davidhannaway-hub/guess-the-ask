@@ -114,7 +114,14 @@ const ps=el('div');ps.id='psheet';ps.hidden=true;ps.onclick=e=>{if(e.target===ps
 const strip=el('a');strip.id='istrip';strip.hidden=true;strip.innerHTML='<span>The Ask Index: your guesses v theirs</span><span aria-hidden="true">→</span>';
 strip.onclick=()=>track('ask_index_clicked',{from:'start'});
 app.append(strip,page,ps,nav);
-$('special').addEventListener('click',()=>{track('something_special_clicked',{from:'results'});show('editions')});
+/* bottom of every score page: a few houses from the other editions */
+const toMore=from=>{track('other_houses_clicked',{from});show('editions')};
+$('special').addEventListener('click',()=>toMore('results'));
+function otherHouses(){const row=$('ohouses');if(!row||$('end').hidden)return;const here=now(),sig=here;if(row.dataset.s===sig)return;row.dataset.s=sig;row.innerHTML='';
+ [['extra','Extraordinary',EXTRA.tall],['uk','United Kingdom',P+'uk.jpg'],['us','USA',P+'us.jpg'],['ie','Ireland',P+'ie.jpg']].filter(x=>x[0]!==here&&!(x[0]==='us'&&/^usc-/.test(here))).slice(0,3).forEach(([k,t,src])=>{
+  const b=btn(null,null,()=>toMore('results_photo'));b.append(img(src,null,'A house from the '+t+' edition'),el('span',null,t));row.appendChild(b)})}
+new MutationObserver(otherHouses).observe($('end'),{attributes:true,attributeFilter:['hidden']});
+setTimeout(otherHouses,0);
 const mark=k=>[...nav.children].forEach(b=>{if(b.dataset.t===k)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
 let tab='play';
 function hidePage(){putLeaguesBack();page.hidden=true;ps.hidden=true;tab='play';mark('play');sync()}

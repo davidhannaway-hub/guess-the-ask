@@ -124,3 +124,6 @@ html.playing .cbar{bottom:0!important}
 .efit .special .tx b{font-size:clamp(20px,6vw,24px)}
 @media (max-height:600px){.efit{--erow:58px}.efit h1{font-size:21px}.efit .seg button{height:34px}.efit h2{margin:10px 0 8px}.efit .erows{gap:6px}.efit .erow .tx span{display:none}.efit .specials{min-height:100px}.efit .special .tx i{font-size:13px}}
 #page .sharestats{width:100%;height:52px;margin-top:16px;border:0;border-radius:26px;background:#14171a;color:#fff;font:800 16px Inter,sans-serif}
+.oh{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.oh button{display:flex;flex-direction:column;gap:5px;padding:0;border:0;background:none;color:inherit;font:700 12px Inter,system-ui,sans-serif;cursor:pointer}
+.oh img{display:block;width:100%;height:112px;object-fit:cover;border-radius:12px}
