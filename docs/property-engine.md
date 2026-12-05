@@ -8,7 +8,7 @@ Status: isolated implementation, disabled for production. No live sources or AI 
 
 `adapters.mjs` implements reusable, deterministic direct-agency JSON feed and JSON-LD/sitemap adapters. Neither scrapes portals nor asks AI to browse. An agency must have a verified mapping/adapter and explicit allowed hosts before extraction. No agency-specific live adapter has yet been qualified. JSON-LD intentionally fails closed when active status, one asking price or residential type is ambiguous. Many existing agency sites will need a dedicated adapter after permission and fixture review. Website discovery/enrichment of all national register entries is still outstanding; the initial register contains two researched website candidates, not 1,431 verified websites.
 
-`network.mjs` uses HTTPS, explicit host allowlists, pinned public IPv4 DNS, bounded response sizes, per-host pacing, robots checks and no redirect following. Redirects require source configuration review. IPv6-only sites are deliberately unsupported. `photos.mjs` uses the existing Sharp dependency for decoding, dimensions, dark/empty filtering and 64-bit perceptual difference hashes. Only in-memory, resized previews reach the model; original images are never generated or substituted. Published image URLs are hotlinked only when permission includes that use. Rehosting is not implemented.
+`network.mjs` uses HTTPS, explicit host allowlists, pinned public IPv4 DNS, bounded response sizes, per-host pacing, robots checks and no redirect following. Redirects require source configuration review. IPv6-only sites are deliberately unsupported. `photos.mjs` uses the existing Sharp dependency for decoding, dimensions, dark/empty filtering and 64-bit perceptual difference hashes. Only in-memory, resized previews reach the model; original images are never generated or substituted. Private previews retain verified source URLs. Public releases require verified rehosting permission and carry the selected photos as date-scoped, immutable, baseline JPEGs in the same commit as the game JSON.
 
 `ai.mjs` makes bounded structured-output calls for generation and independent review, with no tool access. It treats listing text and image text as data. The prompt and JSON schema live alongside the code. Images and exact excerpts are checked again deterministically. Review uses a second call to the same model; this does not prove humour or safety. A representative real-content evaluation is required before activation. Manual edits also go through review and all mandatory validation.
 
@@ -36,7 +36,7 @@ Required GitHub environment `property-engine` secrets: `OPENAI_API_KEY`, `NETLIF
 
 The implementation reuses Netlify Blobs but has not verified the account plan/quota or incremental storage/operation charges. Check these before remote bootstrap; no paid service has been introduced or purchased. GitHub Actions usage must also fit the existing plan. No Apify use is added for Ireland.
 
-For each national register agency, verify the website against PSRA identity, document excluded-affiliate checks, coverage and platform. Obtain/verify a reuse grant covering description excerpts, photographs, AI analysis and hotlinking; record its evidence reference and expiry (or a review renewal date). Preserve actual permission documents outside the public repository. Set `permission.status=verified` and the corresponding permission booleans only when evidenced. `active=true` is rejected unless all source gates pass. Exclusion matching also checks legal names, website and recorded affiliations.
+For each national register agency, verify the website against PSRA identity, document excluded-affiliate checks, coverage and platform. Obtain/verify a reuse grant covering description excerpts, photographs, AI analysis, preview hotlinking and public rehosting; record its evidence reference and expiry (or a review renewal date). Preserve actual permission documents outside the public repository. Set `permission.status=verified` and the corresponding permission booleans only when evidenced. `active=true` is rejected unless all source gates pass. Exclusion matching also checks legal names, website and recorded affiliations.
 
 The local `onboard.mjs` tool supports `inspect PSRA_ID HTTPS_URL`, `configure PSRA_ID PRIVATE_CONFIG.json`, and `qualify PSRA_ID`. Inspection checks the public homepage for the exact PSRA licence and identifies a common platform; it grants no content rights and leaves the source inactive. Qualification requires permission evidence and a positive live extraction smoke test, alongside reviewed negative adapter fixtures. Kehoe's homepage was successfully checked against licence 001818; its WordPress platform was detected. REA Sothern's website remains a candidate requiring reconciliation of the older licence shown in the REA directory.
 
@@ -92,3 +92,14 @@ and only after the existing approval, permissions and live qualification
 gates are met. This pilot does not activate the source, seed the reserve or
 change published games. Contact the source through the owner where needed to
 confirm terms for recurring reuse, hotlinking and AI analysis.
+
+
+### Public photo release gate
+
+The automated publisher never exposes an agency image URL to players. It
+re-fetches each selected image, confirms the selection still matches the
+listing, then packages 21 independent, content-addressed, baseline JPEGs.
+It decodes the complete saved files and rejects missing, unreadable, remote,
+undersized or duplicated images before writing the game JSON. The production
+workflow independently checks the exact staged files before pushing the day’s
+JSON and image directory together. A shadow run cannot push a public game.

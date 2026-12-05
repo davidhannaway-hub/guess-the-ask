@@ -48,6 +48,7 @@ export function sourceFailures(s, now = Date.now()) {
     !p.photographs ||
     !p.aiAnalysis ||
     !p.hotlink ||
+    p.rehost !== true ||
     !(Date.parse(p.expiresAt) > now)
   )
     errors.push("reuse_permission_missing");

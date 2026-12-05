@@ -14,7 +14,12 @@ import {
   digest,
 } from "./policy.mjs";
 import { discover, revalidate } from "./adapters.mjs";
-import { candidatePhotos, verifySelected } from "./photos.mjs";
+import {
+  candidatePhotos,
+  verifySelected,
+  readVerifiedSelectedPhoto,
+} from "./photos.mjs";
+import { bundleIrishGallery } from "./gallery-release.mjs";
 import { enrich } from "./ai.mjs";
 import { fetchRegister } from "./register.mjs";
 import sharp from "sharp";
@@ -26,6 +31,7 @@ export const defaultDependencies = {
   revalidate,
   photos: candidatePhotos,
   verifyPhotos: verifySelected,
+  readPublishPhoto: readVerifiedSelectedPhoto,
   enrich,
   random: Math.random,
 };
@@ -262,6 +268,22 @@ export async function publish(
     );
     await db.save();
   }
+  await db.assertNotPaused?.();
+  const bundled = await bundleIrishGallery(
+    gamePayload(intent.properties, date),
+    root,
+    async (i, j) => {
+      const property = intent.properties[i];
+      const source = db.data.sources.find((s) => s.id === property.agencyId);
+      if (sourceFailures(source).length || source.permission.rehost !== true)
+        throw new Error("PHOTO_REHOST_PERMISSION_NOT_RECORDED");
+      const result = await deps.readPublishPhoto(property, source, j);
+      return result.bytes;
+    },
+  );
+  // Persist the exact bundled payload before either game JSON becomes public.
+  intent.payload = bundled;
+  await db.save();
   const staged = path.join(folder, `.${date}-${randomUUID()}.tmp`),
     bytes = JSON.stringify(intent.payload, null, 1);
   await db.assertNotPaused?.();

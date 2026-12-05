@@ -61,7 +61,7 @@ jobs:
           if [ "$PUBLISH" = "true" ]; then ARGS="$ARGS --publish"; fi
           node scripts/engine/pipeline.mjs $ARGS
       - name: Save complete public game only
-        if: always()
+        if: success() && vars.IRISH_ENGINE_ENABLED == 'true' && (github.event_name == 'schedule' || inputs.publish == true)
         env:
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
@@ -69,16 +69,18 @@ jobs:
           git config user.name "guess-the-ask-bot"
           git config user.email "actions@users.noreply.github.com"
           GAME_DATE=$(TZ=Europe/Dublin date +%F)
-          if [ -f "site/houses/ie/$GAME_DATE.json" ]; then
-            git add -- "site/houses/ie/$GAME_DATE.json" "site/houses/ie/latest.json"
+          GAME="site/houses/ie/$GAME_DATE.json"
+          LATEST="site/houses/ie/latest.json"
+          if [ -n "$(git status --porcelain -- "$GAME" "$LATEST")" ]; then
+            node scripts/engine/check-release-gallery.mjs "$GAME"
+            cmp -s "$GAME" "$LATEST"
+            git add -- "$GAME" "$LATEST" "site/img/ie/$GAME_DATE"
           fi
           if ! git diff --cached --quiet; then
-            git commit -m "Publish validated Irish game"
+            git commit -m "Publish validated Irish game and photo bundle"
             git push origin HEAD:main
           fi
-          if [ "${{ inputs.bootstrap }}" != "true" ]; then
-            node scripts/engine/pipeline.mjs --remote --confirm-publication
-          fi
+          node scripts/engine/pipeline.mjs --remote --confirm-publication
       - name: Alert on failure
         if: failure()
         run: echo "::error::Irish engine failed. Inspect private dashboard and workflow. No incomplete game is published."

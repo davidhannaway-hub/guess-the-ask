@@ -1,3 +1,4 @@
+import sharp from "sharp";
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs/promises";
@@ -59,6 +60,7 @@ const source = (i = 1) => ({
     photographs: true,
     aiAnalysis: true,
     hotlink: true,
+    rehost: true,
     expiresAt: "2099-01-01",
   },
   reliability: { successes: 0, failures: 0 },
@@ -393,6 +395,25 @@ test("paused engine performs no scraping or AI work", async () => {
   assert.equal(d.data.reserve.length, 0);
   await assert.rejects(prepare(d, nextDay(today())), /PAUSED/);
 });
+const testReleasePhoto = async (p, _source, i) => {
+  const offset =
+    Number(p.id) || Number(String(p.agencyId).match(/\d+/)?.[0]) || 1;
+  const bytes = await sharp({
+    create: {
+      width: 900,
+      height: 600,
+      channels: 3,
+      background: {
+        r: (offset * 13 + i * 6) % 254,
+        g: (offset + 2 * i) % 254,
+        b: i * 40 + 30,
+      },
+    },
+  })
+    .png()
+    .toBuffer();
+  return { bytes };
+};
 const uniqueProperty = (i) => ({
   ...property(i),
   translation: digest("joke-" + i)
@@ -426,6 +447,7 @@ test("shadow end-to-end publication consumes exactly seven and recovery does not
   const deps = {
     revalidate: async (p) => p,
     verifyPhotos: async (p) => p,
+    readPublishPhoto: testReleasePhoto,
     random: () => 0.42,
   };
   const root = await fs.mkdtemp(path.join(os.tmpdir(), "gta-shadow-"));
@@ -521,6 +543,7 @@ test("a crash after reservation recovers with a replacement batch when a listing
     deps = {
       revalidate: async (p) => p,
       verifyPhotos: async (p) => p,
+      readPublishPhoto: testReleasePhoto,
       random: () => 0.42,
     };
   let persisted;
@@ -635,4 +658,42 @@ test("photos must include a feature shot as well as an interior", () => {
   const p = property();
   p.photos[2].role = "exterior";
   assert.ok(validate(p, source()).failures.includes("photo_roles_inadequate"));
+});
+
+test("a broken round photo stops automated publication before any game JSON is written", async () => {
+  const d = db();
+  d.data.paused = false;
+  d.data.productionApproved = true;
+  d.data.historyCoverage = { unresolved: 0 };
+  d.data.reserve = Array.from({ length: 49 }, (_, i) => uniqueProperty(i + 1));
+  d.data.sources = d.data.reserve.map((_, i) => source(i + 1));
+  const root = await fs.mkdtemp(path.join(os.tmpdir(), "gta-broken-photo-"));
+  try {
+    let calls = 0;
+    await assert.rejects(
+      publish(d, today(), {
+        root,
+        deps: {
+          revalidate: async (p) => p,
+          verifyPhotos: async (p) => p,
+          readPublishPhoto: async (...args) =>
+            ++calls === 13
+              ? { bytes: Buffer.from("bad image") }
+              : testReleasePhoto(...args),
+          random: () => 0.42,
+        },
+      }),
+    );
+    assert.equal(calls, 13);
+    await assert.rejects(
+      fs.access(path.join(root, "site/houses/ie/latest.json")),
+      /ENOENT/,
+    );
+    await assert.rejects(
+      fs.access(path.join(root, "site/houses/ie", today() + ".json")),
+      /ENOENT/,
+    );
+  } finally {
+    await fs.rm(root, { force: true, recursive: true });
+  }
 });

@@ -85,24 +85,26 @@ export async function candidatePhotos(property, source) {
   if (photos.length < 3) throw new Error("INSUFFICIENT_VALID_PHOTOS");
   return sampleGallery(photos, 8);
 }
+export async function readVerifiedSelectedPhoto(property, source, index) {
+  const old = property.photos[index];
+  if (!old || !property.originalImages.includes(old.url))
+    throw new Error("PHOTO_REMOVED_FROM_LISTING");
+  const r = await getSource(old.url, source.imageHosts || source.allowedHosts, {
+    image: true,
+  });
+  const fresh = await inspectPhoto(
+    r.bytes,
+    old.url,
+    r.headers["content-type"] || "",
+  );
+  if (fresh.hash !== old.hash) throw new Error("PHOTO_CHANGED");
+  const { preview, ...metadata } = fresh;
+  return { bytes: r.bytes, photo: { ...old, ...metadata } };
+}
+
 export async function verifySelected(property, source) {
   const photos = [];
-  for (const old of property.photos) {
-    if (!property.originalImages.includes(old.url))
-      throw new Error("PHOTO_REMOVED_FROM_LISTING");
-    const r = await getSource(
-        old.url,
-        source.imageHosts || source.allowedHosts,
-        { image: true },
-      ),
-      fresh = await inspectPhoto(
-        r.bytes,
-        old.url,
-        r.headers["content-type"] || "",
-      );
-    if (fresh.hash !== old.hash) throw new Error("PHOTO_CHANGED");
-    const { preview, ...metadata } = fresh;
-    photos.push({ ...old, ...metadata });
-  }
+  for (let i = 0; i < property.photos.length; i++)
+    photos.push((await readVerifiedSelectedPhoto(property, source, i)).photo);
   return { ...property, photos };
 }
