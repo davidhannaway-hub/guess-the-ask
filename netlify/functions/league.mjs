@@ -2,13 +2,16 @@
 // Store "leagues":
 //   l/<CODE>          {name, by, at}         one per league
 //   m/<CODE>/<id>     '1'                    one per member, so joins never race
-//   p/<id>            {nick, s:{ie:{date:score}, uk:{...}}}  a player's name and recent scores
+//   p/<id>            {nick, s:{ie:{date:score}}, t:{ie:{...}}}  a player's name, recent scores and running totals
+//   f/<CODE>          '1'                    leagues whose creator put them in the public Hall of Fame
+//   hc/<country>      {at, date, groups}     short cache of the Hall of Fame
 // Scores land in p/<id> from /api/scores, or here from the player's own report of today's
 // game, which is only accepted if the matching score blob exists in the "scores" store.
 import { getStore } from '@netlify/blobs';
-import { recordPlayerScore, today, COUNTRIES } from '../lib/players.mjs';
+import { recordPlayerScore, playerStats, today, COUNTRIES } from '../lib/players.mjs';
+import { buildGroups, hallFor, blocked } from '../lib/hall.mjs';
 
-const MAX_MEMBERS = 50, MAX_LEAGUES = 10;
+const MAX_MEMBERS = 500, MAX_LEAGUES = 10, NAME_LEN = 32, HALL_TTL = 60e3;
 const ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 const okId = id => /^[a-z0-9-]{8,64}$/i.test(String(id || ''));
@@ -33,17 +36,45 @@ async function setNick(store, id, nick) {
   if (p.nick !== nick) { p.nick = nick; await store.setJSON(`p/${id}`, p); }
 }
 
+// Reads in batches, so a 500-member league doesn't open 500 requests at once.
+async function inBatches(list, fn, size = 40) {
+  const out = [];
+  for (let i = 0; i < list.length; i += size) out.push(...await Promise.all(list.slice(i, i + size).map(fn)));
+  return out;
+}
+
+async function roster(store, code, country, date, week, me) {
+  return inBatches(await members(store, code), async id => {
+    const p = await player(store, id), s = (p.s && p.s[country]) || {};
+    const wk = week.filter(d => s[d] != null);
+    return { nick: p.nick || 'Someone', me: id === me, today: s[date] ?? null, week: wk.reduce((a, d) => a + s[d], 0), days: wk.length, all: playerStats(p, country, date) };
+  });
+}
+
+// Every opted-in league with its members' numbers for one country. Cached briefly: it reads them all.
+async function groups(store, country, fresh) {
+  const date = today(country), key = `hc/${country}`;
+  if (!fresh) {
+    const c = await store.get(key, { type: 'json' });
+    if (c && c.date === date && Date.now() - c.at < HALL_TTL) return c.groups;
+  }
+  const week = weekDates(date), { blobs } = await store.list({ prefix: 'f/' });
+  const list = (await inBatches(blobs.map(b => b.key.slice(2)), async code => {
+    const meta = await store.get(`l/${code}`, { type: 'json' });
+    if (!meta || !meta.fame || blocked(code, meta.name)) return null;
+    return { code, name: meta.name, members: await roster(store, code, country, date, week, null) };
+  }, 5)).filter(Boolean);
+  const out = buildGroups(list);
+  await store.setJSON(key, { at: Date.now(), date, groups: out });
+  return out;
+}
+
 async function board(store, code, country, me) {
   const meta = await store.get(`l/${code}`, { type: 'json' });
   if (!meta) return null;
   const date = today(country), week = weekDates(date);
-  const ids = await members(store, code);
-  const rows = await Promise.all(ids.map(async id => {
-    const p = await player(store, id), s = (p.s && p.s[country]) || {};
-    const wk = week.filter(d => s[d] != null);
-    return { nick: p.nick || 'Someone', me: id === me, today: s[date] ?? null, week: wk.reduce((a, d) => a + s[d], 0), days: wk.length };
-  }));
-  return { code, name: meta.name, country, date, weekDays: week.length, members: rows };
+  const rows = await roster(store, code, country, date, week, me);
+  return { code, name: meta.name, country, date, weekDays: week.length, owner: meta.by === me, fame: !!meta.fame, members: rows };
 }
 
 export default async (req) => {
@@ -52,12 +83,18 @@ export default async (req) => {
 
   // Invite preview: league name and size, nothing about members.
   if (req.method === 'GET') {
+    // The public Hall of Fame: group names and numbers only, never league codes (a code lets you join).
+    const hall = url.searchParams.get('hall');
+    if (hall !== null) {
+      if (!okCountry(hall)) return json({ error: 'bad country' }, 400);
+      return json({ date: today(hall), ...hallFor(await groups(store, hall), []) });
+    }
     const code = String(url.searchParams.get('code') || '').toUpperCase();
     if (!okCode(code)) return json({ error: 'bad code' }, 400);
     const meta = await store.get(`l/${code}`, { type: 'json' });
     if (!meta) return json({ error: 'not found' }, 404);
     const by = meta.by ? (await player(store, meta.by)).nick : '';
-    return json({ code, name: meta.name, by, size: (await members(store, code)).length });
+    return json({ code, name: meta.name, by, fame: !!meta.fame, size: (await members(store, code)).length });
   }
   if (req.method !== 'POST') return json({ error: 'method not allowed' }, 405);
 
@@ -66,7 +103,7 @@ export default async (req) => {
   if (!okId(id)) return json({ error: 'bad id' }, 400);
 
   if (b.action === 'create') {
-    const name = clean(b.name, 24), nick = clean(b.nick, 16);
+    const name = clean(b.name, NAME_LEN), nick = clean(b.nick, 16);
     if (!name || !nick) return json({ error: 'name and nick needed' }, 400);
     let code = null;
     // A share link can carry the code before the league exists: take it if free (or already this player's).
@@ -81,10 +118,12 @@ export default async (req) => {
       if (!(await store.get(`l/${c}`))) code = c;   // 31^6 codes, so a clash is near impossible
     }
     if (!code) return json({ error: 'try again' }, 503);
-    await store.setJSON(`l/${code}`, { name, by: id, at: new Date().toISOString() });
+    const fame = b.fame === true && !blocked(code, name);
+    await store.setJSON(`l/${code}`, { name, by: id, at: new Date().toISOString(), ...(fame ? { fame: true } : {}) });
     await store.set(`m/${code}/${id}`, '1');
+    if (fame) await store.set(`f/${code}`, '1');
     await setNick(store, id, nick);
-    return json({ code, name });
+    return json({ code, name, fame });
   }
 
   if (b.action === 'join') {
@@ -106,6 +145,34 @@ export default async (req) => {
     return json({ ok: true });
   }
 
+  // Only the person who started a league can put it in (or take it out of) the Hall of Fame, and name it.
+  if (b.action === 'fame') {
+    const code = String(b.code || '').toUpperCase();
+    if (!okCode(code)) return json({ error: 'bad code' }, 400);
+    const meta = await store.get(`l/${code}`, { type: 'json' });
+    if (!meta) return json({ error: 'not found' }, 404);
+    if (meta.by !== id) return json({ error: 'not yours' }, 403);
+    const on = b.on === true, name = clean(b.name, NAME_LEN) || meta.name;
+    if (on && blocked(code, name)) return json({ error: 'name not allowed' }, 422);
+    await store.setJSON(`l/${code}`, { ...meta, name, fame: on });
+    if (on) await store.set(`f/${code}`, '1'); else await store.delete(`f/${code}`);
+    for (const c of COUNTRIES) await store.delete(`hc/${c}`);
+    return json({ code, name, fame: on });
+  }
+
+  // The Hall of Fame as one player sees it: the public tables, plus where their own leagues stand.
+  if (b.action === 'hall') {
+    if (!okCountry(b.country)) return json({ error: 'bad country' }, 400);
+    const codes = [...new Set((Array.isArray(b.codes) ? b.codes : []).map(c => String(c).toUpperCase()).filter(okCode))].slice(0, MAX_LEAGUES);
+    const list = await groups(store, b.country);
+    const mine = (await Promise.all(codes.map(async code => {
+      const meta = await store.get(`l/${code}`, { type: 'json' });
+      if (!meta || (await store.get(`m/${code}/${id}`)) == null) return null;
+      return { code, name: meta.name, fame: !!meta.fame, owner: meta.by === id };
+    }))).filter(Boolean);
+    return json({ date: today(b.country), ...hallFor(list, mine) });
+  }
+
   if (b.action === 'view') {
     const country = b.country;
     if (!okCountry(country)) return json({ error: 'bad country' }, 400);
@@ -119,6 +186,11 @@ export default async (req) => {
     }
     const leagues = (await Promise.all(codes.map(c => board(store, c, country, id)))).filter(Boolean);
     // Drop leagues this player is no longer in (left on another tab, or never joined).
+    // Where each opted-in league sits in today's Hall of Fame.
+    if (leagues.some(l => l.fame)) {
+      const h = hallFor(await groups(store, country), leagues.filter(l => l.fame).map(l => ({ code: l.code, name: l.name, fame: true })));
+      for (const l of leagues) { const m = h.mine.find(x => x.code === l.code); if (m && m.today) l.hall = m.today; }
+    }
     return json({ leagues: leagues.filter(l => l.members.some(m => m.me)), gone: codes.filter(c => !leagues.some(l => l.code === c && l.members.some(m => m.me))) });
   }
 

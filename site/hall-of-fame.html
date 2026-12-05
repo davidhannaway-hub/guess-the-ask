@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hall of Fame · Guess the Ask</title>
+<meta name="description" content="The biggest and sharpest groups playing Guess the Ask today and this week. Get your street, club or office on here.">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Guess the Ask: Hall of Fame">
+<meta property="og:description" content="Which group is on top today? Get your street, club or office on here.">
+<meta property="og:url" content="https://guesstheask.com/hall-of-fame">
+<meta property="og:image" content="https://guesstheask.com/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0e0e10;color:#fff;font-family:"Bricolage Grotesque",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:480px;margin:0 auto;padding:18px 18px max(32px,env(safe-area-inset-bottom,0px))}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #F4C300;outline-offset:2px}
+[hidden]{display:none!important}
+.back{display:inline-block;color:#fff;font-weight:700;font-size:15px;text-decoration:none;padding:8px 0}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 18px}
+.k{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#a9a9b0}
+h1{margin:6px 0 0;font-size:44px;font-weight:800;line-height:.98;letter-spacing:-.03em}
+h1 span{display:block;color:#F4C300}
+.ov{flex:none;width:82px;height:102px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(115deg,#a67f27,#f3d985 30%,#c9a23f 52%,#f8e39a 72%,#99731f);box-shadow:inset 0 0 0 4px #a98428,inset 0 0 0 6px #f6e3a0}
+.ov svg{width:50px;fill:#3b2a02}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px}
+.chips a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:14px;border:2px solid #34343a;border-radius:999px;padding:8px 14px}
+.chips a[aria-current=true]{border-color:#F4C300;color:#F4C300}
+.tog{display:flex;gap:4px;background:#222226;border-radius:999px;padding:4px;margin:4px 0 16px}
+.tog button{flex:1;border:0;background:none;color:#fff;font:inherit;font-weight:800;font-size:15px;border-radius:999px;padding:12px;cursor:pointer}
+.tog button[aria-pressed=true]{background:#fff;color:#111}
+.hero{background:#F4C300;color:#141005;border-radius:20px;padding:18px}
+.hero .k{color:#141005}
+.hero h2{margin:8px 0 6px;font-size:30px;line-height:1.06;font-weight:800;overflow-wrap:anywhere}
+.hero .n{font-size:68px;font-weight:800;line-height:1;letter-spacing:-.04em}
+.hero .n small{font-size:19px;margin-left:8px;letter-spacing:0}
+.hero p{margin:0;font-size:16px;font-weight:700;line-height:1.4}
+.r{display:flex;align-items:center;gap:12px;background:#1a1a1e;border-radius:14px;padding:12px;margin-top:8px}
+.r .m{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#111;flex:none;background:#8d8d96}
+.r .t{flex:1;min-width:0;font-weight:700;font-size:16px;line-height:1.25;overflow-wrap:anywhere}
+.r .t small{display:block;color:#a9a9b0;font-size:13px;font-weight:600}
+.r .v{font-weight:800;font-size:24px;color:#6FE3F2}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.c{border-radius:16px;padding:14px;min-width:0}
+.c .k{color:#fff;font-size:11px;letter-spacing:.14em}
+.c .big{font-size:40px;font-weight:800;line-height:1.1;margin-top:6px}
+.c p{margin:2px 0 0;font-size:14px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.c.wide{grid-column:1/-1}
+.c.wide .big{font-size:24px}
+.mine{border:2px solid #F4C300;border-radius:16px;padding:14px;margin-bottom:14px;display:flex;flex-direction:column;gap:10px}
+.mine b{font-size:20px;line-height:1.25;overflow-wrap:anywhere}
+.mine p{margin:0;font-size:15px;color:#cfcfd4;line-height:1.4}
+.btn{display:block;width:100%;border:0;border-radius:14px;text-align:center;text-decoration:none;font:inherit;font-weight:800;font-size:17px;padding:15px;cursor:pointer;background:#fff;color:#111}
+.btn.wa{background:#25D366;color:#06210f}
+.btn.gold{background:#F4C300;color:#141005}
+.mine input{height:50px;border:0;border-radius:12px;padding:0 12px;font:inherit;font-size:16px;font-weight:700;width:100%}
+.foot{margin-top:18px}
+.fine{font-size:13px;color:#a9a9b0;text-align:center;line-height:1.5;margin:12px 0 0}
+.fine a{color:#fff}
+</style>
+</head>
+<body>
+<main>
+ <a class="back" id="back" href="/">← Back to the door</a>
+ <div class="head"><div><div class="k" id="kick">Guess the Ask</div><h1>Hall of <span>Fame</span></h1></div>
+  <div class="ov" aria-hidden="true"><svg viewBox="0 0 100 72"><path d="M9 54L4 16l24 19L50 6l22 29 24-19-5 38zM9 59h82v10H9z"/><circle cx="4" cy="14" r="5"/><circle cx="50" cy="6" r="6"/><circle cx="96" cy="14" r="5"/></svg></div></div>
+ <nav class="chips" id="chips" aria-label="Country"></nav>
+ <div id="mine"></div>
+ <div class="tog"><button type="button" id="t-today" aria-pressed="true">Today</button><button type="button" id="t-week" aria-pressed="false">This week</button></div>
+ <div id="board" aria-live="polite"><p class="fine">Loading…</p></div>
+ <div class="foot"><a class="btn wa" id="join" href="/?newleague=1">Get your group on here</a>
+  <p class="fine">Start a league, tick “Hall of Fame”, send the link to your group. Only groups that opt in appear. <a href="/privacy.html">Privacy</a></p></div>
+</main>
+<script>
+(function(){
+var PREVIEW=/^(deploy-preview-\d+|challenge-demo)--/.test(location.hostname);
+var POSTHOG_KEY=PREVIEW?"":"phc_t2MgYXthAfUMNUy4VCZpE3dsirqakkio6ic4V7ykUuia";
+function consent(){try{return localStorage.getItem("gta_c")}catch(e){return null}}
+if(POSTHOG_KEY){
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:consent()=="yes"?"localStorage":"memory"})}catch(e){}}
+function track(ev,p){try{if(POSTHOG_KEY&&window.posthog)posthog.capture(ev,p||{})}catch(e){}}
+// key: [name, game hash, rentals?]
+var G={ie:['Ireland','ie'],uk:['UK','uk'],us:['USA','us'],ier:['Irish rentals','rent',1],ukr:['UK rentals','rent-uk',1],'usc-nyc':['New York','us-nyc'],'usc-boston':['Boston','us-boston'],'usc-chicago':['Chicago','us-chicago'],'usc-sf':['San Francisco','us-sf'],'usc-seattle':['Seattle','us-seattle']};
+function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+var c=location.hash.slice(1);if(!G[c])c=get('gta-country');if(!G[c])c='ie';
+var $=function(i){return document.getElementById(i)};
+function el(t,cls,txt){var e=document.createElement(t);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+$('kick').textContent='Guess the Ask · '+G[c][0];
+$('back').href='/#'+G[c][1];
+$('join').href='/?newleague=1#'+G[c][1];
+['ie','uk','us','ier','ukr'].concat(G[c]&&/^usc-/.test(c)?[c]:[]).forEach(function(k){var a=el('a',null,G[k][0]);a.href='#'+k;if(k===c)a.setAttribute('aria-current','true');$('chips').appendChild(a)});
+addEventListener('hashchange',function(){location.reload()});
+function pid(){var v=get('gta-pid');if(!v){v=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Math.random()).slice(2)+Date.now();try{localStorage.setItem('gta-pid',v)}catch(e){}}return v}
+function codes(){try{var v=JSON.parse(get('gta-leagues')||'[]');return Array.isArray(v)?v:[]}catch(e){return[]}}
+function api(body){return fetch('/api/league',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(Object.assign({id:pid()},body))}).then(function(r){return r.json().catch(function(){return{}}).then(function(d){return{ok:r.ok,status:r.status,d:d}})}).catch(function(){return{ok:false,d:{}}})}
+var data=null,span='today';
+function plural(n){return n===1?'player':'players'}
+function waLink(m){var url='https://guesstheask.com/l/'+m.code+(G[c][2]?'?m=rent':''),p=m[span];
+ var t=!p?'We’re in the Guess the Ask Hall of Fame and nobody from '+m.name+' has played yet. Get on it: ':p.ahead?m.name+' is '+ord(p.rank)+' in the Guess the Ask Hall of Fame. '+p.ahead.need+' more '+plural(p.ahead.need)+' and we beat '+p.ahead.name+'. ':m.name+' is TOP of the Guess the Ask Hall of Fame. Help us stay there: ';
+ return c==='us'||/^usc-/.test(c)?'sms:?&body='+encodeURIComponent(t+url):'https://wa.me/?text='+encodeURIComponent(t+url)}
+function ord(n){var s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])}
+function drawMine(){var box=$('mine');box.textContent='';
+ (data.mine||[]).forEach(function(m){var d=el('div','mine'),when=span==='today'?'today':'this week',p=m[span];
+  if(m.fame){d.appendChild(el('b',null,p?'You’re '+ord(p.rank)+' '+when+': '+m.name:m.name+' hasn’t played '+when+'.'));
+   d.appendChild(el('p',null,!p?'Be the first.':p.ahead?p.ahead.need+' more '+plural(p.ahead.need)+' beats '+p.ahead.name+'.':'Top of the pile. Keep them playing.'));
+   var a=el('a','btn wa',c==='us'||/^usc-/.test(c)?'Text the group':'Send to WhatsApp');a.href=waLink(m);a.target='_blank';a.rel='noopener';a.onclick=function(){track('hof_shared',{country:c,rank:p?p.rank:null})};d.appendChild(a)}
+  else if(m.owner){d.appendChild(el('b',null,m.name+' isn’t on here yet.'));var b=el('button','btn gold','Put us in the Hall of Fame');b.type='button';
+   b.onclick=function(){var i=el('input');i.maxLength=32;i.value=m.name==='Group chat league'?'':m.name;i.placeholder='Group name, e.g. Elm Park Residents';i.setAttribute('aria-label','Group name');
+    var note=el('p',null,'Your group name, player numbers and top nicknames will be public.'),go=el('button','btn gold','Add us');go.type='button';
+    go.onclick=function(){var n=i.value.trim();if(!n){note.textContent='Give your group a name first.';i.focus();return}go.disabled=true;
+     api({action:'fame',code:m.code,on:true,name:n}).then(function(r){if(!r.ok){go.disabled=false;note.textContent=r.status===422?'That name isn’t allowed. Try another.':'Something went wrong. Try again.';return}track('hof_opt_in',{from:'hall'});load()})};
+    b.replaceWith(i,note,go);i.focus()};d.appendChild(b)}
+  else{d.appendChild(el('b',null,m.name+' isn’t on here yet.'));d.appendChild(el('p',null,'Ask whoever started the league to add it.'))}
+  box.appendChild(d)});
+ $('join').hidden=(data.mine||[]).some(function(m){return m.fame||m.owner})}
+function card(bg,title,big,text,wide){var d=el('div','c'+(wide?' wide':''));d.style.background=bg;d.appendChild(el('div','k',title));d.appendChild(el('div','big',big));d.appendChild(el('p',null,text));return d}
+function draw(){var s=data[span],box=$('board');box.textContent='';drawMine();
+ var hero=el('div','hero'),g=s.groups;
+ hero.appendChild(el('div','k','\u{1F451} Biggest group '+(span==='today'?'today':'this week')));
+ if(!g.length){hero.appendChild(el('h2',null,'The crown is up for grabs.'));hero.appendChild(el('p',null,'No group has played '+(span==='today'?'today':'this week')+' yet. Get yours on here first.'));box.appendChild(hero)}
+ else{hero.appendChild(el('h2',null,g[0].name));var n=el('div','n',String(g[0].players));n.appendChild(el('small',null,plural(g[0].players)));hero.appendChild(n);box.appendChild(hero);
+  var dots=['#D5DAE1','#E5924B'];g.slice(1).forEach(function(x,i){var r=el('div','r'),m=el('div','m',String(i+2));if(dots[i])m.style.background=dots[i];r.appendChild(m);var t=el('div','t',x.name);t.appendChild(el('small',null,'Average '+x.avg));r.appendChild(t);r.appendChild(el('div','v',String(x.players)));box.appendChild(r)})}
+ var cards=el('div','cards');
+ cards.appendChild(card('#2F5BFF',span==='today'?'Top score today':'Best average',s.top?String(s.top.score):'–',s.top?s.top.nick+' · '+s.top.group:'Nobody yet'));
+ cards.appendChild(card('#D9303A','Longest streak',data.streak?data.streak.n+'\u{1F525}':'–',data.streak?data.streak.nick+' · '+data.streak.group:'Nobody yet'));
+ cards.appendChild(card('#7C3AED','Sharpest group',s.sharp?s.sharp.name:'Open',s.sharp?'Average '+s.sharp.avg+' from '+s.sharp.players+' players':'Highest average. Needs '+s.sharpMin+' players to qualify.',true));
+ box.appendChild(cards)}
+['today','week'].forEach(function(k){$('t-'+k).onclick=function(){span=k;$('t-today').setAttribute('aria-pressed',k==='today');$('t-week').setAttribute('aria-pressed',k==='week');track('hof_tab',{tab:k});if(data)draw()}});
+function load(){api({action:'hall',country:c,codes:codes()}).then(function(r){if(!r.ok||!r.d.today){$('board').textContent='';$('board').appendChild(el('p','fine','Couldn’t load the Hall of Fame just now. Refresh to try again.'));return}data=r.d;draw()})}
+track('hof_viewed',{country:c});load();
+})();
+</script>
+</body>
+</html>
