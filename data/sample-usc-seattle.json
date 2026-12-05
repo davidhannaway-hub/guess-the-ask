@@ -1,164 +1,165 @@
 [
  {
-  "property_id": "1146064799",
-  "listing_id": "3003911316",
+  "property_id": "2454383170",
+  "listing_id": "3004129887",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/1225-9th-Ave-W_Seattle_WA_98119_M11460-64799",
-  "list_price": 1600000,
-  "last_sold_price": 910000,
-  "last_sold_date": "2006-03-02",
-  "list_date": "2026-11-24T16:09:08Z",
-  "days_on_market": 3,
-  "photo_count": 39,
-  "address_line": "1225 9th Ave W",
+  "href": "https://www.realtor.com/realestateandhomes-detail/3825-Sunnyside-Ave-N_Seattle_WA_98103_M24543-83170",
+  "list_price": 1895000,
+  "last_sold_price": 878000,
+  "last_sold_date": "2025-11-07",
+  "list_date": "2026-12-03T22:51:31Z",
+  "days_on_market": 1,
+  "photo_count": 40,
+  "address_line": "3825 Sunnyside Ave N",
   "address_city": "Seattle",
   "address_state": "Washington",
   "address_state_code": "WA",
-  "address_postal_code": "98119",
-  "address_lat": 47.630677,
-  "address_lon": -122.369361,
+  "address_postal_code": "98103",
+  "address_lat": 47.653904,
+  "address_lon": -122.330633,
   "county_name": "King",
   "county_fips": "53033",
-  "beds": 4,
-  "baths": 3,
-  "baths_full": 2,
-  "baths_consolidated": "3",
-  "sqft": 3640,
-  "lot_sqft": 4012,
-  "year_built": 1900,
+  "beds": 5,
+  "baths": 5,
+  "baths_full": 3,
+  "baths_half": 1,
+  "baths_consolidated": "4.5",
+  "sqft": 3442,
+  "lot_sqft": 4474,
+  "year_built": 1910,
   "property_type": "single_family",
   "source_name": "NWMLS",
   "source_type": "mls",
-  "source_listing_id": "2605870",
-  "primary_agent_name": "Lisa Turnure, Broker",
-  "primary_agent_email": "lisaturnure@cbbain.com",
-  "primary_agent_phone": "2069196605",
-  "primary_office_name": "Coldwell Banker Bain of Bellevue",
+  "source_listing_id": "2606983",
+  "primary_agent_name": "Robert L. Knoles",
+  "primary_agent_phone": "2064980304",
+  "primary_office_name": "Vis A Vis Real Estate LLC",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Lisa Turnure, Broker",
-    "email": "lisaturnure@cbbain.com",
-    "fulfillment_id": "721615",
+    "name": "Robert L. Knoles",
+    "email": null,
+    "fulfillment_id": "0",
     "office": {
-     "name": "Coldwell Banker Bain of Bellevue"
+     "name": "Vis A Vis Real Estate LLC"
     },
     "phones": [
      {
-      "number": "2069196605",
-      "type": "Mobile"
+      "number": "2064980304",
+      "type": "Office"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m2532216336s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m1909327927s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m1630721264s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m1792226034s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m1367167431s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m415457848s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m1668756087s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3699937363s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m1546491483s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m201741819s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m1546491483s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m201741819s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m2792487148s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3415310883s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3854589708s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3640303438s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m755171699s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m673836869s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m2169326159s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m4018452002s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m2220250205s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m639709806s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m2702249833s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3651618329s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m4288705461s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3578913098s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m761402733s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m1607427004s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m4055152429s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m2022619449s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m150674821s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3961469648s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3879939523s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m2472000141s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3796335105s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3413559120s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m526749358s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m91325652s.jpg",
-   "http://ap.rdcpix.com/22f59b64af7204a5c9673c9536dd9fedl-m3150168290s.jpg"
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2110580538s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m1355735685s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m3130495459s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m1093460899s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2068027985s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2016222929s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2898107564s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2733257564s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m883014035s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m533125665s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m3251888405s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2324142785s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m4074311066s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m1576521434s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m1379785135s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m3415243700s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m1685318509s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m3554990083s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m141842542s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2803667534s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2914390261s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m3769591876s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m1220806652s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2002373869s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m1113611774s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m1410835718s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m3275520059s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m3746001419s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m3945843824s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m709391336s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m335865730s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m793411018s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2386703150s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m3898038909s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m102550292s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m3420105217s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m643451112s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m1865920218s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2007943653s.jpg",
+   "http://ap.rdcpix.com/f75ba847476f6434574c3d2f1e234889l-m2247983461s.jpg"
   ],
-  "scraped_at": "2026-11-28T09:33:37Z",
-  "price_per_sqft": 440,
+  "scraped_at": "2026-12-05T00:21:14Z",
+  "price_per_sqft": 551,
   "address_country": "USA",
-  "neighborhoods": "Queen Anne, West Queen Anne",
+  "neighborhoods": "North Central, Wallingford, Northlake",
   "stories": 2,
-  "description_text": "Perched on the coveted southwest slope of Queen Anne Hill this classic 1900 residence captures the essence of Pacific Northwest living where timeless warmth meets sunlit modernity and ever-changing views of Puget Sound, the Olympics, Alki and Bainbridge Island. Set behind a private, fenced front patio and gardens, tall ceilings, bespoke detailing, and glowing hardwoods welcome you into spaces made for connection. Afternoon light floods the expansive living room, drawing you toward walls of windows and a wide view deck built for sunset cocktails as ferries glide past. Host effortless dinners in the central dining room, linger with a book by the hearth in the fireside library, enjoy a movie in the main level den or retreat to the quiet main-floor office. Start mornings with coffee in the bright breakfast nook off the updated kitchen, featuring a gas range and stainless hood. A 3/4 bath is privately tucked nearby. Upstairs, wake to panoramic water vistas in the serene primary bedroom, joined by two generous secondary bedrooms, a dual-vanity bath and laundry. The high-ceiling daylight lower level adapts seamlessly to every chapter of life, from a sprawling rec room opening to a covered patio, to an en-suite guest bedroom, gym/flex space, storage, and a view bonus room plumbed for a second kitchen, ideal for multigenerational living or an ADU. Complete with a rare street-to-street lot, ample 9th Ave W parking, and easy access to transit and Queen Anne's vibrant shops and dining.",
+  "description_text": "Some homes capture a view. This one captures Seattle. From the vaulted primary suite & private deck, take in Lake Union, the Space Needle, downtown skyline & sweeping territorial views. In the heart of Wallingford, this 3,442-sq-ft permitted studs-out reinvention pairs traditional character with modern luxury: 5 bedrooms (one on the main floor), 4.5 baths, a foyer office with French doors, upstairs den & living spaces on all three levels. More than 2,200 sq ft of site-finished solid red oak, tailored millwork, custom wrought iron, designer lighting & a dramatic fireplace deliver warmth at every turn. Marble counters & full-height backsplash frame a 36-inch Bertazzoni induction range, Bosch dishwasher, counter-depth French-door refrigerator & custom chimney hood. The primary ensuite offers a stunning wet room & oversized soaking tub. Three decks invite outdoor living, including a cedar-soffit covered deck overlooking an exceptionally large, level, freshly sodded & fully fenced backyard. A lower-level kitchenette, dual laundries & 7-zone Mitsubishi heating/cooling make daily life effortless. Engineered seismic upgrades, new roof, windows & building envelope add substance to the style. Professionally built retaining walls, brick walkway & paver driveway welcome you home; the heated garage includes an installed 50-amp ChargePoint EV station. Close to Wallingford cafes, dining, Gas Works Park, the Burke-Gilman Trail & Lake Union. An unforgettable place to call Seattle home.",
   "tags": [
    "city_view",
+   "community_outdoor_space",
    "den_or_office",
    "dining_room",
    "dishwasher",
    "family_room",
    "fireplace",
-   "forced_air",
-   "game_room",
-   "hardwood_floors",
    "hill_or_mountain_view",
+   "lake_view",
    "laundry_room",
    "ocean_view",
    "view",
-   "washer_dryer",
    "water_view",
    "two_or_more_stories",
-   "two_kitchen",
-   "updated_kitchen",
-   "modern_kitchen",
-   "high_ceiling",
-   "library",
+   "garage_1_or_more",
+   "fenced_yard",
    "ensuite",
+   "new_roof",
    "views",
+   "lake",
+   "trails",
    "office",
    "den",
-   "exercise_room",
-   "covered_patio",
-   "patio",
-   "shopping"
+   "soaking_tub"
   ],
   "details": [
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 4",
+     "Bedrooms: 5",
+     "Bedrooms On Main Level: 1",
      "Bedrooms On Lower Level: 1",
      "Bedrooms On Upper Level: 3",
      "Primary Bedroom Level: Second",
-     "Bedroom 1 Level: Second",
+     "Bedroom 1 Level: Main",
      "Bedroom 2 Level: Second",
-     "Bedroom 3 Level: Lower"
+     "Bedroom 3 Level: Second",
+     "Bedroom 4 Level: Lower"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 2.75",
-     "Full Bathrooms: 2",
+     "Total Bathrooms: 4.25",
+     "Full Bathrooms: 3",
+     "1/2 Bathrooms: 1",
      "3/4 Bathrooms: 1",
-     "Bathrooms On Main Level: 1",
-     "Three Quarter Bathrooms On Main Level: 1",
+     "Bathrooms On Main Level: 2",
+     "Full Bathrooms On Main Level: 1",
+     "Half Bathrooms On Main Level: 1",
      "Full Bathrooms On Lower Level: 1",
+     "Three Quarter Bathrooms On Upper Level: 1",
      "Full Bathrooms On Upper Level: 1"
     ]
    },
    {
     "category": "Interior Features",
     "text": [
-     "Dbl Pane/Storm Window, Dining Room, Fireplace, Walk-In Closet(s), Water Heater",
-     "Flooring: Ceramic Tile, Hardwood, Wall to Wall Carpet"
+     "2nd Kitchen, Bath Off Primary, Dbl Pane/Storm Window, Dining Room, Fireplace, French Doors, Vaulted Ceiling(s), Walk-In Closet(s), Water Heater, Wet Bar, Wine/Beverage Refrigerator",
+     "Flooring: Ceramic Tile, Granite, Vinyl Plank, Wall to Wall Carpet"
     ]
    },
    {
@@ -166,42 +167,40 @@
     "text": [
      "Dishwasher",
      "Disposal",
-     "Dryer",
-     "Microwave",
      "Refrigerator",
-     "Stove(s)/Range(s)",
-     "Tankless Water Heater",
-     "Washer"
+     "Stove(s)/Range(s)"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
+     "Bathroom - Full Level: Main",
      "Bathroom - Full Level: Second",
      "Bathroom - Full Level: Lower",
-     "Bathroom - Three Quarter Level: Main",
+     "Bathroom - Half Level: Main",
+     "Bathroom - Three Quarter Level: Second",
      "Den/Office Level: Main",
-     "Den/Office Level: Lower",
+     "Den/Office Level: Second",
      "Entry Level: Main",
-     "Extra Fin Room Level: Lower",
-     "Family Room Level: Lower",
      "Kitchen With Eating Space Level: Main",
-     "Rec Room Level: Lower",
+     "Kitchen Without Eating Space Level: Lower",
      "Utility Room Level: Second",
-     "Basement Features: Daylight, Finished",
-     "Family Room Level: Main",
+     "Utility Room Level: Lower",
+     "Basement Features: Finished",
+     "Family Room Level: Lower",
+     "Great Room Level: Main",
      "Living Room Level: Main"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
-     "Fireplace Features: Gas",
-     "Heating Features: Forced Air",
-     "Heating Fuel: Natural Gas",
+     "Cooling Features: Ductless, Heat Pump",
+     "Heating Features: Ductless, Heat Pump",
+     "Heating Fuel: Electric",
      "Heating: Yes",
      "Number of Fireplaces: 1",
-     "Water Heaters: Gas"
+     "Water Heaters: Electric Heat Pump"
     ]
    },
    {
@@ -211,27 +210,38 @@
     ]
    },
    {
-    "category": "Land Info",
+    "category": "Exterior and Lot Features",
     "text": [
-     "Land Lease: No",
-     "Lot Description: Curbs, Paved, Sidewalk",
-     "Lot Size Acres: 0.0921",
-     "Topography: Level, Partial Slope",
-     "Vegetation: Garden Space",
-     "Lot Size Square Feet: 4010"
+     "Deck",
+     "Electric Car Charging",
+     "Fenced-Partially",
+     "Deck: Yes"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
-     "Covered Spaces: 0",
-     "Open Parking: No"
+     "Attached Garage: Yes",
+     "Covered Spaces: 1",
+     "Open Parking: No",
+     "Parking Features: Garage-Attached",
+     "Parking Total: 3"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Land Lease: No",
+     "Lot Size Acres: 0.1027",
+     "Topography: Level",
+     "Lot Size Square Feet: 4475"
     ]
    },
    {
     "category": "Home Features",
     "text": [
-     "View: Bay, City, Mountains, Sound"
+     "View: Bay, City, Lake, Mountains, Territorial",
+     "Security Features: Partially Fenced"
     ]
    },
    {
@@ -244,83 +254,70 @@
    {
     "category": "School Information",
     "text": [
-     "Elementary School: John Hay Elementary",
+     "Elementary School: Green Lake",
      "High School: Lincoln High",
      "High School District: Seattle",
-     "Middle School: Mc Clure Mid",
+     "Middle School: Hamilton Mid",
      "School District: Seattle"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 16646",
+     "Annual Tax Amount: 8370",
      "Source Listing Status: Active",
      "County: King",
-     "Directions: Located on the west side of 9th Avenue East between Olympic and West Lee.",
-     "Tax Year: 2026",
+     "Directions: GPS Friendly :)",
+     "Tax Year: 2025",
      "Source Property Type: Single Family Residence",
-     "Inclusions: Dishwasher(s), Dryer(s), Garbage Disposal, Microwave(s), Refrigerator(s), Stove(s)/Range(s), Washer(s)",
-     "Area: 700 - Queen Anne/Magnolia",
-     "List Development Name: Queen Anne",
-     "Source Neighborhood: Queen Anne",
-     "Parcel Number: 6169900550",
-     "Subdivision: Queen Anne",
-     "Zoning: NR3"
+     "Inclusions: Dishwasher(s), Garbage Disposal, Refrigerator(s), Stove(s)/Range(s)",
+     "Area: 705 - Ballard/Greenlake",
+     "List Development Name: Wallingford",
+     "Source Neighborhood: Wallingford",
+     "Parcel Number: 4083303055",
+     "Subdivision: Wallingford"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 3640",
-     "Year Built: 1900",
-     "Building Area Total: 3640",
+     "Total Square Feet Living: 3442",
+     "Year Built: 1910",
+     "Building Area Total: 3442",
      "Building Area Units: Square Feet",
-     "Construction Materials: Wood, Wood",
-     "Direction Faces: Southwest",
+     "Construction Materials: Cement/Concrete, Wood, Cement/Concrete, Wood",
+     "Direction Faces: North",
      "Entry Location: Main",
      "Foundation Details: Poured Concrete",
      "Levels: Two",
-     "Property Age: 126",
+     "Property Age: 116",
      "Property Condition: Very Good",
      "Roof: Composition",
      "Levels or Stories: Two",
      "Structure Type: House",
      "House Style: 2 Stories w/Bsmnt",
-     "Total Area Sqft: 3640",
+     "Total Area Sqft: 3442",
      "Elevation Units: Feet",
-     "Architectural Style: Traditional"
+     "Year Built Effective: 2026",
+     "Vaulted Ceiling: Yes",
+     "Architectural Style: Craftsman"
     ]
    },
    {
     "category": "Utilities",
     "text": [
-     "Power Production Type: Natural Gas",
+     "Power Production Type: Electric",
      "Sewer: Sewer Connected",
      "Water Source: Public"
     ]
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 10269,
+  "mortgage_monthly_payment": 11410,
   "assigned_schools": [
    {
-    "name": "McClure Middle School",
-    "distance_in_miles": 0.6,
-    "education_levels": [
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 8
-   },
-   {
-    "name": "Hay Elementary School",
-    "distance_in_miles": 0.8,
+    "name": "John Stanford International Elementary School",
+    "distance_in_miles": 0.4,
     "education_levels": [
      "elementary"
     ],
@@ -333,11 +330,25 @@
      "4",
      "5"
     ],
-    "rating": 6
+    "rating": 9
    },
    {
-    "name": "The Center School",
-    "distance_in_miles": 1.1,
+    "name": "Hamilton International Middle School",
+    "distance_in_miles": 0.4,
+    "education_levels": [
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 8
+   },
+   {
+    "name": "Lincoln High School",
+    "distance_in_miles": 0.6,
     "education_levels": [
      "high"
     ],
@@ -348,14 +359,13 @@
      "11",
      "12"
     ],
-    "rating": 7
+    "rating": 10
    },
    {
-    "name": "St Anne School",
-    "distance_in_miles": 0.5,
+    "name": "The Meridian School",
+    "distance_in_miles": 0.7,
     "education_levels": [
-     "elementary",
-     "middle"
+     "elementary"
     ],
     "funding_type": "private",
     "grades": [
@@ -364,79 +374,34 @@
      "2",
      "3",
      "4",
-     "5",
-     "6",
-     "7",
-     "8"
+     "5"
     ],
     "rating": null
    }
   ],
   "property_history": [
    {
-    "date": "2026-11-24",
+    "date": "2026-12-03",
     "event_name": "Listed",
-    "price": 1600000,
+    "price": 1895000,
     "source_name": "NWMLS"
    },
    {
-    "date": "2026-11-11",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-09-17",
-    "event_name": "Relisted",
-    "price": 1695000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-09-02",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-07-09",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-07-08",
-    "event_name": "Listed",
-    "price": 1828000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-05-15",
-    "event_name": "Listed",
-    "price": 1925000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2015-10-12",
-    "event_name": "Listing removed",
-    "price": 899000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2006-03-02",
+    "date": "2025-11-07",
     "event_name": "Sold",
-    "price": 910000,
+    "price": 878000,
     "source_name": "Public Record"
    },
    {
-    "date": "2006-01-16",
-    "event_name": "Listed",
-    "price": 899000,
-    "source_name": "NWMLS"
+    "date": "1982-05-17",
+    "event_name": "Sold",
+    "price": 73500,
+    "source_name": "Public Record"
    },
    {
-    "date": "1996-03-25",
+    "date": "1980-09-18",
     "event_name": "Sold",
-    "price": 340000,
+    "price": 72700,
     "source_name": "Public Record"
    }
   ],
@@ -453,147 +418,162 @@
   "estimates_current": [
    {
     "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
+     "name": "Quantarium",
+     "type": "quantarium"
     },
-    "estimate": 1678000,
-    "estimate_high": 1996800,
-    "estimate_low": 1359200,
-    "date": "2026-10-14"
+    "estimate": 935057,
+    "estimate_high": 1103367,
+    "estimate_low": 766746,
+    "date": "2026-11-25"
    },
    {
     "source": {
      "name": "Cotality™",
      "type": "corelogic"
     },
-    "estimate": 1666000,
-    "estimate_high": 1844300,
-    "estimate_low": 1487700,
+    "estimate": 907900,
+    "estimate_high": 988600,
+    "estimate_low": 827200,
     "date": "2026-11-09"
    },
    {
     "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
+     "name": "Collateral Analytics",
+     "type": "collateral"
     },
-    "estimate": 1707257,
-    "estimate_high": 1860910,
-    "estimate_low": 1553603,
-    "date": "2026-11-18"
+    "estimate": 914000,
+    "estimate_high": 1042000,
+    "estimate_low": 786000,
+    "date": "2026-10-14"
    }
   ],
-  "_search": "Queen Anne, Seattle, WA"
+  "_search": "Wallingford, Seattle, WA"
  },
  {
-  "property_id": "9218828671",
-  "listing_id": "3003749428",
+  "property_id": "9070506935",
+  "listing_id": "3004071208",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/23-W-Cremona-St_Seattle_WA_98119_M92188-28671",
-  "list_price": 899800,
-  "last_sold_price": 1712000,
-  "last_sold_date": "2025-11-25",
-  "list_date": "2026-11-18T21:22:08Z",
-  "days_on_market": 9,
-  "photo_count": 36,
-  "address_line": "23 W Cremona St",
+  "href": "https://www.realtor.com/realestateandhomes-detail/3502-Meridian-Ave-N_Seattle_WA_98103_M90705-06935",
+  "list_price": 1299950,
+  "list_date": "2026-12-02T08:20:22Z",
+  "days_on_market": 2,
+  "photo_count": 32,
+  "address_line": "3502 Meridian Ave N",
   "address_city": "Seattle",
   "address_state": "Washington",
   "address_state_code": "WA",
-  "address_postal_code": "98119",
-  "address_lat": 47.649399,
-  "address_lon": -122.358818,
+  "address_postal_code": "98103",
+  "address_lat": 47.649376,
+  "address_lon": -122.333572,
   "county_name": "King",
   "county_fips": "53033",
   "beds": 3,
-  "baths": 2,
+  "baths": 3,
   "baths_full": 1,
-  "baths_consolidated": "2",
-  "sqft": 1648,
-  "lot_sqft": 1246,
+  "baths_half": 1,
+  "baths_consolidated": "2.5",
+  "sqft": 1897,
+  "lot_sqft": 1651,
   "year_built": 2026,
   "property_type": "single_family",
   "source_name": "NWMLS",
   "source_type": "mls",
-  "source_listing_id": "2604770",
-  "primary_agent_name": "Jason Miller",
-  "primary_agent_email": "",
-  "primary_agent_phone": "(206) 858-6800",
-  "primary_office_name": "Momentum Venture Partners LLC",
+  "source_listing_id": "2605920",
+  "primary_agent_name": "Michael Espada",
+  "primary_agent_email": "WashingtonRE@michaelespada.com",
+  "primary_agent_phone": "4255888893",
+  "primary_office_name": "Array Real Estate",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Jason Miller",
-    "email": "",
-    "fulfillment_id": "3224227",
+    "name": "Michael Espada",
+    "email": "WashingtonRE@michaelespada.com",
+    "fulfillment_id": "4211052",
     "office": {
-     "name": "Momentum Venture Partners LLC"
+     "name": "Array Real Estate"
     },
     "phones": [
      {
-      "number": "(206) 858-6800",
-      "type": "Office"
+      "number": "4255888893",
+      "type": "Mobile"
+     }
+    ]
+   },
+   {
+    "type": "co_seller",
+    "name": "Sheldon Kernodle",
+    "email": "sheldon@alchemyrealestate.com",
+    "fulfillment_id": "2787761",
+    "office": {
+     "name": "Alchemy Real Estate"
+    },
+    "phones": [
+     {
+      "number": "2068586800",
+      "type": "Mobile"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m1074140206s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m3174965002s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m465087114s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m3502300199s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2655719401s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m234153209s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2579648921s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m4016686038s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2752903904s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m835233693s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2269354323s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2091408404s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2333065736s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2228812874s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2730353039s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2817020354s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2527894384s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m4096272473s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m1515437191s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m3231161723s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2434392716s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m34723096s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m1697161969s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m995925761s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m604123258s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m3028248897s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m3721027993s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m3457318964s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m1576669389s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m353898314s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m1183716191s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m1721899686s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m1269307807s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m2967104183s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m1839779373s.jpg",
-   "http://ap.rdcpix.com/0e0743aa83a37081e271da72fedc4fdal-m431510286s.jpg"
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m3182129674s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m3026806108s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m723331892s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m4133967837s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m2674911510s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m583794885s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m879286320s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m1204744220s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m2443304944s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m4248935821s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m1666220567s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m1295417017s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m1590786029s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m3741488191s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m1666517361s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m1679696056s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m2400522639s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m3349287566s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m3619610460s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m1037231176s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m3967922842s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m2212665113s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m57461726s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m2953973131s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m3833715843s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m3246260806s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m3837799908s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m564228060s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m1843734902s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m28181489s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m2929437082s.jpg",
+   "http://ap.rdcpix.com/e3f1f039cc2f1a16f197294adb8e794al-m1447095490s.jpg"
   ],
   "is_new_construction": true,
-  "scraped_at": "2026-11-28T09:33:38Z",
-  "price_per_sqft": 546,
+  "is_pending": true,
+  "scraped_at": "2026-12-05T00:21:16Z",
+  "price_per_sqft": 685,
   "address_country": "USA",
-  "neighborhoods": "Queen Anne, North Queen Anne",
-  "description_text": "Discover Canal Collective, an exceptional new community by Jake's D Corporation-Seattle's premier builder of thoughtfully designed urban in-fill homes. This limited collection of 6 distinctive residences blends modern style with everyday functionality, offering spacious floor plans, expert craftsmanship, and elevated finishes throughout. Perfectly situated in North Queen Anne and in the heart of the SPU campus, you're just moments from Queen Anne CBD, Fremont, and downtown Seattle, with endless dining, shopping, and recreation right outside your door. Each home is filled with natural light and designed for the way you live-featuring generous primary suites that comfortably accommodate king-sized beds, main-level dining spaces ideal for entertaining, and rooftop decks ready for sunset gatherings. Enjoy the convenience of easy-access parking equipped with an EV charger. With multiple floor plan options available, there's a home here to match your lifestyle. Experience the best of modern Seattle living-your new home at Canal Collective awaits.",
+  "neighborhoods": "North Central, Wallingford, Northlake",
+  "description_text": "A remarkable marriage of architectural sophistication, exceptional craftsmanship, and sweeping views of Lake Union. This distinctive standalone residence exemplifies a caliber of construction and attention to detail rarely found in today's new construction. Large picture windows capture the surrounding lake and territorial views while flooding the thoughtfully designed interiors with natural light. Beautiful white oak flooring, rich wood cabinetry, designer lighting, and carefully curated finishes lend warmth and character throughout. The striking kitchen features natural wood cabinetry, an integrated range hood, custom tile work, and a generous peninsula with seating. Retreat to the luxurious owner's suite, complete with picturesque lake and city views, a beautifully outfitted walk-in closet, and a spa-inspired bath featuring a floating dual vanity and oversized glass-enclosed shower. Two additional spacious bedrooms, a dedicated laundry room, and a thoughtfully integrated workspace offer exceptional functionality. Multiple outdoor living spaces include a private fenced patio and a spectacular rooftop deck, offering an extraordinary setting for al fresco dining and entertaining. Just moments from Gas Works Park and Wallingford's beloved restaurants, cafes, and neighborhood shops. Truly a home of uncommon quality, character, and setting.",
   "tags": [
+   "city_view",
    "community_outdoor_space",
-   "dining_room",
    "dishwasher",
    "hardwood_floors",
+   "hill_or_mountain_view",
    "lake_view",
-   "laundry_room",
    "new_construction",
    "view",
+   "washer_dryer",
    "water_view",
-   "two_or_more_stories",
-   "waterfront",
-   "floor_plan",
+   "views",
+   "lake",
+   "walk_in_closet",
+   "office",
    "den",
+   "soaking_tub",
+   "patio",
    "shopping"
   ],
   "details": [
@@ -601,29 +581,31 @@
     "category": "Bedrooms",
     "text": [
      "Bedrooms: 3",
-     "Bedrooms On Main Level: 2",
+     "Bedrooms On Lower Level: 2",
      "Bedrooms On Upper Level: 1",
-     "Primary Bedroom Level: Third",
-     "Bedroom 1 Level: Main",
-     "Bedroom 2 Level: Main"
+     "Primary Bedroom Level: Second",
+     "Bedroom 1 Level: Lower",
+     "Bedroom 2 Level: Lower"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 1.75",
+     "Total Bathrooms: 2.25",
      "Full Bathrooms: 1",
+     "1/2 Bathrooms: 1",
      "3/4 Bathrooms: 1",
      "Bathrooms On Main Level: 1",
-     "Full Bathrooms On Main Level: 1",
+     "Half Bathrooms On Main Level: 1",
+     "Full Bathrooms On Lower Level: 1",
      "Three Quarter Bathrooms On Upper Level: 1"
     ]
    },
    {
     "category": "Interior Features",
     "text": [
-     "Bath Off Primary, Dbl Pane/Storm Window, Dining Room, High Tech Cabling, SMART Wired, Walk-In Closet(s), Water Heater",
-     "Flooring: Laminate Hardwood"
+     "Bath Off Primary, Walk-In Closet(s)",
+     "Flooring: Ceramic Tile, Hardwood, Wall to Wall Carpet"
     ]
    },
    {
@@ -631,44 +613,37 @@
     "text": [
      "Dishwasher",
      "Disposal",
+     "Dryer",
      "Microwave",
-     "Refrigerator",
-     "Stove(s)/Range(s)"
+     "Stove(s)/Range(s)",
+     "Washer"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
-     "Bathroom - Full Level: Main",
-     "Bathroom - Half Level: Second",
-     "Bathroom - Three Quarter Level: Third",
+     "Bathroom - Full Level: Lower",
+     "Bathroom - Half Level: Main",
+     "Bathroom - Three Quarter Level: Second",
      "Entry Level: Main",
-     "Kitchen With Eating Space Level: Second",
-     "Utility Room Level: Third",
-     "Living Room Level: Second"
+     "Kitchen With Eating Space Level: Main",
+     "Living Room Level: Main"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
      "Cooling Features: Ductless",
-     "Heating Features: Ductless, Wall Furnace",
+     "Heating Features: Ductless",
      "Heating Fuel: Electric",
      "Heating: Yes",
-     "Number of Fireplaces: 0",
-     "Water Heaters: Electric Hybrid"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Level: Second"
+     "Number of Fireplaces: 0"
     ]
    },
    {
     "category": "Exterior and Lot Features",
     "text": [
-     "Electric Car Charging",
+     "Deck",
      "Fenced-Partially",
      "Rooftop Deck",
      "Deck: Yes"
@@ -678,10 +653,9 @@
     "category": "Land Info",
     "text": [
      "Land Lease: No",
-     "Lot Description: Sidewalk",
-     "Lot Size Acres: 0.0286",
-     "Topography: Level",
-     "Lot Size Square Feet: 1246"
+     "Lot Description: Curbs, Paved, Sidewalk",
+     "Lot Size Acres: 0.0379",
+     "Lot Size Square Feet: 1650"
     ]
    },
    {
@@ -696,7 +670,7 @@
    {
     "category": "Home Features",
     "text": [
-     "View: Canal, Lake, Partial",
+     "View: City, Lake, Mountains, Territorial",
      "Security Features: Partially Fenced"
     ]
    },
@@ -710,60 +684,43 @@
    {
     "category": "School Information",
     "text": [
-     "Elementary School: Frantz Coe Elementary",
-     "High School: Lincoln High",
      "High School District: Seattle",
-     "Middle School: Mc Clure Mid",
      "School District: Seattle"
-    ]
-   },
-   {
-    "category": "Amenities and Community Features",
-    "text": [
-     "Community Features: CCRs"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 3879",
-     "Source Listing Status: Active",
+     "Annual Tax Amount: 2475",
+     "Source Listing Status: Pending Inspection",
      "County: King",
-     "Directions: From Nickerson St head west on West Cremona St. Canal Collective North is on the south side of the street.",
+     "Directions: GPS works.",
      "Tax Year: 2026",
      "Source Property Type: Single Family Residence",
-     "Inclusions: Dishwasher(s), Garbage Disposal, Leased Equipment, Microwave(s), Refrigerator(s), Stove(s)/Range(s)",
-     "Area: 700 - Queen Anne/Magnolia",
-     "List Development Name: Queen Anne",
-     "Source Neighborhood: Queen Anne",
-     "Parcel Number: 1972204920",
-     "Subdivision: Queen Anne"
+     "Inclusions: Dishwasher(s), Dryer(s), Garbage Disposal, Microwave(s), Stove(s)/Range(s), Washer(s)",
+     "Area: 705 - Ballard/Greenlake",
+     "List Development Name: Wallingford",
+     "Source Neighborhood: Wallingford",
+     "Parcel Number: 0354000008",
+     "Subdivision: Wallingford"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 1648",
+     "Total Square Feet Living: 1897",
      "Year Built: 2026",
-     "Builder Name: Jake's D Corporation",
-     "Building Area Total: 1648",
+     "Building Area Total: 1897",
      "Building Area Units: Square Feet",
-     "Building Exterior Type: Standard Frame",
-     "Construction Materials: Cement/Concrete, Cement Planked, Wood Products, Cement/Concrete, Cement Planked, Wood Products",
-     "Direction Faces: West",
+     "Construction Materials: Cement/Concrete, Metal/Vinyl, Wood Products, Cement/Concrete, Metal/Vinyl, Wood Products",
      "Entry Location: Main",
-     "Foundation Details: Poured Concrete",
-     "Green Building Verification Type: Built Green(TM)",
      "New Construction: Yes",
-     "Property Condition: Very Good",
      "Roof: Flat",
      "Structure Type: House",
      "House Style: 3 Story",
-     "Total Area Sqft: 1648",
+     "Total Area Sqft: 1897",
      "Elevation Units: Feet",
-     "Year Built Details: Completed",
-     "Year Built Effective: 2026",
-     "Architectural Style: Contemporary"
+     "Year Built Details: Presale"
     ]
    },
    {
@@ -776,11 +733,40 @@
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 5318,
+  "mortgage_monthly_payment": 7554,
   "assigned_schools": [
    {
-    "name": "Coe Elementary School",
-    "distance_in_miles": 0.7,
+    "name": "Hamilton International Middle School",
+    "distance_in_miles": 0.6,
+    "education_levels": [
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 8
+   },
+   {
+    "name": "Lincoln High School",
+    "distance_in_miles": 0.8,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 10
+   },
+   {
+    "name": "B F Day Elementary School",
+    "distance_in_miles": 0.8,
     "education_levels": [
      "elementary"
     ],
@@ -796,37 +782,8 @@
     "rating": 9
    },
    {
-    "name": "McClure Middle School",
-    "distance_in_miles": 0.9,
-    "education_levels": [
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 8
-   },
-   {
-    "name": "Lincoln High School",
-    "distance_in_miles": 1.1,
-    "education_levels": [
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 10
-   },
-   {
     "name": "Seattle Country Day School",
-    "distance_in_miles": 0.6,
+    "distance_in_miles": 0.9,
     "education_levels": [
      "elementary",
      "middle"
@@ -848,34 +805,10 @@
   ],
   "property_history": [
    {
-    "date": "2026-11-18",
+    "date": "2026-12-02",
     "event_name": "Listed",
-    "price": 899800,
+    "price": 1299950,
     "source_name": "NWMLS"
-   },
-   {
-    "date": "2025-11-25",
-    "event_name": "Sold",
-    "price": 1712000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "2018-09-28",
-    "event_name": "Sold",
-    "price": 1063000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1991-04-30",
-    "event_name": "Sold",
-    "price": 132000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1990-02-28",
-    "event_name": "Sold",
-    "price": 105000,
-    "source_name": "Public Record"
    }
   ],
   "local_flood_score": 1,
@@ -888,6 +821,18 @@
   "local_wind_severity": "Minimal",
   "local_air_score": 7,
   "local_air_severity": "Severe",
-  "_search": "Queen Anne, Seattle, WA"
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 1242100,
+    "estimate_high": 1368200,
+    "estimate_low": 1116100,
+    "date": "2026-11-09"
+   }
+  ],
+  "_search": "Wallingford, Seattle, WA"
  }
 ]
