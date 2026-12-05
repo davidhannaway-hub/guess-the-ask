@@ -56,11 +56,18 @@ h2{margin:0 0 6px;font-size:32px;font-weight:800;letter-spacing:-.02em;line-heig
 .row .t span:first-child{justify-content:flex-end;border-right:2px solid var(--ink)}
 .row .t i{display:block;height:100%}
 .row .v{font-weight:800;font-size:18px;text-align:right;font-variant-numeric:tabular-nums}
-.locked{position:relative;margin-top:22px;border:3px dashed #b9b5ad;border-radius:16px;padding:18px 22px;overflow:hidden}
-.locked .ghost{filter:blur(5px);opacity:.55;pointer-events:none;user-select:none}
-.locked .ghost div{height:26px;border-radius:4px;margin:12px 0;background:#d8d4cc}
-.locked .over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px;background:rgba(255,255,255,.55)}
-.locked .over b{font-size:20px;letter-spacing:-.01em}
+.locked{position:relative;margin-top:26px;border:3px solid var(--ink);border-radius:16px;box-shadow:7px 7px 0 var(--ink);overflow:hidden}
+.locked .ghost{filter:blur(4.5px);pointer-events:none;user-select:none;padding:22px 20px;display:flex;flex-direction:column;gap:17px}
+.locked .g{display:grid;grid-template-columns:92px minmax(0,1fr) minmax(0,1fr);align-items:center;font-weight:800;font-size:16px}
+.locked .g s{text-decoration:none;height:26px;display:flex;justify-content:flex-end;border-right:3px solid var(--ink)}
+.locked .g u{text-decoration:none;height:26px;display:flex}
+.locked .g i{display:block;height:100%}
+.locked .over{background:var(--ink);color:#fff;padding:20px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.locked .over .tag{color:var(--ink);border-color:var(--tape)}
+.locked .over b{font-size:21px;letter-spacing:-.01em;line-height:1.2}
+.locked .over span{color:#d6d6d6}
+.locked .over .tag{color:#121212}
+.locked .over .btn{background:var(--tape);color:#121212}
 .tog{display:inline-flex;align-self:flex-start;gap:4px;padding:4px;border:3px solid var(--ink);border-radius:14px;margin:4px 0 18px}
 .tog button{font:inherit;font-size:16px;font-weight:800;border:0;border-radius:10px;padding:10px 16px;background:#fff;color:var(--ink);cursor:pointer;min-height:44px}
 .tog button[aria-pressed="true"]{background:var(--ink);color:#fff}
@@ -230,9 +237,17 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
  </div>
 
  <div class="locked">
-  <div class="ghost" aria-hidden="true"><div style="width:62%"></div><div style="width:40%"></div><div style="width:28%"></div><div style="width:75%"></div><div style="width:48%"></div></div>
+  <div class="ghost" aria-hidden="true">
+    <div class="g"><span data-uk="London">Dublin</span><s></s><u><i style="width:72%;background:#00A651"></i></u></div>
+    <div class="g"><span data-uk="Bristol">Cork</span><s><i style="width:55%;background:#F7941D"></i></s><u></u></div>
+    <div class="g"><span data-uk="Leeds">Galway</span><s></s><u><i style="width:38%;background:#2F6BFF"></i></u></div>
+    <div class="g"><span data-uk="Oxford">Wicklow</span><s><i style="width:84%;background:#E5352B"></i></s><u></u></div>
+    <div class="g"><span data-uk="York">Limerick</span><s></s><u><i style="width:60%;background:#A44BE0"></i></u></div>
+    <div class="g"><span data-uk="Devon">Kerry</span><s><i style="width:33%;background:#1FB6D9"></i></s><u></u></div>
+  </div>
   <div class="over">
-   <b>Every price band, county early signals and the full data</b>
+   <span class="tag" style="background:var(--tape)">🔒 Coming soon</span>
+   <b id="lt">Every price band, county early signals and the full data</b>
    <span id="lk">Coming to Ask Index Pro.</span>
    <a class="btn" href="#pro">Get early access</a>
   </div>
@@ -393,7 +408,9 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
   /* UK: the paid features show as coming soon, with nothing to sign up to or buy */
   [].forEach.call(document.querySelectorAll('#price-check,#pro,#products,.locked .over a'),function(e){e.style.display=uk?'none':''});
   $('uk-paid').hidden=!uk;$('ukm').hidden=!uk;$('iem').hidden=uk;
-  $('lk').textContent=uk?'Coming soon to the UK.':'Coming to Ask Index Pro.';
+  $('lk').textContent=uk?'Ask Index Pro for the UK.':'Coming to Ask Index Pro.';
+  $('lt').textContent=uk?'Every price band, every region and the full data':'Every price band, county early signals and the full data';
+  [].forEach.call(document.querySelectorAll('.locked .g span'),function(e){if(!e.dataset.ie)e.dataset.ie=e.textContent;e.textContent=uk?e.dataset.uk:e.dataset.ie});
   $('h1').innerHTML=uk?(rent?'Britain thinks cheap rents are a <span class="o">steal</span> and dear ones are a <span class="u">rip-off</span>.':'Britain thinks expensive homes are a <span class="u">rip-off</span>.'):h;
   $('ledep').innerHTML=uk?'Every day, Guess the Ask players guess the price of real UK homes and rentals. This first UK read compares their typical guess with what the agent is actually asking.':l;
   $('bnat').textContent=uk?'UK':'Irish';$('bplay').href=$('hplay').href=uk?(rent?'/#rent-uk':'/#uk'):'/#ie';
