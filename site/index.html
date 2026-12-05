@@ -330,14 +330,23 @@ button:focus-visible,#tape:focus-visible{outline:3px solid var(--ask);outline-of
 .rmf .er{color:#ff6b6b}
 .tmr .stk{border-top:1px solid #333;padding-top:10px;font-size:15px;font-weight:700}
 .tmr .stk span{display:inline-block;background:var(--tapered);color:#fff;border-radius:99px;padding:2px 10px;margin-right:6px;font-weight:800}
-.ladder{border:2px solid var(--ink);border-radius:14px;padding:2px 12px}
-.ladder table{width:100%;border-collapse:collapse}
-.ladder td{padding:6px 4px;border-top:1px solid var(--line);font-size:13px;line-height:1.25;color:var(--mute);vertical-align:middle}
-.ladder tr:first-child td{border-top:0}
-.ladder td.r{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;width:68px}
-.ladder td.n{font-weight:700;white-space:nowrap;padding-right:10px}
-.ladder tr.me td{color:var(--ink)}
-.ladder tr.me td.d::after{content:" ← you";color:var(--ask);font-weight:800}
+.card .tot .v{display:none}.card .tot{justify-content:center}
+#beat{font-size:20px;font-weight:800;letter-spacing:-.01em;line-height:1.2;text-align:center}#beat b{color:var(--ask)}#beat:empty{display:none}
+/* the ladder is the scorecard: every rung in its own colour, yours lit up */
+.ladder{padding:4px 2px 2px}
+.ladder table,.ladder tbody{display:grid;gap:7px;width:100%}
+.ladder tr{display:grid;grid-template-columns:1fr auto;align-items:center;padding:7px 15px;border:2px solid transparent;border-radius:22px;background:color-mix(in srgb,var(--tier) 11%,transparent)}
+.ladder td{display:block;padding:0;line-height:1.25;color:var(--tier)}
+.ladder td.n{grid-column:1;grid-row:1;font-weight:800;font-size:14px}
+.ladder td.r{grid-column:2;grid-row:1;font-weight:700;font-size:12px;font-variant-numeric:tabular-nums}
+.ladder td.d{display:none}
+.ladder tr.me{padding:11px 15px;background:var(--tier);border-color:var(--tier);animation:rung 1.8s ease-in-out infinite alternate;box-shadow:0 0 12px 1px color-mix(in srgb,var(--tier) 60%,transparent)}
+.ladder tr.me td{color:#fff!important}
+.ladder tr.me td.n{font-size:18px}
+.ladder tr.me td.r::before{content:"You \00b7\00a0"}
+.ladder tr.me td.d{display:block;grid-column:1/-1;font-size:13px;font-weight:600;margin-top:2px}
+@keyframes rung{from{box-shadow:0 0 8px 0 color-mix(in srgb,var(--tier) 45%,transparent)}to{box-shadow:0 0 22px 6px color-mix(in srgb,var(--tier) 70%,transparent)}}
+@media (prefers-reduced-motion:reduce){.ladder tr.me{animation:none}}
 .band{display:inline-block;padding:5px 12px;border-radius:99px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#fff}
 .grid7{display:flex;gap:6px;justify-content:center}
 .grid7 i{width:30px;height:30px;border-radius:5px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
@@ -518,6 +527,8 @@ Closest wins. Full listings at the end.</p>
         <div class="top"><div class="t">Guess the <b>Ask</b><span class="rtag">Rent</span></div><div class="no" id="streakpill">Ireland · No. 112</div></div>
         <div class="tot"><div class="s" id="tot">0<small>/700</small></div><div class="v"><span class="band" id="band"></span><div id="verdict" style="margin-top:6px"></div></div></div>
         <div class="grid7" id="grid7" aria-hidden="true"></div>
+        <div id="beat" aria-live="polite"></div>
+        <div class="ladder"><table id="ladder" aria-label="The ladder"></table></div>
       </div>
 
       <div class="socials" style="margin-top:14px">
@@ -547,8 +558,6 @@ Closest wins. Full listings at the end.</p>
         <div class="stk" id="tmrstk"></div>
       </div>
 
-      <div class="sec">The ladder</div>
-      <div class="ladder"><table id="ladder"></table></div>
 
       <a class="aix" id="aix" href="/ask-index" hidden><span class="nw">New</span><span class="kk">The Ask Index</span><span class="hh" id="aixh">Irish players guess homes under €500k <span class="o">9% over</span> the ask, and dearer homes <span class="u">15% under</span></span><span class="ll">See the Ask Index →</span></a>
 
@@ -567,7 +576,6 @@ Closest wins. Full listings at the end.</p>
 
       <div class="sec" id="cmpsec" hidden>Today across Ireland</div>
       <div class="cmp" hidden>
-        <div class="head" id="beat"></div>
         <div class="hist" id="hist" aria-hidden="true"></div>
         <div class="axis"><span>0</span><span>350</span><span>700</span></div>
         <div class="fine" style="text-align:left" id="avg"></div>
@@ -1059,7 +1067,7 @@ function showEnd(){
  const total=results.reduce((a,r)=>a+r.pts,0);if(!restored){let p={};try{p=JSON.parse(localStorage.getItem('gta-streak')||'{}')}catch(e){}const D=k=>new Date(Date.now()-k*864e5).toISOString().slice(0,10),days=p.days||[];track('game_completed',{country:DK(),score:total,returning:days.some(d=>d<D(0)),played_yesterday:days.includes(D(1)),played_7_days_ago:days.includes(D(7)),days_played_before:days.filter(d=>d<D(0)).length})}daySave(true);countdown();
  const gr=$('grid7');gr.innerHTML='';results.forEach(r=>{const q=document.createElement('i');q.style.background=r.tier.col;gr.appendChild(q)});
  $('tot').innerHTML=total+'<small>/700</small>';const bd=bandOf(total);$('tot').style.color=bd.c;$('band').textContent=bd.name;$('band').style.background=bd.c;$('verdict').textContent=bd.d;
- const lt=$('ladder');lt.innerHTML='';BANDS.forEach((b,i)=>{const tr=document.createElement('tr');if(b===bd)tr.className='me';const hi=i===0?700:BANDS[i-1].lo-1;tr.innerHTML=`<td class="r" style="color:${b.c}">${b.lo}–${hi}</td><td class="n"></td><td class="d"></td>`;tr.children[1].textContent=b.name;tr.children[2].textContent=b.d;lt.appendChild(tr)});$('copied').textContent='';
+ const lt=$('ladder');lt.innerHTML='';BANDS.forEach((b,i)=>{const tr=document.createElement('tr');if(b===bd)tr.className='me';tr.style.setProperty('--tier',b.c);const hi=i===0?700:BANDS[i-1].lo-1;tr.innerHTML=`<td class="r" style="color:${b.c}">${b.lo}–${hi}</td><td class="n"></td><td class="d"></td>`;tr.children[1].textContent=b.name;tr.children[2].textContent=b.d;lt.appendChild(tr)});$('copied').textContent='';
 
  /* streak (kept in this browser only) */
  const s=streak(total);$('stk').textContent=s.n;$('ply').textContent=s.played;$('bst').textContent=s.best;$('avgs').textContent=Math.round((s.sum||total)/s.played);$('streakpill').textContent='No. '+GAMENO+' · streak '+s.n;renderTomorrow(s);try{if(ctry()==='us'){const w=$('wa');w.classList.add('sms');w.removeAttribute('target');w.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.4 1.3 4.5 3.4 6L4.5 21l4.1-2.1c1.1.3 2.2.5 3.4.5 5.5 0 10-3.6 10-8s-4.5-8.4-10-8.4z"/></svg>Text a friend'}$('wa').href=waHref()}catch(x){}
