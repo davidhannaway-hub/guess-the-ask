@@ -64,7 +64,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 let H=[],DAY='',results=[],timer,anim;
 const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Dublin'}).format(new Date());
 const nice=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-IE',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'});
-const store=v=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('gta-x-'+DAY));localStorage.setItem('gta-x-'+DAY,JSON.stringify(v))}catch(e){return null}};
+const store=v=>{try{const k='gta-x-'+DAY+'-'+H.map(h=>h.id).join('.');if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
 function stop(){clearInterval(timer);cancelAnimationFrame(anim)}
 function gallery(h,top){return `<div class="photos"><div class="strip">${h.photos.map((p,i)=>`<img src="${esc(p)}" alt="${esc(h.place)}, photo ${i+1}" ${i?'loading="lazy"':''}>`).join('')}</div><div class="top"><span class="eyebrow" style="color:var(--ink)">${top}</span><span>${h.photos.length>1?'Swipe · '+h.photos.length+' photos':''}</span></div>${h.photos.length>1?`<div class="dots">${h.photos.map((p,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}</div>`}
 function wire(){const s=$('.strip');if(!s)return;s.onclick=()=>s.classList.toggle('whole');s.onscroll=()=>{const n=Math.round(s.scrollLeft/s.clientWidth);document.querySelectorAll('.dots i').forEach((d,i)=>d.classList.toggle('on',i===n))}}
@@ -72,7 +72,7 @@ function intro(){view.innerHTML=`<div style="position:relative;flex:1;min-height
 <img src="${esc(H[0].photos[0])}" alt="${esc(H[0].place)}" style="position:absolute;left:0;top:0;width:100%;height:74%;object-fit:cover;animation:pan 24s ease-in-out infinite alternate">
 <div style="position:absolute;inset:0;background:linear-gradient(rgba(11,12,13,.7) 0,transparent 20%,transparent 40%,rgba(11,12,13,.94) 63%,var(--bg) 76%)"></div>
 <div style="position:absolute;top:26px;left:0;right:0;text-align:center"><div style="font-size:11px;font-weight:600;letter-spacing:4px">GUESS THE ASK</div><h1 class="serif" style="margin:4px 0 0;font-size:36px">Extraordinary</h1></div>
-<div class="panel" style="position:relative;padding:0 28px 28px"><div class="eyebrow">${nice(today())}</div><div class="serif" style="font-size:42px;line-height:1.02;margin-top:4px">Seven houses you<br>will never own.</div><div class="it" style="font-size:20px;color:#cfcac0;margin-bottom:14px">Go on. Guess anyway.</div><button class="btn" id="go">Step inside the gates</button><div style="font-size:12px;color:var(--mute);margin-top:4px">Seven homes. Six countries. Old money optional.</div></div></div>`;
+<div class="panel" style="position:relative;padding:0 28px 28px"><div class="eyebrow">${nice(today())}</div><div class="serif" style="font-size:42px;line-height:1.02;margin-top:4px">Seven houses you<br>will never own.</div><div class="it" style="font-size:20px;color:#cfcac0;margin-bottom:14px">Go on. Guess anyway.</div><button class="btn" id="go">Step inside the gates</button><div style="font-size:12px;color:var(--mute);margin-top:4px">Seven homes. Seven countries. Old money optional.</div></div></div>`;
 $('#go').onclick=()=>{results=[];track('xtra_started',{day:DAY});play(0)}}
 function play(n){stop();const h=H[n];let pos=400,touched=false,locked=false;
 view.innerHTML=gallery(h,`House ${n+1} of ${H.length}`)+`<div style="height:2px;flex:none;background:var(--line)"><div id="bar" style="height:2px;width:100%;background:var(--gold)"></div></div>
