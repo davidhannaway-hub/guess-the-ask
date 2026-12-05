@@ -630,3 +630,9 @@ test("robots handles multi-user-agent groups and specific agent rules", () => {
     true,
   );
 });
+
+test("photos must include a feature shot as well as an interior", () => {
+  const p = property();
+  p.photos[2].role = "exterior";
+  assert.ok(validate(p, source()).failures.includes("photo_roles_inadequate"));
+});

@@ -75,3 +75,20 @@ Rollback: pause the engine, disable its repository variable and revert only engi
 ## Outstanding completion work
 
 National website discovery and platform-specific adapters; verified live reuse permissions; real-content humour/photo evaluation; first 49-property reserve; cloud credential configuration and cost verification; production approval migration/cutover; authenticated cloud integration and failure-recovery tests. The generic pipeline and private admin code are implemented and locally tested, but these outstanding items prevent a truthful production-ready claim.
+
+### Nugent Auctioneers pilot
+
+The `agency-nugent` adapter starts at Nugent’s own properties index and reads
+the bounded first page. It accepts explicit For Sale entries only, verifies
+the asking price against the detail page and uses original images from the
+listing gallery on Nugent’s own host. It checks at most ten listing pages per
+pull. Gallery sampling is bounded to twelve downloads; a varied sample is
+passed to the existing photo assessor. A candidate that cannot produce an
+exterior, interior and feature photo (exterior optional for apartments and
+similar types) stays out of the reserve.
+
+Use the adapter only for `psra-001503` with website `https://nugents.ie`,
+and only after the existing approval, permissions and live qualification
+gates are met. This pilot does not activate the source, seed the reserve or
+change published games. Contact the source through the owner where needed to
+confirm terms for recurring reuse, hotlinking and AI analysis.

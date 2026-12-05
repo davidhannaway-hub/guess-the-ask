@@ -175,11 +175,15 @@ export function validate(p, s, history = [], now = Date.now()) {
     a = p.assessment;
   if (photos.length !== 3 || new Set(photos.map((x) => x.url)).size !== 3)
     failures.push("three_distinct_photos_required");
+  const exteriorOptional = [
+    "apartment",
+    "studio",
+    "other residential",
+  ].includes(p.type);
   if (
     !photos.some((x) => x.role === "interior") ||
-    new Set(photos.map((x) => x.role)).size < 2 ||
-    (!["apartment", "studio", "other residential"].includes(p.type) &&
-      photos[0]?.role !== "exterior")
+    !photos.some((x) => x.role === "feature") ||
+    (!exteriorOptional && photos[0]?.role !== "exterior")
   )
     failures.push("photo_roles_inadequate");
   for (const [i, x] of photos.entries()) {

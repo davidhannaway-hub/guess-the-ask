@@ -46,9 +46,28 @@ export async function inspectPhoto(bytes, url, contentType) {
     preview: "data:image/jpeg;base64," + preview.toString("base64"),
   };
 }
+// Estate-agent galleries often put a long run of near-identical exterior
+// shots first. Interleave early shots with evenly spaced later thumbnails.
+export function sampleGallery(originalImages, budget = 12) {
+  const urls = [...new Set(originalImages)];
+  if (urls.length <= budget) return urls;
+  const front = Math.min(3, budget);
+  const rest = budget - front;
+  const sampled = urls.slice(0, front);
+  for (let i = 0; i < rest; i++) {
+    sampled.push(
+      urls[
+        front +
+          Math.floor((i * (urls.length - front - 1)) / Math.max(1, rest - 1))
+      ],
+    );
+  }
+  return sampled;
+}
+
 export async function candidatePhotos(property, source) {
   const photos = [];
-  for (const url of [...new Set(property.originalImages)].slice(0, 12)) {
+  for (const url of sampleGallery(property.originalImages)) {
     try {
       const response = await getSource(
           url,
@@ -62,10 +81,9 @@ export async function candidatePhotos(property, source) {
     } catch {
       /* Individual broken images do not bypass the three-photo gate. */
     }
-    if (photos.length === 8) break;
   }
   if (photos.length < 3) throw new Error("INSUFFICIENT_VALID_PHOTOS");
-  return photos;
+  return sampleGallery(photos, 8);
 }
 export async function verifySelected(property, source) {
   const photos = [];

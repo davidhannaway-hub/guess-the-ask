@@ -1,5 +1,6 @@
 import { getSource } from "./network.mjs";
 import { sourceFailures } from "./policy.mjs";
+import { NUGENT_INDEX, nugentIndex, nugentListing } from "./nugent.mjs";
 
 const plain = (s) =>
   String(s || "")
@@ -113,7 +114,10 @@ async function readListing(source, url) {
   const response = await getSource(url, source.allowedHosts);
   if (!/text\/html/.test(response.headers["content-type"] || ""))
     throw new Error("NOT_HTML");
-  return extractJSONLD(response.bytes.toString("utf8"), url, source);
+  const html = response.bytes.toString("utf8");
+  return source.extractionMethod === "agency-nugent"
+    ? nugentListing(html, url, source)
+    : extractJSONLD(html, url, source);
 }
 
 // Feeds must be supplied by the agency on its own approved host, not a portal proxy.
@@ -207,6 +211,33 @@ async function readFeed(source) {
   return rows;
 }
 export async function discover(source, limit = 8, random = Math.random) {
+  if (source.extractionMethod === "agency-nugent") {
+    const failures = sourceFailures(source);
+    if (failures.length) throw new Error(failures.join(","));
+    if (
+      source.id !== "psra-001503" ||
+      source.website !== new URL(NUGENT_INDEX).origin ||
+      !source.adapterVerifiedAt
+    )
+      throw new Error("NUGENT_ADAPTER_NOT_CONFIGURED");
+    const result = await getSource(NUGENT_INDEX, source.allowedHosts);
+    if (!/text\/html/.test(result.headers["content-type"] || ""))
+      throw new Error("NUGENT_INDEX_NOT_HTML");
+    const rows = nugentIndex(result.bytes.toString("utf8")),
+      selected = [];
+    let tries = 0;
+    while (rows.length && selected.length < limit && tries++ < 10) {
+      const row = rows.splice(Math.floor(random() * rows.length), 1)[0];
+      try {
+        const candidate = await readListing(source, row.url);
+        if (candidate.price === row.price) selected.push(candidate);
+      } catch {
+        /* Changed or malformed listings cannot enter the reserve. */
+      }
+    }
+    return selected;
+  }
+
   if (source.extractionMethod === "agency-jsonld") {
     const failures = sourceFailures(source);
     if (failures.length) throw new Error(failures.join(","));
@@ -252,7 +283,7 @@ export async function discover(source, limit = 8, random = Math.random) {
 }
 export async function revalidate(property, source) {
   let fresh;
-  if (source.extractionMethod === "agency-jsonld")
+  if (["agency-jsonld", "agency-nugent"].includes(source.extractionMethod))
     fresh = await readListing(source, property.url);
   else {
     const rows = await readFeed(source),
