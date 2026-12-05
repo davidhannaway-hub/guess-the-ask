@@ -64,6 +64,10 @@ h2{margin:0 0 6px;font-size:32px;font-weight:800;letter-spacing:-.02em;line-heig
 .tog{display:inline-flex;align-self:flex-start;gap:4px;padding:4px;border:3px solid var(--ink);border-radius:14px;margin:4px 0 18px}
 .tog button{font:inherit;font-size:16px;font-weight:800;border:0;border-radius:10px;padding:10px 16px;background:#fff;color:var(--ink);cursor:pointer;min-height:44px}
 .tog button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.prod{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);border:3px solid var(--ink);border-radius:16px;padding:20px;box-shadow:5px 5px 0 var(--ink)}
+.prod b{font-size:22px;letter-spacing:-.01em;line-height:1.2}
+.prod span{font-size:16px;line-height:1.45;color:#3d3d3d}
+.prod .go2{font-weight:800;color:var(--ink);text-decoration:underline;text-underline-offset:3px;margin-top:auto}
 .playl{margin-top:18px;font-size:18px;padding:15px 22px}
 .band{background:var(--ink);color:#fff;margin-top:52px}
 .band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-top:40px;padding-bottom:40px}
@@ -175,6 +179,67 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
 </div></div>
 
 <main class="wrap">
+ <section id="products">
+  <h2>For agents, landlords and anyone who prices property</h2>
+  <p class="sub">Two ways to put the Ask Index to work.</p>
+  <div class="duo" style="padding:0">
+   <a class="prod" href="#price-check">
+    <span class="tag" style="align-self:flex-start;background:var(--tape)">Price Check</span>
+    <b>One home. What the public thinks it's worth.</b>
+    <span>Put a home for sale or to rent into the game. The next day you get a report on how players' guesses compared with your asking price.</span>
+    <span class="go2">Ask about a Price Check →</span>
+   </a>
+   <a class="prod" href="#pro">
+    <span class="tag" style="align-self:flex-start">Ask Index Pro</span>
+    <b>The whole market, every month.</b>
+    <span>Every price band, county and trend for homes for sale and to rent, as the data grows.</span>
+    <span class="go2">Get early access →</span>
+   </a>
+  </div>
+ </section>
+
+ <section id="price-check">
+  <div class="pro">
+   <div class="copy">
+    <span class="tag" style="align-self:flex-start;background:var(--tape)">Price Check</span>
+    <h2>Find out what the public thinks your home is worth</h2>
+    <p class="sub" style="margin:0">For estate agents, letting agents, landlords and sellers. Works for homes for sale and homes to rent.</p>
+    <ul>
+     <li>Your home appears in one day's game, marked as a featured listing</li>
+     <li>Players guess the asking price or rent, like any other home</li>
+     <li>The next day you get your report: how far over or under your ask players were, in %</li>
+     <li>How many guessed above your ask, how much they agreed, and how your home compares with similar ones in the Ask Index</li>
+    </ul>
+   </div>
+   <form name="price-check" method="POST" action="/ask-index?asked=1#price-check" data-netlify="true" netlify-honeypot="company" id="cf">
+    <input type="hidden" name="form-name" value="price-check">
+    <p class="hp"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+    <div class="ok" id="ok2" role="status">Thanks, we've got it. We'll be in touch about your Price Check.</div>
+    <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+    <label>Your email<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+    <label>You are
+     <select name="role">
+      <option>An estate agent</option>
+      <option>A letting agent</option>
+      <option>A landlord</option>
+      <option>Selling my own home</option>
+      <option>Something else</option>
+     </select>
+    </label>
+    <label>The home is
+     <select name="type">
+      <option>For sale</option>
+      <option>To rent</option>
+     </select>
+    </label>
+    <label>Area<input name="area" maxlength="80" placeholder="e.g. Rathmines, Dublin 6"></label>
+    <label>Listing link (optional)<input name="listing" type="url" maxlength="300" placeholder="https://"></label>
+    <button class="btn" type="submit" style="height:54px;font-size:17px">Ask about a Price Check</button>
+    <span style="font-size:13px;color:var(--mute)">No payment now. We'll reply by email. <a href="/privacy.html">Privacy</a></span>
+   </form>
+  </div>
+ </section>
+
  <section id="pro">
   <div class="pro">
    <div class="copy">
@@ -240,6 +305,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
  function show(rent){s.setAttribute('aria-pressed',!rent);r.setAttribute('aria-pressed',rent);document.getElementById('p-sale').hidden=rent;document.getElementById('p-rent').hidden=!rent;if(history.replaceState)history.replaceState(null,'',rent?'#rent':location.pathname+location.search)}
  s.onclick=function(){show(false)};r.onclick=function(){show(true)};if(location.hash==='#rent')show(true)})();
 if(/[?&]joined=1/.test(location.search)){var o=document.getElementById('ok');if(o)o.style.display='block'}
+if(/[?&]asked=1/.test(location.search)){var o2=document.getElementById('ok2');if(o2)o2.style.display='block'}
 </script>
 </body>
 </html>
