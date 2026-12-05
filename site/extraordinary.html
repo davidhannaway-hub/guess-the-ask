@@ -39,7 +39,27 @@ nav a[aria-current]{color:var(--gold)}
 .panel{flex:none;padding:14px 22px 16px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
 .round{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid #3a3c40;background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
 input[type=range]{width:100%;height:32px;margin:0;accent-color:var(--gold)}
-a.credit{font-size:11px;color:var(--mute)}
+.credit{font-size:11px;color:var(--mute)}
+.marks{display:flex;justify-content:space-between;width:100%;margin-top:-8px;font-size:11px;color:var(--mute);position:relative;height:14px}
+.marks span{position:absolute;transform:translateX(-50%);white-space:nowrap}.marks span:first-child{transform:none}.marks span:last-child{transform:translateX(-100%)}
+.btn:disabled{opacity:.45;cursor:default}
+.sec{align-self:stretch;margin:22px 0 2px;padding-top:18px;border-top:1px solid var(--line);font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gold);text-align:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}.two .btn{letter-spacing:2px;min-height:48px}
+.sq{display:flex;gap:6px;justify-content:center}.sq i{width:26px;height:8px;border-radius:1px}
+.row{align-self:stretch;display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:10px;text-align:left}
+.row a{flex:none}.row img{display:block;width:88px;height:66px;object-fit:cover}.row .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--mute)}
+.row .tx b{font:600 21px var(--serif);color:var(--ink)}
+.small{flex:none;min-height:34px;padding:0 12px;border:1px solid #3a3c40;border-radius:2px;background:transparent;color:var(--ink);font:600 10px Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer}
+.stats{align-self:stretch;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.stats div{border:1px solid var(--line);padding:10px 2px}.stats b{display:block;font:600 28px var(--serif)}.stats span{font-size:10px;color:var(--mute);letter-spacing:1px;text-transform:uppercase}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:12px;color:var(--mute)}td{padding:7px 4px;border-bottom:1px solid var(--line)}tr.me td{color:var(--ink);background:rgba(217,196,154,.12)}td b{display:block;font:600 18px var(--serif);color:inherit}
+.lgc{align-self:stretch;border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:10px}
+.lgc h3{margin:0;font:600 24px var(--serif)}.lgc ol{list-style:none;margin:0;padding:0}.lgc li{display:flex;gap:10px;padding:8px 4px;border-top:1px solid var(--line);font-size:14px;text-align:left}.lgc li.me{color:var(--gold)}.lgc li span{flex:1}
+.seg{display:flex;justify-content:center;gap:8px}.seg .small[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+.link{border:0;background:none;color:var(--mute);font:500 12px Inter,sans-serif;text-decoration:underline;cursor:pointer}
+#sheet{position:fixed;inset:0;z-index:5;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.7)}
+#sheet form{width:100%;max-width:480px;background:#141517;border-top:1px solid var(--gold);padding:22px 22px calc(22px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px;text-align:center}
+#sheet input{height:48px;padding:0 14px;border:1px solid #3a3c40;border-radius:2px;background:var(--bg);color:var(--ink);font:500 16px Inter,sans-serif}
+.soc{display:flex;gap:22px;justify-content:center}.soc a{color:var(--mute);font-size:12px}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 </style>
 </head>
@@ -55,10 +75,11 @@ try{var c=null;try{c=localStorage.getItem("gta_c")}catch(e){}posthog.init(KEY,{a
 function track(ev,p){try{if(KEY)posthog.capture(ev,p||{})}catch(e){}}
 
 const $=s=>document.querySelector(s),view=$('#view');
-const MIN=200000,SPAN=1000,SECS=45;
-const step=v=>v<1e6?25000:v<2e6?50000:v<1e7?100000:v<3e7?500000:v<1e8?1e6:5e6;
-const price=p=>{const r=MIN*Math.pow(SPAN,p/1000),s=step(r);return Math.round(r/s)*s};
-const posFor=v=>Math.max(0,Math.min(1000,1000*Math.log(v/MIN)/Math.log(SPAN)));
+const SECS=45,TOP=200e6,A=1e5,K=Math.log(TOP/A+1);
+const step=v=>v<1e5?5000:v<1e6?25000:v<2e6?50000:v<1e7?100000:v<3e7?500000:v<1e8?1e6:5e6;
+/* the slider starts at nothing and stretches as it climbs, so €300k and €30m both have room */
+const price=p=>{if(p<=0)return 0;const r=A*(Math.exp(K*p/1000)-1),s=step(r);return Math.round(r/s)*s};
+const posFor=v=>Math.max(0,Math.min(1000,1000*Math.log(v/A+1)/K));
 const money=v=>'€'+Math.round(v).toLocaleString('en-IE');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let H=[],DAY='',results=[],timer,anim;
@@ -74,33 +95,101 @@ function intro(){view.innerHTML=`<div style="position:relative;flex:1;min-height
 <div style="position:absolute;top:26px;left:0;right:0;text-align:center"><div style="font-size:11px;font-weight:600;letter-spacing:4px">GUESS THE ASK</div><h1 class="serif" style="margin:4px 0 0;font-size:36px">Extraordinary</h1></div>
 <div class="panel" style="position:relative;padding:0 28px 28px"><div class="eyebrow">${nice(today())}</div><div class="serif" style="font-size:42px;line-height:1.02;margin-top:4px">Seven houses you<br>will never own.</div><div class="it" style="font-size:20px;color:#cfcac0;margin-bottom:14px">Go on. Guess anyway.</div><button class="btn" id="go">Step inside the gates</button><div style="font-size:12px;color:var(--mute);margin-top:4px">Seven homes. Seven countries. Old money optional.</div></div></div>`;
 $('#go').onclick=()=>{results=[];track('xtra_started',{day:DAY});play(0)}}
-function play(n){stop();const h=H[n];let pos=400,touched=false,locked=false;
+function play(n){stop();const h=H[n];let pos=0,val=0,locked=false;
 view.innerHTML=gallery(h,`House ${n+1} of ${H.length}`)+`<div style="height:2px;flex:none;background:var(--line)"><div id="bar" style="height:2px;width:100%;background:var(--gold)"></div></div>
 <div class="panel"><div class="eyebrow">${esc(h.place)}</div><div class="it" style="font-size:19px;color:#e4dfd4">${esc(h.tease)}</div><div style="font-size:12px;color:var(--mute)">${esc(h.facts)}</div>
 <div style="display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px"><button class="round" id="dn" aria-label="Lower guess">−</button><output id="g" class="serif" style="font-size:40px;line-height:1"></output><button class="round" id="up" aria-label="Raise guess">+</button></div>
-<input id="r" type="range" min="0" max="1000" step="1" aria-label="Your guess in euro"><button class="btn solid" id="lock">Name your price</button></div>`;wire();
-const show=()=>{$('#g').textContent=money(price(pos));$('#r').value=pos};show();
-$('#r').oninput=e=>{pos=+e.target.value;touched=true;$('#g').textContent=money(price(pos))};
-const nudge=d=>{const v=price(pos),nv=v+d*step(d>0?v:v-1);pos=posFor(Math.max(MIN,Math.min(MIN*SPAN,nv)));touched=true;show()};
+<input id="r" type="range" min="0" max="1000" step="1" aria-label="Your guess in euro"><div class="marks">${[[0,'€0'],[1e6,'€1m'],[5e6,'€5m'],[25e6,'€25m'],[TOP,'€200m']].map(([v,t])=>`<span style="left:${posFor(v)/10}%">${t}</span>`).join('')}</div><button class="btn solid" id="lock">Name your price</button></div>`;wire();
+const show=()=>{$('#g').textContent=money(val);$('#r').value=pos;$('#lock').disabled=!val};show();
+$('#r').oninput=e=>{pos=+e.target.value;val=price(pos);show()};
+const nudge=d=>{val=Math.max(0,Math.min(TOP,val+d*step(d>0?val:val-1)));pos=posFor(val);show()};
 $('#dn').onclick=()=>nudge(-1);$('#up').onclick=()=>nudge(1);
-const lock=out=>{if(locked)return;locked=true;stop();results[n]=out&&!touched?null:price(pos);track('xtra_house_scored',{day:DAY,house:h.id,place:h.place,ask:h.ask,guess:results[n]});reveal(n)};
-$('#lock').onclick=()=>lock(false);
-const t0=Date.now();timer=setInterval(()=>{const left=Math.max(0,SECS-(Date.now()-t0)/1000);$('#bar').style.width=left/SECS*100+'%';if(!left)lock(true)},200)}
+const lock=()=>{if(locked)return;locked=true;stop();results[n]=val||null;track('xtra_house_scored',{day:DAY,house:h.id,place:h.place,ask:h.ask,guess:results[n],points:pts(results[n],h.ask)});reveal(n)};
+$('#lock').onclick=()=>lock();
+const t0=Date.now();timer=setInterval(()=>{const left=Math.max(0,SECS-(Date.now()-t0)/1000);$('#bar').style.width=left/SECS*100+'%';if(!left)lock()},200)}
 function verdict(g,a){if(g===null)return'No guess. Very aloof.';const d=(g-a)/a,p=Math.round(Math.abs(d)*100);if(p===0)return'Exactly right. Have you been reading their post?';if(p<=8)return p+'% out. Suspiciously well connected.';return d<0?p+'% under. How terribly sensible of you.':p+'% over. The agent would love your number.'}
 function reveal(n){const h=H[n],g=results[n],last=n===H.length-1;
 view.innerHTML=gallery(h,esc(h.place))+`<div class="panel"><div class="eyebrow">The asking price</div><div id="p" class="serif" style="font-size:50px;line-height:1;font-variant-numeric:lining-nums tabular-nums">€0</div><div style="font-size:13px;color:var(--mute)">${g===null?'You kept your own counsel':'You said '+money(g)}</div>
 <div id="q" style="min-height:96px;display:flex;flex-direction:column;justify-content:center;gap:6px"></div><button class="btn" id="nx">${last?'Where do I stand?':'Take me somewhere else'}</button>
-<a class="credit" id="cr" href="${esc(h.url)}" target="_blank" rel="noopener">${h.agent?'Listed by '+esc(h.agent)+' · ':''}View on LuxuryEstate →</a></div>`;wire();
-$('#cr').onclick=()=>track('listing_clicked',{area:h.place,from:'extraordinary'});
-$('#nx').onclick=()=>{if(!last)return play(n+1);stop();store(results);track('xtra_finished',{day:DAY});finale()};
-const t0=performance.now();(function tick(t){const k=Math.min(1,Math.max(0,(t-t0)/2400));$('#p').textContent=money(k<1?Math.round(h.ask*(1-Math.pow(1-k,3))/1000)*1000:h.ask);if(k<1)anim=requestAnimationFrame(tick);else $('#q').innerHTML=`<div style="animation:in .7s ease both"><div class="it" style="font-size:21px">${esc(h.quip)}</div><div style="font-size:13px;color:var(--gold);margin-top:6px">${verdict(g,h.ask)}</div></div>`})(t0)}
-function finale(){const offs=H.map((h,i)=>results[i]==null?100:Math.abs(results[i]-h.ask)/h.ask*100),avg=offs.reduce((a,b)=>a+b,0)/offs.length;
-const s=avg<=10?['Old Money','You didn’t guess. You remembered.']:avg<=22?['New Money','Promising. Stop mentioning the price of things.']:avg<=40?['Yacht Renter','Lovely in the photos. Due back at six.']:['Gift Shop Visitor','Please enjoy the grounds from behind the rope.'];
-view.innerHTML=`<div class="panel" style="flex:1 0 auto;padding-top:32px"><div class="eyebrow">Your standing in society</div><div class="serif" style="font-size:42px;line-height:1.04">${s[0]}</div><div class="it" style="font-size:20px;color:#cfcac0">${s[1]}</div><div style="font-size:13px;color:var(--mute)">On average, ${Math.round(avg)}% from the asking price</div>
-<div style="width:100%;display:flex;flex-direction:column;gap:10px;margin:10px 0">${H.map((h,i)=>`<a href="${esc(h.url)}" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);padding-top:10px;text-align:left;color:var(--ink);text-decoration:none"><img src="${esc(h.photos[0])}" alt="${esc(h.place)}" style="width:88px;height:62px;object-fit:cover;flex:none"><span style="flex:1"><span class="serif" style="display:block;font-size:21px">${money(h.ask)}</span><span style="font-size:12px;color:var(--mute)">${results[i]==null?'No guess':'You said '+money(results[i])}</span></span><span style="font-size:13px;font-weight:600;color:var(--gold)">${results[i]==null?'—':Math.round(offs[i])+'% out'}</span></a>`).join('')}</div>
-<div style="flex:1"></div><button class="btn solid" id="sh">Tell the group chat</button><div style="font-size:12px;color:var(--mute)">More tomorrow. The staff are already polishing.</div></div>`;
-$('#sh').onclick=()=>{const text=`Guess the Ask: Extraordinary. I am ${s[0]}, ${Math.round(avg)}% out. https://guesstheask.com/extraordinary`;track('xtra_shared',{day:DAY});if(navigator.share){navigator.share({text}).catch(()=>{})}else{navigator.clipboard&&navigator.clipboard.writeText(text).then(()=>$('#sh').textContent='Copied. Be unbearable.').catch(()=>{})}}}
-fetch('/xtra/days.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{const k=Object.keys(d.days).sort(),t=today();DAY=k.filter(x=>x<=t).pop()||k[0];H=d.days[DAY];track('xtra_opened',{day:DAY});const s=store();if(s&&s.length===H.length){results=s;finale()}else intro()}).catch(()=>{view.innerHTML='<div class="panel" style="margin:auto"><div class="serif" style="font-size:30px">The gates are stuck.</div><button class="btn" onclick="location.reload()">Try again</button></div>'});
+${h.agent?`<div class="credit">Listed by ${esc(h.agent)}</div>`:''}</div>`;wire();
+$('#nx').onclick=()=>{if(!last)return play(n+1);stop();store(results);keep('gta-x-on-'+DAY,today());const t=total();streak(t);track('xtra_finished',{day:DAY,score:t});finale()};
+const t0=performance.now();(function tick(t){const k=Math.min(1,Math.max(0,(t-t0)/2400));$('#p').textContent=money(k<1?Math.round(h.ask*(1-Math.pow(1-k,3))/1000)*1000:h.ask);if(k<1)anim=requestAnimationFrame(tick);else $('#q').innerHTML=`<div style="animation:in .7s ease both"><div class="it" style="font-size:21px">${esc(h.quip)}</div><div style="font-size:13px;color:var(--gold);margin-top:6px">${verdict(g,h.ask)}</div><div style="font-size:12px;color:var(--mute);margin-top:4px">+${pts(g,h.ask)} points · ${total(n+1)} so far</div></div>`})(t0)}
+/* ---------- scoring: the same points as every other edition, 100 a house ---------- */
+function pts(g,a){if(!g)return 0;const re=Math.max(g,a)/Math.min(g,a)-1;return re<=.02?100:Math.max(0,Math.round(100-220*re))}
+const total=(n=H.length)=>H.slice(0,n).reduce((s,h,i)=>s+pts(results[i],h.ask),0);
+const TIER=g=>a=>{const re=g?Math.max(g,a)/Math.min(g,a)-1:9;return re<=.05?['#d9c49a','🟨']:re<=.12?['#a8956f','🟧']:re<=.25?['#6d6252','🟫']:['#35322d','⬛']};
+const BANDS=[[600,'Old Money','You didn’t guess. You remembered.'],[475,'New Money','Promising. Stop mentioning the price of things.'],[325,'Yacht Renter','Lovely in the photos. Due back at six.'],[175,'Plus One','Invited, but not by anyone important.'],[0,'Gift Shop Visitor','Please enjoy the grounds from behind the rope.']];
+const band=t=>BANDS.find(b=>t>=b[0]);
+/* ---------- what's kept on this device: the same keys the rest of the game uses ---------- */
+const read=(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}};
+const keep=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const json=(k,d)=>{try{return JSON.parse(read(k,'null'))||d}catch(e){return d}};
+const uid=()=>{let v=read('gta-pid','');if(!v){v=crypto.randomUUID?crypto.randomUUID():String(Math.random()).slice(2)+Date.now();keep('gta-pid',v)}return v};
+function streak(t){const d=new Date().toISOString().slice(0,10),y=new Date(Date.now()-864e5).toISOString().slice(0,10),s=Object.assign({last:null,n:0,days:[],played:0,best:0},json('gta-streak',{}));
+ if(s.last!==d){s.n=s.last===y?s.n+1:1;s.last=d;s.days=(s.days||[]).concat(d).slice(-30)}s.played=(s.played||0)+1;s.sum=(s.sum||0)+t;s.best=Math.max(s.best||0,t);keep('gta-streak',JSON.stringify(s))}
+const playedToday=()=>read('gta-x-on-'+DAY,DAY)===today();
+/* ---------- leagues (shared with the whole game; Extraordinary has its own table in each) ---------- */
+const codes=()=>{const v=json('gta-leagues',[]);return Array.isArray(v)?v:[]},setCodes=l=>keep('gta-leagues',JSON.stringify([...new Set(l)]));
+const api=body=>fetch('/api/league',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(Object.assign({id:uid()},body))}).then(r=>r.json().catch(()=>({})).then(d=>({ok:r.ok,status:r.status,d}))).catch(()=>({ok:false,status:0,d:{}}));
+const ABC='ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+const shareCode=()=>{let c=read('gta-share-lg','');if(!c){c=[...crypto.getRandomValues(new Uint8Array(6))].map(x=>ABC[x%ABC.length]).join('');keep('gta-share-lg',c)}return c};
+function makeShareLeague(){if(PREVIEW||read('gta-share-lg-ok','')==='1')return;const code=shareCode(),nick=read('gta-nick','');
+ api({action:'create',code,nick:nick||'Host',name:nick?nick+"'s league":'Group chat league'}).then(r=>{if(!r.ok||!r.d.code)return;keep('gta-share-lg',r.d.code);keep('gta-share-lg-ok','1');setCodes(codes().concat(r.d.code));track('league_created',{via:'share',from:'extraordinary'});leagues()})}
+const lgLink=(code,s)=>'https://guesstheask.com/extraordinary?league='+code+(s?'&s='+s:'');
+const wa=t=>'https://wa.me/?text='+encodeURIComponent(t).replace(/'/g,'%27');
+const resultText=ref=>`Guess the Ask: Extraordinary. ${band(total())[1]}\n${H.map((h,i)=>TIER(results[i])(h.ask)[1]).join('')} ${total()}/700\nSame seven houses. Join my league and see who gets closest: ${lgLink(shareCode(),ref).replace('https://','')}`;
+function copy(text,el,done){const ok=()=>el.textContent=done;try{navigator.clipboard.writeText(text).then(ok,()=>el.textContent=text)}catch(e){el.textContent=text}}
+function share(data,el,done){if(navigator.share)navigator.share(data).catch(e=>{if(!e||e.name!=='AbortError')copy([data.text,data.url].filter(Boolean).join(' '),el,done)});else copy([data.text,data.url].filter(Boolean).join(' '),el,done)}
+let tab='today',table=[];
+function leagues(){const box=$('#lg');if(!box)return;if(!codes().length){table=[];return drawLeagues()}
+ api({action:'view',codes:codes(),country:'x',score:results.length===H.length&&playedToday()?total():undefined}).then(r=>{if(!r.ok){if($('#lg'))$('#lg').innerHTML='<div class="credit">Couldn’t load your leagues just now.</div>';return}
+  if(r.d.gone&&r.d.gone.length)setCodes(codes().filter(c=>!r.d.gone.includes(c)));table=r.d.leagues||[];drawLeagues()})}
+function drawLeagues(){const box=$('#lg');if(!box)return;box.innerHTML='';const add=(tag,cls,txt,to)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;(to||box).appendChild(e);return e};
+ table.forEach(l=>{const c=add('div','lgc');add('h3',null,l.name,c);const seg=add('div','seg',null,c);[['today','Today'],['week','Week']].forEach(([k,t])=>{const b=add('button','small',t,seg);b.setAttribute('aria-pressed',tab===k);b.onclick=()=>{tab=k;drawLeagues()}});
+  const wk=tab==='week',v=m=>wk?(m.days?m.week:null):m.today,ol=add('ol',null,null,c);l.members.slice().sort((a,b)=>(v(b)??-1)-(v(a)??-1)).forEach((m,i)=>{const li=add('li',m.me?'me':null,null,ol);add('b',null,v(m)==null?'–':i+1,li);add('span',null,m.nick,li);add('b',null,v(m)==null?'Hiding':v(m),li)});
+  const two=add('div','two',null,c),text=`Think you know what the rich pay? Join ${l.name} on Guess the Ask: Extraordinary: ${lgLink(l.code)}`;
+  const i=add('a','btn','Invite',two);i.href=wa(text);i.target='_blank';i.rel='noopener';i.onclick=()=>track('league_invited',{via:'whatsapp',from:'extraordinary'});
+  const cp=add('button','btn','Copy link',two);cp.onclick=()=>{track('league_invited',{via:'copy',from:'extraordinary'});copy(text,cp,'Copied')};
+  const lv=add('button','link','Leave league',c);lv.onclick=()=>{if(!lv.dataset.a){lv.dataset.a=1;lv.textContent='Tap again to leave';return}api({action:'leave',code:l.code}).then(r=>{if(!r.ok)return;setCodes(codes().filter(x=>x!==l.code));table=table.filter(x=>x!==l);drawLeagues()})}});
+ if(codes().length<10){const b=add('button','btn',table.length?'Start another league':'Start a league for your group chat');b.onclick=()=>sheet()}}
+function sheet(join){const w=document.createElement('div');w.id='sheet';
+ w.innerHTML=`<form novalidate><div class="serif" style="font-size:28px">${join?'Join '+esc(join.name):'Start a league'}</div><div class="credit">${join?(join.by?esc(join.by)+' started this. ':'')+'Same seven houses, one table.':'Name it, then send the link to your group chat.'}</div>${join?'':'<input id="ln" maxlength="24" placeholder="League name" aria-label="League name">'}<input id="nn" maxlength="16" placeholder="Your name" aria-label="Your name" value="${esc(read('gta-nick',''))}"><div id="er" class="credit" role="alert"></div><button class="btn solid">${join?'Join league':'Create league'}</button><button type="button" class="link" id="no">Not now</button></form>`;
+ document.body.appendChild(w);w.querySelector('#no').onclick=()=>w.remove();
+ w.querySelector('form').onsubmit=e=>{e.preventDefault();const nick=w.querySelector('#nn').value.trim(),name=join?'':w.querySelector('#ln').value.trim(),er=w.querySelector('#er');
+  if(!join&&!name)return er.textContent='Give your league a name.';if(!nick)return er.textContent='Add your name so your friends know who you are.';
+  api(join?{action:'join',code:join.code,nick}:{action:'create',name,nick}).then(r=>{if(!r.ok)return er.textContent=r.status===409?'That league is full.':'Something went wrong. Try again.';
+   keep('gta-nick',nick);setCodes(codes().concat(r.d.code));track(join?'league_joined':'league_created',{from:'extraordinary'});w.remove();leagues()})}}
+function invited(){const q=new URLSearchParams(location.search),code=(q.get('league')||'').toUpperCase();if(!code)return;history.replaceState(null,'',location.pathname);if(codes().includes(code))return;
+ fetch('/api/league?code='+encodeURIComponent(code),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(i=>sheet(Object.assign(i,{code}))).catch(()=>{})}
+/* ---------- today's players ---------- */
+function curve(scores,me){const W=320,Hh=100,N=100,k=x=>scores.reduce((a,s)=>a+Math.exp(-.5*((x-s)/70)**2),0),xs=[...Array(N+1)].map((_,i)=>i*700/N),ys=xs.map(k),mx=Math.max(...ys)||1,Y=v=>Hh-v/mx*(Hh-14),line='M'+xs.map((x,i)=>(x/700*W)+','+Y(ys[i])).join('L'),m=me/700*W;
+ return `<svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" style="width:100%;height:100px" role="img" aria-label="Where your score sits among today's players"><path d="${line}L${W},${Hh}L0,${Hh}Z" fill="#d9c49a" opacity=".18"/><path d="${line}" fill="none" stroke="#d9c49a" stroke-width="2" vector-effect="non-scaling-stroke"/><line x1="${m}" x2="${m}" y1="${Y(k(me))}" y2="${Hh}" stroke="#f6f1e6" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`}
+function compare(t){const mine=playedToday(),post=!PREVIEW&&mine&&read('gta-posted-x-'+today(),'')!=='1';
+ (post?fetch('/api/scores',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({country:'x',score:t,id:uid()})}).then(r=>{if(r.ok)keep('gta-posted-x-'+today(),'1');return r}):fetch('/api/scores?country=x',{cache:'no-store'}))
+ .then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{leagues();const box=$('#cmp');if(!box||!d||!d.n)return;const others=d.n-(mine?1:0),beat=Math.min(d.scores.filter(s=>s<t).length,others);
+  box.innerHTML=`<div class="sec">Today among the others</div><div class="serif" style="font-size:24px">${others<1?'First through the gates. Check back to see how you rank.':`You beat ${Math.round(beat/others*100)}% of players`}</div>${others<1?'':curve(d.scores,t)+`<div class="credit">Average today: ${d.avg}</div>`}`})}
+/* ---------- results ---------- */
+function finale(){const t=total(),b=band(t),s=Object.assign({n:0,played:0,best:0,sum:0},json('gta-streak',{}));
+view.innerHTML=`<div class="panel" style="flex:none;padding-top:28px;padding-bottom:30px"><div class="eyebrow">Your standing in society</div><div class="serif" style="font-size:42px;line-height:1.04">${b[1]}</div><div class="it" style="font-size:20px;color:#cfcac0">${b[2]}</div>
+<div class="serif" style="font-size:56px;line-height:1;font-variant-numeric:lining-nums">${t}<span style="font-size:22px;color:var(--mute)">/700</span></div><div class="sq" aria-hidden="true">${H.map((h,i)=>`<i style="background:${TIER(results[i])(h.ask)[0]}"></i>`).join('')}</div>
+<a class="btn solid" id="wa" target="_blank" rel="noopener" href="${esc(wa(resultText('wa')))}" style="margin-top:10px">Send to the group chat</a><div class="two"><button class="btn" id="sh">Share</button><button class="btn" id="cp">Copy result</button></div>
+<div id="cmp" style="align-self:stretch;display:flex;flex-direction:column;gap:8px"></div>
+<div class="sec">Your leagues</div><div id="lg" style="align-self:stretch;display:flex;flex-direction:column;gap:10px"></div>
+<div class="sec">The seven</div>${H.map((h,i)=>`<div class="row"><a href="${esc(h.url)}" target="_blank" rel="noopener" data-h="${i}"><img src="${esc(h.photos[0])}" alt="${esc(h.place)}"></a><span class="tx"><b>${money(h.ask)}</b><span>${esc(h.place)}</span><span>${results[i]==null?'No guess':'You said '+money(results[i])} · <span style="color:var(--gold)">+${pts(results[i],h.ask)}</span></span></span><button class="small" data-s="${i}">Share</button></div>`).join('')}
+<div id="msg" class="credit" aria-live="polite"></div>
+<div class="sec">Your stats</div><div class="stats">${[['Played',s.played],['Average',s.played?Math.round(s.sum/s.played):0],['Best',s.best],['Streak',s.n]].map(([k,v])=>`<div><b>${v}</b><span>${k}</span></div>`).join('')}</div>
+<div class="sec">The social ladder</div><table>${BANDS.map((x,i)=>`<tr class="${x===b?'me':''}"><td>${x[0]}–${i?BANDS[i-1][0]-1:700}</td><td><b>${x[1]}</b>${x[2]}</td></tr>`).join('')}</table>
+<a class="btn solid" href="/?tab=editions" id="back" style="margin-top:20px">Back to Editions</a>
+<div class="soc" style="margin-top:16px"><a href="https://www.instagram.com/guesstheask/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@guesstheask" target="_blank" rel="noopener">TikTok</a></div>
+<div class="credit" style="margin-top:8px">More soon. The staff are already polishing.</div></div>`;
+view.scrollTop=0;
+$('#wa').onclick=()=>{track('result_shared',{to:'whatsapp',from:'extraordinary'});makeShareLeague()};
+$('#sh').onclick=e=>{track('result_shared',{to:'native',from:'extraordinary'});makeShareLeague();share({text:resultText('share')},e.currentTarget,'Copied')};
+$('#cp').onclick=e=>{track('result_copied',{from:'extraordinary'});makeShareLeague();copy(resultText('copy'),e.currentTarget,'Copied')};
+view.querySelectorAll('[data-s]').forEach(el=>el.onclick=()=>{const i=+el.dataset.s,h=H[i];track('house_shared',{area:h.place,from:'extraordinary'});share({text:`${h.place}. Asking ${money(h.ask)}. ${results[i]==null?'I did not dare guess':'I guessed '+money(results[i])} on Guess the Ask: Extraordinary.`,url:'https://guesstheask.com/extraordinary'},$('#msg'),'Copied. Send it to whoever needs to see this.')});
+view.querySelectorAll('[data-h]').forEach(el=>el.onclick=()=>track('listing_clicked',{area:H[+el.dataset.h].place,from:'extraordinary'}));
+drawLeagues();compare(t)}
+fetch('/xtra/days.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{const k=Object.keys(d.days).sort(),t=today();DAY=k.filter(x=>x<=t).pop()||k[0];H=d.days[DAY];track('xtra_opened',{day:DAY});const s=store();if(s&&s.length===H.length){results=s;finale()}else intro();invited()}).catch(()=>{view.innerHTML='<div class="panel" style="margin:auto"><div class="serif" style="font-size:30px">The gates are stuck.</div><button class="btn" onclick="location.reload()">Try again</button></div>'});
 </script>
 </body>
 </html>

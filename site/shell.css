@@ -106,3 +106,21 @@ html.playing .cbar{bottom:0!important}
 .plinks{margin:22px 0 0;text-align:center;font-size:12px;color:#5d646b}.plinks a{color:inherit}
 #app.locked #hcities{flex-wrap:nowrap;gap:5px;width:100%;justify-content:center}
 #app.locked #hcities button{padding:0 9px;font-size:12px;white-space:nowrap}
+
+/* Editions fits on one screen: the rows tighten up and the special cards take whatever height is left */
+#page:has(.efit){padding-top:max(18px,calc(env(safe-area-inset-top,0px) + 10px));padding-bottom:14px}
+.efit{--erow:clamp(66px,11.4vh,96px);height:100%;display:flex;flex-direction:column}
+.efit>*{flex:none}
+.efit .seg{margin-top:10px}
+.efit .seg button{height:38px}
+.efit .erows{gap:8px;margin-top:10px}
+.efit .erow{height:var(--erow);min-height:0;padding-top:7px;padding-bottom:7px;border-radius:18px}
+.efit .erow img{height:calc(var(--erow) - 14px);width:calc((var(--erow) - 14px) * 1.34);border-radius:12px}
+.efit .erow .tx{gap:2px;line-height:1.25}
+.efit h2{margin:16px 0 10px}
+.efit .specials{flex:1 1 0;min-height:120px;max-height:330px;grid-template-rows:minmax(0,1fr)}
+.efit .special{height:100%;min-height:0}
+.efit .special .tx{bottom:16px;gap:2px}
+.efit .special .tx b{font-size:clamp(20px,6vw,24px)}
+@media (max-height:600px){.efit{--erow:58px}.efit h1{font-size:21px}.efit .seg button{height:34px}.efit h2{margin:10px 0 8px}.efit .erows{gap:6px}.efit .erow .tx span{display:none}.efit .specials{min-height:100px}.efit .special .tx i{font-size:13px}}
+#page .sharestats{width:100%;height:52px;margin-top:16px;border:0;border-radius:26px;background:#14171a;color:#fff;font:800 16px Inter,sans-serif}
