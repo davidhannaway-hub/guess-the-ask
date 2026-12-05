@@ -3,11 +3,18 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "daily": "node scripts/daily.mjs"
+    "daily": "node scripts/daily.mjs",
+    "test:engine": "node --test tests/*.test.mjs",
+    "test:engine:browser": "node tests/browser-check.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "^3.8.1",
     "@netlify/blobs": "^8.2.0",
-    "sharp": "^0.33.5"
+    "cheerio": "1.2.0",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "prettier": "^3.10.2"
   }
 }

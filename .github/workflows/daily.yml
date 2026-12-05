@@ -87,6 +87,7 @@ jobs:
       - name: Pick today's houses
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          IRISH_ENGINE_ENABLED: ${{ vars.IRISH_ENGINE_ENABLED }}
         run: |
           ARGS=""
           if [ "${{ inputs.force_refill }}" = "true" ]; then ARGS="$ARGS --force-refill"; fi
@@ -144,11 +145,14 @@ jobs:
         if: always() && inputs.fix_photos != true
         run: node scripts/check-banter.mjs
       - name: "Check: three days of houses built in every game"
+        env:
+          IRISH_ENGINE_ENABLED: ${{ vars.IRISH_ENGINE_ENABLED }}
         # today and the next two days must exist for Ireland, the UK and every US city, or the run fails and GitHub emails
         if: always() && inputs.fix_photos != true && (inputs.country == '' || inputs.country == 'both')
         run: |
           bad=0
           for c in ie uk ier ukr usc-nyc usc-sf usc-chicago usc-seattle usc-boston; do
+            if [ "$c" = "ie" ] && [ "$IRISH_ENGINE_ENABLED" = "true" ]; then continue; fi
             case $c in usc-sf|usc-seattle) tz=America/Los_Angeles;; usc-chicago) tz=America/Chicago;; usc-*) tz=America/New_York;; *) tz=Europe/London;; esac
             for i in 0 1 2; do
               d=$(TZ=$tz date -d "+$i day" +%F)

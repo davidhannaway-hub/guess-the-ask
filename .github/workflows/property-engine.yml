@@ -1,0 +1,86 @@
+name: Irish property engine (gated)
+on:
+  workflow_dispatch:
+    inputs:
+      shadow:
+        description: Run sourcing and readiness checks without publication or legacy cutover
+        type: boolean
+        default: true
+      bootstrap:
+        description: Initialize private storage once, paused and without source permissions
+        type: boolean
+        default: false
+      publish:
+        description: Publish today's game (requires production approval and enabled repository variable)
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 0 * * *"
+    - cron: "47 1 * * *"
+    - cron: "17 3 * * *"
+    - cron: "47 4 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: daily-houses
+  cancel-in-progress: false
+jobs:
+  engine:
+    if: vars.IRISH_ENGINE_ENABLED == 'true' || vars.IRISH_ENGINE_SHADOW_ENABLED == 'true' || inputs.bootstrap == true || (github.event_name == 'workflow_dispatch' && inputs.shadow == true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment: property-engine
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: node --test tests/*.test.mjs
+      - name: Initialize private storage
+        if: inputs.bootstrap == true
+        env:
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: node scripts/engine/bootstrap.mjs --remote
+      - name: Maintain private reserve and prepare tomorrow
+        if: inputs.bootstrap != true
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          ENGINE_EUR_PER_USD_CEILING: ${{ vars.ENGINE_EUR_PER_USD_CEILING }}
+          ENGINE_RATE_VERIFIED_AT: ${{ vars.ENGINE_RATE_VERIFIED_AT }}
+          PUBLISH: ${{ vars.IRISH_ENGINE_ENABLED == 'true' && (github.event_name == 'schedule' || inputs.publish) }}
+        run: |
+          ARGS="--remote --maintain --prepare"
+          if [ "$PUBLISH" = "true" ]; then ARGS="$ARGS --publish"; fi
+          node scripts/engine/pipeline.mjs $ARGS
+      - name: Save complete public game only
+        if: success() && vars.IRISH_ENGINE_ENABLED == 'true' && (github.event_name == 'schedule' || inputs.publish == true)
+        env:
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: |
+          git config user.name "guess-the-ask-bot"
+          git config user.email "actions@users.noreply.github.com"
+          GAME_DATE=$(TZ=Europe/Dublin date +%F)
+          GAME="site/houses/ie/$GAME_DATE.json"
+          LATEST="site/houses/ie/latest.json"
+          if [ -n "$(git status --porcelain -- "$GAME" "$LATEST")" ]; then
+            node scripts/engine/check-release-gallery.mjs "$GAME"
+            cmp -s "$GAME" "$LATEST"
+            git add -- "$GAME" "$LATEST" "site/img/ie/$GAME_DATE"
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish validated Irish game and photo bundle"
+            git push origin HEAD:main
+          fi
+          node scripts/engine/pipeline.mjs --remote --confirm-publication
+      - name: Alert on failure
+        if: failure()
+        run: echo "::error::Irish engine failed. Inspect private dashboard and workflow. No incomplete game is published."

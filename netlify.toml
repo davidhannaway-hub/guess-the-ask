@@ -11,6 +11,14 @@
   external_node_modules = ["sharp"]
 
 [[headers]]
+  for = "/property-admin.html"
+  [headers.values]
+    Cache-Control = "private, no-store"
+    X-Robots-Tag = "noindex, nofollow"
+    Referrer-Policy = "no-referrer"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+
+[[headers]]
   for = "/houses/*"
   [headers.values]
     Cache-Control = "no-cache"

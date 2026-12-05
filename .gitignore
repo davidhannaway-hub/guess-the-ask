@@ -1,3 +1,5 @@
 node_modules
 .netlify
 .cache
+.private
+site/houses/ie/.*.tmp
