@@ -437,7 +437,7 @@ html.snowy #mode .board::before{content:'';position:absolute;left:-6px;right:-6p
       <div class="n"><span class="dd">Sun 8 Nov</span><span class="gno">No. 1</span></div>
     </div><span id="today" hidden></span></div>
     <div id="rider">Rental edition</div>
-    <p class="lede" id="lede">7 real Irish houses. 20 seconds each.
+    <p class="lede" id="lede">7 real Irish houses. 30 seconds each.
 Guess the asking price. Beat the clock.
 Closest wins. Full listings at the end.</p>
     <a id="aixs" href="/ask-index" hidden>New: Ask Index →</a>
@@ -606,9 +606,9 @@ Closest wins. Full listings at the end.</p>
 <script>
 /* countries: names, money, clocks and flags in one place. Each country's day runs on its own clock. */
 window.GTA={
- ie:{n:'Ireland',the:'Ireland',cur:'€',flag:'🇮🇪',tz:'Europe/Dublin',lede:'7 real Irish houses. 20 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.',try:"Try today's Irish houses"},
- uk:{n:'UK',the:'the UK',cur:'£',flag:'🇬🇧',tz:'Europe/London',lede:'7 real UK houses. 20 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.',try:"Try today's UK houses"},
- us:{n:'USA',the:'the US',cur:'$',flag:'🇺🇸',tz:'America/New_York',lede:'7 real American houses. 20 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.',try:"Try today's American houses"}};
+ ie:{n:'Ireland',the:'Ireland',cur:'€',flag:'🇮🇪',tz:'Europe/Dublin',lede:'7 real Irish houses. 30 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.',try:"Try today's Irish houses"},
+ uk:{n:'UK',the:'the UK',cur:'£',flag:'🇬🇧',tz:'Europe/London',lede:'7 real UK houses. 30 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.',try:"Try today's UK houses"},
+ us:{n:'USA',the:'the US',cur:'$',flag:'🇺🇸',tz:'America/New_York',lede:'7 real American houses. 30 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.',try:"Try today's American houses"}};
 window.GTA_LIST=['ie','uk','us'];
 /* drawn flags: Windows shows flag emojis as letters (IE, GB, US) */
 window.FLAG_SVG={ie:'<svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#169B62"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#FF883E"/></svg>',uk:'<svg viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" stroke="#C8102E" stroke-width="2.5"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg>',us:'<svg viewBox="0 0 38 20"><rect width="38" height="20" fill="#B22234"/><rect y="1.54" width="38" height="1.54" fill="#fff"/><rect y="4.62" width="38" height="1.54" fill="#fff"/><rect y="7.69" width="38" height="1.54" fill="#fff"/><rect y="10.77" width="38" height="1.54" fill="#fff"/><rect y="13.85" width="38" height="1.54" fill="#fff"/><rect y="16.92" width="38" height="1.54" fill="#fff"/><rect width="15.2" height="10.77" fill="#3C3B6E"/><circle cx="2" cy="2" r=".7" fill="#fff"/><circle cx="5" cy="2" r=".7" fill="#fff"/><circle cx="8" cy="2" r=".7" fill="#fff"/><circle cx="11" cy="2" r=".7" fill="#fff"/><circle cx="14" cy="2" r=".7" fill="#fff"/><circle cx="2" cy="4.5" r=".7" fill="#fff"/><circle cx="5" cy="4.5" r=".7" fill="#fff"/><circle cx="8" cy="4.5" r=".7" fill="#fff"/><circle cx="11" cy="4.5" r=".7" fill="#fff"/><circle cx="14" cy="4.5" r=".7" fill="#fff"/><circle cx="2" cy="7" r=".7" fill="#fff"/><circle cx="5" cy="7" r=".7" fill="#fff"/><circle cx="8" cy="7" r=".7" fill="#fff"/><circle cx="11" cy="7" r=".7" fill="#fff"/><circle cx="14" cy="7" r=".7" fill="#fff"/><circle cx="2" cy="9.3" r=".7" fill="#fff"/><circle cx="5" cy="9.3" r=".7" fill="#fff"/><circle cx="8" cy="9.3" r=".7" fill="#fff"/><circle cx="11" cy="9.3" r=".7" fill="#fff"/><circle cx="14" cy="9.3" r=".7" fill="#fff"/></svg>'};
@@ -626,8 +626,8 @@ window.GTA_MODE=(function(){var h=(location.hash||'').slice(1),m=null;try{m=new 
 /* US city games: #us-chicago, #us-seattle. The US game, one city only. Own houses, scores, leagues and saved progress under data key usc-<city>. */
 window.CITY={'us-nyc':{k:'usc-nyc',n:'New York',tz:'America/New_York'},'us-sf':{k:'usc-sf',n:'San Francisco',tz:'America/Los_Angeles'},'us-chicago':{k:'usc-chicago',n:'Chicago',tz:'America/Chicago'},'us-seattle':{k:'usc-seattle',n:'Seattle',tz:'America/Los_Angeles'},'us-boston':{k:'usc-boston',n:'Boston',tz:'America/New_York'}};
 window.GTA_CITY=(function(){var h=(location.hash||'').slice(1);return GTA_MODE==='buy'&&CITY[h]?h:null})();
-if(GTA_CITY){GTA.us.tz=CITY[GTA_CITY].tz;GTA.us.lede='7 real '+CITY[GTA_CITY].n+' houses. 20 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.';GTA.us.try="Try today's "+CITY[GTA_CITY].n+" houses"}
-if(GTA_MODE==='rent'){var RN={ie:'Irish',uk:'UK',us:'American'}[GTA_RC];GTA[GTA_RC].lede='7 real '+RN+' rentals. 20 seconds each.\nGuess the monthly rent. Beat the clock.\nClosest wins. Full listings at the end.';GTA[GTA_RC].try="Try today's "+RN+" rentals"}
+if(GTA_CITY){GTA.us.tz=CITY[GTA_CITY].tz;GTA.us.lede='7 real '+CITY[GTA_CITY].n+' houses. 30 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.';GTA.us.try="Try today's "+CITY[GTA_CITY].n+" houses"}
+if(GTA_MODE==='rent'){var RN={ie:'Irish',uk:'UK',us:'American'}[GTA_RC];GTA[GTA_RC].lede='7 real '+RN+' rentals. 30 seconds each.\nGuess the monthly rent. Beat the clock.\nClosest wins. Full listings at the end.';GTA[GTA_RC].try="Try today's "+RN+" rentals"}
 /* where each game's daily files live: houses on main, rentals on the branch named in <meta name=gta-rent-data> */
 window.gtaRaw=function(k){var b='main';if(k==='ier'||k==='ukr'||k==='usr'||/^usc-/.test(k)){var m=document.querySelector(/^usc-/.test(k)?'meta[name=gta-city-data]':'meta[name=gta-rent-data]');if(m&&/^[\w.-]+$/.test(m.content))b=m.content}return'https://raw.githubusercontent.com/davidhannaway-hub/guess-the-ask/'+b+'/site/'};
 window.gtaDate=function(c){try{return new Date().toLocaleDateString('en-CA',{timeZone:GTA[c].tz})}catch(e){return new Date().toLocaleDateString('en-CA')}};
@@ -654,7 +654,7 @@ const TIERS=[
 ];
 const RENT=window.GTA_MODE==='rent';if(RENT)document.documentElement.classList.add('rent');
 const DK=()=>RENT?RENT_KEY[ctry()]:GTA_CITY?CITY[GTA_CITY].k:ctry();   // data key: which game's files, scores, leagues and reminders
-const ROUNDS=7,TIME=20,VMIN=RENT?500:150000,VMAX=RENT?25000:GTA_CITY?10000000:3000000,K=520;
+const ROUNDS=7,TIME=30,VMIN=RENT?500:150000,VMAX=RENT?25000:GTA_CITY?10000000:3000000,K=520;
 const $=id=>document.getElementById(id);
 const app=$('app'),cv=$('cv'),ctx=cv.getContext('2d');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
