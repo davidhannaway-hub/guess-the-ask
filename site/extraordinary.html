@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Extraordinary · Guess the Ask</title>
 <meta name="description" content="Seven houses you will never own. Go on. Guess anyway.">
-<meta name="robots" content="noindex">
 <meta property="og:title" content="Extraordinary: seven houses you will never own">
 <meta property="og:description" content="Guess the asking price. Go on.">
 <meta property="og:url" content="https://guesstheask.com/extraordinary">
@@ -18,7 +17,8 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family
 #app{max-width:480px;margin:0 auto;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
 #view{flex:1;min-height:0;position:relative;display:flex;flex-direction:column;overflow-y:auto}
 nav{flex:none;display:flex;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-nav a{flex:1;height:60px;display:flex;align-items:center;justify-content:center;color:var(--mute);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.08em}
+nav a{flex:1;height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--mute);text-decoration:none;font-size:12px;font-weight:600}
+nav svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 nav a[aria-current]{color:var(--gold)}
 .eyebrow{font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
 .serif{font-family:var(--serif);font-weight:600}
@@ -45,7 +45,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 </head>
 <body>
 <div id="app"><main id="view" aria-live="polite"></main>
-<nav aria-label="Main"><a href="/">DAILY SEVEN</a><a href="/extraordinary" aria-current="page">EXTRAORDINARY</a></nav></div>
+<nav aria-label="Main"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10"/></svg>Play</a><a href="/?tab=editions" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Editions</a><a href="/?tab=leagues"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 01-8 0zM8 6H4c0 3 2 4 4 4M16 6h4c0 3-2 4-4 4M12 13v4M8 20h8"/></svg>Leagues</a><a href="/?tab=stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>Stats</a></nav></div>
 <script>
 var PREVIEW=/^(deploy-preview-\d+|challenge-demo)--/.test(location.hostname);
 var KEY=location.hostname.replace(/^www\./,"")==="guesstheask.com"&&!PREVIEW?"phc_t2MgYXthAfUMNUy4VCZpE3dsirqakkio6ic4V7ykUuia":"";

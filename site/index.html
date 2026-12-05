@@ -75,6 +75,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* Layout: one phone-sized game column. Real photo on top, a white sheet below; the brick wall and door own the transitions. Single light look by design. */
 :root{
@@ -424,6 +425,7 @@ html.snowy #mode .board::before{content:'';position:absolute;left:-6px;right:-6p
 @keyframes snowfall{to{transform:translate3d(var(--dx),calc(100vh + 24px),0)}}
 @media (prefers-reduced-motion: reduce){#start .flakes{display:none}}
 </style>
+<link rel="stylesheet" href="/shell.css">
 </head>
 <body>
 
@@ -455,8 +457,10 @@ Closest wins. Full listings at the end.</p>
       <button type="button" id="pick-uk" aria-label="Play UK"><div class="plaque fp uk"><div class="face"><div class="l1">Guess the</div> <div class="l2">Ask</div><div class="n"><span class="dd">Sun 8 Nov</span><span class="gno">No. 1</span></div></div></div></button>
       <button type="button" id="pick-us" aria-label="Play USA" hidden><div class="plaque fp us"><div class="face"><div class="l1">Guess the</div> <div class="l2">Ask</div><div class="n"><span class="dd">Sun 8 Nov</span><span class="gno">No. 1</span></div></div></div></button>
     </div>
-    <button id="knock" type="button" aria-label="Knock on the door to start"></button>
-    <div class="knocklbl" id="knocklbl">Knock to play</div>
+    <canvas id="hbg" aria-hidden="true"></canvas>
+    <button id="hcard" type="button" aria-label="Guess the price of this house"><i class="tape" aria-hidden="true"></i><img id="himg" alt=""><b id="hq">What are they asking?</b><span id="hsub"></span></button>
+    <div id="hcities" hidden></div>
+    <button id="knock" type="button"><span id="knocklbl">Guess the price →</span></button>
     <button id="mode" type="button" class="still"><span class="mhint">Tap the sign</span><span class="board"><span class="face f">For<br>Sale<small>Guess the price</small></span><span class="face b">To<br>Let<small>Guess the rent</small></span></span><span class="post"></span></button>
   </section>
 
@@ -852,7 +856,7 @@ function transition(o){
  const s=sizeCanvas(),m=M[o.mat];
  const wall=o.wall||buildWall(s.W,s.H,m,850,s.dpr),g=geom(s.W,s.H);
  const E=wall.end,start=o.wall?E:0;
- const T={a0:E+40,a1:E+220,o0:E+320,o1:E+660,z0:E+520,z1:E+1120};
+ const T=o.nodoor?{a0:1e9,a1:2e9,o0:1e9,o1:2e9,z0:E+160,z1:E+620}:{a0:E+40,a1:E+220,o0:E+320,o1:E+660,z0:E+520,z1:E+1120};
  cv.classList.add('busy');cv.style.opacity='1';cv.hidden=false;
  let covered=false,creaked=false;const t0=performance.now();
  if(o.wall)knockS();
@@ -860,32 +864,39 @@ function transition(o){
   const t=start+(now-t0);
   if(!covered&&t>=E){covered=true;o.onCovered&&o.onCovered()}
   ctx.setTransform(s.dpr,0,0,s.dpr,0,0);ctx.clearRect(0,0,s.W,s.H);
-  const z=clamp((t-T.z0)/(T.z1-T.z0)),sc=1+18*z*z*z;
+  const z=clamp((t-T.z0)/(T.z1-T.z0)),sc=1+(o.nodoor?.35:18)*z*z*z;
   ctx.save();ctx.translate(g.cx,g.cy);ctx.scale(sc,sc);ctx.translate(-g.cx,-g.cy);
   drawWall(wall,t);
   const ap=clamp((t-T.a0)/(T.a1-T.a0)),op=clamp((t-T.o0)/(T.o1-T.o0));
   if(op>0&&!creaked){creaked=true;creak()}
   if(ap>0||o.wall)drawDoor(g,o.door,o.wall?1:eOut(ap),eIO(op)*Math.PI/2,o.num);
   ctx.restore();
-  cv.style.opacity=z>.75?String(1-(z-.75)/.25):'1';
+  cv.style.opacity=o.nodoor?String(1-z):z>.75?String(1-(z-.75)/.25):'1';
   if(t<T.z1)requestAnimationFrame(frame);else{ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);cv.classList.remove('busy');o.onDone&&o.onDone()}
  }
  requestAnimationFrame(frame)}
 
-/* ---------- start screen ---------- */
+/* ---------- start screen: the brick wall with today's first house taped to it ---------- */
 function drawStart(){
  const s=sizeCanvas(),h=deck[Math.min(round,ROUNDS-1)];
  startWall=buildWall(s.W,s.H,M[h.mat],850,s.dpr);
  startWall.bands.forEach(b=>b.played=true);
  ctx.setTransform(s.dpr,0,0,s.dpr,0,0);ctx.clearRect(0,0,s.W,s.H);
- drawWall(startWall,1e9);const g=geom(s.W,s.H);drawDoor(g,h.door,1,0,String(window.GTA_DONE?1:round+1));
- const k=$('knock');k.style.left=g.dx+'px';k.style.top=(g.dy-g.dw/2)+'px';k.style.width=g.dw+'px';k.style.height=(g.dh+g.dw/2)+'px';
- $('knocklbl').style.top=(g.dy+g.dh*.07)+'px';   // on the door's top panel, never over the text above
- const md=$('mode'),x0=g.dx+g.dw+g.pad+6,space=s.W-x0,bw=Math.max(76,Math.min(124,space-14)),top=g.dy+g.dh*.18,bh=bw*.8;
- md.style.setProperty('--bw',bw+'px');md.style.setProperty('--ph',Math.max(40,g.dyB-top-bh)+'px');md.style.left=(x0+Math.max(0,(space-bw)/2))+'px';md.style.top=top+'px';md.classList.add('placed');app.classList.add('ready');
- fitSign(md);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>fitSign(md));
+ drawWall(startWall,1e9);
+ const bg=$('hbg');bg.width=cv.width;bg.height=cv.height;bg.getContext('2d').drawImage(cv,0,0);ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);
+ homeCard(h);app.classList.add('ready');
  placeAixs();
 }
+function homeCard(h){const locked=!!window.GTA_NOCITY,im=$('himg'),ld=$('lede');
+ if(!window.GTA_DONE&&ld.textContent===GTA[ctry()].lede)ld.textContent=ld.textContent.split('\n')[0];
+ $('hcard').hidden=locked||!$('choose').hidden;
+ /* rental listings often lead with a room, so the home card uses a fixed outside shot */
+ const src=RENT?'/ed/'+DK()+'.jpg':h.img;
+ if(src&&im.getAttribute('src')!==src)im.src=src;im.alt=RENT?'A house to rent':h.title+' in '+h.area;
+ $('hq').textContent=window.GTA_DONE?'How close were you?':RENT?"What's the rent?":'What are they asking?';
+ $('hsub').textContent=RENT?'7 real rentals \u00b7 30 seconds each':[h.area].concat((h.facts||[]).filter(f=>/bed|m\u00b2|sq ft/i.test(f)).slice(0,2)).join(' \u00b7 ');
+ const l=$('knocklbl');if(!window.GTA_DONE&&!locked)l.textContent=results.length?'Carry on: '+(RENT?'rental ':'house ')+(round+1)+' of '+ROUNDS+' \u2192':RENT?'Guess the rent \u2192':'Guess the price \u2192'}
+$('hcard').addEventListener('click',()=>$('knock').click());
 /* Ask Index sticker, top-left: on the country picker and on Irish games */
 function placeAixs(){const a=$('aixs');if(!a)return;const pk=!$('choose').hidden;const uk=!pk&&ctry()==='uk';if(!pk&&((ctry()!=='ie'&&!uk)||$('lede').hidden)){a.hidden=true;return}
  a.classList.toggle('pk',pk);a.href=uk?(RENT?'/ask-index#uk-rent':'/ask-index#uk'):(RENT&&!pk)?'/ask-index#rent':'/ask-index';a.hidden=false;
@@ -902,12 +913,13 @@ function daySave(done){try{localStorage.setItem(DAYKEY,JSON.stringify({g:results
 function dayLoad(){try{return JSON.parse(localStorage.getItem(DAYKEY)||'null')}catch(e){return null}}
 function rebuild(g,i){const h=deck[i],err=(g-h.ask)/h.ask;if(!g)return{h,g:0,err,tier:TIERS[TIERS.length-1],pts:0};const re=Math.max(g,h.ask)/Math.min(g,h.ask)-1;return{h,g,err,tier:(TIERS.find(t=>re<=t.max)||TIERS[TIERS.length-1]),pts:re<=.02?100:Math.max(0,Math.round(100-220*re))}}
 $('knock').addEventListener('click',()=>{
- if(window.GTA_DONE){if(phase!=='start')return;phase='end';$('start').hidden=true;try{ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height)}catch(e){}showEnd();return}   // played today: the door opens your results, never a replay
+ if(window.GTA_NOCITY)return;
+ if(window.GTA_DONE){if(phase!=='start')return;phase='end';$('start').hidden=true;try{ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height)}catch(e){}showEnd();return}   // played today: the button opens your results, never a replay
  if(phase!=='start')return;audio();phase='moving';track('game_started',{country:DK()});
- ['plaque','lede','knocklbl','swap','mode','rider','aixs'].forEach(id=>$(id).style.opacity='0');$('mode').hidden=true;$('swap').hidden=true;$('knock').hidden=true;
+ document.documentElement.classList.add('playing');
  if(reduce){$('start').hidden=true;showHouse();return}
- transition({wall:startWall,door:deck[round].door,num:String(round+1),onCovered(){},onDone(){}});
- setTimeout(()=>{$('start').hidden=true;showHouse()},420);
+ /* the bricks clink up over the home screen, then fall away to the first house */
+ transition({mat:deck[round].mat,nodoor:true,onCovered(){$('start').hidden=true;showHouse();clearInterval(timer)},onDone(){startClock()}});
 });
 
 /* ---------- price slider (log scale, so €300k and €2m both get room) ---------- */
@@ -1138,7 +1150,7 @@ const chKey=()=>RENT?RENT_HASH[ctry()]:GTA_CITY?GTA_CITY:ctry();
 const CH=(function(){try{const q=new URLSearchParams(location.search),p=(q.get('beat')||'').split('.').map(Number);
  if(p.length!==ROUNDS||!p.every(n=>Number.isInteger(n)&&n>=0&&n<=100)||q.get('c')!==chKey())return null;
  return{p,total:p.reduce((a,b)=>a+b,0),name:(q.get('n')||'').replace(/[<>]/g,'').trim().slice(0,16)||'Your mate',live:q.get('d')===TODAY}}catch(e){return null}})();
-function chStart(){if(!CH)return;$('lede').textContent=!CH.live?`${CH.name}'s dare was for an earlier day. Play today's and send one back.`:window.GTA_DONE?`You've played today. Open the door to see if you beat ${CH.name}.`:`${CH.name} scored ${CH.total}/700. Think you can beat that?`;track('challenge_opened',{live:CH.live,target:CH.total})}
+function chStart(){if(!CH)return;$('lede').textContent=!CH.live?`${CH.name}'s dare was for an earlier day. Play today's and send one back.`:window.GTA_DONE?`You've played today. Tap below to see if you beat ${CH.name}.`:`${CH.name} scored ${CH.total}/700. Think you can beat that?`;track('challenge_opened',{live:CH.live,target:CH.total})}
 function chRound(){if(!CH||!CH.live)return;const n=results.length,me=results.reduce((a,r)=>a+r.pts,0),them=CH.p.slice(0,n).reduce((a,b)=>a+b,0),d=me-them,e=document.createElement('span');
  e.style.cssText='flex-basis:100%;font-weight:800;color:'+(d>0?'#00804A':d<0?'#C2410C':'inherit');e.textContent=d>0?`You're ${d} ahead of ${CH.name}`:d<0?`You're ${-d} behind ${CH.name}`:`Level with ${CH.name}`;$('ptsline').appendChild(e)}
 function chLink(){const n=$('chname').value.replace(/[<>]/g,'').trim().slice(0,16),q=new URLSearchParams({beat:results.map(r=>r.pts).join('.'),c:chKey(),d:TODAY,s:'beat'});if(n)q.set('n',n);return location.origin+'/?'+q+'#'+chKey()}
@@ -1246,6 +1258,7 @@ $('lgform').addEventListener('submit',e=>{e.preventDefault();
   .catch(st=>{if(st===404||st===400){const t=$('lede');if(t)t.textContent="That league link doesn't work. Ask your mate for a fresh one."}})})();
 function countdown(){let m;try{const p=new Intl.DateTimeFormat('en-GB',{timeZone:GTA[ctry()].tz,hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date()),g=t=>+p.find(x=>x.type===t).value;m=864e5-((g('hour')*60+g('minute'))*60+g('second'))*1e3}catch(e){const n=new Date();m=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1)-n}const el=$('cd');if(el)el.textContent=Math.floor(m/36e5)+'h '+Math.floor(m%36e5/6e4)+'m'}
 setInterval(countdown,30000);
+window.GTA_API={loadLeagues,drawLeagues,openLg,leagues:()=>LG.get(),pending:()=>LGP.get(),track:(e,p)=>track(e,p),bandOf,TIERS:()=>TIERS,ctry,RENT};
 
 
 /* tracking (PostHog, EU) */
@@ -1348,7 +1361,7 @@ getJSON(GHK+'houses/'+DKEY+'/'+TODAY_+'.json').then(d=>d&&d.date===TODAY_&&d.hou
  function cityChips(c){const w=$('cityswap');if(c!=='us'||GTA_MODE!=='buy'){w.hidden=true;return}
   const b=$('ctbtn'),m=$('ctmenu');w.hidden=false;$('ctnm').textContent=GTA_CITY?CITY[GTA_CITY].n:'Pick a city';m.textContent='';b.classList.toggle('need',!GTA_CITY);
   /* the USA is only played by city: with no city picked the door stays locked and points at the menu */
-  if(!GTA_CITY){$('lede').textContent='Pick a city from the menu above to play.';const k=$('knock'),kl=$('knocklbl');k.disabled=true;kl.textContent='\u{1F512} Pick a city';window.GTA_NOCITY=true}
+  if(!GTA_CITY){$('lede').textContent='Pick your city to play.';const k=$('knock'),kl=$('knocklbl');k.disabled=true;kl.textContent='\u{1F512} Pick a city';window.GTA_NOCITY=true}
   Object.keys(CITY).forEach(h=>{const li=document.createElement('li');li.setAttribute('role','option');li.tabIndex=-1;li.textContent=CITY[h].n;li.setAttribute('aria-selected',GTA_CITY===h);
    li.addEventListener('click',()=>{if(GTA_CITY===h){m.hidden=true;b.setAttribute('aria-expanded',false);return}try{posthog.capture('switched_city',{to:h,from:GTA_CITY||'us'})}catch(e){}try{localStorage.setItem('gta-chosen','1')}catch(e){}location.hash=h;location.reload()});
    li.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();li.click()}else if(e.key==='Escape'){m.hidden=true;b.focus()}});m.appendChild(li)});
@@ -1431,4 +1444,5 @@ getJSON(GHK+'houses/'+DKEY+'/'+TODAY_+'.json').then(d=>d&&d.date===TODAY_&&d.hou
 })();
 </script>
 
+<script src="/shell.js"></script>
 </body></html>
