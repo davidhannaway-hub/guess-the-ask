@@ -557,7 +557,7 @@ Closest wins. Full listings at the end.</p>
         <div class="axis"><span>0</span><span>350</span><span>700</span></div>
         <div class="fine" style="text-align:left" id="avg"></div>
       </div>
-      <a class="aix" id="aix" href="/ask-index" hidden><span class="nw">New</span><span class="kk">The Ask Index</span><span class="hh">Irish players guess homes under €500k <span class="o">9% over</span> the ask, and dearer homes <span class="u">15% under</span></span><span class="ll">See the Ask Index →</span></a>
+      <a class="aix" id="aix" href="/ask-index" hidden><span class="nw">New</span><span class="kk">The Ask Index</span><span class="hh" id="aixh">Irish players guess homes under €500k <span class="o">9% over</span> the ask, and dearer homes <span class="u">15% under</span></span><span class="ll">See the Ask Index →</span></a>
 
       <div class="sec">Take a gander at today's houses</div>
       <div class="hs" id="hs"></div>
@@ -1033,7 +1033,7 @@ function showEnd(){
 
  /* streak (kept in this browser only) */
  const s=streak(total);$('stk').textContent=s.n;$('ply').textContent=s.played;$('bst').textContent=s.best;$('avgs').textContent=Math.round((s.sum||total)/s.played);$('streakpill').textContent='No. '+GAMENO+' · streak '+s.n;renderTomorrow(s);try{if(ctry()==='us'){const w=$('wa');w.classList.add('sms');w.removeAttribute('target');w.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.4 1.3 4.5 3.4 6L4.5 21l4.1-2.1c1.1.3 2.2.5 3.4.5 5.5 0 10-3.6 10-8s-4.5-8.4-10-8.4z"/></svg>Text a friend'}$('wa').href=waHref()}catch(x){}
- {const ax=$('aix');ax.hidden=!(ctry()==='ie'&&!RENT);if(!ax.hidden&&!ax.dataset.t){ax.dataset.t='1';track('ask_index_teaser_shown',{country:'ie'});ax.addEventListener('click',()=>track('ask_index_clicked',{from:'results'}))}}
+ {const ax=$('aix');ax.hidden=ctry()!=='ie';if(RENT){ax.href='/ask-index#rent';$('aixh').innerHTML='Irish players guess rents under €2,000 <span class="o">7% over</span> the ask, and dearer rents <span class="u">9% under</span>'}if(!ax.hidden&&!ax.dataset.t){ax.dataset.t='1';track('ask_index_teaser_shown',{country:'ie',rent:RENT});ax.addEventListener('click',()=>track('ask_index_clicked',{from:'results'}))}}
  const wk=$('week');wk.innerHTML='';const DL=['S','M','T','W','T','F','S'];
  for(let i=6;i>=0;i--){const d=new Date(Date.now()-i*864e5),key=d.toISOString().slice(0,10),e=document.createElement('div');e.textContent=DL[d.getDay()];if(s.days.includes(key))e.className='on';if(i===0)e.classList.add('today');wk.appendChild(e)}
 

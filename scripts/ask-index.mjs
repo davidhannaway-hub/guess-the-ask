@@ -53,4 +53,17 @@ console.log('\nPrice bands:');
 bands.forEach(g => console.log(`  ${g.band}: ${g.gap > 0 ? '+' : ''}${g.gap}% · ${ok(g)}`));
 console.log('\nCounties:');
 counties.forEach(g => console.log(`  ${g.county}: ${g.gap > 0 ? '+' : ''}${g.gap}% · ${ok(g)}`));
+// Rental Edition: Irish rentals, 30 guesses per home while the edition grows, split at €2,000 a month.
+const rentals = `
+  SELECT properties.house_id AS h, any(toFloat(properties.ask)) AS ask, median(toFloat(properties.guess)) AS med_guess, count() AS n
+  FROM events
+  WHERE event = 'round_locked'
+    AND timestamp >= toDateTime('${from}') AND timestamp < toDateTime('${to}')
+    AND properties.guess IS NOT NULL AND properties.ask IS NOT NULL
+    AND properties.timed_out = false AND properties.country = 'rent'
+  GROUP BY h
+  HAVING n >= 30`;
+const rent = await q(`WITH g AS (${rentals}) SELECT if(ask < 2000, 'Under €2,000', '€2,000 and up') AS group, count() AS homes, ${gap} AS gap, countIf(med_guess > ask) AS over, countIf(med_guess < ask) AS under FROM g GROUP BY group ORDER BY group DESC`);
+console.log('\nRents (30+ guesses per rental):');
+rent.forEach(g => console.log(`  ${g.group}: ${g.gap > 0 ? '+' : ''}${g.gap}% · ${g.homes} rentals · over ${g.over}, under ${g.under} · ${ok(g)}`));
 console.log('\nHomes that pass the 30-home rule can go on the public page. The rest belong in Pro, marked as early signals.');
