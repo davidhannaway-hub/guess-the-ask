@@ -59,6 +59,7 @@ table{width:100%;border-collapse:collapse;text-align:left;font-size:12px;color:v
 #sheet{position:fixed;inset:0;z-index:5;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.7)}
 #sheet form{width:100%;max-width:480px;background:#141517;border-top:1px solid var(--gold);padding:22px 22px calc(22px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px;text-align:center}
 #sheet input{height:48px;padding:0 14px;border:1px solid #3a3c40;border-radius:2px;background:var(--bg);color:var(--ink);font:500 16px Inter,sans-serif}
+.oh{align-self:stretch;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.oh a{display:flex;flex-direction:column;gap:5px;color:var(--ink);text-decoration:none;font-size:12px}.oh img{display:block;width:100%;height:112px;object-fit:cover}
 .soc{display:flex;gap:22px;justify-content:center}.soc a{color:var(--mute);font-size:12px}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 </style>
@@ -179,7 +180,8 @@ view.innerHTML=`<div class="panel" style="flex:none;padding-top:28px;padding-bot
 <div id="msg" class="credit" aria-live="polite"></div>
 <div class="sec">Your stats</div><div class="stats">${[['Played',s.played],['Average',s.played?Math.round(s.sum/s.played):0],['Best',s.best],['Streak',s.n]].map(([k,v])=>`<div><b>${v}</b><span>${k}</span></div>`).join('')}</div>
 <div class="sec">The social ladder</div><table>${BANDS.map((x,i)=>`<tr class="${x===b?'me':''}"><td>${x[0]}–${i?BANDS[i-1][0]-1:700}</td><td><b>${x[1]}</b>${x[2]}</td></tr>`).join('')}</table>
-<a class="btn solid" href="/?tab=editions" id="back" style="margin-top:20px">Back to Editions</a>
+<div class="sec">Try some of our other houses</div><div class="oh">${[['ie','Ireland'],['uk','United Kingdom'],['us','USA']].map(([k,t])=>`<a href="/?tab=editions"><img src="/ed/${k}.jpg" alt="A house from the ${t} edition"><span>${t}</span></a>`).join('')}</div>
+<a class="btn solid" href="/?tab=editions" id="back">Show me more houses</a>
 <div class="soc" style="margin-top:16px"><a href="https://www.instagram.com/guesstheask/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@guesstheask" target="_blank" rel="noopener">TikTok</a></div>
 <div class="credit" style="margin-top:8px">More soon. The staff are already polishing.</div></div>`;
 view.scrollTop=0;
