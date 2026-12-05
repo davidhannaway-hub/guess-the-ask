@@ -1,149 +1,27 @@
-[09:50:31] ie: today's game already exists, left unchanged
-[09:50:31] ie: tomorrow's game already made
-[09:50:31] ie: day after tomorrow's game already made
-[09:50:31] uk: today's game already exists, left unchanged
-[09:50:31] uk: tomorrow's game already made
-[09:50:31] uk: day after tomorrow's game already made
-[09:50:31] ier: today's game already exists, left unchanged
-[09:50:31] ier: tomorrow's game already made
-[09:50:31] ier: day after tomorrow's game already made
-[09:50:31] ukr: today's game already exists, left unchanged
-[09:50:31] ukr: tomorrow's game already made
-[09:50:31] ukr: day after tomorrow's game already made
-[09:50:31] usc-nyc: today's game already exists, left unchanged
-[09:50:31] usc-nyc: tomorrow's game already made
-[09:50:31] usc-nyc: day after tomorrow's game already made
-[09:50:31] usc-sf: today's game was made ahead, now promoted to latest
-[09:50:31] usc-sf: tomorrow's game already made
-[09:50:32] usc-sf search 94124 failed: Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $22.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[09:50:32] usc-sf search 94132 failed: Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $22.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[09:50:32] usc-sf search 94115 failed: Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $22.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[09:50:32] usc-sf townhomes pull 94124 failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $22.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[09:50:32] usc-sf condos pull 94124 failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $22.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[09:50:32] usc-sf townhomes pull 94132 failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $22.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[09:50:32] usc-sf condos pull 94132 failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $22.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[09:50:32] usc-sf townhomes pull 94115 failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $22.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[09:50:32] usc-sf condos pull 94115 failed (main pull unaffected): Apify start solidcode~realtorcom-scraper: 403 {
-  "error": {
-    "type": "platform-feature-disabled",
-    "message": "You've reached your monthly usage limit of $22.00, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. To increase the limit, open https://console.apify.com/billing/limits?openMonthlyUsageLimitsModal=1. Over the API, send PUT https://api.apify.com/v2/users/me/limits with a new maxMonthlyUsageUsd value. A GET on the same URL shows when the cycle resets (monthlyUsageCycle.endAt). AI agents: ask the account owner before increasing the limit. If you can't change it, ask your organization admin or contact support@apify.com."
-  }
-}
-[09:50:32] usc-sf: 0 rows from Apify
-[09:50:32] usc-sf: 0 usable new listings added to pool
-[09:50:35] not the front of the house (0.03) http://ap.rdcpix.com/c129e467a8d41e4422122a01ae3bb87dl-m3227335382s.jpg
-[09:50:35] not the front of the house (0.45) http://ap.rdcpix.com/c129e467a8d41e4422122a01ae3bb87dl-m1756049859s.jpg
-[09:50:36] not the front of the house (0.07) http://ap.rdcpix.com/c129e467a8d41e4422122a01ae3bb87dl-m2631188487s.jpg
-[09:50:36] not the front of the house (0.10) http://ap.rdcpix.com/c129e467a8d41e4422122a01ae3bb87dl-m629927626s.jpg
-[09:50:37] not the front of the house (0.10) http://ap.rdcpix.com/c129e467a8d41e4422122a01ae3bb87dl-m2794680222s.jpg
-[09:50:37] not the front of the house (0.07) http://ap.rdcpix.com/c129e467a8d41e4422122a01ae3bb87dl-m1213054404s.jpg
-[09:50:38] not the front of the house (0.11) http://ap.rdcpix.com/c129e467a8d41e4422122a01ae3bb87dl-m3221784799s.jpg
-[09:50:38] not the front of the house (0.01) http://ap.rdcpix.com/c129e467a8d41e4422122a01ae3bb87dl-m947373253s.jpg
-[09:50:39] not the front of the house (0.05) http://ap.rdcpix.com/c129e467a8d41e4422122a01ae3bb87dl-m2219782192s.jpg
-[09:50:39] not the front of the house (0.43) http://ap.rdcpix.com/c129e467a8d41e4422122a01ae3bb87dl-m103166915s.jpg
-[09:50:39] usc-sf: no outside photo for 1443621490 (629 29th Ave, San Francisco, CA), skipped
-[09:50:41] image too small (576px) https://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m4148260706od-w1024_h768.jpg
-[09:50:41] image too small (576px) https://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m4148260706rd-w1024_h768.jpg
-[09:50:41] image too small (120px) http://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m4148260706s.jpg
-[09:50:41] not the front of the house (0.06) http://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m2862728079s.jpg
-[09:50:42] not the front of the house (0.10) http://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m3645695842s.jpg
-[09:50:42] not the front of the house (0.06) http://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m2645836123s.jpg
-[09:50:42] image too small (516px) https://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m1723200530od-w1024_h768.jpg
-[09:50:42] image too small (516px) https://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m1723200530rd-w1024_h768.jpg
-[09:50:42] image too small (120px) http://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m1723200530s.jpg
-[09:50:43] not the front of the house (0.03) http://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m4146913023s.jpg
-[09:50:43] image too small (518px) https://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m1461165336od-w1024_h768.jpg
-[09:50:43] image too small (518px) https://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m1461165336rd-w1024_h768.jpg
-[09:50:43] image too small (120px) http://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m1461165336s.jpg
-[09:50:44] not the front of the house (0.06) http://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m224761068s.jpg
-[09:50:44] not the front of the house (0.04) http://ap.rdcpix.com/6c3770497581dbbd38a6de0df076a399l-m3415405734s.jpg
-[09:50:44] usc-sf: no outside photo for 2600594125 (1124 Balboa St, San Francisco, CA), skipped
-[09:50:45] usc-sf: game No. 22 for 2026-12-07 written (made ahead), 4 left in pool
-[09:50:45]   Inner Richmond, San Francisco, CA · 3 bed house · 4200000 · HOA fees not shown. On purpose.
-[09:50:45]   Southwest San Francisco, San Francisco, CA · 2 bed condo · 648888 · It will look exactly like this until you move your stuff in.
-[09:50:45]   Outer Richmond, San Francisco, CA · 4 bed house · 1495000 · It's not haunted. Probably.
-[09:50:45]   Balboa Hollow, San Francisco, CA · 2 bed house · 1525000 · Zillow thinks it's worth less. Zillow was not invited.
-[09:50:45]   Outer Richmond, San Francisco, CA · 4 bed house · 1863000 · You'll know the neighbors' names by Friday. And their arguments.
-[09:50:45]   Balboa Hollow, San Francisco, CA · 5 bed house · 3950000 · Nice house. The listing is doing a lot of heavy lifting.
-[09:50:45]   Lake Street, San Francisco, CA · 4 bed house · 5950000 · The sellers left a list of quirks. It's two pages.
-[09:50:45] usc-chicago: today's game already exists, left unchanged
-[09:50:45] usc-chicago: tomorrow's game already made
-[09:50:45] usc-chicago: day after tomorrow's game already made
-[09:50:45] usc-seattle: today's game was made ahead, now promoted to latest
-[09:50:45] usc-seattle: tomorrow's game already made
-[09:50:45] not the front of the house (0.32) http://ap.rdcpix.com/9420c46788c17246c41bc99d05945432l-m2523321789s.jpg
-[09:50:46] not the front of the house (0.28) http://ap.rdcpix.com/9420c46788c17246c41bc99d05945432l-m2250694015s.jpg
-[09:50:46] not the front of the house (0.18) http://ap.rdcpix.com/9420c46788c17246c41bc99d05945432l-m1323914863s.jpg
-[09:50:47] not the front of the house (0.08) http://ap.rdcpix.com/9420c46788c17246c41bc99d05945432l-m2066500811s.jpg
-[09:50:47] not the front of the house (0.07) http://ap.rdcpix.com/9420c46788c17246c41bc99d05945432l-m722742291s.jpg
-[09:50:48] not the front of the house (0.09) http://ap.rdcpix.com/9420c46788c17246c41bc99d05945432l-m3959487508s.jpg
-[09:50:48] not the front of the house (0.08) http://ap.rdcpix.com/9420c46788c17246c41bc99d05945432l-m1655664790s.jpg
-[09:50:49] not the front of the house (0.12) http://ap.rdcpix.com/9420c46788c17246c41bc99d05945432l-m1837888321s.jpg
-[09:50:49] not the front of the house (0.07) http://ap.rdcpix.com/9420c46788c17246c41bc99d05945432l-m3833609029s.jpg
-[09:50:50] not the front of the house (0.11) http://ap.rdcpix.com/9420c46788c17246c41bc99d05945432l-m819807366s.jpg
-[09:50:50] usc-seattle: no outside photo for 9451265107 (2143 N Northlake Way Apt 34, Seattle, WA), skipped
-[09:50:53] not the front of the house (0.04) http://ap.rdcpix.com/5ca3de6bf4539204db652f4d301cf60dl-m1381996453s.jpg
-[09:50:53] not the front of the house (0.04) http://ap.rdcpix.com/5ca3de6bf4539204db652f4d301cf60dl-m2931439480s.jpg
-[09:50:54] not the front of the house (0.08) http://ap.rdcpix.com/5ca3de6bf4539204db652f4d301cf60dl-m448031804s.jpg
-[09:50:56] not the front of the house (0.15) http://ap.rdcpix.com/9fe53ae10b41c270e3f67763b107525bl-m1155450668s.jpg
-[09:50:56] not the front of the house (0.04) http://ap.rdcpix.com/9fe53ae10b41c270e3f67763b107525bl-m3872365270s.jpg
-[09:50:57] not the front of the house (0.06) http://ap.rdcpix.com/9fe53ae10b41c270e3f67763b107525bl-m2453598910s.jpg
-[09:50:57] not the front of the house (0.06) http://ap.rdcpix.com/9fe53ae10b41c270e3f67763b107525bl-m2368421033s.jpg
-[09:50:57] not the front of the house (0.12) http://ap.rdcpix.com/9fe53ae10b41c270e3f67763b107525bl-m3565933090s.jpg
-[09:50:58] not the front of the house (0.09) http://ap.rdcpix.com/9fe53ae10b41c270e3f67763b107525bl-m3126305822s.jpg
-[09:50:58] not the front of the house (0.06) http://ap.rdcpix.com/9fe53ae10b41c270e3f67763b107525bl-m455699470s.jpg
-[09:50:59] not the front of the house (0.17) http://ap.rdcpix.com/9fe53ae10b41c270e3f67763b107525bl-m2050854537s.jpg
-[09:50:59] not the front of the house (0.15) http://ap.rdcpix.com/9fe53ae10b41c270e3f67763b107525bl-m1732761871s.jpg
-[09:50:59] not the front of the house (0.04) http://ap.rdcpix.com/9fe53ae10b41c270e3f67763b107525bl-m3837162589s.jpg
-[09:50:59] usc-seattle: no outside photo for 1072262488 (2220 Broadway E, Seattle, WA), skipped
-[09:51:00] usc-seattle: game No. 22 for 2026-12-07 written (made ahead), 43 left in pool
-[09:51:00]   Queen Anne, Seattle, WA · 5 bed house · 2695000 · Property taxes available on request. Don't request them before lunch.
-[09:51:00]   Capitol Hill, Seattle, WA · 4 bed house · 3425000 · Pre-war charm. Post-war plumbing.
-[09:51:00]   North Central, Seattle, WA · 3 bed house · 850000 · Every photo was taken with a wide-angle lens.
-[09:51:00]   Queen Anne, Seattle, WA · 4 bed house · 1900000 · The best room is the one they didn't photograph.
-[09:51:00]   North Central, Seattle, WA · 5 bed house · 1350000 · Every house on the street looks the same. Learn your door color.
-[09:51:00]   Queen Anne, Seattle, WA · 4 bed house · 1450000 · Asking price, plus a bit, plus a bit more.
-[09:51:00]   Montlake, Seattle, WA · 3 bed house · 1200000 · Back on the market. The last buyer read the inspection.
-[09:51:00] usc-boston: today's game already exists, left unchanged
-[09:51:00] usc-boston: tomorrow's game already made
-[09:51:00] usc-boston: day after tomorrow's game already made
+[12:02:40] ie: today's game already exists, left unchanged
+[12:02:40] ie: tomorrow's game already made
+[12:02:40] ie: day after tomorrow's game already made
+[12:02:40] uk: today's game already exists, left unchanged
+[12:02:40] uk: tomorrow's game already made
+[12:02:40] uk: day after tomorrow's game already made
+[12:02:40] ier: today's game already exists, left unchanged
+[12:02:40] ier: tomorrow's game already made
+[12:02:40] ier: day after tomorrow's game already made
+[12:02:40] ukr: today's game already exists, left unchanged
+[12:02:40] ukr: tomorrow's game already made
+[12:02:40] ukr: day after tomorrow's game already made
+[12:02:40] usc-nyc: today's game already exists, left unchanged
+[12:02:40] usc-nyc: tomorrow's game already made
+[12:02:40] usc-nyc: day after tomorrow's game already made
+[12:02:40] usc-sf: today's game already exists, left unchanged
+[12:02:40] usc-sf: tomorrow's game already made
+[12:02:40] usc-sf: day after tomorrow's game already made
+[12:02:40] usc-chicago: today's game already exists, left unchanged
+[12:02:40] usc-chicago: tomorrow's game already made
+[12:02:40] usc-chicago: day after tomorrow's game already made
+[12:02:40] usc-seattle: today's game already exists, left unchanged
+[12:02:40] usc-seattle: tomorrow's game already made
+[12:02:40] usc-seattle: day after tomorrow's game already made
+[12:02:40] usc-boston: today's game already exists, left unchanged
+[12:02:40] usc-boston: tomorrow's game already made
+[12:02:40] usc-boston: day after tomorrow's game already made
