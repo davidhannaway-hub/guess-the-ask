@@ -38,6 +38,7 @@ h1 span{display:block;color:#F4C300}
 .hero h2{margin:8px 0 6px;font-size:30px;line-height:1.06;font-weight:800;overflow-wrap:anywhere}
 .hero .n{font-size:68px;font-weight:800;line-height:1;letter-spacing:-.04em}
 .hero .n small{font-size:19px;margin-left:8px;letter-spacing:0}
+.hero.eg{background:#17171a;color:#fff;border:3px dashed #F4C300}.hero .tag{display:inline-block;background:#F4C300;color:#141005;border-radius:8px;padding:5px 9px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero.eg .n{color:#7d7d86}
 .hero p{margin:0;font-size:16px;font-weight:700;line-height:1.4}
 .r{display:flex;align-items:center;gap:12px;background:#1a1a1e;border-radius:14px;padding:12px;margin-top:8px}
 .r .m{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#111;flex:none;background:#8d8d96}
@@ -122,7 +123,7 @@ function card(bg,title,big,text,wide){var d=el('div','c'+(wide?' wide':''));d.st
 function draw(){var s=data[span],box=$('board');box.textContent='';drawMine();
  var hero=el('div','hero'),g=s.groups;
  hero.appendChild(el('div','k','\u{1F451} Biggest group '+(span==='today'?'today':'this week')));
- if(!g.length){hero.appendChild(el('h2',null,'The crown is up for grabs.'));hero.appendChild(el('p',null,'No group has played '+(span==='today'?'today':'this week')+' yet. Get yours on here first.'));box.appendChild(hero)}
+ if(!g.length){hero.className='hero eg';hero.textContent='';hero.appendChild(el('div','tag','Example only \u00b7 not a real result'));hero.appendChild(el('h2',null,'Glenview Residents Association'));var x=el('div','n','50');x.appendChild(el('small',null,'players'));hero.appendChild(x);hero.appendChild(el('p',null,'This is how your group would look. The crown is still up for grabs.'));box.appendChild(hero)}
  else{hero.appendChild(el('h2',null,g[0].name));var n=el('div','n',String(g[0].players));n.appendChild(el('small',null,plural(g[0].players)));hero.appendChild(n);box.appendChild(hero);
   var dots=['#D5DAE1','#E5924B'];g.slice(1).forEach(function(x,i){var r=el('div','r'),m=el('div','m',String(i+2));if(dots[i])m.style.background=dots[i];r.appendChild(m);var t=el('div','t',x.name);t.appendChild(el('small',null,'Average '+x.avg));r.appendChild(t);r.appendChild(el('div','v',String(x.players)));box.appendChild(r)})}
  var cards=el('div','cards');
