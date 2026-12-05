@@ -101,17 +101,22 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
 <body>
 <header><div class="wrap">
  <a class="logo" href="/">Guess the <b>Ask</b></a>
- <a class="btn" href="/#ie">Play today's game</a>
+ <a class="btn" id="hplay" href="/#ie">Play today's game</a>
 </div></header>
 
 <main class="wrap">
  <div class="hero">
   <span class="tag" style="align-self:flex-start">The Ask Index · First look · 17 Nov – 4 Dec 2026</span>
-  <h1>Ireland thinks cheap homes are a <span class="o">steal</span> and dear ones are a <span class="u">rip-off</span>.</h1>
-  <p class="lede">Every day, Guess the Ask players guess the asking price of real Irish homes. The Ask Index compares their typical guess with what the agent is actually asking. Homes for sale and homes to rent tell the same story.</p>
+  <h1 id="h1">Ireland thinks cheap homes are a <span class="o">steal</span> and dear ones are a <span class="u">rip-off</span>.</h1>
+  <p class="lede" id="ledep">Every day, Guess the Ask players guess the asking price of real Irish homes. The Ask Index compares their typical guess with what the agent is actually asking. Homes for sale and homes to rent tell the same story.</p>
  </div>
 
- <div class="tog" role="group" aria-label="Choose an edition">
+ <div class="tog" role="group" aria-label="Choose a country" style="margin-bottom:10px">
+  <button type="button" id="c-ie" aria-pressed="true">Ireland</button>
+  <button type="button" id="c-uk" aria-pressed="false">UK</button>
+ </div>
+ <br id="brk">
+ <div class="tog" id="kind" role="group" aria-label="Choose an edition">
   <button type="button" id="t-sale" aria-pressed="true">Homes for sale</button>
   <button type="button" id="t-rent" aria-pressed="false">Homes to rent</button>
  </div>
@@ -170,6 +175,60 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
   <a class="btn green playl" href="/#rent">Play today's rentals →</a>
  </div>
 
+ <div id="p-uk" hidden>
+  <div class="duo">
+   <div class="card">
+    <div class="k">Homes under £500k</div>
+    <div class="big o">+6.8%</div>
+    <p>The typical guess was 6.8% <b>above</b> the asking price. Players went over the ask on 39 of 71 homes.</p>
+   </div>
+   <div class="card">
+    <div class="k">Homes £500k and up</div>
+    <div class="big u">−26.5%</div>
+    <p>The typical guess was 26.5% <b>below</b> the asking price. Players went under the ask on 25 of 27 homes.</p>
+   </div>
+  </div>
+  <div class="strip"><span class="k" style="margin:0">All 98 homes</span><b>−2.7%</b><span><b style="font-size:inherit">Early read.</b> 1,848 guesses, with at least 10 on each home. Expect these to move.</span></div>
+  <section>
+   <h2>Where the guesses landed</h2>
+   <p class="sub">Ask Gap: the typical player guess compared with the asking price.</p>
+   <div class="bars" role="img" aria-label="UK homes under £500k guessed 6.8% over asking; £500k and up guessed 26.5% under; all homes 2.7% under.">
+    <div class="ends"><span>◀ Guessed under the ask</span><span>Guessed over the ask ▶</span></div>
+    <div class="row"><div class="n">Under £500k</div><div class="t"><span></span><span><i style="width:23%;background:#00A651;border-radius:0 4px 4px 0"></i></span></div><div class="v" style="color:var(--over)">+6.8%</div></div>
+    <div class="row"><div class="n">£500k and up</div><div class="t"><span><i style="width:88%;background:#F7941D;border-radius:4px 0 0 4px"></i></span><span></span></div><div class="v" style="color:var(--under)">−26.5%</div></div>
+    <div class="row"><div class="n">All homes</div><div class="t"><span><i style="width:9%;background:#f9c08a;border-radius:4px 0 0 4px"></i></span><span></span></div><div class="v">−2.7%</div></div>
+   </div>
+  </section>
+  <a class="btn green playl" href="/#uk">Play today's UK houses →</a>
+ </div>
+
+ <div id="p-ukr" hidden>
+  <div class="duo">
+   <div class="card">
+    <div class="k">Rents under £2,000 a month</div>
+    <div class="big o">+13.1%</div>
+    <p>The typical guess was 13.1% <b>above</b> the asking rent. Players went over on 30 of 39 rentals.</p>
+   </div>
+   <div class="card">
+    <div class="k">Rents £2,000 a month and up</div>
+    <div class="big u">−14.1%</div>
+    <p>The typical guess was 14.1% <b>below</b> the asking rent. Players went under on 19 of 25 rentals.</p>
+   </div>
+  </div>
+  <div class="strip"><span class="k" style="margin:0">All 64 rentals</span><b>+5.5%</b><span><b style="font-size:inherit">Early read.</b> 513 guesses, with at least 5 on each rental. Expect these to move.</span></div>
+  <section>
+   <h2>Where the guesses landed</h2>
+   <p class="sub">Ask Gap: the typical player guess compared with the asking rent.</p>
+   <div class="bars" role="img" aria-label="UK rents under £2,000 guessed 13.1% over asking; £2,000 and up guessed 14.1% under; all rentals 5.5% over.">
+    <div class="ends"><span>◀ Guessed under the ask</span><span>Guessed over the ask ▶</span></div>
+    <div class="row"><div class="n">Under £2,000</div><div class="t"><span></span><span><i style="width:44%;background:#00A651;border-radius:0 4px 4px 0"></i></span></div><div class="v" style="color:var(--over)">+13.1%</div></div>
+    <div class="row"><div class="n">£2,000 and up</div><div class="t"><span><i style="width:47%;background:#F7941D;border-radius:4px 0 0 4px"></i></span><span></span></div><div class="v" style="color:var(--under)">−14.1%</div></div>
+    <div class="row"><div class="n">All rentals</div><div class="t"><span></span><span><i style="width:18%;background:#7fcfa5;border-radius:0 4px 4px 0"></i></span></div><div class="v">+5.5%</div></div>
+   </div>
+  </section>
+  <a class="btn green playl" href="/#rent-uk">Play today's UK rentals →</a>
+ </div>
+
  <div class="locked">
   <div class="ghost" aria-hidden="true"><div style="width:62%"></div><div style="width:40%"></div><div style="width:28%"></div><div style="width:75%"></div><div style="width:48%"></div></div>
   <div class="over">
@@ -181,8 +240,8 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
 </main>
 
 <div class="band"><div class="wrap">
- <div><h2>Think you'd do better?</h2><p>Seven real Irish houses. 30 seconds each. Closest wins.</p></div>
- <a class="btn green" href="/#ie" style="font-size:19px;padding:16px 26px">Play today's game</a>
+ <div><h2>Think you'd do better?</h2><p>Seven real <span id="bnat">Irish</span> houses. 30 seconds each. Closest wins.</p></div>
+ <a class="btn green" id="bplay" href="/#ie" style="font-size:19px;padding:16px 26px">Play today's game</a>
 </div></div>
 
 <main class="wrap">
@@ -290,7 +349,7 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
    <div>
     <h2 style="font-size:26px">How we work it out</h2>
     <p>For each home we take the median of all player guesses and compare it with the asking price. A home counts only once it has at least 100 guesses. Guesses where the timer ran out are left out, and so are homes asking under €200k, because the game's slider starts at €150k. Rentals use the same method, counting from 30 guesses each, while the Rental Edition grows.</p>
-    <p>This is a game panel, not a valuation. Players are not a representative sample of buyers, guesses are made against a short clock from a photo and a few facts, and an asking price is not a sale price. Guesses are anonymous.</p>
+    <p>UK figures are an early read: a home for sale counts from 10 guesses and a rental from 5. This is a game panel, not a valuation. Players are not a representative sample of buyers, guesses are made against a short clock from a photo and a few facts, and an asking price is not a sale price. Guesses are anonymous.</p>
    </div>
    <div class="press">
     <div class="k">For journalists</div>
@@ -308,9 +367,21 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
 </div></footer>
 
 <script>
-(function(){var s=document.getElementById('t-sale'),r=document.getElementById('t-rent');
- function show(rent){s.setAttribute('aria-pressed',!rent);r.setAttribute('aria-pressed',rent);document.getElementById('p-sale').hidden=rent;document.getElementById('p-rent').hidden=!rent;if(history.replaceState)history.replaceState(null,'',rent?'#rent':location.pathname+location.search)}
- s.onclick=function(){show(false)};r.onclick=function(){show(true)};if(location.hash==='#rent')show(true)})();
+(function(){function $(i){return document.getElementById(i)}
+ var uk=false,rent=false,h=$('h1').innerHTML,l=$('ledep').innerHTML;
+ function show(){
+  $('c-ie').setAttribute('aria-pressed',!uk);$('c-uk').setAttribute('aria-pressed',uk);
+  $('t-sale').setAttribute('aria-pressed',!rent);$('t-rent').setAttribute('aria-pressed',rent);
+  $('p-sale').hidden=uk||rent;$('p-rent').hidden=uk||!rent;$('p-uk').hidden=!uk||rent;$('p-ukr').hidden=!uk||!rent;
+  /* no paid tiers on the UK view */
+  [].forEach.call(document.querySelectorAll('.locked,#products,#price-check,#pro'),function(e){e.style.display=uk?'none':''});
+  $('h1').innerHTML=uk?(rent?'Britain thinks cheap rents are a <span class="o">steal</span> and dear ones are a <span class="u">rip-off</span>.':'Britain thinks expensive homes are a <span class="u">rip-off</span>.'):h;
+  $('ledep').innerHTML=uk?'Every day, Guess the Ask players guess the price of real UK homes and rentals. This first UK read compares their typical guess with what the agent is actually asking.':l;
+  $('bnat').textContent=uk?'UK':'Irish';$('bplay').href=$('hplay').href=uk?(rent?'/#rent-uk':'/#uk'):'/#ie';
+  if(history.replaceState)history.replaceState(null,'',uk?(rent?'#uk-rent':'#uk'):rent?'#rent':location.pathname+location.search)}
+ $('c-ie').onclick=function(){uk=false;show()};$('c-uk').onclick=function(){uk=true;show()};
+ $('t-sale').onclick=function(){rent=false;show()};$('t-rent').onclick=function(){rent=true;show()};
+ uk=location.hash.indexOf('#uk')===0;rent=/rent$/.test(location.hash);show()})();
 if(/[?&]joined=1/.test(location.search)){var o=document.getElementById('ok');if(o)o.style.display='block'}
 if(/[?&]asked=1/.test(location.search)){var o2=document.getElementById('ok2');if(o2)o2.style.display='block'}
 </script>
