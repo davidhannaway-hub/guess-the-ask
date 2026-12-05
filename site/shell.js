@@ -42,12 +42,14 @@ function openGame(k,city){
 /* ---------- Editions ---------- */
 let mode=GTA_MODE==='rent'?'rent':'sale';
 const state=k=>{const s=saved(k);return s&&s.done?['done','Completed']:s&&s.g&&s.g.length?['going','Carry on: '+s.g.length+' of 7 played']:['new','Ready to play']};
-const usState=()=>{const all=CITIES.map(c=>state(cityKey(c[0])));return all.find(s=>s[0]==='done')||all.find(s=>s[0]==='going')||['new','Pick your city']};
+/* the USA is five games: it only counts as completed once all five cities are played */
+const usDone=()=>CITIES.filter(c=>state(cityKey(c[0]))[0]==='done').length;
+const usState=()=>{const n=usDone();return n===CITIES.length?['done','Completed']:n?['going',n+' of '+CITIES.length+' cities played']:CITIES.some(c=>state(cityKey(c[0]))[0]==='going')?['going','Carry on']:['new','Pick your city']};
 function editions(page){
  const rows=mode==='sale'?
   [['ie','Ireland','7 new homes daily','ie',state('ie')],['uk','United Kingdom','7 new homes daily','uk',state('uk')],['us','USA','Five cities','us',usState()]]:
   [['ier','Ireland to let','Guess the monthly rent','ier',state('ier')],['ukr','UK to let','Guess the monthly rent','ukr',state('ukr')]];
- const head=el('div','phead');head.append(el('h1',null,'Your daily line-up'),el('span',null,rows.filter(r=>r[4][0]==='done').length+' of '+rows.length+' played'));
+ const head=el('div','phead');head.append(el('h1',null,'Your daily line-up'),el('span',null,rows.reduce((n,r)=>n+(r[0]==='us'?usDone():r[4][0]==='done'?1:0),0)+' of '+rows.reduce((n,r)=>n+(r[0]==='us'?CITIES.length:1),0)+' played'));
  const seg=el('div','seg');[['sale','For sale'],['rent','To let']].forEach(([k,t])=>{const b=btn(null,t,()=>{mode=k;show('editions')});b.setAttribute('aria-pressed',mode===k);seg.appendChild(b)});
  const list=el('div','erows');
  rows.forEach(([k,name,sub,photo,st])=>{const b=btn('erow '+st[0],null,()=>sheet(k));const tx=el('span','tx');tx.append(el('b',null,name),el('span',null,sub),el('em',null,st[1]));
@@ -55,7 +57,7 @@ function editions(page){
  const grid=el('div','specials');
  [['holiday','Holiday Homes','Coming soon',HOLIDAY.tall,'White farmhouse at the end of a stone-walled lane'],['extra','Extraordinary','Seven a day',EXTRA.tall,'Grand house lit up at dusk behind a hedge']].forEach(([k,name,sub,src,alt])=>{
   const b=btn('special',null,()=>sheet(k)),tx=el('span','tx');tx.append(el('b',null,name),el('i',null,sub));b.append(img(src,null,alt),el('span','shade'),el('span','rim'),tx);grid.appendChild(b)});
- page.append(head,seg,list,el('h2',null,'Something special'),grid);
+ const fit=el('div','efit');fit.append(head,seg,list,el('h2',null,'Something special'),grid);page.append(fit);
 }
 let city=window.GTA_CITY||null;
 function sheet(k){
@@ -68,7 +70,7 @@ function sheet(k){
   cta=btn('cta',c?playLabel(cityKey(city))+' '+c[1]:'Pick a city',()=>openGame('us',city));cta.disabled=!c}
  else{src=P+k+'.jpg';const rent=k==='ier'||k==='ukr';title={ie:'Ireland',uk:'United Kingdom',ier:'Ireland to let',ukr:'UK to let'}[k];line=rent?'7 rentals. Guess the monthly rent.':'7 homes, 30 seconds each.';cta=btn('cta',playLabel(k),()=>openGame(k))}
  inn.append(el('strong',null,title),el('p',null,line));
- if(k==='us'){const row=el('div','cities');CITIES.forEach(([h,n,ph])=>{const b=btn(null,null,()=>{city=h;sheet('us')});b.setAttribute('aria-pressed',city===h);b.append(img(P+ph+'.jpg'),document.createTextNode(n==='San Francisco'?'San Fran':n));row.appendChild(b)});inn.appendChild(row)}
+ if(k==='us'){const row=el('div','cities');CITIES.forEach(([h,n,ph])=>{const b=btn(null,null,()=>{city=h;sheet('us')});b.setAttribute('aria-pressed',city===h);b.append(img(P+ph+'.jpg'),document.createTextNode((state(cityKey(h))[0]==='done'?'✓ ':'')+(n==='San Francisco'?'San Fran':n)));row.appendChild(b)});inn.appendChild(row)}
  inn.appendChild(cta);sec.append(img(src,'hero',title),inn);box.appendChild(sec);
  track('edition_previewed',{edition:k});
 }
@@ -83,6 +85,12 @@ function leagues(page){
 function putLeaguesBack(){const lg=$('lg');if(lgHome&&lg&&lg.parentNode!==lgHome.p){lgHome.p.insertBefore(lg,lgHome.n)}}
 
 /* ---------- Stats ---------- */
+function shareStats(b,[streak,played,avg,best],week){
+ track('stats_shared',{streak,played});
+ const text=`My Guess the Ask stats\n\u{1F525} Streak ${streak} \u00b7 Played ${played}\nAverage ${avg}/700 \u00b7 Best ${best}/700\n${week}\nCan you beat that? guesstheask.com/?s=stats`;
+ const copy=()=>{const ok=()=>{b.textContent='Copied. Paste it in the group chat.'};try{navigator.clipboard.writeText(text).then(ok,()=>{b.textContent="Couldn't copy"})}catch(e){b.textContent="Couldn't copy"}};
+ if(navigator.share)navigator.share({text}).catch(e=>{if(!e||e.name!=='AbortError')copy()});else copy();
+}
 function stats(page){
  let s={};try{s=JSON.parse(localStorage.getItem('gta-streak')||'{}')}catch(e){}
  const iso=k=>new Date(Date.now()-k*864e5).toISOString().slice(0,10),alive=s.last===iso(0)||s.last===iso(1);
@@ -90,7 +98,8 @@ function stats(page){
  if(!s.played){const e=el('div','empty');e.append(el('p',null,'Play your first seven houses and your scores and streak show up here.'),btn('cta','Play now',()=>show('play')));page.appendChild(e)}
  else{const g=el('div','nums');[['Streak',alive?s.n:0,'#F4C300'],['Played',s.played,'#8CD3FF'],['Average',Math.round((s.sum||0)/s.played),'#FFB26B'],['Best',s.best||0,'#7BE0A5']].forEach(([k,v,c])=>{const d=el('div');d.style.background=c;d.append(el('b',null,String(v)),el('span',null,k));g.appendChild(d)});
   const w=el('div','days');for(let i=6;i>=0;i--){const d=new Date(Date.now()-i*864e5);w.appendChild(el('div',(s.days||[]).includes(iso(i))?'on':null,'SMTWTFS'[d.getDay()]))}
-  page.append(g,el('h2',null,'Last seven days'),w)}
+  const sh=btn('cta sharestats','Share my stats',()=>shareStats(sh,[alive?s.n:0,s.played,Math.round((s.sum||0)/s.played),s.best||0],[6,5,4,3,2,1,0].map(i=>(s.days||[]).includes(iso(i))?'\u{1F7E9}':'\u2B1C').join('')));
+  page.append(g,el('h2',null,'Last seven days'),w,sh)}
  const a=el('a','ixcard');a.href='/ask-index';a.append(el('b',null,'The Ask Index →'),el('span',null,'Your guesses v their asking prices.'));a.onclick=()=>track('ask_index_clicked',{from:'stats'});
  const l=el('p','plinks');l.innerHTML='<a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a>';page.append(a,l);
 }
@@ -105,6 +114,7 @@ const ps=el('div');ps.id='psheet';ps.hidden=true;ps.onclick=e=>{if(e.target===ps
 const strip=el('a');strip.id='istrip';strip.hidden=true;strip.innerHTML='<span>The Ask Index: your guesses v theirs</span><span aria-hidden="true">→</span>';
 strip.onclick=()=>track('ask_index_clicked',{from:'start'});
 app.append(strip,page,ps,nav);
+$('special').addEventListener('click',()=>{track('something_special_clicked',{from:'results'});show('editions')});
 const mark=k=>[...nav.children].forEach(b=>{if(b.dataset.t===k)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
 let tab='play';
 function hidePage(){putLeaguesBack();page.hidden=true;ps.hidden=true;tab='play';mark('play');sync()}
