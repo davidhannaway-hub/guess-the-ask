@@ -1,481 +1,117 @@
 [
  {
-  "property_id": "8870445802",
-  "listing_id": "3003984318",
+  "property_id": "7011276481",
+  "listing_id": "3004009320",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/1427-W-105th-St_Chicago_IL_60643_M88704-45802",
-  "list_price": 324999,
-  "last_sold_price": 90000,
-  "last_sold_date": "1993-05-24",
-  "list_date": "2026-11-28T05:31:38Z",
-  "days_on_market": 3,
-  "photo_count": 19,
-  "address_line": "1427 W 105th St",
+  "href": "https://www.realtor.com/realestateandhomes-detail/5555-N-Sheridan-Rd-Apt-515_Chicago_IL_60640_M70112-76481",
+  "list_price": 399000,
+  "list_date": "2026-11-30T16:57:46Z",
+  "days_on_market": 4,
+  "photo_count": 29,
+  "address_line": "5555 N Sheridan Rd Apt 515",
   "address_city": "Chicago",
   "address_state": "Illinois",
   "address_state_code": "IL",
-  "address_postal_code": "60643",
-  "address_lat": 41.702854,
-  "address_lon": -87.658553,
+  "address_postal_code": "60640",
+  "address_lat": 41.983213,
+  "address_lon": -87.654561,
   "county_name": "Cook",
   "county_fips": "17031",
-  "beds": 5,
-  "baths": 2,
-  "baths_full": 2,
-  "baths_consolidated": "2",
-  "sqft": 1750,
-  "year_built": 1923,
+  "beds": 2,
+  "baths": 3,
+  "baths_full": 3,
+  "baths_consolidated": "3",
+  "sqft": 1800,
+  "year_built": 1929,
   "garage": 2,
   "property_type": "single_family",
   "source_name": "MRED",
   "source_type": "mls",
-  "source_listing_id": "12816036",
-  "primary_agent_name": "DAVID WILLIAMSON",
-  "primary_agent_email": "",
-  "primary_agent_phone": "(773) 665-2400",
-  "primary_office_name": "Choice Realty Group Inc.",
+  "source_listing_id": "12816676",
+  "primary_agent_name": "Kim Biggs",
+  "primary_agent_email": "kbiggs@bhhschicago.com",
+  "primary_agent_phone": "7738654290",
+  "primary_office_name": "Berkshire Hathaway HomeServices Chicago",
   "advertisers": [
    {
     "type": "seller",
-    "name": "DAVID WILLIAMSON",
-    "email": "",
-    "fulfillment_id": "1241423",
+    "name": "Kim Biggs",
+    "email": "kbiggs@bhhschicago.com",
+    "fulfillment_id": "1334164",
     "office": {
-     "name": "Choice Realty Group Inc."
+     "name": "Berkshire Hathaway HomeServices Chicago"
     },
     "phones": [
      {
-      "number": "(773) 665-2400",
-      "type": "Office"
+      "number": "7738654290",
+      "type": "Mobile"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1632266254s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3447053651s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m4254324437s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m2995491965s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3129446529s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1455878291s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m4149001598s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1522866711s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3479557530s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1383777847s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m2265864355s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1210468631s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m2230621234s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m439555896s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3401114252s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m1025984633s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3519325049s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3005242125s.jpg",
-   "http://ap.rdcpix.com/5787de4ce4db22fa09ef4b1bcdfc57cbl-m3656825546s.jpg"
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m827479042s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m4077923381s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2553123277s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m350537851s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m854494398s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m396096112s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m934807252s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2091604411s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2950195213s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3928795015s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m1677355662s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3968781921s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2846300969s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3814883782s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m1305403576s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m125211065s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m1660729487s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2011302374s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2919545699s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3569515782s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2024292568s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3111417762s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2508176314s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2189954063s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m948992599s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m870597454s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2032470757s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m378337115s.jpg",
+   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2833865401s.jpg"
   ],
-  "scraped_at": "2026-12-01T16:36:50Z",
-  "price_per_sqft": 186,
+  "scraped_at": "2026-12-05T07:57:36Z",
+  "price_per_sqft": 222,
+  "address_unit": "Apt 515",
   "address_country": "USA",
-  "neighborhoods": "Far Southwest Side, Beverly, East Beverly",
-  "stories": 2,
-  "description_text": "Beautiful 5 bed, 2 bath bungalow. The main level features a generous living room, dining room with an updated kitchen with white cabinets with granite countertops. Kitchen includes stainless steel appliances. Two new baths. Two additional bedrooms in the attic. Full basement with full bath and room for additional bedroom. Large back yard and 2 car garage. Show and sell.",
+  "neighborhoods": "Edgewater, Far North Side, Bryn Mawr Historic District",
+  "description_text": "This 2-bedroom | 3-bathroom apartment features a classic 6-room corner floor plan. Positioned on the northeast corner of the building, it offers park and lake views and plenty of natural light. The gracious floor plan flows seamlessly from the foyer into the large living room and dining room. The maid's room serves as a guest room, but it could also work well as an office. The wall between the maid's room and galley kitchen could be removed to create a larger kitchen. The updated kitchen features original maple floors, a pantry, newer cabinets, appliances and counters. There are two generous bedrooms, both with en-suite bathrooms. In-unit laundry is permitted in the bathroom next to the kitchen. Enjoy resort-like living at the Benjamin Marshall-designed Edgewater Beach Apartments. Amenities include an indoor swimming pool, 2 acres of green space, a library, a nicely equipped exercise room, 24-hour door staff, on-site management and unparalleled access to the lakefront. Monthly assessments include property taxes, heat, basic cable, Internet, cooking gas, water, use of amenities and more. The building requires a min. down. Leased garage parking is available. Sorry, dogs and rentals are not allowed. Enjoy the lakefront, Bryn Mawr Historic District, Andersonville and easy public transportation.",
   "tags": [
+   "community_clubhouse",
+   "community_doorman",
+   "community_gym",
+   "community_park",
    "dining_room",
    "family_room",
-   "fireplace",
-   "basement",
-   "two_or_more_stories",
+   "hardwood_floors",
+   "pets_allowed",
+   "recreation_facilities",
+   "community_swimming_pool",
    "garage_1_or_more",
    "garage_2_or_more",
-   "granite_kitchen",
+   "waterfront",
    "updated_kitchen",
-   "big_yard"
-  ],
-  "details": [
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 5",
-     "Bedrooms Possible: 5",
-     "Primary Bedroom Dimensions: 12' x 10'",
-     "Bedroom 2 Dimensions: 11' x 10'",
-     "Bedroom 3 Dimensions: 10' x 10'",
-     "Bedroom 4 Dimensions: 13' x 12'",
-     "Bedroom 5 Dimensions: 10' x 10'",
-     "Primary Bedroom Level: Main",
-     "Bedroom 2 Level: Main",
-     "Bedroom 3 Level: Main",
-     "Bedroom 4 Level: Second",
-     "Bedroom 5 Level: Main"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 8",
-     "Bedroom 5",
-     "Basement Features: Unfinished, Full",
-     "Living Room Dimensions: 17' x 12'",
-     "Living Room Level: Main"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 2",
-     "Full Bathrooms: 2"
-    ]
-   },
-   {
-    "category": "Appliances",
-    "text": [
-     "Range",
-     "Refrigerator"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Heating Features: Gas, Radiator(s)",
-     "Number of Fireplaces: 1"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Dimensions: 15' x 12'",
-     "Dining Room Level: Main",
-     "Kitchen Dimensions: 14' x 10'",
-     "Kitchen Level: Main"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Flooring: Carpet"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Additional Parcels: No",
-     "Lot Size Dimensions: 36x125"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Garage Spaces: 2",
-     "Parking Features: Yes, Detached, Garage",
-     "Parking Total: 2"
-    ]
-   },
-   {
-    "category": "School Information",
-    "text": [
-     "Elementary School District: 299",
-     "High School District: 299",
-     "School District: 299",
-     "Middle or Junior School District: 299"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Annual Tax Amount: 3740",
-     "Source Listing Status: Active",
-     "County: Cook",
-     "Directions: Take Prospect to 105th st, east to the property.",
-     "Tax Year: 2023",
-     "Ownership: Fee Simple",
-     "Source Property Type: Residential",
-     "Area: CHI - Beverly",
-     "Source Neighborhood: CHI - Beverly",
-     "Parcel Number: 25171120080000",
-     "Township: Lake",
-     "Property Subtype: Detached Single"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 1750",
-     "Year Built: 1923",
-     "Construction Materials: Brick",
-     "Foundation Details: Concrete Perimeter",
-     "Habitable Residence: Yes",
-     "Living Area Source: Landlord/Tenant/Seller",
-     "Property Age: 100",
-     "Roof: Asphalt",
-     "Levels or Stories: 2 Stories",
-     "Total Area Sqft: 1750",
-     "Architectural Style: Contemporary"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Sewer: Public Sewer",
-     "Water Source: Public"
-    ]
-   },
-   {
-    "category": "Accessibility Features",
-    "text": [
-     "Disabled Access: No"
-    ]
-   }
-  ],
-  "mortgage_monthly_payment": 2262,
-  "assigned_schools": [
-   {
-    "name": "Barnard Elementary Comp Math & Science Center",
-    "distance_in_miles": 0.2,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 4
-   },
-   {
-    "name": "Morgan Park High School",
-    "distance_in_miles": 0.8,
-    "education_levels": [
-     "middle",
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 4
-   },
-   {
-    "name": "Stevens Academy Of Life",
-    "distance_in_miles": 0.4,
-    "education_levels": [
-     "elementary",
-     "middle",
-     "high"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": null
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-11-28",
-    "event_name": "Listed",
-    "price": 324999,
-    "source_name": "MRED"
-   },
-   {
-    "date": "1993-05-24",
-    "event_name": "Sold",
-    "price": 90000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1989-01-01",
-    "event_name": "Sold",
-    "price": 64500,
-    "source_name": "Public Record"
-   }
-  ],
-  "local_flood_score": 1,
-  "local_flood_severity": "minimal",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 3,
-  "local_heat_severity": "Moderate",
-  "local_wind_score": 2,
-  "local_wind_severity": "Minor",
-  "local_air_score": 4,
-  "local_air_severity": "Moderate",
-  "estimates_current": [
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 262300,
-    "estimate_high": 296000,
-    "estimate_low": 228500,
-    "date": "2026-11-09"
-   },
-   {
-    "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 222472,
-    "estimate_high": 286988,
-    "estimate_low": 157955,
-    "date": "2026-11-25"
-   },
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 226000,
-    "estimate_high": 316400,
-    "estimate_low": 135600,
-    "date": "2026-10-14"
-   }
-  ],
-  "_search": "Beverly, Chicago, IL"
- },
- {
-  "property_id": "7597499995",
-  "listing_id": "3003759599",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/9550-S-Leavitt-St_Chicago_IL_60643_M75974-99995",
-  "list_price": 345000,
-  "last_sold_price": 215000,
-  "last_sold_date": "2022-11-23",
-  "list_date": "2026-11-26T00:45:25Z",
-  "days_on_market": 5,
-  "photo_count": 21,
-  "address_line": "9550 S Leavitt St",
-  "address_city": "Chicago",
-  "address_state": "Illinois",
-  "address_state_code": "IL",
-  "address_postal_code": "60643",
-  "address_lat": 41.719447,
-  "address_lon": -87.677523,
-  "county_name": "Cook",
-  "county_fips": "17031",
-  "beds": 2,
-  "baths": 2,
-  "baths_full": 2,
-  "baths_consolidated": "2",
-  "sqft": 1232,
-  "lot_sqft": 6199,
-  "year_built": 1939,
-  "garage": 1,
-  "property_type": "single_family",
-  "source_name": "MRED",
-  "source_type": "mls",
-  "source_listing_id": "12811811",
-  "primary_agent_name": "Daniel Springer",
-  "primary_agent_email": "dan.springer@cbrealty.com",
-  "primary_agent_phone": "3122667000",
-  "primary_office_name": "Coldwell Banker Realty",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Daniel Springer",
-    "email": "dan.springer@cbrealty.com",
-    "fulfillment_id": "4119232",
-    "office": {
-     "name": "Coldwell Banker Realty"
-    },
-    "phones": [
-     {
-      "number": "3122667000",
-      "type": "Office"
-     },
-     {
-      "number": "3122667000",
-      "type": "Mobile"
-     }
-    ]
-   },
-   {
-    "type": "co_seller",
-    "name": "Kevin Sullivan",
-    "email": "kevin.sullivan@cbexchange.com",
-    "fulfillment_id": "564004",
-    "office": {
-     "name": "Coldwell Banker Realty"
-    },
-    "phones": [
-     {
-      "number": "3122667000",
-      "type": "Office"
-     },
-     {
-      "number": "7733912084",
-      "type": "Mobile"
-     },
-     {
-      "number": "7816090118",
-      "type": "Fax"
-     }
-    ]
-   }
-  ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m3702077080s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m4062392456s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m1973341732s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m110702226s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m3950859006s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m3111436180s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m2112000234s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m1379398601s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m3859313418s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m4214792027s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m2509274859s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m2299748222s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m54296333s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m4160197001s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m3941866755s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m90968964s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m701952669s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m266879259s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m1194122149s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m2071603879s.jpg",
-   "http://ap.rdcpix.com/dc8f7f8c8b3f8446a87c3c76d16fbbf1l-m620624513s.jpg"
-  ],
-  "scraped_at": "2026-12-01T16:36:51Z",
-  "price_per_sqft": 280,
-  "address_country": "USA",
-  "neighborhoods": "Far Southwest Side, Beverly",
-  "stories": 2,
-  "description_text": "Beautifully Updated 2-Bedroom, 2-Bath Georgian in Chicago! Welcome to 9550 S. Leavitt, a charming 2-bedroom, 2-bathroom Georgian offering classic character with extensive modern improvements. This home has been thoughtfully updated throughout, combining timeless appeal with today's desired features. The second-floor bathroom has been completely remodeled with elegant white marble flooring, an oversized Kohler cast-iron soaking tub, high-end fixtures, and a heated towel warmer, creating a beautiful spa-inspired retreat. Refinished hardwood floors run throughout the home, adding warmth and character. Major mechanical improvements include updated galvanized plumbing with copper supply lines, a brand-new 1-inch copper water service line replacing the original lead line, and extensive electrical updates with modern copper wiring replacing original cloth wiring. Additional improvements include recently replaced vinyl windows throughout. The finished basement provides valuable additional living space, complete with new flooring and a second full bathroom featuring a walk-in shower. A wonderful opportunity to own a well-maintained and extensively improved Georgian with classic Chicago charm, important infrastructure upgrades, and flexible living space. Don't miss this one!",
-  "tags": [
-   "dining_room",
-   "family_room",
-   "forced_air",
-   "hardwood_floors",
-   "laundry_room",
-   "basement",
-   "two_or_more_stories",
-   "garage_1_or_more",
-   "soaking_tub"
+   "floor_plan",
+   "rental_property",
+   "library",
+   "big_lot",
+   "ensuite",
+   "lake_view",
+   "views",
+   "beach",
+   "lake",
+   "office",
+   "exercise_room"
   ],
   "details": [
    {
@@ -483,121 +119,177 @@
     "text": [
      "Bedrooms: 2",
      "Bedrooms Possible: 2",
-     "Primary Bedroom Dimensions: 11' x 21'",
-     "Bedroom 2 Dimensions: 11' x 14'",
-     "Primary Bedroom Level: Second",
-     "Bedroom 2 Level: Second"
+     "Primary Bedroom Dimensions: 13' x 16'",
+     "Bedroom 2 Dimensions: 12' x 18'",
+     "Primary Bedroom Level: Main",
+     "Bedroom 2 Level: Main"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
      "Total Rooms: 6",
-     "No additional rooms",
-     "Laundry Dimensions: 6' x 7'",
-     "Laundry Level: Basement",
-     "Basement Features: Partially Finished, Full",
-     "Family Room Dimensions: 15' x 20'",
-     "Living Room Dimensions: 15' x 20'",
-     "Family Room Level: Main",
-     "Living Room Level: Main"
+     "Foyer",
+     "Maid Room",
+     "Maid Room Dimensions: 7' x 10'",
+     "Maid Room Level: Main",
+     "Entry Foyer Dimensions: 7' x 9'",
+     "Living Room Dimensions: 14' x 23'",
+     "Entry Foyer Level: Main",
+     "Living Room Level: Main",
+     "Exercise Room: Yes"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 2",
-     "Full Bathrooms: 2"
+     "Total Bathrooms: 3",
+     "Full Bathrooms: 3"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Separate Dining Room",
+     "Pantry",
+     "Flooring: Hardwood",
+     "Window Features: Screens"
     ]
    },
    {
     "category": "Appliances",
     "text": [
      "Range",
+     "Microwave",
      "Refrigerator"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
-     "Heating Features: Gas, Forced Air",
-     "Heating: Yes"
+     "Cooling Features: Window Unit(s)",
+     "Heating Features: Steam, Radiator(s)",
+     "Number of Fireplaces: 0"
     ]
    },
    {
     "category": "Kitchen and Dining",
     "text": [
-     "Dining Room Dimensions: 11' x 9'",
+     "Dining Room Dimensions: 13' x 15'",
      "Dining Room Level: Main",
-     "Kitchen Dimensions: 12' x 10'",
+     "Kitchen Dimensions: 15' x 7'",
      "Kitchen Level: Main"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Flooring: Hardwood, Carpet, Ceramic Tile"
     ]
    },
    {
     "category": "Land Info",
     "text": [
      "Additional Parcels: No",
-     "Lot Size Acres: 0.1423",
-     "Lot Size Dimensions: 123X50",
-     "Lot Size Square Feet: 6199"
+     "Lot Description: Common Grounds, Landscaped",
+     "Lot Size Dimensions: COMMON"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Fencing: Fenced"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
-     "Garage Spaces: 1",
-     "Parking Features: Concrete, Side Driveway, Yes, Garage Owned, Attached, Garage",
-     "Parking Total: 1"
+     "Garage Spaces: 2",
+     "Parking Features: Asphalt, Heated Garage, Yes, Leased, Attached, Garage",
+     "Parking Total: 2"
+    ]
+   },
+   {
+    "category": "Homeowners Association",
+    "text": [
+     "Association: Yes",
+     "Association Amenities: Bike Room/Bike Trails, Door Person, Elevator in Residence, Exercise Room, Storage, On Site Manager/Engineer, Park, Party Room, Indoor Pool, Receiving Room, Restaurant, Service Elevator(s), Valet/Cleaner",
+     "Association Fee: 2594",
+     "Association Fee Frequency: Monthly",
+     "Association Fee Includes: Heat, Water, Gas, Taxes, Insurance, Doorman, TV/Cable, Exercise Facilities, Pool, Lawn Care, Scavenger, Snow Removal, Internet",
+     "Calculated Total Monthly Association Fees: 2594",
+     "Pets Allowed: Cats OK, Number Limit",
+     "Cats Allowed: Yes"
     ]
    },
    {
     "category": "School Information",
     "text": [
+     "Elementary School: Goudy Elementary School",
      "Elementary School District: 299",
+     "High School: Senn High School",
      "High School District: 299",
      "School District: 299",
      "Middle or Junior School District: 299"
     ]
    },
    {
+    "category": "Amenities and Community Features",
+    "text": [
+     "Bike Room/Bike Trails",
+     "Door Person",
+     "Elevator in Residence",
+     "Exercise Room",
+     "Storage",
+     "On Site Manager/Engineer",
+     "Park",
+     "Party Room",
+     "Indoor Pool",
+     "Receiving Room",
+     "Restaurant",
+     "Service Elevator(s)",
+     "Valet/Cleaner",
+     "Community Features: Park",
+     "Doorman: Yes"
+    ]
+   },
+   {
+    "category": "Rental Info",
+    "text": [
+     "Lease Amount: 115"
+    ]
+   },
+   {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 6246",
      "Source Listing Status: Active",
      "County: Cook",
-     "Directions: 95th Steet to Leavitt(2200W) South to 9550",
-     "Tax Year: 2025",
-     "Ownership: Fee Simple",
+     "Directions: South east corner of Bryn Mawr & Sheridan. Garage entrance is on Sheridan Road.",
+     "Tax Year: 2024",
+     "Ownership: Co-op",
      "Source Property Type: Residential",
-     "Area: CHI - Beverly",
-     "Source Neighborhood: CHI - Beverly",
-     "Parcel Number: 25071030420000",
-     "Township: Lake",
-     "Property Subtype: Detached Single"
+     "Area: CHI - Edgewater",
+     "Source Neighborhood: Edgewater Beach Apts",
+     "Parcel Number: 14082030010000",
+     "Subdivision: Edgewater Beach Apts",
+     "Township: Lake View",
+     "Management Company: Sudler",
+     "Property Subtype: Attached Single"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 1232",
-     "Year Built: 1939",
-     "Construction Materials: Brick",
-     "Living Area Source: Assessor",
-     "Levels or Stories: 2 Stories",
-     "Total Area Sqft: 1232"
+     "Total Square Feet Living: 1800",
+     "Year Built: 1929",
+     "Common Walls: End Unit",
+     "Construction Materials: Stucco, Stone, Plaster",
+     "Entry Level: 5",
+     "Habitable Residence: Yes",
+     "Living Area Source: Estimated",
+     "Structure Type: High Rise (7+ Stories), Vintage",
+     "Total Area Sqft: 1800"
     ]
    },
    {
     "category": "Utilities",
     "text": [
      "Sewer: Public Sewer",
-     "Water Source: Public"
+     "Water Source: Lake Michigan, Public"
     ]
    },
    {
@@ -607,11 +299,12 @@
     ]
    }
   ],
-  "mortgage_monthly_payment": 2590,
+  "hoa_fee": 2594,
+  "mortgage_monthly_payment": 5597,
   "assigned_schools": [
    {
-    "name": "Kellogg Elementary School",
-    "distance_in_miles": 0.4,
+    "name": "Goudy Technology Academy",
+    "distance_in_miles": 0.5,
     "education_levels": [
      "elementary",
      "middle"
@@ -631,26 +324,508 @@
     "rating": 6
    },
    {
-    "name": "Morgan Park High School",
-    "distance_in_miles": 2,
+    "name": "Senn High School",
+    "distance_in_miles": 0.7,
     "education_levels": [
-     "middle",
      "high"
     ],
     "funding_type": "public",
     "grades": [
-     "7",
-     "8",
      "9",
      "10",
      "11",
      "12"
     ],
-    "rating": 4
+    "rating": 3
    },
    {
-    "name": "Christ The King Elementary School",
-    "distance_in_miles": 0.4,
+    "name": "Northside Catholic Academy",
+    "distance_in_miles": 0.3,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": null
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-11-30",
+    "event_name": "Listed",
+    "price": 399000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-11-30",
+    "event_name": "Listing removed",
+    "price": 399000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-10-27",
+    "event_name": "Price Changed",
+    "price": 399000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-10-13",
+    "event_name": "Price Changed",
+    "price": 410000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-09-10",
+    "event_name": "Listed",
+    "price": 425000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-09-10",
+    "event_name": "Listing removed",
+    "price": 425000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-07-24",
+    "event_name": "Price Changed",
+    "price": 425000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-05-26",
+    "event_name": "Listed",
+    "price": 435000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2022-06-30",
+    "event_name": "Sold",
+    "price": 265000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2022-04-21",
+    "event_name": "Listed",
+    "price": 320000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2022-03-29",
+    "event_name": "Listing removed",
+    "price": 270000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2022-03-29",
+    "event_name": "Listing removed",
+    "price": 270000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2019-04-12",
+    "event_name": "Price Changed",
+    "price": 365000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2019-02-03",
+    "event_name": "Listed",
+    "price": 375000,
+    "source_name": "MRED"
+   }
+  ],
+  "local_flood_score": 1,
+  "local_flood_severity": "minimal",
+  "local_fire_score": 1,
+  "local_fire_severity": "Minimal",
+  "local_heat_score": 2,
+  "local_heat_severity": "Minor",
+  "local_wind_score": 2,
+  "local_wind_severity": "Minor",
+  "local_air_score": 4,
+  "local_air_severity": "Moderate",
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 506000,
+    "estimate_high": 566700,
+    "estimate_low": 445300,
+    "date": "2026-10-14"
+   }
+  ],
+  "_search": "Edgewater, Chicago, IL"
+ },
+ {
+  "property_id": "7442043633",
+  "listing_id": "3000115257",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/6242-N-Kenmore-Ave-Apt-D_Chicago_IL_60660_M74420-43633",
+  "list_price": 675000,
+  "last_sold_price": 150000,
+  "last_sold_date": "2023-08-11",
+  "last_price_change_amount": 24000,
+  "list_date": "2026-08-27T22:20:57Z",
+  "days_on_market": 99,
+  "photo_count": 61,
+  "address_line": "6242 N Kenmore Ave Apt D",
+  "address_city": "Chicago",
+  "address_state": "Illinois",
+  "address_state_code": "IL",
+  "address_postal_code": "60660",
+  "address_lat": 41.995831,
+  "address_lon": -87.657575,
+  "county_name": "Cook",
+  "county_fips": "17031",
+  "beds": 3,
+  "baths": 4,
+  "baths_full": 3,
+  "baths_half": 1,
+  "baths_consolidated": "3.5",
+  "sqft": 1332,
+  "year_built": 1959,
+  "property_type": "townhomes",
+  "property_sub_type": "townhouse",
+  "source_name": "MRED",
+  "source_type": "mls",
+  "source_listing_id": "12743779",
+  "primary_agent_name": "Elena-Ligia Florescu",
+  "primary_agent_email": "ligia.apostoaia@gmail.com",
+  "primary_agent_phone": "3129251168",
+  "primary_office_name": "Gnp Realty Partners, Llc",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Elena-Ligia Florescu",
+    "email": "ligia.apostoaia@gmail.com",
+    "fulfillment_id": "0",
+    "office": {
+     "name": "Gnp Realty Partners, Llc"
+    },
+    "phones": [
+     {
+      "number": "3129251168",
+      "type": "Mobile"
+     }
+    ]
+   }
+  ],
+  "photo_urls": [
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1034835655s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1225819034s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m4021703830s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1025343818s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1062752050s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1655148150s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3822319763s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1317599964s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m4088330659s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3037986978s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1795254771s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m897460868s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3819236423s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m101054714s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m798309706s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2799817787s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3048630121s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2040026794s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1363395237s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m5332374s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1359625142s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3476266366s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m754580610s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2979296293s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1278683202s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1163176728s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1402261253s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2101627900s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1305184759s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m847006310s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3557179160s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3789598218s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m258061630s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1723722055s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1723722055s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m749737628s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3747589151s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1618300574s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m4051306613s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2815822252s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1391399119s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m4103690134s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m683325992s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m221285662s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3069784988s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3627988880s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m635848211s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2674819049s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1074293710s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m208814554s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m61150461s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2952201371s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3130128183s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m870852314s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3610628804s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3097623292s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2991305843s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3498633193s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m508755982s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3784024626s.jpg",
+   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m426437255s.jpg"
+  ],
+  "scraped_at": "2026-12-05T07:58:09Z",
+  "price_per_sqft": 507,
+  "address_unit": "Apt D",
+  "address_country": "USA",
+  "neighborhoods": "Edgewater, Edgewater Beach, Far North Side",
+  "description_text": "Exceptional opportunity to own a townhome in one of Edgewater's most desirable locations-just steps from Loyola University, Lake Michigan, and the Granville Red Line station. This spacious residence offers three above-grade bedrooms and three-and-a-half bathrooms (one full bathroom located in the basement), plus a finished lower level with a flex/office room, play room, full bathroom, laundry room, and mechanical room. The home was extensively updated in 2023 and is being offered fully furnished and equipped, providing a turnkey opportunity for either an owner-occupant or investor. It is currently operated as a licensed short-term rental and generated approximately $86,000 in rental income last year. Current-year bookings already exceed $94,000. The property is professionally marketed through Evolve and has earned more than 86 exceptional guest reviews, with an average rating of 4.95 out of 5. The existing rental listing may be transferable, subject to Evolve's policies and approval. Ideally located approximately 0.2 miles from the Granville Red Line station and 0.2 miles from Lake Michigan and the beach, with Loyola's campus, restaurants, shopping, cafes, and neighborhood amenities all nearby. A rare combination of location, flexibility, and proven income potential. Property is sold as-is. Seller makes no representation that the lower level, including its rooms and bathroom, is permitted or qualifies as legal living or sleeping space. Room use, square footage, permit history, short-term rental licensing, rental income, and listing transferability to be independently verified by buyer.",
+  "tags": [
+   "central_air",
+   "community_outdoor_space",
+   "dining_room",
+   "dishwasher",
+   "family_room",
+   "forced_air",
+   "game_room",
+   "hardwood_floors",
+   "laundry_room",
+   "pets_allowed",
+   "washer_dryer",
+   "basement",
+   "two_or_more_stories",
+   "rental_property",
+   "views",
+   "beach",
+   "lake",
+   "office",
+   "den",
+   "shopping"
+  ],
+  "details": [
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 3",
+     "Bedrooms Possible: 3",
+     "Primary Bedroom Dimensions: 14' x 11'",
+     "Bedroom 2 Dimensions: 13' x 11'",
+     "Bedroom 3 Dimensions: 10' x 10'",
+     "Primary Bedroom Level: Second",
+     "Bedroom 2 Level: Second",
+     "Bedroom 3 Level: Second"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 9",
+     "Bonus Room",
+     "Utility Room-Lower Level",
+     "Play Room",
+     "Bonus Room Dimensions: 10' x 10'",
+     "Bonus Room Level: Basement",
+     "Laundry Dimensions: 14' x 7'",
+     "Laundry Level: Basement",
+     "Play Room Dimensions: 11' x 12'",
+     "Play Room Level: Basement",
+     "Utility Room-Lower Level Dimensions: 5' x 8'",
+     "Utility Room-Lower Level Level: Basement",
+     "Basement Features: Finished, Full",
+     "Family Room Dimensions: 18' x 14'",
+     "Living Room Dimensions: 18' x 16'",
+     "Basement Sqft: 468",
+     "Family Room Level: Lower",
+     "Living Room Level: Main"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 4",
+     "Full Bathrooms: 3",
+     "1/2 Bathrooms: 1"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Range",
+     "Microwave",
+     "Dishwasher",
+     "High End Refrigerator",
+     "Freezer",
+     "Washer",
+     "Dryer",
+     "Disposal",
+     "Stainless Steel Appliance(s)",
+     "Laundry Features: In Unit, Laundry Closet, Sink"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Cooling Features: Central Air",
+     "Heating Features: Gas, Forced Air",
+     "Heating: Yes"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Room Dimensions: 10' x 10'",
+     "Dining Room Level: Main",
+     "Kitchen Dimensions: 10' x 10'",
+     "Kitchen Level: Main"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Flooring: Hardwood, Ceramic Tile, Porcelain Tile"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Additional Parcels: No",
+     "Lot Size Dimensions: 2425"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Patio And Porch Features: Patio",
+     "Patio: Yes"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Parking Features: Gravel, Off Alley, Assigned, Yes, Owned",
+     "Parking Total: 2"
+    ]
+   },
+   {
+    "category": "School Information",
+    "text": [
+     "Elementary School District: 299",
+     "High School District: 299",
+     "School District: 299",
+     "Middle or Junior School District: 299"
+    ]
+   },
+   {
+    "category": "Homeowners Association",
+    "text": [
+     "Pets Allowed: Cats OK, Dogs OK",
+     "Cats Allowed: Yes",
+     "Dogs Allowed: Yes"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Annual Tax Amount: 7475",
+     "Source Listing Status: Active",
+     "County: Cook",
+     "Directions: Granville to Kenmore, North on Winthrop",
+     "Tax Year: 2025",
+     "Ownership: Fee Simple",
+     "Source Property Type: Residential",
+     "Area: CHI - Edgewater",
+     "Property Subtype: townhouse",
+     "Source Neighborhood: CHI - Edgewater",
+     "Parcel Number: 14052050190000",
+     "Township: Lake View",
+     "Property Subtype: Attached Single"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 1332",
+     "Year Built: 1959",
+     "BelowGradeFinishedArea: 468",
+     "Common Walls: End Unit",
+     "Construction Materials: Brick",
+     "Entry Level: 1",
+     "Habitable Residence: Yes",
+     "Living Area Source: Estimated",
+     "Building Total Stories: 2",
+     "Structure Type: Townhouse-2 Story",
+     "Total Area Sqft: 1332"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Sewer: Public Sewer",
+     "Water Source: Lake Michigan"
+    ]
+   },
+   {
+    "category": "Accessibility Features",
+    "text": [
+     "Disabled Access: No"
+    ]
+   },
+   {
+    "category": "Home Features",
+    "text": [
+     "Other Equipment: Security System, CO Detectors, Ceiling Fan(s), Sump Pump, Security Cameras"
+    ]
+   }
+  ],
+  "mortgage_monthly_payment": 4706,
+  "assigned_schools": [
+   {
+    "name": "Swift Elementary Specialty School",
+    "distance_in_miles": 0.5,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 5
+   },
+   {
+    "name": "Senn High School",
+    "distance_in_miles": 0.7,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 3
+   },
+   {
+    "name": "Sacred Heart Schools",
+    "distance_in_miles": 0.1,
     "education_levels": [
      "elementary",
      "middle"
@@ -672,40 +847,90 @@
   ],
   "property_history": [
    {
-    "date": "2026-11-26",
+    "date": "2026-11-17",
+    "event_name": "Price Changed",
+    "price": 675000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-10-09",
+    "event_name": "Price Changed",
+    "price": 699000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-09-21",
+    "event_name": "Price Changed",
+    "price": 725000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-08-27",
     "event_name": "Listed",
-    "price": 345000,
+    "price": 749000,
     "source_name": "MRED"
    },
    {
-    "date": "2022-11-18",
+    "date": "2023-08-11",
     "event_name": "Sold",
-    "price": 215000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2022-10-07",
-    "event_name": "Listed",
-    "price": 215000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "1990-08-09",
-    "event_name": "Sold",
-    "price": 96000,
+    "price": 150000,
     "source_name": "Public Record"
+   },
+   {
+    "date": "2023-08-10",
+    "event_name": "Listed",
+    "price": 150000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2023-08-08",
+    "event_name": "Sold",
+    "price": 150000,
+    "source_name": "MRED"
    }
   ],
   "local_flood_score": 1,
   "local_flood_severity": "minimal",
   "local_fire_score": 1,
   "local_fire_severity": "Minimal",
-  "local_heat_score": 3,
-  "local_heat_severity": "Moderate",
+  "local_heat_score": 2,
+  "local_heat_severity": "Minor",
   "local_wind_score": 2,
   "local_wind_severity": "Minor",
   "local_air_score": 4,
   "local_air_severity": "Moderate",
-  "_search": "Beverly, Chicago, IL"
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 671452,
+    "estimate_high": 705024,
+    "estimate_low": 637879,
+    "date": "2026-11-25"
+   },
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 692000,
+    "estimate_high": 823500,
+    "estimate_low": 560500,
+    "date": "2026-12-04"
+   },
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 662400,
+    "estimate_high": 728100,
+    "estimate_low": 596800,
+    "date": "2026-11-09"
+   }
+  ],
+  "_search": "Edgewater, Chicago, IL"
  }
 ]
