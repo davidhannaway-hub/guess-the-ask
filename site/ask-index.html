@@ -171,7 +171,7 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
   <div class="strip"><span class="k" style="margin:0">All 117 rentals</span><b>−2.8%</b><span>Across every rental, the typical guess landed just under the asking rent. The split at around €2,000 a month is the story.</span></div>
   <section>
    <h2>Where the guesses landed</h2>
-   <p class="sub">From the Rental Edition. An early read: rentals count from 30 guesses each while this edition grows.</p>
+   <p class="sub">From the Rental Edition. An early read while this edition grows.</p>
    <div class="bars" role="img" aria-label="Rents under €2,000 guessed 7.4% over asking; €2,000 and up guessed 9.4% under; all rentals 2.8% under.">
     <div class="ends"><span>◀ Guessed under the ask</span><span>Guessed over the ask ▶</span></div>
     <div class="row"><div class="n">Under €2,000</div><div class="t"><span></span><span><i style="width:37%;background:#00A651;border-radius:0 4px 4px 0"></i></span></div><div class="v" style="color:var(--over)">+7.4%</div></div>
@@ -380,8 +380,8 @@ try{posthog.init(POSTHOG_KEY,{api_host:"https://eu.i.posthog.com",persistence:co
   <div class="cols">
    <div>
     <h2 style="font-size:26px">How we work it out</h2>
-    <p id="iem">For each home we take the median of all player guesses and compare it with the asking price. A home counts only once it has at least 100 guesses. Guesses where the timer ran out are left out, and so are homes asking under €200k, because the game's slider starts at €150k. Rentals use the same method, counting from 30 guesses each, while the Rental Edition grows.</p>
-    <p><span id="ukm" hidden>For each home we take the median of all player guesses and compare it with the asking price. A home for sale counts from 10 guesses and a rental from 5. Guesses where the timer ran out are left out, and so are homes for sale asking under £200k.</span> This is a game panel, not a valuation. Players are not a representative sample of buyers, guesses are made against a short clock from a photo and a few facts, and an asking price is not a sale price. Guesses are anonymous.</p>
+    <p id="iem">For each home we take the median of all player guesses and compare it with the asking price. Guesses where the timer ran out are left out, and so are homes asking under €200k, because the game's slider starts at €150k. Rentals use the same method.</p>
+    <p><span id="ukm" hidden>For each home we take the median of all player guesses and compare it with the asking price. Guesses where the timer ran out are left out, and so are homes for sale asking under £200k.</span> This is a game panel, not a valuation. Players are not a representative sample of buyers, guesses are made against a short clock from a photo and a few facts, and an asking price is not a sale price. Guesses are anonymous.</p>
    </div>
    <div class="press">
     <div class="k">For journalists</div>
