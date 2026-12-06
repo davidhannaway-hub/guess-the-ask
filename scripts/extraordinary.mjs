@@ -75,15 +75,15 @@ async function refill(bank, need) {
     log(`${s}: ${rows.length} rows`);
     if (rows[0] && !globalThis.__shown) { globalThis.__shown = 1; log('SAMPLE ' + JSON.stringify(rows[0]).slice(0, 2500)); }
     for (const o of rows) {
-      const h = normalise(o); if (!h || have.has(h.id)) continue;
+      const h = normalise(o); if (!h) { log(`drop row: ${String(o.title).slice(0, 40)} | ${o.price} | ${o.area} | ${o.bedrooms}`); continue; } if (have.has(h.id)) continue;
       h.photos = (await gallery(h)).map(big);
       if (h.photos.length < 3) { log(`skip ${h.id}: ${h.photos.length} photos`); continue; }
-      const ok = [];
+      const ok = [], sc = [];
       for (const u of h.photos.slice(0, 14)) {
         if (ok.length >= 3) break;
-        try { const r = await fetch(u); if (!r.ok) continue; if (await outsideScore(Buffer.from(await r.arrayBuffer())) >= THRESHOLD) ok.push(u); } catch {}
+        try { const r = await fetch(u); if (!r.ok) continue; const v = await outsideScore(Buffer.from(await r.arrayBuffer())); sc.push(v.toFixed(2)); if (v >= THRESHOLD) ok.push(u); } catch {}
       }
-      if (ok.length < 3) continue;
+      if (ok.length < 3) { log(`reject ${h.id} ${h.place}: ${ok.length}/${h.photos.length} exterior [${sc.join(' ')}]`); continue; }
       h.photos = ok; have.add(h.id); bank.push(h); need--;
       log(`+ ${h.place} €${h.ask}`);
       if (need <= 0) break;
