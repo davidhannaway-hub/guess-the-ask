@@ -11,7 +11,8 @@ const J = async (p, d) => { try { return JSON.parse(await fs.readFile(path.join(
 const W = (p, v) => fs.writeFile(path.join(ROOT, p), JSON.stringify(v, null, 1));
 const log = (...a) => console.log('[xtra]', ...a);
 const TOKEN = process.env.APIFY_TOKEN;
-const PER_DAY = 7, AHEAD = 7, MIN_ASK = 3e6;
+const XT = 0.35;   // luxury listings rarely have a classic street-front shot, so this is looser than the main game's 0.45
+const PER_DAY = 7, AHEAD = 3, MIN_ASK = 3e6;
 const SEARCHES = ['united-states', 'france', 'italy', 'spain', 'switzerland', 'united-kingdom', 'greece', 'portugal', 'united-arab-emirates', 'thailand', 'south-africa', 'caribbean', 'australia', 'mexico'];
 const RATE = { EUR: 1, USD: 0.92, GBP: 1.17, CHF: 1.06, AUD: 0.6, AED: 0.25, THB: 0.026, ZAR: 0.05, MXN: 0.05, CAD: 0.67 };
 const hash = s => parseInt(crypto.createHash('md5').update(s).digest('hex').slice(0, 8), 16);
@@ -49,7 +50,7 @@ function normalise(o) {
   const a = pick(o, 'images', 'imageUrls', 'photos', 'gallery') || [o.imageUrl].filter(Boolean);
   const photos = (Array.isArray(a) ? a : [a]).map(x => typeof x === 'string' ? x : x && (x.url || x.src)).filter(u => /^https?:/.test(u || ''));
   const type = String(o.title || 'Villa').split(/\s+in\s+/)[0].toLowerCase();
-  if (!ask || ask < MIN_ASK || !place || !facts || photos.length < 1 || o.error || /land|plot|hotel|apartment|penthouse|flat/.test(type)) return null;
+  if (!ask || ask < MIN_ASK || !place || !facts || o.error || /land|plot|hotel|apartment|penthouse|flat/.test(type)) return null;
   return { id, place, ask, facts, tease: '', quip: '', agent: null, url, photos };
 }
 
@@ -79,9 +80,9 @@ async function refill(bank, need) {
       h.photos = (await gallery(h)).map(big);
       if (h.photos.length < 3) { log(`skip ${h.id}: ${h.photos.length} photos`); continue; }
       const ok = [], sc = [];
-      for (const u of h.photos.slice(0, 14)) {
+      for (const u of h.photos.slice(0, 24)) {
         if (ok.length >= 3) break;
-        try { const r = await fetch(u); if (!r.ok) continue; const v = await outsideScore(Buffer.from(await r.arrayBuffer())); sc.push(v.toFixed(2)); if (v >= THRESHOLD) ok.push(u); } catch {}
+        try { const r = await fetch(u); if (!r.ok) continue; const v = await outsideScore(Buffer.from(await r.arrayBuffer())); sc.push(v.toFixed(2)); if (v >= XT) ok.push(u); } catch {}
       }
       if (ok.length < 3) { log(`reject ${h.id} ${h.place}: ${ok.length}/${h.photos.length} exterior [${sc.join(' ')}]`); continue; }
       h.photos = ok; have.add(h.id); bank.push(h); need--;
@@ -100,7 +101,7 @@ const used = () => new Set(Object.values(days).flat().map(h => h.id));
 const last = () => Object.keys(days).sort().pop() || addDays(today, -1);
 const want = Math.max(0, (AHEAD + 1) - Math.round((new Date(last()) - new Date(today)) / 864e5) - 1);
 const unused = () => bank.filter(h => !used().has(h.id));
-if (!process.argv.includes('--no-refill') && unused().length < (AHEAD + 2) * PER_DAY) await refill(bank, (AHEAD + 4) * PER_DAY - unused().length);
+if (!process.argv.includes('--no-refill') && unused().length < 35) await refill(bank, 56 - unused().length);
 
 // schedule forward until the last scheduled day is at least AHEAD days after today
 while (new Date(last()) < new Date(addDays(today, AHEAD))) {
