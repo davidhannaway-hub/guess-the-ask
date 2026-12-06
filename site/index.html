@@ -288,6 +288,29 @@ button:focus-visible,#tape:focus-visible{outline:3px solid var(--ask);outline-of
 .lgc .cp{height:48px;padding:0 14px;font-size:15px}
 .lgc .lv{border:0;background:none;color:var(--mute);font:inherit;font-size:13px;font-weight:600;text-decoration:underline;align-self:center;padding:4px}
 .lg>.alt{height:48px}
+.lgc .fame{display:block;background:var(--tape);color:var(--ink);border-radius:12px;padding:10px 12px;text-decoration:none;font-weight:800;font-size:15px;line-height:1.35}
+.lgc .fame small{display:block;font-size:13px;font-weight:600}
+.lgc .tiles{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.lgc .tiles div{border-radius:12px;padding:9px 8px;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+.lgc .tiles b{display:block;font-size:24px;letter-spacing:-.02em;line-height:1.15}
+.lgc ol.st li{grid-template-columns:26px minmax(0,1fr) 44px 34px 44px 32px;gap:4px;font-size:14px}
+.lgc ol.st li>span:nth-child(n+4){text-align:center;font-variant-numeric:tabular-nums;font-weight:700}
+.lgc ol.st .sc{min-width:0;padding:3px 0}
+.lgc ol.st li.h{padding:2px 0;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.lgc ol.st li.h>span{font-size:10px;font-weight:800;letter-spacing:.02em;text-align:center}
+.lgc ol.st li.h>span:nth-child(2){text-align:left}
+.lgc ol.st li.me .who::after{content:none}
+.lgc ol.st li.me{background:#f4f3f0}
+.lgc li.gap{display:block;text-align:center;padding:2px;color:var(--mute);font-weight:800;line-height:1}
+.lgc .awards{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lgc .awards div{border-radius:12px;padding:10px;color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.lgc .awards b{display:block;font-size:18px;letter-spacing:-.01em;text-transform:none;margin-top:4px;overflow-wrap:anywhere}
+.lgc .awards span{font-size:13px;letter-spacing:0;text-transform:none;font-weight:600}
+.lgc .famef{display:flex;flex-direction:column;gap:8px}
+.lgc .famef input{height:48px;border:2px solid var(--ink);border-radius:12px;padding:0 12px;font:inherit;font-size:16px;font-weight:700}
+.lgsheet label.chk{flex-direction:row;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:14px;font-weight:700;color:var(--ink);line-height:1.35}
+.lgsheet label.chk[hidden]{display:none}
+.lgsheet label.chk input{width:22px;height:22px;flex:none;accent-color:#121212}
 #lgs{position:fixed;inset:0;z-index:20;background:rgba(10,10,10,.6);display:flex;align-items:flex-end;justify-content:center}
 #lgs[hidden]{display:none!important}
 .lgsheet{background:var(--paper);width:100%;max-width:480px;border-radius:20px 20px 0 0;padding:20px 18px max(20px,env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:12px}
@@ -451,8 +474,7 @@ html.snowy #mode .board::before{content:'';position:absolute;left:-6px;right:-6p
     </div><span id="today" hidden></span></div>
     <div id="rider">Rental edition</div>
     <p class="lede" id="lede">7 real Irish houses. 30 seconds each.
-Guess the asking price. Beat the clock.
-Closest wins. Full listings at the end.</p>
+Closest wins.</p>
     <a id="aixs" href="/ask-index" hidden>New: Ask Index →</a>
     <div id="cityswap" hidden><span class="lbl" id="ctlbl">City</span><button type="button" id="ctbtn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="ctlbl ctbtn"><span id="ctnm">Pick a city</span><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul id="ctmenu" role="listbox" aria-labelledby="ctlbl" hidden></ul></div>
     <div id="swap"><span class="lbl" id="clbl">Country</span>
@@ -599,8 +621,9 @@ Closest wins. Full listings at the end.</p>
       <h3 id="lgsh"></h3>
       <p id="lgsp"></p>
       <div class="lgf" id="lgf">
-      <label id="lgnamel">League name<input id="lgname" maxlength="24" autocomplete="off" enterkeyhint="next" placeholder="e.g. The Group Chat"></label>
+      <label id="lgnamel">League name<input id="lgname" maxlength="32" autocomplete="off" enterkeyhint="next" placeholder="e.g. The Group Chat"></label>
       <label>Your name<input id="lgnick" maxlength="16" autocomplete="nickname" enterkeyhint="go" placeholder="What your mates call you"></label>
+      <label class="chk" id="lgfamel"><input type="checkbox" id="lgfame"><span>Put us in the public Hall of Fame. Our group name, numbers and top nicknames will be public.</span></label>
       <div class="err" id="lgerr" aria-live="polite"></div>
       <button class="go" id="lgok" type="submit"></button>
       </div>
@@ -619,9 +642,9 @@ Closest wins. Full listings at the end.</p>
 <script>
 /* countries: names, money, clocks and flags in one place. Each country's day runs on its own clock. */
 window.GTA={
- ie:{n:'Ireland',the:'Ireland',cur:'€',flag:'🇮🇪',tz:'Europe/Dublin',lede:'7 real Irish houses. 30 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.',try:"Try today's Irish houses"},
- uk:{n:'UK',the:'the UK',cur:'£',flag:'🇬🇧',tz:'Europe/London',lede:'7 real UK houses. 30 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.',try:"Try today's UK houses"},
- us:{n:'USA',the:'the US',cur:'$',flag:'🇺🇸',tz:'America/New_York',lede:'7 real American houses. 30 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.',try:"Try today's American houses"}};
+ ie:{n:'Ireland',the:'Ireland',cur:'€',flag:'🇮🇪',tz:'Europe/Dublin',lede:'7 real Irish houses. 30 seconds each.\nClosest wins.',try:"Try today's Irish houses"},
+ uk:{n:'UK',the:'the UK',cur:'£',flag:'🇬🇧',tz:'Europe/London',lede:'7 real UK houses. 30 seconds each.\nClosest wins.',try:"Try today's UK houses"},
+ us:{n:'USA',the:'the US',cur:'$',flag:'🇺🇸',tz:'America/New_York',lede:'7 real American houses. 30 seconds each.\nClosest wins.',try:"Try today's American houses"}};
 window.GTA_LIST=['ie','uk','us'];
 /* drawn flags: Windows shows flag emojis as letters (IE, GB, US) */
 window.FLAG_SVG={ie:'<svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#169B62"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#FF883E"/></svg>',uk:'<svg viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" stroke="#C8102E" stroke-width="2.5"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg>',us:'<svg viewBox="0 0 38 20"><rect width="38" height="20" fill="#B22234"/><rect y="1.54" width="38" height="1.54" fill="#fff"/><rect y="4.62" width="38" height="1.54" fill="#fff"/><rect y="7.69" width="38" height="1.54" fill="#fff"/><rect y="10.77" width="38" height="1.54" fill="#fff"/><rect y="13.85" width="38" height="1.54" fill="#fff"/><rect y="16.92" width="38" height="1.54" fill="#fff"/><rect width="15.2" height="10.77" fill="#3C3B6E"/><circle cx="2" cy="2" r=".7" fill="#fff"/><circle cx="5" cy="2" r=".7" fill="#fff"/><circle cx="8" cy="2" r=".7" fill="#fff"/><circle cx="11" cy="2" r=".7" fill="#fff"/><circle cx="14" cy="2" r=".7" fill="#fff"/><circle cx="2" cy="4.5" r=".7" fill="#fff"/><circle cx="5" cy="4.5" r=".7" fill="#fff"/><circle cx="8" cy="4.5" r=".7" fill="#fff"/><circle cx="11" cy="4.5" r=".7" fill="#fff"/><circle cx="14" cy="4.5" r=".7" fill="#fff"/><circle cx="2" cy="7" r=".7" fill="#fff"/><circle cx="5" cy="7" r=".7" fill="#fff"/><circle cx="8" cy="7" r=".7" fill="#fff"/><circle cx="11" cy="7" r=".7" fill="#fff"/><circle cx="14" cy="7" r=".7" fill="#fff"/><circle cx="2" cy="9.3" r=".7" fill="#fff"/><circle cx="5" cy="9.3" r=".7" fill="#fff"/><circle cx="8" cy="9.3" r=".7" fill="#fff"/><circle cx="11" cy="9.3" r=".7" fill="#fff"/><circle cx="14" cy="9.3" r=".7" fill="#fff"/></svg>'};
@@ -639,8 +662,8 @@ window.GTA_MODE=(function(){var h=(location.hash||'').slice(1),m=null;try{m=new 
 /* US city games: #us-chicago, #us-seattle. The US game, one city only. Own houses, scores, leagues and saved progress under data key usc-<city>. */
 window.CITY={'us-nyc':{k:'usc-nyc',n:'New York',tz:'America/New_York'},'us-sf':{k:'usc-sf',n:'San Francisco',tz:'America/Los_Angeles'},'us-chicago':{k:'usc-chicago',n:'Chicago',tz:'America/Chicago'},'us-seattle':{k:'usc-seattle',n:'Seattle',tz:'America/Los_Angeles'},'us-boston':{k:'usc-boston',n:'Boston',tz:'America/New_York'}};
 window.GTA_CITY=(function(){var h=(location.hash||'').slice(1);return GTA_MODE==='buy'&&CITY[h]?h:null})();
-if(GTA_CITY){GTA.us.tz=CITY[GTA_CITY].tz;GTA.us.lede='7 real '+CITY[GTA_CITY].n+' houses. 30 seconds each.\nGuess the asking price. Beat the clock.\nClosest wins. Full listings at the end.';GTA.us.try="Try today's "+CITY[GTA_CITY].n+" houses"}
-if(GTA_MODE==='rent'){var RN={ie:'Irish',uk:'UK',us:'American'}[GTA_RC];GTA[GTA_RC].lede='7 real '+RN+' rentals. 30 seconds each.\nGuess the monthly rent. Beat the clock.\nClosest wins. Full listings at the end.';GTA[GTA_RC].try="Try today's "+RN+" rentals"}
+if(GTA_CITY){GTA.us.tz=CITY[GTA_CITY].tz;GTA.us.lede='7 real '+CITY[GTA_CITY].n+' houses. 30 seconds each.\nClosest wins.';GTA.us.try="Try today's "+CITY[GTA_CITY].n+" houses"}
+if(GTA_MODE==='rent'){var RN={ie:'Irish',uk:'UK',us:'American'}[GTA_RC];GTA[GTA_RC].lede='7 real '+RN+' rentals. 30 seconds each.\nClosest monthly rent wins.';GTA[GTA_RC].try="Try today's "+RN+" rentals"}
 /* where each game's daily files live: houses on main, rentals on the branch named in <meta name=gta-rent-data> */
 window.gtaRaw=function(k){var b='main';if(k==='ier'||k==='ukr'||k==='usr'||/^usc-/.test(k)){var m=document.querySelector(/^usc-/.test(k)?'meta[name=gta-city-data]':'meta[name=gta-rent-data]');if(m&&/^[\w.-]+$/.test(m.content))b=m.content}return'https://raw.githubusercontent.com/davidhannaway-hub/guess-the-ask/'+b+'/site/'};
 window.gtaDate=function(c){try{return new Date().toLocaleDateString('en-CA',{timeZone:GTA[c].tz})}catch(e){return new Date().toLocaleDateString('en-CA')}};
@@ -1204,6 +1227,35 @@ function loadLeagues(){
   if(!r.ok){$('lg').innerHTML='';$('lg').appendChild(mk('p','fine',"Couldn't load your leagues just now. Refresh to try again."));return}
   if(r.d.gone&&r.d.gone.length)LG.set(codes.filter(c=>!r.d.gone.includes(c)));
   lgData=r.d;drawLeagues()})}
+/* long tables show the top ten, then your own row if you're further down */
+function topTen(ol,list,row){list.slice(0,10).forEach(x=>ol.appendChild(row(x)));
+ const me=list.slice(10).find(x=>x.m.me);if(list.length>10&&me){ol.appendChild(mk('li','gap','\u22EE'));ol.appendChild(row(me))}}
+function lgStats(c,l){
+ const ms=l.members.filter(m=>m.all&&m.all.days>0);
+ if(!ms.length){c.appendChild(mk('p','solo','No finished games yet. Stats start with the first one.'));return}
+ const games=ms.reduce((a,m)=>a+m.all.days,0),mean=Math.round(ms.reduce((a,m)=>a+m.all.avg*m.all.days,0)/games),best=Math.max(...ms.map(m=>m.all.best));
+ const tiles=mk('div','tiles');[[l.members.filter(m=>m.today!=null).length,'Played today','#F4C300'],[mean,'League average','#6FE3F2'],[best,'Best score','#FF9CC4']].forEach(([v,t,bg])=>{const d=mk('div');d.style.background=bg;d.appendChild(mk('b',null,String(v)));d.appendChild(document.createTextNode(t));tiles.appendChild(d)});c.appendChild(tiles);
+ const ol=mk('ol','st');ol.setAttribute('aria-label',l.name+', player stats');
+ const hd=mk('li','h');['#','Player','Avg','Best','Streak','Days'].forEach(t=>hd.appendChild(mk('span',null,t)));ol.appendChild(hd);
+ const list=ms.slice().sort((a,b)=>b.all.avg-a.all.avg||b.all.days-a.all.days||a.nick.localeCompare(b.nick)).map((m,i)=>({m,rank:i+1}));
+ topTen(ol,list,({m,rank})=>{const li=mk('li',m.me?'me':null),rk=mk('span','rk',String(rank));if(rank===1&&list.length>1)rk.classList.add('top');li.appendChild(rk);
+  li.appendChild(mk('span','who',m.me?'You':m.nick));const av=mk('span','sc',String(m.all.avg));av.style.background=bandOf(m.all.avg).c;li.appendChild(av);
+  li.appendChild(mk('span',null,String(m.all.best)));li.appendChild(mk('span',null,m.all.streak>2?m.all.streak+'\u{1F525}':String(m.all.streak)));li.appendChild(mk('span',null,String(m.all.days)));return li});
+ c.appendChild(ol);
+ const wk=l.members.filter(m=>m.days>0).map(m=>({n:m.nick,a:Math.round(m.week/m.days)})).sort((a,b)=>b.a-a.a);
+ if(wk.length>=3&&wk[0].a>wk[wk.length-1].a){const aw=mk('div','awards');[['Sharpest this week',wk[0],'#2F5BFF'],['Wooden spoon \u{1F944}',wk[wk.length-1],'#D9303A']].forEach(([t,w,bg])=>{const d=mk('div');d.style.background=bg;d.appendChild(document.createTextNode(t));d.appendChild(mk('b',null,w.n));d.appendChild(mk('span',null,w.a+' average'));aw.appendChild(d)});c.appendChild(aw)}
+}
+/* whoever started the league decides whether it's public */
+function lgFameControl(c,l){
+ const send=(on,name,err)=>lgApi({action:'fame',code:l.code,on,name}).then(r=>{if(!r.ok){err(r.status===422?"That name isn't allowed. Try another.":'Something went wrong. Try again.');return}
+  if(on)track('hof_opt_in',{from:'league',size:l.members.length});else track('hof_opt_out');loadLeagues()});
+ if(l.fame){const off=mk('button','lv','Take us out of the Hall of Fame');off.type='button';off.onclick=()=>{off.disabled=true;send(false,l.name,t=>{off.disabled=false;off.textContent=t})};c.appendChild(off);return}
+ const b=mk('button','alt','\u{1F451} Put us in the Hall of Fame');b.type='button';
+ b.onclick=()=>{const f=mk('div','famef'),i=mk('input');i.maxLength=32;i.value=/^Group chat league$/.test(l.name)?'':l.name;i.placeholder='Group name, e.g. Elm Park Residents';i.setAttribute('aria-label','Group name');
+  const p=mk('p','solo','Your group name, player numbers and top nicknames will be public.'),go=mk('button','go','Add us');go.type='button';
+  go.onclick=()=>{const n=i.value.trim();if(!n){p.textContent='Give your group a name first.';i.focus();return}go.disabled=true;send(true,n,t=>{go.disabled=false;p.textContent=t})};
+  f.appendChild(i);f.appendChild(p);f.appendChild(go);b.replaceWith(f);i.focus()};
+ c.appendChild(b)}
 function drawLeagues(){
  const box=$('lg');box.innerHTML='';const ls=(lgData&&lgData.leagues)||[];
  $('lgb').hidden=ls.length>0;
@@ -1217,19 +1269,25 @@ function drawLeagues(){
   box.appendChild(c);if(!drawLeagues.seen){drawLeagues.seen=1;track('league_reoffer_shown')}}
  const place=GTA[ctry()].n;
  ls.forEach(l=>{const c=mk('div','lgc'),hd=mk('div','hd'),tabs=mk('div','tabs');hd.appendChild(mk('div','nm',l.name));
-  [['today','Today'],['week','Week']].forEach(([k,t])=>{const b=mk('button',null,t);b.type='button';b.setAttribute('aria-pressed',lgTab===k);b.onclick=()=>{lgTab=k;track('league_tab',{tab:k});drawLeagues()};tabs.appendChild(b)});
+  [['today','Today'],['week','Week'],['stats','Stats']].forEach(([k,t])=>{const b=mk('button',null,t);b.type='button';b.setAttribute('aria-pressed',lgTab===k);b.onclick=()=>{lgTab=k;track('league_tab',{tab:k});drawLeagues()};tabs.appendChild(b)});
   hd.appendChild(tabs);c.appendChild(hd);
+  if(l.fame){const f=mk('a','fame');f.href='/hall-of-fame#'+DK();const h=l.hall;
+   f.textContent=h?`\u{1F451} #${h.rank} in the Hall of Fame today`:'\u{1F451} In the Hall of Fame';
+   f.appendChild(mk('small',null,!h?'Nobody has played yet today. Get them in.':h.ahead?`${h.ahead.need} more ${h.ahead.need===1?'player':'players'} beats ${h.ahead.name}.`:'Biggest group today. Hold on to it.'));c.appendChild(f)}
+  if(lgTab==='stats')lgStats(c,l);else{
   const wk=lgTab==='week',val=m=>wk?(m.days?m.week:null):m.today;
   const rows=l.members.slice().sort((a,b)=>(val(b)??-1)-(val(a)??-1)||(wk?b.days-a.days:0)||a.nick.localeCompare(b.nick));
   const ol=mk('ol');ol.setAttribute('aria-label',`${l.name}, ${place}, ${wk?'this week':'today'}`);let rank=0,prev=null;
-  rows.forEach((m,i)=>{const v=val(m),li=mk('li',m.me?'me':null);if(v!==prev){rank=i+1;prev=v}
-   const rk=mk('span','rk',v==null?'–':String(rank));if(v!=null&&rank===1&&rows.length>1)rk.classList.add('top');li.appendChild(rk);
+  const ranked=rows.map((m,i)=>{const v=val(m);if(v!==prev){rank=i+1;prev=v}return{m,v,rank}});
+  topTen(ol,ranked,({m,v,rank})=>{const li=mk('li',m.me?'me':null);
+   const rk=mk('span','rk',v==null?'\u2013':String(rank));if(v!=null&&rank===1&&rows.length>1)rk.classList.add('top');li.appendChild(rk);
    const who=mk('span','who',m.nick);if(wk&&m.days)who.appendChild(mk('small',null,m.days===1?'1 day':m.days+' days'));li.appendChild(who);
    const sc=mk('span','sc',v==null?'Hiding':String(v));
-   if(v==null)sc.classList.add('wait');else sc.style.background=bandOf(wk?Math.round(v/m.days):v).c;li.appendChild(sc);ol.appendChild(li)});
+   if(v==null)sc.classList.add('wait');else sc.style.background=bandOf(wk?Math.round(v/m.days):v).c;li.appendChild(sc);return li});
   c.appendChild(ol);
   if(l.members.length<2)c.appendChild(mk('p','solo',"Just you so far. Send the link to the group chat."));
-  else c.appendChild(mk('p','solo',wk?`${place} scores, Monday to Sunday. Play every day to stay on top.`:`${place} scores. Everyone gets the same seven houses.`));
+  else{const n=l.members.filter(m=>val(m)!=null).length;c.appendChild(mk('p','solo',(l.members.length>10?`${n} of ${l.members.length} played ${wk?'this week':'today'}. `:'')+(wk?`${place} scores, Monday to Sunday. Play every day to stay on top.`:`${place} scores. Everyone gets the same seven houses.`)))}}
+  if(l.owner)lgFameControl(c,l);
   const acts=mk('div','acts'),inv=mk('a','inv');inv.innerHTML=invIcon()+'<span>'+'Invite to league'+'</span>';if(IS_US())inv.classList.add('sms');else{inv.target='_blank';inv.rel='noopener'}inv.href=invHref(lgText(l));
   inv.addEventListener('click',()=>track('league_invited',{via:invVia(),size:l.members.length}));
   const cp=mk('button','alt cp','Copy link');cp.type='button';cp.onclick=()=>{track('league_invited',{via:'copy',size:l.members.length});const done=()=>{cp.textContent='Copied'};try{navigator.clipboard.writeText(lgText(l)).then(done,()=>{cp.textContent=lgLink(l)})}catch(e){cp.textContent=lgLink(l)}};
@@ -1242,7 +1300,8 @@ function drawLeagues(){
 }
 function openLg(mode,info,from){lgMode=mode;lgInfo=info||null;lgFrom=from||(mode==='create'?'leagues_section':'invite_link');
  $('lgsh').textContent=mode==='create'?'Start a league':'Join '+info.name;
- $('lgsp').textContent=mode==='create'?'Name it, then send the link to your group chat.':(info.by?(`${info.by} started this. Same seven houses, one table.`):'Same seven houses, one table.');
+ $('lgsp').textContent=mode==='create'?'Name it, then send the link to your group chat.':(info.by?(`${info.by} started this. Same seven houses, one table.`):'Same seven houses, one table.')+(mode==='join'&&info.fame?' This group is in the public Hall of Fame, so your nickname may show there.':'');
+ $('lgfamel').hidden=mode!=='create';$('lgfame').checked=mode==='create'&&from==='hall_of_fame';
  $('lgnamel').hidden=mode!=='create';$('lgname').value='';$('lgnick').value=LG.nick();$('lgerr').textContent='';
  $('lgf').hidden=false;$('lginv').hidden=true;$('lgx').textContent='Not now';
  $('lgok').textContent=mode==='create'?'Create league':'Join league';$('lgok').disabled=false;$('lgs').hidden=false;
@@ -1256,9 +1315,9 @@ $('lgform').addEventListener('submit',e=>{e.preventDefault();
  if(lgMode==='create'&&!name){err.textContent='Give your league a name.';$('lgname').focus();return}
  if(!nick){err.textContent='Add your name so your mates know who you are.';$('lgnick').focus();return}
  $('lgok').disabled=true;err.textContent='';
- lgApi(lgMode==='create'?{action:'create',name,nick}:{action:'join',code:lgInfo.code,nick}).then(r=>{$('lgok').disabled=false;
-  if(!r.ok){err.textContent=r.status===409?'That league is full (50 players).':r.status===404?"That league doesn't exist any more.":'Something went wrong. Try again.';return}
-  LG.nick(nick);LG.set(LG.get().concat(r.d.code));track(lgMode==='create'?'league_created':'league_joined',{from:lgFrom});
+ lgApi(lgMode==='create'?{action:'create',name,nick,fame:$('lgfame').checked}:{action:'join',code:lgInfo.code,nick}).then(r=>{$('lgok').disabled=false;
+  if(!r.ok){err.textContent=r.status===409?'That league is full (500 players).':r.status===404?"That league doesn't exist any more.":'Something went wrong. Try again.';return}
+  LG.nick(nick);LG.set(LG.get().concat(r.d.code));track(lgMode==='create'?'league_created':'league_joined',{from:lgFrom});if(r.d.fame&&lgMode==='create')track('hof_opt_in',{from:lgFrom});
   if(lgMode==='join')LGP.clear();
   if(lgMode==='create'){const l={name:r.d.name||name,code:r.d.code},a=$('lginv');
    $('lgsh').textContent='Now get your mates in';$('lgsp').textContent='A league with just you in it is a lonely one. Send the link to the group chat.';
@@ -1267,6 +1326,8 @@ $('lgform').addEventListener('submit',e=>{e.preventDefault();
    a.hidden=false;$('lgx').textContent='Later'}
   else $('lgs').hidden=true;
   if(phase==='end'){const go=()=>{try{$('lg').scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}};lgApi({action:'view',codes:LG.get(),country:DK(),score:lgScore}).then(v=>{if(v.ok){lgData=v.d;drawLeagues()}else loadLeagues();go()})}else{$('lede').textContent=`You're in ${r.d.name}. Play today's houses to get on the table.`}})});
+/* "Get your group on here" from the Hall of Fame */
+(function(){try{const q=new URLSearchParams(location.search);if(!q.get('newleague'))return;q.delete('newleague');history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash);setTimeout(()=>openLg('create',null,'hall_of_fame'),400)}catch(e){}})();
 /* arriving from an invite link: /l/CODE redirects to /?league=CODE */
 (function(){let code=null;try{code=(new URLSearchParams(location.search).get('league')||'').toUpperCase()}catch(e){}
  if(!code)return;try{const q=new URLSearchParams(location.search);q.delete('league');history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash)}catch(e){}
