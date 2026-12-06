@@ -37,7 +37,8 @@ html.strip{--striph:42px}
 #cv.busy{z-index:7}
 
 /* Ask Index strip, home only */
-#istrip{position:absolute;left:0;right:0;bottom:var(--tabh);z-index:12;height:42px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 16px;background:#F4C300;color:#121212;border-top:3px solid #121212;font:800 14px var(--font);text-decoration:none}
+#istrip{position:absolute;left:0;right:0;bottom:var(--tabh);z-index:12;height:42px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 16px;background:#121212;color:#fff;border-top:3px solid #121212;font:800 14px var(--font);text-decoration:none}
+#istrip span:last-child{color:#F4C300;font-size:18px}
 #istrip[hidden]{display:none}
 
 /* bottom menu: always there, except while a game is being played */

@@ -469,7 +469,7 @@ Closest wins. Full listings at the end.</p>
     <canvas id="hbg" aria-hidden="true"></canvas>
     <button id="hcard" type="button" aria-label="Guess the price of this house"><i class="tape" aria-hidden="true"></i><img id="himg" alt=""><b id="hq">What are they asking?</b><span id="hsub"></span></button>
     <div id="hcities" hidden></div>
-    <button id="knock" type="button"><span id="knocklbl">Guess the price →</span></button>
+    <button id="knock" type="button"><span id="knocklbl">Play →</span></button>
     <button id="mode" type="button" class="still"><span class="mhint">Tap the sign</span><span class="board"><span class="face f">For<br>Sale<small>Guess the price</small></span><span class="face b">To<br>Let<small>Guess the rent</small></span></span><span class="post"></span></button>
   </section>
 
@@ -903,7 +903,7 @@ function homeCard(h){const locked=!!window.GTA_NOCITY,im=$('himg'),ld=$('lede');
  if(src&&im.getAttribute('src')!==src)im.src=src;im.alt=RENT?'A house to rent':h.title+' in '+h.area;
  $('hq').textContent=window.GTA_DONE?'How close were you?':RENT?"What's the rent?":'What are they asking?';
  $('hsub').textContent=RENT?'7 real rentals \u00b7 30 seconds each':[h.area].concat((h.facts||[]).filter(f=>/bed|m\u00b2|sq ft/i.test(f)).slice(0,2)).join(' \u00b7 ');
- const l=$('knocklbl');if(!window.GTA_DONE&&!locked)l.textContent=results.length?'Carry on: '+(RENT?'rental ':'house ')+(round+1)+' of '+ROUNDS+' \u2192':RENT?'Guess the rent \u2192':'Guess the price \u2192'}
+ const l=$('knocklbl');if(!window.GTA_DONE&&!locked)l.textContent=results.length?'Carry on: '+(RENT?'rental ':'house ')+(round+1)+' of '+ROUNDS+' \u2192':RENT?'Play \u2192':'Play \u2192'}
 $('hcard').addEventListener('click',()=>$('knock').click());
 /* the USA with no city picked yet: still show a real house, today's first from Boston */
 let lockedSet=false;
