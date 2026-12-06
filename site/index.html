@@ -333,18 +333,20 @@ button:focus-visible,#tape:focus-visible{outline:3px solid var(--ask);outline-of
 .card .tot .v{display:none}.card .tot{justify-content:center}
 #beat{font-size:20px;font-weight:800;letter-spacing:-.01em;line-height:1.2;text-align:center}#beat b{color:var(--ask)}#beat:empty{display:none}
 /* the ladder is the scorecard: every rung in its own colour, yours lit up */
-.ladder{padding:4px 2px 2px}
-.ladder table,.ladder tbody{display:grid;gap:7px;width:100%}
-.ladder tr{display:grid;grid-template-columns:1fr auto;align-items:center;padding:7px 15px;border:2px solid transparent;border-radius:22px;background:color-mix(in srgb,var(--tier) 11%,transparent)}
-.ladder td{display:block;padding:0;line-height:1.25;color:var(--tier)}
-.ladder td.n{grid-column:1;grid-row:1;font-weight:800;font-size:14px}
-.ladder td.r{grid-column:2;grid-row:1;font-weight:700;font-size:12px;font-variant-numeric:tabular-nums}
+.ladder{padding:0 2px}
+.ladder table,.ladder tbody{display:grid;gap:4px;width:100%}
+.ladder tr{display:grid;grid-template-columns:1fr auto;align-items:center;padding:3px 12px;border:2px solid transparent;border-radius:16px;background:color-mix(in srgb,var(--tier) 11%,transparent)}
+.ladder td{display:block;padding:0;line-height:1.2;color:var(--tier)}
+.ladder td.n{grid-column:1;grid-row:1;font-weight:800;font-size:12px}
+.ladder td.r{grid-column:2;grid-row:1;font-weight:700;font-size:11px;font-variant-numeric:tabular-nums}
 .ladder td.d{display:none}
-.ladder tr.me{padding:11px 15px;background:var(--tier);border-color:var(--tier);animation:rung 1.8s ease-in-out infinite alternate;box-shadow:0 0 12px 1px color-mix(in srgb,var(--tier) 60%,transparent)}
+.ladder tr.me{padding:6px 12px;background:var(--tier);border-color:var(--tier);animation:rung 1.8s ease-in-out infinite alternate;box-shadow:0 0 12px 1px color-mix(in srgb,var(--tier) 60%,transparent)}
 .ladder tr.me td{color:#fff!important}
-.ladder tr.me td.n{font-size:18px}
+.ladder tr.me td.n{font-size:15px}
 .ladder tr.me td.r::before{content:"You \00b7\00a0"}
-.ladder tr.me td.d{display:block;grid-column:1/-1;font-size:13px;font-weight:600;margin-top:2px}
+.ladder tr.me td.d{display:block;grid-column:1/-1;font-size:12px;font-weight:600;margin-top:1px}
+#beat{font-size:17px;margin:2px 0 -2px}
+.card .grid7 i{width:26px;height:26px}
 @keyframes rung{from{box-shadow:0 0 8px 0 color-mix(in srgb,var(--tier) 45%,transparent)}to{box-shadow:0 0 22px 6px color-mix(in srgb,var(--tier) 70%,transparent)}}
 @media (prefers-reduced-motion:reduce){.ladder tr.me{animation:none}}
 .band{display:inline-block;padding:5px 12px;border-radius:99px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#fff}
