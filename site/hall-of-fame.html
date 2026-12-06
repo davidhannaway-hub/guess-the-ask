@@ -76,7 +76,7 @@ html.embed main{padding-top:max(20px,env(safe-area-inset-top,0px))}
  <div class="tog"><button type="button" id="t-today" aria-pressed="true">Today</button><button type="button" id="t-week" aria-pressed="false">This week</button></div>
  <div id="board" aria-live="polite"><p class="fine">Loading…</p></div>
  <div class="foot"><a class="btn wa" id="join" href="/?newleague=1">Get your group on here</a>
-  <p class="fine">Start a league, tick “Hall of Fame”, send the link to your group. Only groups that opt in appear. <a href="/privacy.html">Privacy</a></p></div>
+  <p class="fine">Start a league, tick “Hall of Fame”, send the link to your group. Only groups that opt in appear. Keep names clean: rude or fake names are removed, and so are scores that look cheated. <a href="/privacy.html">Privacy</a></p></div>
 </main>
 <script>
 (function(){
@@ -115,7 +115,7 @@ function drawMine(){var box=$('mine');box.textContent='';
    var a=el('a','btn wa',c==='us'||/^usc-/.test(c)?'Text the group':'Send to WhatsApp');a.href=waLink(m);a.target='_blank';a.rel='noopener';a.onclick=function(){track('hof_shared',{country:c,rank:p?p.rank:null})};d.appendChild(a)}
   else if(m.owner){d.appendChild(el('b',null,m.name+' isn’t on here yet.'));var b=el('button','btn gold','Put us in the Hall of Fame');b.type='button';
    b.onclick=function(){var i=el('input');i.maxLength=32;i.value=m.name==='Group chat league'?'':m.name;i.placeholder='Group name, e.g. Elm Park Residents';i.setAttribute('aria-label','Group name');
-    var note=el('p',null,'Your group name, player numbers and top nicknames will be public.'),go=el('button','btn gold','Add us');go.type='button';
+    var note=el('p',null,'Your group name, player numbers and top nicknames will be public. Keep it clean: rude names are blocked, and cheated scores get you removed.'),go=el('button','btn gold','Add us');go.type='button';
     go.onclick=function(){var n=i.value.trim();if(!n){note.textContent='Give your group a name first.';i.focus();return}go.disabled=true;
      api({action:'fame',code:m.code,on:true,name:n}).then(function(r){if(!r.ok){go.disabled=false;note.textContent=r.status===422?'That name isn’t allowed. Try another.':'Something went wrong. Try again.';return}track('hof_opt_in',{from:'hall'});load()})};
     b.replaceWith(i,note,go);i.focus()};d.appendChild(b)}

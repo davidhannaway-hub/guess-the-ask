@@ -623,7 +623,7 @@ Closest wins.</p>
       <div class="lgf" id="lgf">
       <label id="lgnamel">League name<input id="lgname" maxlength="32" autocomplete="off" enterkeyhint="next" placeholder="e.g. The Group Chat"></label>
       <label>Your name<input id="lgnick" maxlength="16" autocomplete="nickname" enterkeyhint="go" placeholder="What your mates call you"></label>
-      <label class="chk" id="lgfamel"><input type="checkbox" id="lgfame"><span>Put us in the public Hall of Fame. Our group name, numbers and top nicknames will be public.</span></label>
+      <label class="chk" id="lgfamel"><input type="checkbox" id="lgfame"><span>Put us in the public Hall of Fame. Our group name, numbers and top nicknames will be public. Rude names are blocked and cheated scores get us removed.</span></label>
       <div class="err" id="lgerr" aria-live="polite"></div>
       <button class="go" id="lgok" type="submit"></button>
       </div>
@@ -1252,7 +1252,7 @@ function lgFameControl(c,l){
  if(l.fame){const off=mk('button','lv','Take us out of the Hall of Fame');off.type='button';off.onclick=()=>{off.disabled=true;send(false,l.name,t=>{off.disabled=false;off.textContent=t})};c.appendChild(off);return}
  const b=mk('button','alt','\u{1F451} Put us in the Hall of Fame');b.type='button';
  b.onclick=()=>{const f=mk('div','famef'),i=mk('input');i.maxLength=32;i.value=/^Group chat league$/.test(l.name)?'':l.name;i.placeholder='Group name, e.g. Elm Park Residents';i.setAttribute('aria-label','Group name');
-  const p=mk('p','solo','Your group name, player numbers and top nicknames will be public.'),go=mk('button','go','Add us');go.type='button';
+  const p=mk('p','solo','Your group name, player numbers and top nicknames will be public. Rude names are blocked and cheated scores get you removed.'),go=mk('button','go','Add us');go.type='button';
   go.onclick=()=>{const n=i.value.trim();if(!n){p.textContent='Give your group a name first.';i.focus();return}go.disabled=true;send(true,n,t=>{go.disabled=false;p.textContent=t})};
   f.appendChild(i);f.appendChild(p);f.appendChild(go);b.replaceWith(f);i.focus()};
  c.appendChild(b)}
