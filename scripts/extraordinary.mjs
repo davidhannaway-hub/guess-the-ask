@@ -62,6 +62,7 @@ async function refill(bank, need) {
     const s = SEARCHES[(day + i) % SEARCHES.length];
     let rows; try { rows = await runActor('parseforge~luxuryestate-scraper', { searchUrl: `https://www.luxuryestate.com/${s}`, maxItems: 60 }); } catch (e) { log(`${s}: ${e.message}`); continue; }
     log(`${s}: ${rows.length} rows`);
+    if (rows[0] && !globalThis.__shown) { globalThis.__shown = 1; log('SAMPLE ' + JSON.stringify(rows[0]).slice(0, 2500)); }
     for (const o of rows) {
       const h = normalise(o); if (!h || have.has(h.id)) continue;
       const ok = [];
