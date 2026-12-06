@@ -1,27 +1,198 @@
-[13:45:39] ie: today's game already exists, left unchanged
-[13:45:39] ie: tomorrow's game already made
-[13:45:39] ie: day after tomorrow's game already made
-[13:45:39] uk: today's game already exists, left unchanged
-[13:45:39] uk: tomorrow's game already made
-[13:45:39] uk: day after tomorrow's game already made
-[13:45:39] ier: today's game already exists, left unchanged
-[13:45:39] ier: tomorrow's game already made
-[13:45:39] ier: day after tomorrow's game already made
-[13:45:39] ukr: today's game already exists, left unchanged
-[13:45:39] ukr: tomorrow's game already made
-[13:45:39] ukr: day after tomorrow's game already made
-[13:45:39] usc-nyc: today's game already exists, left unchanged
-[13:45:39] usc-nyc: tomorrow's game already made
-[13:45:39] usc-nyc: day after tomorrow's game already made
-[13:45:39] usc-sf: today's game already exists, left unchanged
-[13:45:39] usc-sf: tomorrow's game already made
-[13:45:39] usc-sf: day after tomorrow's game already made
-[13:45:39] usc-chicago: today's game already exists, left unchanged
-[13:45:39] usc-chicago: tomorrow's game already made
-[13:45:39] usc-chicago: day after tomorrow's game already made
-[13:45:39] usc-seattle: today's game already exists, left unchanged
-[13:45:39] usc-seattle: tomorrow's game already made
-[13:45:39] usc-seattle: day after tomorrow's game already made
-[13:45:39] usc-boston: today's game already exists, left unchanged
-[13:45:39] usc-boston: tomorrow's game already made
-[13:45:39] usc-boston: day after tomorrow's game already made
+[00:07:08] ie: today's game was made ahead, now promoted to latest
+[00:07:08] ie: tomorrow's game already made
+[00:07:09] started memo23~daft-ie-property-scraper run 1PeADpir6ldRjN7O8
+[00:11:01] memo23~daft-ie-property-scraper run 1PeADpir6ldRjN7O8 finished: SUCCEEDED
+[00:11:01] ie: 128 rows from Apify
+[00:11:01] ie: 43 usable new listings added to pool
+[00:11:01] ie: what the 128 rows were {"new":43,"already used":58,"other unusable":22,"already in pool":5}
+[00:11:01] ie: house types in the pull {"semi-d":29,"detached":64,"house":1,"terrace":14,"end of terrace":6,"townhouse":3,"houses":7,"new homes":4}
+[00:11:04] not the front of the house (0.09) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRod2VzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6ImFcL2VcL2FlYmUyZjIwLTIwZjEtNGEzZC05YzZjLTZkYzk0OWNkMDQyZC5KUEVHIn0=?signature=8d82eb222851106ed61835a263200ec6e48c9402c520a48585ca8a5f6cf5a628
+[00:11:04] not the front of the house (0.22) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRod2VzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6IjhcLzJcLzgyY2QyMjcxLWE2ODgtNGVlNi1hM2UxLTI0ZTdjMDUwMjhiNy5KUEVHIn0=?signature=8ce44b16cfadead7d91465dfbc38f766ab34369503843bba1b01a3e131d0a808
+[00:11:05] not the front of the house (0.12) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRoZWFzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6IjNcLzJcLzMyNTA4MGM2LWY2YmYtNGY0NC1iOTJjLTUwMTI3NGM3YmEyZi5KUEVHIn0=?signature=cb0dbd14d552e32501d752b30f4a34e99c5f6b2eeaa6012fc69ae2f9b240d6af
+[00:11:05] not the front of the house (0.09) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRoZWFzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6IjdcLzdcLzc3OWNlM2UxLWVhMjMtNDVkZi05NGIxLTY2NTU3YzNiYTkwZS5KUEVHIn0=?signature=27bd26c809f6a1dac0c2dd21ae48b0d3f304fc2b632c9264852e910149c13545
+[00:11:06] not the front of the house (0.12) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRoZWFzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6IjJcL2RcLzJkNjBiNzBmLWFkZTYtNDkzNC05ZTI0LTg3MTQ3YTFhOWIwZC5KUEVHIn0=?signature=2ea21f6e119c4a0b3382b3971f26ae6cd24946a4b468e10983a5fe1e8d7c20d9
+[00:11:06] not the front of the house (0.06) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRod2VzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6ImFcLzNcL2EzOGQ0ZGJlLTcyMzEtNDc4Ni05MzdiLTAzM2Q0ZTEyNjAxOC5KUEVHIn0=?signature=45e7fc59e42bdf6ecde07ad9c57989b0afdfd421697f0f94b3c8c77d7a100a48
+[00:11:06] not the front of the house (0.06) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRoZWFzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6ImNcL2VcL2NlY2M4ZjQzLTY0MDgtNDI4ZS1iOWY4LTMyMjA3MDcwYzZhZC5KUEVHIn0=?signature=28a318ec37b130f846a3a1e10b4c6d679d0ae42cf6b5846fe5cdbe0d6c8494ee
+[00:11:07] not the front of the house (0.04) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRoZWFzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6ImNcLzlcL2M5ZjlhZjBkLWYwMzMtNDIyNC04OGIxLWRhOTFjNTdmMTIxNy5KUEVHIn0=?signature=70f0f6baaef64964cb31bc7bd198da38ee903a446db2964e8a6b3681eb20cea0
+[00:11:07] not the front of the house (0.07) https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRoZWFzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMi12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjcyMCwiaGVpZ2h0Ijo0ODB9fSwib3V0cHV0Rm9ybWF0IjoianBlZyIsImtleSI6IjZcL2JcLzZiZmE2ZjY5LTU0ZWMtNDJkOS1hYjkwLTFhM2Y3MzM1MzFkZS5KUEVHIn0=?signature=4772c7b03c0b87f59a0ae0f16345ca9ddb33b38d873876b256f42ea90082a9ce
+[00:11:07] ie: no outside photo for 6736401 (157 Roseberry Hill, Roseberry, Newbridge, Co. Kildare, W12ED32), skipped
+[00:11:09] ie: game No. 30 for 2026-12-08 written (made ahead), 51 left in pool
+[00:11:09]   Raheen, Co. Limerick · 5 bed semi-detached house · 410000 · You'll love it. Your survey won't.
+[00:11:09]   Taylors Hill, Galway · 5 bed detached house · 1400000 · Viewing on Saturday. Twenty couples, one stairs.
+[00:11:09]   Tramore, Co. Waterford · 3 bed semi-detached house · 360000 · A house. With walls. The agent is thrilled.
+[00:11:09]   Slieverue, Co. Kilkenny · 4 bed semi-detached house · 450000 · In the sweet spot between nice and a bit too far out.
+[00:11:09]   Dunshaughlin, Co. Meath · 5 bed detached house · 730000 · There's a lot of house here. There's a lot of price too.
+[00:11:09]   Beaufort, Co. Kerry · 3 bed detached house · 325000 · Every house on the street looks the same. Learn your door colour.
+[00:11:09]   Newbridge, Co. Kildare · 4 bed detached house · 600000 · The neighbours have been waiting to see who buys it.
+[00:11:09] uk: today's game was made ahead, now promoted to latest
+[00:11:09] uk: tomorrow's game already made
+[00:11:09] started khadinakbar~rightmove-all-in-one-scraper run tPiy3fKpOGRJXQzAI
+[00:11:09] started khadinakbar~rightmove-all-in-one-scraper run XkHsMtXATLTFIaioq
+[00:11:59] khadinakbar~rightmove-all-in-one-scraper run tPiy3fKpOGRJXQzAI finished: SUCCEEDED
+[00:11:59] khadinakbar~rightmove-all-in-one-scraper run XkHsMtXATLTFIaioq finished: SUCCEEDED
+[00:11:59] uk: 30 rows from Apify
+[00:11:59] uk: 21 usable new listings added to pool
+[00:11:59] uk: what the 30 rows were {"new":21,"bad type apartment":5,"bad type flat":2,"bad type park home":1,"bad type maisonette":1}
+[00:11:59] uk: house types in the pull {"semi-detached":9,"detached":3,"apartment":5,"terraced":5,"detached bungalow":1,"end of terrace":3,"flat":2,"park home":1,"maisonette":1}
+[00:12:00] not the front of the house (0.40) https://media.rightmove.co.uk/property-photo/22e6c4b8a/92305803/22e6c4b8aa4b7b7162af07e8644646f6.jpeg
+[00:12:01] not the front of the house (0.17) https://media.rightmove.co.uk/property-photo/8a80f2b4c/92305803/8a80f2b4c8fe2b1a2f0c4c0599528783.jpeg
+[00:12:01] not the front of the house (0.03) https://media.rightmove.co.uk/property-photo/e36687c2a/92305803/e36687c2a68ece29727353a4430a8d27.jpeg
+[00:12:02] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/0dab019b4/92305803/0dab019b433195404c9abfb7f187ba11.jpeg
+[00:12:03] 92305803: area district from the map: Lambridge
+[00:12:04] not the front of the house (0.39) https://media.rightmove.co.uk/property-photo/ef6758479/93701592/ef6758479bf86d5820732e05d14af3c1.png
+[00:12:04] not the front of the house (0.12) https://media.rightmove.co.uk/property-photo/5ba7ba114/93701592/5ba7ba114b922b5058de5e9aa913e6f6.jpeg
+[00:12:04] not the front of the house (0.14) https://media.rightmove.co.uk/property-photo/735432332/93701592/735432332d837d4df648bd3f2f93681b.jpeg
+[00:12:05] not the front of the house (0.12) https://media.rightmove.co.uk/property-photo/2f378e2f1/93701592/2f378e2f1dc180a9f00c55b57b3eb727.png
+[00:12:06] not the front of the house (0.14) https://media.rightmove.co.uk/property-photo/94bf96455/93701592/94bf964550df861d2b582f0a4312642d.png
+[00:12:06] not the front of the house (0.12) https://media.rightmove.co.uk/property-photo/c0663c3c4/93701592/c0663c3c41081c3276cfe609b6547fa3.png
+[00:12:07] not the front of the house (0.13) https://media.rightmove.co.uk/property-photo/f9fb8808a/93701592/f9fb8808a95e838180101e88385245d9.png
+[00:12:07] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/3927c546b/93701592/3927c546bf20b6259f093959ad566332.png
+[00:12:08] not the front of the house (0.19) https://media.rightmove.co.uk/property-photo/b88f7316c/93701592/b88f7316ced74909d1212d13eee98b6b.png
+[00:12:08] not the front of the house (0.13) https://media.rightmove.co.uk/property-photo/658d839e3/93701592/658d839e3ba5902e7ec458a04e5882fc.png
+[00:12:08] uk: no outside photo for 93701592 (Royal Gardens, Bothwell, Glasgow), skipped
+[00:12:10] 95990577: area district from the map: Downend and Bromley Heath
+[00:12:11] not the front of the house (0.14) https://media.rightmove.co.uk/property-photo/1343e2e8d/96169230/1343e2e8d7b3e7e5a3fd8623b772e7aa.jpeg
+[00:12:11] uk: game No. 30 for 2026-12-08 written (made ahead), 260 left in pool
+[00:12:11]   Norwich, Norfolk · 3 bed semi-detached house · 230000 · Bring a tape measure and low expectations.
+[00:12:11]   Lambridge, Bath · 5 bed detached house · 1025000 · The listing says "unique". So will the survey.
+[00:12:11]   Thornhill, Cardiff · 2 bed end-of-terrace house · 250000 · The description is longer than the house.
+[00:12:11]   Cullompton, Devon · 3 bed detached house · 384995 · The open day will be busy. Bring elbows.
+[00:12:11]   Downend and Bromley Heath, Bristol · 5 bed semi-detached house · 600000 · It has a story. Ask the neighbours, they'll tell you.
+[00:12:11]   Helston, Cornwall · 2 bed terraced house · 255000 · Photographed on the only sunny day of the year.
+[00:12:11]   Clarkston, Glasgow · 2 bed terraced house · 210000 · The photos were taken at golden hour. So was the price.
+[00:12:11] ier: today's game was made ahead, now promoted to latest
+[00:12:11] ier: tomorrow's game already made
+[00:12:12]   skip photo 0 (0.08, a company logo or advert)
+[00:12:12]   skip photo 2 (0.14, a photo of a hallway or corridor)
+[00:12:14]   skip photo 6 (0.30, a photo of a bedroom with a bed)
+[00:12:14]   skip photo 7 (0.17, a photo of a bedroom with a bed)
+[00:12:15]   skip photo 8 (0.29, a photo of a bedroom with a bed)
+[00:12:15]   photo 1: #1 0.97 a photo of a garden behind a house
+[00:12:15]   photo 2: #3 0.94 a photo of a modern kitchen
+[00:12:15]   photo 3: #4 0.95 a photo of a stylish living room
+[00:12:18]   skip photo 4 (0.12, a photo of a bedroom with a bed)
+[00:12:19]   skip photo 5 (0.07, a photo of a bedroom with a bed)
+[00:12:19]   skip photo 6 (0.01, a photo of a bathroom with a toilet)
+[00:12:20]   skip photo 7 (0.31, a photo of a bedroom with a bed)
+[00:12:21]   skip photo 8 (0.02, a photo of a shower or bath)
+[00:12:21]   photo 1: #0 0.96 a photo of a period house exterior
+[00:12:21]   photo 2: #1 0.95 a photo of a bright spacious living room with a sofa
+[00:12:21]   photo 3: #2 0.79 a photo of a modern kitchen
+[00:12:22]   skip photo 2 (0.05, a photo of a bathroom with a toilet)
+[00:12:22]   skip photo 4 (0.15, a photo of a bedroom with a bed)
+[00:12:24]   skip photo 6 (0.11, a photo of a bedroom with a bed)
+[00:12:24]   photo 1: #1 0.92 a photo of a bright spacious living room with a sofa
+[00:12:24]   photo 2: #0 0.91 a photo of a bright spacious living room with a sofa
+[00:12:24]   photo 3: #3 0.92 a photo of a dining room with a table
+[00:12:26]   photo 1: #0 0.95 a photo of an apartment building exterior
+[00:12:26]   photo 2: #1 0.92 a photo of an apartment building exterior
+[00:12:26]   photo 3: #2 0.63 a photo of a stylish living room
+[00:12:29]   skip photo 4 (0.06, a photo of a bathroom with a toilet)
+[00:12:30]   skip photo 5 (0.27, a photo of a bedroom with a bed)
+[00:12:30]   skip photo 6 (0.42, a photo of an empty room with nothing in it)
+[00:12:31]   skip photo 7 (0.08, a photo of a bedroom with a bed)
+[00:12:31]   photo 1: #2 0.96 a photo of a bright spacious living room with a sofa
+[00:12:31]   photo 2: #0 0.94 a photo of a period house exterior
+[00:12:31]   photo 3: #1 0.83 a photo of a modern kitchen
+[00:12:33]   skip photo 2 (0.02, a photo of a bathroom with a toilet)
+[00:12:33]   skip photo 3 (0.02, a photo of a bathroom with a toilet)
+[00:12:33]   skip photo 4 (0.17, a photo of a bedroom with a bed)
+[00:12:34]   skip photo 5 (0.20, a photo of a bedroom with a bed)
+[00:12:34]   photo 1: #0 0.89 a photo of a bright spacious living room with a sofa
+[00:12:34]   photo 2: #1 0.80 a photo of a modern kitchen
+[00:12:37]   photo 1: #3 0.96 a photo of a modern kitchen
+[00:12:37]   photo 2: #0 0.88 a photo of an apartment building exterior
+[00:12:37]   photo 3: #1 0.96 a photo of a modern kitchen
+[00:12:37] ier: game No. 24 for 2026-12-08 written (made ahead), 40 left in pool
+[00:12:37]   Ferrybank, Co. Waterford · 3 bed house · 1800 · WiFi included. Reaches the kitchen.
+[00:12:37]   Sligo, Co. Sligo · 3 bed house · 1800 · Good luck at the viewing. You'll need it.
+[00:12:37]   Ballyvolane, Co. Cork · 3 bed apartment · 2200 · The 'utility room' is a press.
+[00:12:37]   Sandymount Avenue
+Dublin 4, Dublin City · 4 bed house · 9950 · Three hundred applications by lunch.
+[00:12:37]   Athlone, Co. Westmeath · 3 bed house · 2000 · Some lucky tenant is already packing.
+[00:12:37]   Taylor's Hill, Co. Galway · 2 bed apartment · 2300 · Viewings strictly by queue down the street.
+[00:12:37]   Sandyford, Dublin 18 · 3 bed apartment · 3300 · The window doesn't open. It's a feature.
+[00:12:37] ukr: today's game was made ahead, now promoted to latest
+[00:12:37] ukr: tomorrow's game already made
+[00:12:37] started khadinakbar~rightmove-all-in-one-scraper run erLnNtQYvb0rrNreI
+[00:12:37] started khadinakbar~rightmove-all-in-one-scraper run Hqxs3hWjP01hGdh2o
+[00:12:47] khadinakbar~rightmove-all-in-one-scraper run erLnNtQYvb0rrNreI finished: SUCCEEDED
+[00:13:28] khadinakbar~rightmove-all-in-one-scraper run Hqxs3hWjP01hGdh2o finished: SUCCEEDED
+[00:13:28] ukr: 24 rows from Apify
+[00:13:28] ukr: 18 usable new listings added to pool
+[00:13:28] ukr: what the 24 rows were {"new":18,"other unusable":4,"bad type studio":1,"bad type flat":1}
+[00:13:28] ukr: house types in the pull {"apartment":4,"terraced":5,"house":3,"semi-detached":4,"studio":1,"flat":4,"detached":2,"end of terrace":1}
+[00:13:28] ukr: why listings were kept or skipped {"ok":18,"other":4,"few photos":2}
+[00:13:28] ukr: rows by seller type {"PER_MONTH":24}
+[00:13:28]   skip photo 1 (0.15, a photo of a bedroom with a bed)
+[00:13:29]   skip photo 2 (0.24, a photo of a bedroom with a bed)
+[00:13:29]   skip photo 3 (0.40, a photo of a bedroom with a bed)
+[00:13:29]   skip photo 4 (0.49, a photo of a bedroom with a bed)
+[00:13:30]   skip photo 5 (0.26, a photo of a bedroom with a bed)
+[00:13:30]   skip photo 7 (0.17, a photo of a bathroom with a toilet)
+[00:13:31]   skip photo 8 (0.49, a photo of a bedroom with a bed)
+[00:13:31]   skip photo 9 (0.39, a photo of a bedroom with a bed)
+[00:13:31]   skip photo 10 (0.49, a photo of a bedroom with a bed)
+[00:13:32]   photo 1: #0 0.97 a photo of a bright spacious living room with a sofa
+[00:13:32]   photo 2: #6 0.53 a photo of a bright spacious living room with a sofa
+[00:13:32]   photo 3: #11 0.88 a photo of a modern kitchen
+[00:13:32] 95415345: area district from the map: Odd Down
+[00:13:34]   photo 1: #2 0.97 a photo of a bright spacious living room with a sofa
+[00:13:34]   photo 2: #0 0.95 a photo of a bright spacious living room with a sofa
+[00:13:34]   photo 3: #1 0.96 a photo of a bright spacious living room with a sofa
+[00:13:35]   photo 1: #0 0.99 a photo of a garden behind a house
+[00:13:35]   photo 2: #1 0.96 a photo of a garden behind a house
+[00:13:35]   photo 3: #2 0.77 a photo of a garden behind a house
+[00:13:37]   skip photo 3 (0.05, a photo of a bathroom with a toilet)
+[00:13:37]   skip photo 4 (0.09, a photo of a bedroom with a bed)
+[00:13:38]   skip photo 6 (0.03, a photo of a bathroom with a toilet)
+[00:13:38]   skip photo 7 (0.14, a photo of a bedroom with a bed)
+[00:13:38]   skip photo 8 (0.31, a photo of a bedroom with a bed)
+[00:13:39]   skip photo 9 (0.41, a photo of a bedroom with a bed)
+[00:13:39]   skip photo 10 (0.10, a photo of a bedroom with a bed)
+[00:13:39]   skip photo 11 (0.06, a photo of a bedroom with a bed)
+[00:13:39]   photo 1: #0 0.94 a photo of a period house exterior
+[00:13:39]   photo 2: #1 0.68 a photo of a bright spacious living room with a sofa
+[00:13:39]   photo 3: #2 0.91 a photo of a modern kitchen
+[00:13:40] 94666332: area district from the map: Donnington
+[00:13:42]   photo 1: #0 0.97 a photo of a period house exterior
+[00:13:42]   photo 2: #1 0.95 a photo of a bright spacious living room with a sofa
+[00:13:42]   photo 3: #2 0.95 a photo of a bright spacious living room with a sofa
+[00:13:42] 96098670: area district from the map: Headingley
+[00:13:42]   skip photo 0 (0.27, a photo of a bedroom with a bed)
+[00:13:43]   skip photo 3 (0.41, a photo of a bedroom with a bed)
+[00:13:44]   skip photo 5 (0.26, a photo of a bedroom with a bed)
+[00:13:45]   skip photo 6 (0.06, a photo of a shower or bath)
+[00:13:45]   skip photo 7 (0.47, a photo of a bedroom with a bed)
+[00:13:45]   skip photo 8 (0.20, a dark blurry photo)
+[00:13:46]   photo 1: #4 0.97 a photo of a bright spacious living room with a sofa
+[00:13:46]   photo 2: #1 0.95 a photo of a modern kitchen
+[00:13:46]   photo 3: #2 0.96 a photo of a stylish living room
+[00:13:46] 96103647: area district from the map: Broomhill
+[00:13:48]   photo 1: #1 0.98 a photo of a bright spacious living room with a sofa
+[00:13:49]   photo 2: #0 0.96 a photo of a bright spacious living room with a sofa
+[00:13:49]   photo 3: #2 0.85 a photo of a bright spacious living room with a sofa
+[00:13:49] 95456568: area district from the map: Cavern Quarter
+[00:13:49] ukr: game No. 24 for 2026-12-08 written (made ahead), 156 left in pool
+[00:13:49]   Odd Down, Bath · 6 bed house · 4350 · Gone by Tuesday. It's Monday.
+[00:13:49]   Knightsbridge, Kensington · 2 bed apartment · 9533 · The cooker is older than the tenant.
+[00:13:49]   Kensington, London · 1 bed apartment · 2750 · Cosy. Like a lift.
+[00:13:49]   Donnington, Oxford · 6 bed semi-detached house · 3900 · The landlord will 'get back to you'.
+[00:13:49]   Headingley, Leeds · 1 bed apartment · 925 · Every cupboard door sticks.
+[00:13:49]   Broomhill, Glasgow · 2 bed apartment · 1690 · Rent review: every Tuesday.
+[00:13:49]   Cavern Quarter, Liverpool · 2 bed apartment · 980 · The wide-angle lens is doing the heavy lifting.
+[00:13:49] usc-nyc: today's game already exists, left unchanged
+[00:13:49] usc-nyc: tomorrow's game already made
+[00:13:49] usc-nyc: day after tomorrow's game already made
+[00:13:49] usc-sf: today's game already exists, left unchanged
+[00:13:49] usc-sf: tomorrow's game already made
+[00:13:49] usc-sf: day after tomorrow's game already made
+[00:13:49] usc-chicago: today's game already exists, left unchanged
+[00:13:49] usc-chicago: tomorrow's game already made
+[00:13:49] usc-chicago: day after tomorrow's game already made
+[00:13:49] usc-seattle: today's game already exists, left unchanged
+[00:13:49] usc-seattle: tomorrow's game already made
+[00:13:49] usc-seattle: day after tomorrow's game already made
+[00:13:49] usc-boston: today's game already exists, left unchanged
+[00:13:49] usc-boston: tomorrow's game already made
+[00:13:49] usc-boston: day after tomorrow's game already made

@@ -1,147 +1,182 @@
 {
  "country": "ie",
- "date": "2026-12-05",
- "day": 27,
+ "date": "2026-12-06",
+ "day": 28,
  "v": 3,
  "houses": [
   {
-   "id": "6726109",
-   "img": "img/ie/2026-12-05-6726109.jpg",
-   "title": "4 bed detached house",
-   "area": "Passage West, Co. Cork",
+   "id": "direct-f27b93f4526b8baa",
+   "img": "img/ie/2026-12-06/direct-f27b93f4526b8baa-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-06/direct-f27b93f4526b8baa-1.jpg",
+    "img/ie/2026-12-06/direct-f27b93f4526b8baa-2.jpg",
+    "img/ie/2026-12-06/direct-f27b93f4526b8baa-3.jpg"
+   ],
+   "title": "4 bed terraced townhouse",
+   "area": "Mountmellick, Co. Laois",
    "facts": [
-    "150 m²",
+    "245 m²",
     "4 bed",
-    "3 bath"
+    "2 bath"
    ],
-   "ber": "B3",
+   "ber": "E",
    "el": "BER",
-   "ask": 560000,
-   "mat": "pebble",
-   "door": "#5B3A2E",
-   "blurb": "PROPERTY IS OPEN FOR VIEWING 11 - 12PM SATURDAY 28th NOVENBER *** DAN HOWARD & CO.",
-   "tr": "Absolutely immaculate. Don't touch anything.",
-   "src": "Dan Howard & Co. Ltd",
-   "url": "https://www.daft.ie/for-sale/3-avondale-mews-passage-west-passage-west-co-cork/6726109"
-  },
-  {
-   "id": "6655104",
-   "img": "img/ie/2026-12-05-6655104.jpg",
-   "title": "3 bed end-of-terrace house",
-   "area": "Bunratty, Co. Clare",
-   "facts": [
-    "100 m²",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 245000,
-   "mat": "white",
-   "door": "#D4A017",
-   "blurb": "Please note this property is subject to a planning condition in relation to short term letting as such it may only be suitable for a cash buyer or…",
-   "tr": "The doorbell plays a tune. You'll learn to hate it.",
-   "src": "Quinn Property Management",
-   "url": "https://www.daft.ie/for-sale/28-bunratty-castle-gardens-bunratty-co-clare/6655104"
-  },
-  {
-   "id": "6620930",
-   "img": "img/ie/2026-12-05-6620930.jpg",
-   "title": "4 bed semi-detached house",
-   "area": "Limerick, Co. Limerick",
-   "facts": [
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "B",
-   "el": "BER",
-   "ask": 475000,
+   "ask": 210000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "Number 47 is situated in a quiet cul-de-sac, overlooking a beautifully landscaped green area, offering peace and tranquility just off the…",
-   "tr": "They knocked through a wall. Hope it wasn't that one.",
-   "src": "GVM Auctioneers - Limerick",
-   "url": "https://www.daft.ie/for-sale/47-cairnsfort-golf-links-road-limerick-co-limerick/6620930"
+   "blurb": "original cut-stone façade (underneath the pebble-dash)",
+   "tr": "The house has a period costume under its sensible coat.",
+   "src": "Matt Dunne & Associates",
+   "url": "https://mattdunne.ie/property/parnell-street-mountmellick/"
   },
   {
-   "id": "6673997",
-   "img": "img/ie/2026-12-05-6673997.jpg",
-   "title": "3 bed detached house",
-   "area": "Castleinch, Co. Kilkenny",
+   "id": "direct-0e00f58e4b326dac",
+   "img": "img/ie/2026-12-06/direct-0e00f58e4b326dac-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-06/direct-0e00f58e4b326dac-1.jpg",
+    "img/ie/2026-12-06/direct-0e00f58e4b326dac-2.jpg",
+    "img/ie/2026-12-06/direct-0e00f58e4b326dac-3.jpg"
+   ],
+   "title": "4 bed detached house",
+   "area": "Shrule, Co. Mayo",
    "facts": [
-    "1015 m²",
-    "3 bed",
+    "209 m²",
+    "4 bed",
+    "3 bath"
+   ],
+   "ber": "C2",
+   "el": "BER",
+   "ask": 450000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "sunroom which comes with wrap around windows & doors to rear gardens",
+   "tr": "The weather app has been replaced by slowly turning your head.",
+   "src": "Michelle Burke Auctioneers",
+   "url": "https://michelleburke.ie/property/woodpark-shrule-co-mayo-h91-kpw0/"
+  },
+  {
+   "id": "direct-0e4c3f35b0195628",
+   "img": "img/ie/2026-12-06/direct-0e4c3f35b0195628-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-06/direct-0e4c3f35b0195628-1.jpg",
+    "img/ie/2026-12-06/direct-0e4c3f35b0195628-2.jpg",
+    "img/ie/2026-12-06/direct-0e4c3f35b0195628-3.jpg"
+   ],
+   "title": "2 bed detached house",
+   "area": "Tinahely, Co. Wicklow",
+   "facts": [
+    "76 m²",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "C2",
+   "el": "BER",
+   "ask": 380000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "a vaulted ceiling, solid-fuel stove and a large statement window",
+   "tr": "The window’s statement is that it doesn’t need a television competing with it.",
+   "src": "Quinn Property",
+   "url": "https://www.quinnproperty.ie/property/drummin-ballinglen-tinahely-co-wicklow-y14-y710/"
+  },
+  {
+   "id": "direct-5e508b0ff33215ab",
+   "img": "img/ie/2026-12-06/direct-5e508b0ff33215ab-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-06/direct-5e508b0ff33215ab-1.jpg",
+    "img/ie/2026-12-06/direct-5e508b0ff33215ab-2.jpg",
+    "img/ie/2026-12-06/direct-5e508b0ff33215ab-3.jpg"
+   ],
+   "title": "4 bed detached house",
+   "area": "Glasheen, Cork",
+   "facts": [
+    "192 m²",
+    "4 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 650000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "modern shaker kitchen with fitted floor & eye level units",
+   "tr": "There are enough cupboards for a whole second set of mugs you don’t let guests use.",
+   "src": "Barry Auctioneers",
+   "url": "https://www.barryauctioneers.ie/property/applewood-croaghta-park-glasheen-cork-t12p2fa/"
+  },
+  {
+   "id": "direct-facc0927ed2867b1",
+   "img": "img/ie/2026-12-06/direct-facc0927ed2867b1-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-06/direct-facc0927ed2867b1-1.jpg",
+    "img/ie/2026-12-06/direct-facc0927ed2867b1-2.jpg",
+    "img/ie/2026-12-06/direct-facc0927ed2867b1-3.jpg"
+   ],
+   "title": "2 bed cottage",
+   "area": "Baltinglass, Co. Wicklow",
+   "facts": [
+    "54 m²",
+    "2 bed",
     "1 bath"
    ],
    "ber": "F",
    "el": "BER",
-   "ask": 350000,
-   "mat": "red",
-   "door": "#1B3A5C",
-   "blurb": "Essential Features • A turnkey property oozing with character and potential, often BER Certs are not fair to older houses, ask your engineer.",
-   "tr": "The radiators are mostly for show.",
-   "src": "Fran Grincell Properties",
-   "url": "https://www.daft.ie/for-sale/castleinch-co-kilkenny-castleinch-co-kilkenny/6673997"
+   "ask": 225000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "offers an abundance of potential for further development",
+   "tr": "You’ll open the floor plan and immediately start drawing on it with your finger.",
+   "src": "Nugent Auctioneers",
+   "url": "https://nugents.ie/home/deerpark-baltinglass-w91k767/"
   },
   {
-   "id": "6612335",
-   "img": "img/ie/2026-12-05-6612335.jpg",
-   "title": "4 bed detached house",
-   "area": "Claremorris, Co. Mayo",
-   "facts": [
-    "124 m²",
-    "4 bed",
-    "2 bath"
+   "id": "direct-478abfdc6733f036",
+   "img": "img/ie/2026-12-06/direct-478abfdc6733f036-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-06/direct-478abfdc6733f036-1.jpg",
+    "img/ie/2026-12-06/direct-478abfdc6733f036-2.jpg",
+    "img/ie/2026-12-06/direct-478abfdc6733f036-3.jpg"
    ],
-   "ber": "C",
+   "title": "4 bed detached bungalow",
+   "area": "Whiterock South, Co. Wexford",
+   "facts": [
+    "181 m²",
+    "4 bed"
+   ],
+   "ber": "",
    "el": "BER",
    "ask": 595000,
-   "mat": "mixed",
+   "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "A charming farmhouse set within about 18 acres of mature grounds, offering superb character and privacy.",
-   "tr": "It's got wow factor. The wow is the price.",
-   "src": "Savills",
-   "url": "https://www.daft.ie/for-sale/crosseast-house-cross-claremorris-co-mayo/6612335"
+   "blurb": "Spectacular panoramic views of Wexford Town, Harbour and Bay",
+   "tr": "Guests will get halfway through a sentence, spot a boat, and forget what they were saying.",
+   "src": "Kehoe & Associates",
+   "url": "https://kehoeproperty.com/property/ard-gaoithe-whiterock-south-wexford/"
   },
   {
-   "id": "6721485",
-   "img": "img/ie/2026-12-05-6721485.jpg",
-   "title": "3 bed semi-detached house",
-   "area": "Renmore, Galway",
+   "id": "direct-ab85a0568bddbd12",
+   "img": "img/ie/2026-12-06/direct-ab85a0568bddbd12-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-06/direct-ab85a0568bddbd12-1.jpg",
+    "img/ie/2026-12-06/direct-ab85a0568bddbd12-2.jpg",
+    "img/ie/2026-12-06/direct-ab85a0568bddbd12-3.jpg"
+   ],
+   "title": "4 bed detached house",
+   "area": "Barna, Co. Galway",
    "facts": [
-    "92 m²",
-    "3 bed",
+    "138 m²",
+    "4 bed",
     "2 bath"
    ],
    "ber": "C",
    "el": "BER",
-   "ask": 385000,
-   "mat": "white",
-   "door": "#2E6B4E",
-   "blurb": "While the property is in need of some modernisation, it offers a solid foundation and excellent scope for refurbishment, allowing prospective…",
-   "tr": "The kitchen is older than you.",
-   "src": "DNG Leonard & Heaslip",
-   "url": "https://www.daft.ie/for-sale/5-lakeshore-drive-renmore-galway/6721485"
-  },
-  {
-   "id": "6730125",
-   "img": "img/ie/2026-12-05-6730125.jpg",
-   "title": "4 bed detached house",
-   "area": "Kilbride Lane, Co. Wicklow",
-   "facts": [
-    "131 m²",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "B",
-   "el": "BER",
-   "ask": 735000,
-   "mat": "pebble",
-   "door": "#8C1C13",
-   "blurb": "Garrett O Bric Property Advisors proudly present this exceptional four bed detached family residence.",
-   "tr": "Every shelf was put up by someone confident.",
-   "src": "Garrett O’Bric Property Advisors",
-   "url": "https://www.daft.ie/for-sale/4-herberton-kilbride-lane-co-wicklow/6730125"
+   "ask": 695000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "a southerly aspect to the rear and excellent privacy",
+   "tr": "You can chase the sun round the garden in your slippers without an audience.",
+   "src": "Mullery Auctioneers",
+   "url": "https://www.mulleryauctioneers.ie/property/118-creagan-barna-galway/"
   }
  ]
 }

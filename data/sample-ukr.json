@@ -1,209 +1,193 @@
 [
  {
-  "id": "95456568",
-  "url": "https://www.rightmove.co.uk/properties/95456568",
+  "id": "96178176",
+  "url": "https://www.rightmove.co.uk/properties/96178176",
   "channel": "RENT",
-  "propertyTitle": "2 bedroom apartment",
-  "displayAddress": "X Building, Bixteth Street",
-  "postcode": "L3 9BA",
-  "outcode": "L3",
-  "price": 980,
+  "propertyTitle": "1 bedroom apartment",
+  "displayAddress": "Wellsway",
+  "postcode": "BA2 4QL",
+  "outcode": "BA2",
+  "price": 1250,
   "priceCurrency": "GBP",
   "priceFrequency": "PER_MONTH",
-  "priceDisplay": "£980 pcm",
+  "priceDisplay": "£1,250 pcm",
   "priceQualifier": null,
   "propertyType": "Apartment",
   "propertySubType": "Apartment",
-  "bedrooms": 2,
-  "bathrooms": 2,
-  "tenure": null,
-  "sizeSqFt": null,
-  "latitude": 53.410099,
-  "longitude": -2.992941,
-  "listingStatus": "AVAILABLE",
-  "listedDate": "2026-11-13",
-  "listingUpdateReason": "new",
-  "listingUpdateDate": "2026-11-13T15:29:06Z",
-  "addedOrReduced": "Added on 13/11/2026",
-  "availableFrom": "2026-11-12T00:00:00Z",
-  "soldDate": null,
-  "description": "Available Now!\n\nTo Let is this spacious, two bedroom apartment situated on the third floor. This well presented property is ideally located within the Business District of Liverpool City Centre which provides convenient access to many local amenities including Moorfields train station, L1 Shopping centre and many bars and restaurants located on the increasingly popular Castle Street.\n\nThe accommodation briefly comprises: Entrance Hall, Open Plan Living/Dining room, Fully Fitted Kitchen, Two Double Bedrooms with an En-Suite to the Master Bedroom and a further Main Bathroom.\nThis development is serviced by a lift to all floors.\n\nCall us now to arrange a viewing on  !",
-  "keyFeatures": [
-   "Available Now!",
-   "Perfect Location",
-   "Two Bedroom Apartment",
-   "No Parking",
-   "EPC - B",
-   "Council Tax Band - D",
-   "Deposit Payable - £1148"
-  ],
-  "images": [
-   "https://media.rightmove.co.uk/property-photo/d355409cd/95456568/d355409cd0ecd07dbdaa311010c66879.jpeg",
-   "https://media.rightmove.co.uk/property-photo/dec3807c5/95456568/dec3807c55515ed4e89bbd2e9aecc59d.jpeg",
-   "https://media.rightmove.co.uk/property-photo/abdcbf1ad/95456568/abdcbf1adb4cca47a27c9a4a5e22e42b.png",
-   "https://media.rightmove.co.uk/property-photo/58e5dd9a9/95456568/58e5dd9a9e219b412f5ec7751ce0f15f.jpeg",
-   "https://media.rightmove.co.uk/property-photo/18a180c93/95456568/18a180c9396f2bb822fdbe11b0706209.jpeg",
-   "https://media.rightmove.co.uk/property-photo/74c386903/95456568/74c386903b0cf7c634b81c7e89095688.jpeg",
-   "https://media.rightmove.co.uk/property-photo/6b1d97ca3/95456568/6b1d97ca301d16256f53cf2fcd1de6be.jpeg",
-   "https://media.rightmove.co.uk/property-photo/fe0e49c16/95456568/fe0e49c165dc8c2bb16d88d873548b24.jpeg",
-   "https://media.rightmove.co.uk/property-photo/3edeaca4e/95456568/3edeaca4ed1ef4757efde00f214c21ca.jpeg",
-   "https://media.rightmove.co.uk/property-photo/c6c03344d/95456568/c6c03344dfb79691f9734fd96195a0ec.jpeg"
-  ],
-  "floorplans": [],
-  "imageCount": 10,
-  "floorplanCount": 0,
-  "isPremiumListing": true,
-  "isFeaturedListing": true,
-  "isAuction": false,
-  "isNewHome": false,
-  "isStudent": false,
-  "agentName": "City Residential, Liverpool",
-  "agentBranchName": "Liverpool",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/City-Residential/Liverpool-12039.html",
-  "agentLogoUrl": null,
-  "agentPhone": "0151 453 4297",
-  "councilTaxBand": "D",
-  "councilTaxIncluded": false,
-  "nearestStations": [
-   {
-    "name": "Moorfields Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 0.18
-   },
-   {
-    "name": "James Street Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 0.36
-   },
-   {
-    "name": "Liverpool Central Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 0.68
-   }
-  ],
-  "brochures": [
-   {
-    "caption": "X Building, Bixteth Street ",
-    "url": "https://media.rightmove.co.uk/property-brochure/b12b368e8/95456568/b12b368e8f31c4add1bb5cc0ffb022ec.pdf"
-   },
-   {
-    "caption": "Brochure",
-    "url": "https://www.vebra.com/details/property/35057872"
-   }
-  ],
-  "epcGraphUrls": [
-   "https://media.rightmove.co.uk/property-epc/e3ef0df8d/95456568/e3ef0df8db37fbcf6591f95eaeb2977b.png",
-   "https://media.rightmove.co.uk/property-epc/8508659af/95456568/8508659afe1028d63babf378ede0e8e1.png"
-  ],
-  "propertyFeatures": {
-   "parking": [
-    "No parking"
-   ]
-  },
-  "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/l3-9ba.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E813&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
-  "scrapedAt": "2026-12-05T00:13:12.746Z",
-  "_search": "Liverpool"
- },
- {
-  "id": "96163491",
-  "url": "https://www.rightmove.co.uk/properties/96163491",
-  "channel": "RENT",
-  "propertyTitle": "2 bedroom apartment",
-  "displayAddress": "Fenwick Street, Liverpool, Merseyside, L2",
-  "postcode": "L2 7NE",
-  "outcode": "L2",
-  "price": 1150,
-  "priceCurrency": "GBP",
-  "priceFrequency": "PER_MONTH",
-  "priceDisplay": "£1,150 pcm",
-  "priceQualifier": null,
-  "propertyType": "Apartment",
-  "propertySubType": "Apartment",
-  "bedrooms": 2,
+  "bedrooms": 1,
   "bathrooms": 1,
   "tenure": null,
   "sizeSqFt": null,
-  "latitude": 53.40518,
-  "longitude": -2.991395,
+  "latitude": 51.37431,
+  "longitude": -2.3663,
   "listingStatus": "AVAILABLE",
-  "listedDate": "2026-12-04T16:31:19Z",
+  "listedDate": "2026-12-05T13:01:49Z",
   "listingUpdateReason": "new",
-  "listingUpdateDate": "2026-12-04T16:37:08Z",
+  "listingUpdateDate": "2026-12-05T13:07:04Z",
   "addedOrReduced": "Added yesterday",
-  "availableFrom": "2026-12-14T00:00:00Z",
+  "availableFrom": "2027-01-11T00:00:00Z",
   "soldDate": null,
-  "description": "**AVAILABLE NOW**\n\nEPC C\nCouncil Tax Grade C\n\nIf you like a property that has high ceilings, bags of character and a real feeling of space then this is the property for you. Situated in the historic National Bank in the Business District in the heart of the City Centre close to shops, bars and restaurants. Available for immediate move in, the Landlord is happy to offer the apartment as furnished or unfurnished.\n\n\rIMPORTANT NOTE TO POTENTIAL PURCHASERS & TENANTS: We endeavour to make our particulars accurate and reliable, however, they do not constitute or form part of an offer or any contract and none is to be relied upon as statements of representation or fact. The services, systems and appliances listed in this specification have not been tested by us and no guarantee as to their operating ability or efficiency is given. All photographs and measurements have been taken as a guide only and are not precise. Floor plans where included are not to scale and accuracy is not guaranteed. If you require clarification or further information on any points, please contact us, especially if you are traveling some distance to view. POTENTIAL PURCHASERS: Fixtures and fittings other than those mentioned are to be agreed with the seller. POTENTIAL TENANTS: All properties are available for a minimum length of time, with the exception of short term accommodation. Please contact the branch for details. A security deposit of at least one month’s rent is required. Rent is to be paid one month in advance. It is the tenant’s responsibility to insure any personal possessions. Payment of all utilities including water rates or metered supply and Council Tax is the responsibility of the tenant in most cases.\n\nLIV220220/2",
-  "keyFeatures": [],
+  "description": "** Zero Deposit Guarantee Available **\nA well presented One Bedroom apartment located in the popular location of Wellsway, The property is close to local amenities including shops, cafe's and independent buisnesses.Close to bus routes and easy access to the City Centre.\n\nAvailable January Council Tax Band: B Holding Deposit: £288.00",
+  "keyFeatures": [
+   "Available January",
+   "GAS CENTRAL HEATING",
+   "CLOSE TO SHOPS",
+   "EASY ACCESS TO THE CITY"
+  ],
   "images": [
-   "https://media.rightmove.co.uk/property-photo/ec07e4fca/96163491/ec07e4fca42dd880831ce50de60858e7.jpeg",
-   "https://media.rightmove.co.uk/property-photo/bef87d368/96163491/bef87d368ed22d0dfc22bf550068b4a4.jpeg",
-   "https://media.rightmove.co.uk/property-photo/97737dc46/96163491/97737dc4604ba19bcfef189313a81f58.jpeg",
-   "https://media.rightmove.co.uk/property-photo/08dc753d5/96163491/08dc753d59a60b636093c3ddac82f0f0.jpeg",
-   "https://media.rightmove.co.uk/property-photo/00b0aec71/96163491/00b0aec7190091d524aaaedaf1be39df.jpeg",
-   "https://media.rightmove.co.uk/property-photo/19654cfc7/96163491/19654cfc71e254879baf01b259ec987d.jpeg",
-   "https://media.rightmove.co.uk/property-photo/6ec778f8b/96163491/6ec778f8b939ae21e962d36fd75415c5.jpeg",
-   "https://media.rightmove.co.uk/property-photo/430959eb8/96163491/430959eb8e692dbc747b315b38ed8d06.jpeg",
-   "https://media.rightmove.co.uk/property-photo/8c61d731b/96163491/8c61d731babcf374cfbc9aa2a5efa295.jpeg"
+   "https://media.rightmove.co.uk/property-photo/1fa580a12/96178176/1fa580a12520362d3e28deeee7ca22e0.jpeg",
+   "https://media.rightmove.co.uk/property-photo/f8b519ba0/96178176/f8b519ba0ee63f6a6c86cacb1dd84caf.jpeg",
+   "https://media.rightmove.co.uk/property-photo/c7272c721/96178176/c7272c7215941f4e5cd2cebadb8aa9f2.jpeg",
+   "https://media.rightmove.co.uk/property-photo/4e28d1097/96178176/4e28d1097e19a10eeab7656f8fa5cf59.jpeg",
+   "https://media.rightmove.co.uk/property-photo/a948ee6d1/96178176/a948ee6d1dbd61ea92344079863baf38.jpeg"
   ],
-  "floorplans": [
-   "https://media.rightmove.co.uk/property-floorplan/f31222345/96163491/f31222345060756f5c555ef3b6fc665f.jpeg"
-  ],
-  "imageCount": 9,
-  "floorplanCount": 1,
-  "isPremiumListing": true,
+  "floorplans": [],
+  "imageCount": 5,
+  "floorplanCount": 0,
+  "isPremiumListing": false,
   "isFeaturedListing": false,
   "isAuction": false,
   "isNewHome": false,
   "isStudent": false,
-  "agentName": "Reeds Rains, Liverpool",
-  "agentBranchName": "Liverpool",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Reeds-Rains/Liverpool-94196.html",
+  "agentName": "Allen & Harris, Bath",
+  "agentBranchName": "Bath",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Allen-and-Harris/Bath-63107.html",
   "agentLogoUrl": null,
-  "agentPhone": "0151 453 5730",
-  "councilTaxBand": "C",
+  "agentPhone": "01225 434452",
+  "councilTaxBand": "B",
   "councilTaxIncluded": false,
   "nearestStations": [
    {
-    "name": "James Street Station",
+    "name": "Bath Spa Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 0.03
+    "distanceMiles": 0.46
    },
    {
-    "name": "Moorfields Station",
+    "name": "Oldfield Park Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 0.28
+    "distanceMiles": 0.71
    },
    {
-    "name": "Liverpool Central Station",
+    "name": "Freshford Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 0.5
-   }
-  ],
-  "brochures": [
-   {
-    "caption": "Web Details",
-    "url": "https://www.reedsrains.co.uk/property/LIV220220"
+    "distanceMiles": 3.6
    }
   ],
   "propertyFeatures": {},
   "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/l2-7ne.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E813&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
-  "scrapedAt": "2026-12-05T00:13:14.475Z",
-  "_search": "Liverpool"
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/ba2-4ql.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E116&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
+  "scrapedAt": "2026-12-06T00:12:43.319Z",
+  "_search": "Bath"
+ },
+ {
+  "id": "96174585",
+  "url": "https://www.rightmove.co.uk/properties/96174585",
+  "channel": "RENT",
+  "propertyTitle": "5 bedroom terraced house",
+  "displayAddress": "Herbert Road, Bath, BA2",
+  "postcode": "BA2 3PP",
+  "outcode": "BA2",
+  "price": 4250,
+  "priceCurrency": "GBP",
+  "priceFrequency": "PER_MONTH",
+  "priceDisplay": "£4,250 pcm",
+  "priceQualifier": null,
+  "propertyType": "Terraced",
+  "propertySubType": "Terraced",
+  "bedrooms": 5,
+  "bathrooms": 2,
+  "tenure": null,
+  "sizeSqFt": null,
+  "latitude": 51.376537,
+  "longitude": -2.379361,
+  "listingStatus": "AVAILABLE",
+  "listedDate": "2026-12-05T09:06:22Z",
+  "listingUpdateReason": "new",
+  "listingUpdateDate": "2026-12-05T09:12:09Z",
+  "addedOrReduced": "Added yesterday",
+  "availableFrom": "2027-07-06T00:00:00Z",
+  "soldDate": null,
+  "description": "Property Reference: 3136017.\n\n5-Bed Student House with 2 shower rooms on Herbert Road in Oldfield Park – Available 5 July 2027\n Just a 1-minute walk from Moorland Road’s shops, cafés, restaurants, and Sainsbury’s. Easy access to the University of Bath and city centre via nearby bus routes (1, U1, U3, U4) and a 5-minute walk to Oldfield Park train station.\n The House\n 5 Furnished Bedrooms: 1 full double and 4 small doubles across three floors.\nLiving room & Kitchen: Separate living/dining room\n2 Shower Rooms with 2 toilets: Located on the first and second floors\nGarden & Utility: Rear lawned garden with access to a lower-ground utility space featuring a second washing machine, tumble dryer, and bike storage.\nSpecs: Gas central heating and double glazing throughout.\n Tenancy Details\n Available: 5 July 2027\nRent: £850 pppm / £4,250 pcm (bills excluded)\nDeposit: £850 per person (£4,250 total)\nFees: No letting charges\n Trusted Local Landlords\n NRLA-accredited landlords with 15+ years housing Bath students, known for fast repairs and high tenant renewal rates. Looking for tidy, respectful tenants.\n To Apply\n Get in touch to arrange a viewing and tell us a bit about your group: what you’re studying, what year you’re in, your hobbies, and the mix of men and women.\n  \n  \n\nSummary & Exclusions:\n- Rent Amount: £4,250.00 per month (£980.77 per week)\n- Deposit / Bond: £4,250.00\n- 5 Bedrooms\n- 2 Bathrooms\n- Property comes furnished\n- Available to move in from 06 July 2027\n- Maximum number of tenants is 5\n- Students welcome to enquire\n- No Smokers\n- Bills not included\n- No Parking Available\n- Property has garden access\n- EPC Rating: D\n\n  If calling, please quote reference: 3136017\n\nFees:\nYou will not be charged any admin fees.\n\n ** Contact today to book a viewing and have the landlord show you round! **\nRequest Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.",
+  "keyFeatures": [
+   "No Agent Fees",
+   "Students Can Enquire",
+   "Property Reference Number: 3136017"
+  ],
+  "images": [
+   "https://media.rightmove.co.uk/property-photo/0f5d93e2b/96174585/0f5d93e2b139cdb7c35c987ac05b371c.jpeg",
+   "https://media.rightmove.co.uk/property-photo/2f37be9ff/96174585/2f37be9ffb61e57053dcdb2cbe250a71.jpeg",
+   "https://media.rightmove.co.uk/property-photo/23ef032f6/96174585/23ef032f6dab8606027715582e135a3b.jpeg",
+   "https://media.rightmove.co.uk/property-photo/7f206c209/96174585/7f206c2099094dcc8da378f647d535e1.jpeg",
+   "https://media.rightmove.co.uk/property-photo/8264388ed/96174585/8264388ed211000d2d251e39ce9568c7.jpeg",
+   "https://media.rightmove.co.uk/property-photo/59ec83790/96174585/59ec837906cf341aa7a1647870afe9f4.jpeg",
+   "https://media.rightmove.co.uk/property-photo/723ff9e01/96174585/723ff9e01289e312fb9fa6e05061b684.jpeg",
+   "https://media.rightmove.co.uk/property-photo/ac00bebf2/96174585/ac00bebf272cfb896cb7ad0fceb27a05.jpeg",
+   "https://media.rightmove.co.uk/property-photo/5f7bc5a65/96174585/5f7bc5a6592644df99ad5d8f008cb9f7.jpeg",
+   "https://media.rightmove.co.uk/property-photo/c3694d8af/96174585/c3694d8afa2387904c868a24139c70ad.jpeg",
+   "https://media.rightmove.co.uk/property-photo/8b4d42bf7/96174585/8b4d42bf72326d25bb3092ec4efaf3ff.jpeg",
+   "https://media.rightmove.co.uk/property-photo/b58c71222/96174585/b58c7122247e9a3c27251375bcd1d2e4.jpeg",
+   "https://media.rightmove.co.uk/property-photo/83020da96/96174585/83020da96eb8838023379f3cde4d915a.jpeg",
+   "https://media.rightmove.co.uk/property-photo/5aaf4288b/96174585/5aaf4288b24e6f7e030faeca59a33074.jpeg",
+   "https://media.rightmove.co.uk/property-photo/e3c7eec4b/96174585/e3c7eec4bb4c72d00dbad33d18cda7b3.jpeg",
+   "https://media.rightmove.co.uk/property-photo/9eb122fa7/96174585/9eb122fa736ed3cffbb35af14896fb02.jpeg",
+   "https://media.rightmove.co.uk/property-photo/847bdf124/96174585/847bdf124609f2957e6cfd43b906aa39.jpeg",
+   "https://media.rightmove.co.uk/property-photo/72b339228/96174585/72b339228bd3b8710157e1da02f4df1d.jpeg",
+   "https://media.rightmove.co.uk/property-photo/29cfa5ffc/96174585/29cfa5ffc9d8cbf0d16684f420d8fbd8.jpeg",
+   "https://media.rightmove.co.uk/property-photo/61b8831aa/96174585/61b8831aa4997aecc203068169d16bd0.jpeg"
+  ],
+  "floorplans": [],
+  "imageCount": 20,
+  "floorplanCount": 0,
+  "isPremiumListing": false,
+  "isFeaturedListing": false,
+  "isAuction": false,
+  "isNewHome": false,
+  "isStudent": false,
+  "agentName": "OpenRent, London",
+  "agentBranchName": "London",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/OpenRent/London-96668.html",
+  "agentLogoUrl": null,
+  "agentPhone": "020 3322 3265",
+  "councilTaxIncluded": false,
+  "nearestStations": [
+   {
+    "name": "Oldfield Park Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 0.19
+   },
+   {
+    "name": "Bath Spa Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 0.97
+   },
+   {
+    "name": "Freshford Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 4.15
+   }
+  ],
+  "propertyFeatures": {
+   "garden": [
+    "Private garden"
+   ]
+  },
+  "isSharedOwnership": false,
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/ba2-3pp.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E116&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
+  "scrapedAt": "2026-12-06T00:12:43.451Z",
+  "_search": "Bath"
  }
 ]
