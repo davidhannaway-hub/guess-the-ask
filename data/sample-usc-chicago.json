@@ -1,143 +1,180 @@
 [
  {
-  "property_id": "7011276481",
-  "listing_id": "3004009320",
+  "property_id": "7902365485",
+  "listing_id": "3004144286",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/5555-N-Sheridan-Rd-Apt-515_Chicago_IL_60640_M70112-76481",
-  "list_price": 399000,
-  "list_date": "2026-11-30T16:57:46Z",
-  "days_on_market": 4,
-  "photo_count": 29,
-  "address_line": "5555 N Sheridan Rd Apt 515",
+  "href": "https://www.realtor.com/realestateandhomes-detail/5708-W-Waveland-Ave_Chicago_IL_60634_M79023-65485",
+  "list_price": 635000,
+  "last_sold_price": 532500,
+  "last_sold_date": "2022-02-25",
+  "list_date": "2026-12-04T13:29:27Z",
+  "days_on_market": 1,
+  "photo_count": 40,
+  "address_line": "5708 W Waveland Ave",
   "address_city": "Chicago",
   "address_state": "Illinois",
   "address_state_code": "IL",
-  "address_postal_code": "60640",
-  "address_lat": 41.983213,
-  "address_lon": -87.654561,
+  "address_postal_code": "60634",
+  "address_lat": 41.947935,
+  "address_lon": -87.769654,
   "county_name": "Cook",
   "county_fips": "17031",
-  "beds": 2,
+  "beds": 4,
   "baths": 3,
   "baths_full": 3,
   "baths_consolidated": "3",
-  "sqft": 1800,
-  "year_built": 1929,
+  "sqft": 2050,
+  "year_built": 1923,
   "garage": 2,
   "property_type": "single_family",
   "source_name": "MRED",
   "source_type": "mls",
-  "source_listing_id": "12816676",
-  "primary_agent_name": "Kim Biggs",
-  "primary_agent_email": "kbiggs@bhhschicago.com",
-  "primary_agent_phone": "7738654290",
-  "primary_office_name": "Berkshire Hathaway HomeServices Chicago",
+  "source_listing_id": "12818981",
+  "primary_agent_name": "Santiago Valdez",
+  "primary_agent_email": "santiago@chicago773.com",
+  "primary_agent_phone": "7738582410",
+  "primary_office_name": "COMPASS",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Kim Biggs",
-    "email": "kbiggs@bhhschicago.com",
-    "fulfillment_id": "1334164",
+    "name": "Santiago Valdez",
+    "email": "santiago@chicago773.com",
+    "fulfillment_id": "186155",
     "office": {
-     "name": "Berkshire Hathaway HomeServices Chicago"
+     "name": "COMPASS"
     },
     "phones": [
      {
-      "number": "7738654290",
+      "number": "7738582410",
+      "type": "Mobile"
+     },
+     {
+      "number": "7733835417",
+      "type": "Mobile"
+     }
+    ]
+   },
+   {
+    "type": "co_seller",
+    "name": "Andria Hernandez",
+    "email": "andria@chicago773.com",
+    "fulfillment_id": "4052712",
+    "office": {
+     "name": "COMPASS"
+    },
+    "phones": [
+     {
+      "number": "5612520034",
       "type": "Mobile"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m827479042s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m4077923381s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2553123277s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m350537851s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m854494398s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m396096112s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m934807252s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2091604411s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2950195213s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3928795015s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m1677355662s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3968781921s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2846300969s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3814883782s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m1305403576s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m125211065s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m1660729487s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2011302374s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2919545699s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3569515782s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2024292568s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3111417762s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2508176314s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2189954063s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m948992599s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m870597454s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2032470757s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m378337115s.jpg",
-   "http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2833865401s.jpg"
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m3525240386s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m2807008709s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m1269343449s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m945130159s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m3417748133s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m386979220s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m863563450s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m1617851338s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m1903113858s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m2811507763s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m4233621740s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m129380783s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m327945240s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m1556220490s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m3339699835s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m470356021s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m184413736s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m3282879348s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m1246113498s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m2220339311s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m2852174660s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m1282354536s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m1511208691s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m2438596949s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m739976666s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m173712499s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m251350573s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m2196792722s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m2994676552s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m2541356500s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m664718826s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m987887585s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m989615098s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m1499963931s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m2103485093s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m55663689s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m3942578386s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m2441318546s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m1598386973s.jpg",
+   "http://ap.rdcpix.com/473fa6269cba7412d391509828dcf0f8l-m991227767s.jpg"
   ],
-  "scraped_at": "2026-12-05T07:57:36Z",
-  "price_per_sqft": 222,
-  "address_unit": "Apt 515",
+  "scraped_at": "2026-12-06T07:43:21Z",
+  "price_per_sqft": 310,
   "address_country": "USA",
-  "neighborhoods": "Edgewater, Far North Side, Bryn Mawr Historic District",
-  "description_text": "This 2-bedroom | 3-bathroom apartment features a classic 6-room corner floor plan. Positioned on the northeast corner of the building, it offers park and lake views and plenty of natural light. The gracious floor plan flows seamlessly from the foyer into the large living room and dining room. The maid's room serves as a guest room, but it could also work well as an office. The wall between the maid's room and galley kitchen could be removed to create a larger kitchen. The updated kitchen features original maple floors, a pantry, newer cabinets, appliances and counters. There are two generous bedrooms, both with en-suite bathrooms. In-unit laundry is permitted in the bathroom next to the kitchen. Enjoy resort-like living at the Benjamin Marshall-designed Edgewater Beach Apartments. Amenities include an indoor swimming pool, 2 acres of green space, a library, a nicely equipped exercise room, 24-hour door staff, on-site management and unparalleled access to the lakefront. Monthly assessments include property taxes, heat, basic cable, Internet, cooking gas, water, use of amenities and more. The building requires a min. down. Leased garage parking is available. Sorry, dogs and rentals are not allowed. Enjoy the lakefront, Bryn Mawr Historic District, Andersonville and easy public transportation.",
+  "neighborhoods": "Portage Park, Northwest Side",
+  "stories": 2,
+  "description_text": "Welcome to your next chapter in Portage Park! Situated on an oversized lot on a wide leafy street, this 5BR/3BA home has classic Chicago bones paired with modern updates and the space to check all the boxes. Step inside the airy living room and generous dining area, all accented by beautiful natural light. The kitchen is perfect for easy everyday living and weekend hosting, and features stainless appliances, ample cabinetry, and flexible island seating. A walk-in pantry gives you a ton of storage for snacks and gadgets. The rear family room offers a sunny bonus space to unwind, and looks out to the incredible deck. With composite decking and a stunning pergola, this deck will be your favorite place to be in the warmer months. 2 additional bedrooms complete the first floor, giving you the flexibility for a guest room, office, or play room. Full bath on main floor for convenience. Upstairs, the bedrooms and bathroom are comfortable retreats with zoned mini-split heating and cooling. The primary suite easily accommodates a king-sized bed and has a walk-in closet. The other bedroom is also spacious and has 2 closets. A full finished basement adds to the versatility of this home and can be a office, a gym, a media room, or all three! One more bedroom and bathroom, a large laundry room, and extra storage add to the package. Outside, the charming front porch is a great way to enjoy morning coffee and talking with neighbors. The fully fenced lush backyard and deck are ready for summer cookouts. 2 car garage. Great location, minutes away from Portage Park, thriving Six Corners district, and a short commute to the Irving Park or Jefferson Park Blue Line stations.",
   "tags": [
-   "community_clubhouse",
-   "community_doorman",
-   "community_gym",
-   "community_park",
+   "central_air",
+   "central_heat",
    "dining_room",
+   "dishwasher",
    "family_room",
+   "forced_air",
    "hardwood_floors",
-   "pets_allowed",
-   "recreation_facilities",
-   "community_swimming_pool",
+   "laundry_room",
+   "washer_dryer",
+   "basement",
+   "two_or_more_stories",
    "garage_1_or_more",
    "garage_2_or_more",
-   "waterfront",
-   "updated_kitchen",
-   "floor_plan",
-   "rental_property",
-   "library",
-   "big_lot",
-   "ensuite",
-   "lake_view",
-   "views",
-   "beach",
-   "lake",
-   "office",
-   "exercise_room"
+   "fenced_yard",
+   "front_porch",
+   "media_room",
+   "oversized_lot",
+   "walk_in_pantry",
+   "walk_in_closet",
+   "porch",
+   "office"
   ],
   "details": [
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 2",
-     "Bedrooms Possible: 2",
-     "Primary Bedroom Dimensions: 13' x 16'",
-     "Bedroom 2 Dimensions: 12' x 18'",
-     "Primary Bedroom Level: Main",
-     "Bedroom 2 Level: Main"
+     "Bedrooms: 4",
+     "Bedrooms Possible: 5",
+     "Bedrooms On Basement Level: 1",
+     "Primary Bedroom Dimensions: 16' x 16'",
+     "Bedroom 2 Dimensions: 16' x 11'",
+     "Bedroom 3 Dimensions: 9' x 11'",
+     "Bedroom 4 Dimensions: 8' x 11'",
+     "Bedroom 5 Dimensions: 9' x 10'",
+     "Primary Bedroom Level: Second",
+     "Bedroom 2 Level: Second",
+     "Bedroom 3 Level: Main",
+     "Bedroom 4 Level: Main",
+     "Bedroom 5 Level: Basement"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
-     "Total Rooms: 6",
-     "Foyer",
-     "Maid Room",
-     "Maid Room Dimensions: 7' x 10'",
-     "Maid Room Level: Main",
-     "Entry Foyer Dimensions: 7' x 9'",
-     "Living Room Dimensions: 14' x 23'",
-     "Entry Foyer Level: Main",
+     "Total Rooms: 9",
+     "Bedroom 5",
+     "Pantry",
+     "Laundry Dimensions: 5' x 5'",
+     "Laundry Level: Basement",
+     "Basement Features: Finished, Full, Walk-Out Access",
+     "Family Room Dimensions: 16' x 10'",
+     "Living Room Dimensions: 12' x 15'",
+     "Pantry Dimensions: 5' x 7'",
+     "Family Room Level: Main",
      "Living Room Level: Main",
-     "Exercise Room: Yes"
+     "Pantry Level: Main"
     ]
    },
    {
@@ -148,570 +185,52 @@
     ]
    },
    {
-    "category": "Interior Features",
-    "text": [
-     "Separate Dining Room",
-     "Pantry",
-     "Flooring: Hardwood",
-     "Window Features: Screens"
-    ]
-   },
-   {
-    "category": "Appliances",
-    "text": [
-     "Range",
-     "Microwave",
-     "Refrigerator"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Cooling Features: Window Unit(s)",
-     "Heating Features: Steam, Radiator(s)",
-     "Number of Fireplaces: 0"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Dimensions: 13' x 15'",
-     "Dining Room Level: Main",
-     "Kitchen Dimensions: 15' x 7'",
-     "Kitchen Level: Main"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Additional Parcels: No",
-     "Lot Description: Common Grounds, Landscaped",
-     "Lot Size Dimensions: COMMON"
-    ]
-   },
-   {
-    "category": "Exterior and Lot Features",
-    "text": [
-     "Fencing: Fenced"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Garage Spaces: 2",
-     "Parking Features: Asphalt, Heated Garage, Yes, Leased, Attached, Garage",
-     "Parking Total: 2"
-    ]
-   },
-   {
-    "category": "Homeowners Association",
-    "text": [
-     "Association: Yes",
-     "Association Amenities: Bike Room/Bike Trails, Door Person, Elevator in Residence, Exercise Room, Storage, On Site Manager/Engineer, Park, Party Room, Indoor Pool, Receiving Room, Restaurant, Service Elevator(s), Valet/Cleaner",
-     "Association Fee: 2594",
-     "Association Fee Frequency: Monthly",
-     "Association Fee Includes: Heat, Water, Gas, Taxes, Insurance, Doorman, TV/Cable, Exercise Facilities, Pool, Lawn Care, Scavenger, Snow Removal, Internet",
-     "Calculated Total Monthly Association Fees: 2594",
-     "Pets Allowed: Cats OK, Number Limit",
-     "Cats Allowed: Yes"
-    ]
-   },
-   {
-    "category": "School Information",
-    "text": [
-     "Elementary School: Goudy Elementary School",
-     "Elementary School District: 299",
-     "High School: Senn High School",
-     "High School District: 299",
-     "School District: 299",
-     "Middle or Junior School District: 299"
-    ]
-   },
-   {
-    "category": "Amenities and Community Features",
-    "text": [
-     "Bike Room/Bike Trails",
-     "Door Person",
-     "Elevator in Residence",
-     "Exercise Room",
-     "Storage",
-     "On Site Manager/Engineer",
-     "Park",
-     "Party Room",
-     "Indoor Pool",
-     "Receiving Room",
-     "Restaurant",
-     "Service Elevator(s)",
-     "Valet/Cleaner",
-     "Community Features: Park",
-     "Doorman: Yes"
-    ]
-   },
-   {
-    "category": "Rental Info",
-    "text": [
-     "Lease Amount: 115"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Source Listing Status: Active",
-     "County: Cook",
-     "Directions: South east corner of Bryn Mawr & Sheridan. Garage entrance is on Sheridan Road.",
-     "Tax Year: 2024",
-     "Ownership: Co-op",
-     "Source Property Type: Residential",
-     "Area: CHI - Edgewater",
-     "Source Neighborhood: Edgewater Beach Apts",
-     "Parcel Number: 14082030010000",
-     "Subdivision: Edgewater Beach Apts",
-     "Township: Lake View",
-     "Management Company: Sudler",
-     "Property Subtype: Attached Single"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 1800",
-     "Year Built: 1929",
-     "Common Walls: End Unit",
-     "Construction Materials: Stucco, Stone, Plaster",
-     "Entry Level: 5",
-     "Habitable Residence: Yes",
-     "Living Area Source: Estimated",
-     "Structure Type: High Rise (7+ Stories), Vintage",
-     "Total Area Sqft: 1800"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Sewer: Public Sewer",
-     "Water Source: Lake Michigan, Public"
-    ]
-   },
-   {
-    "category": "Accessibility Features",
-    "text": [
-     "Disabled Access: No"
-    ]
-   }
-  ],
-  "hoa_fee": 2594,
-  "mortgage_monthly_payment": 5597,
-  "assigned_schools": [
-   {
-    "name": "Goudy Technology Academy",
-    "distance_in_miles": 0.5,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 6
-   },
-   {
-    "name": "Senn High School",
-    "distance_in_miles": 0.7,
-    "education_levels": [
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 3
-   },
-   {
-    "name": "Northside Catholic Academy",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": null
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-11-30",
-    "event_name": "Listed",
-    "price": 399000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-11-30",
-    "event_name": "Listing removed",
-    "price": 399000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-10-27",
-    "event_name": "Price Changed",
-    "price": 399000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-10-13",
-    "event_name": "Price Changed",
-    "price": 410000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-09-10",
-    "event_name": "Listed",
-    "price": 425000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-09-10",
-    "event_name": "Listing removed",
-    "price": 425000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-07-24",
-    "event_name": "Price Changed",
-    "price": 425000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-05-26",
-    "event_name": "Listed",
-    "price": 435000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2022-06-30",
-    "event_name": "Sold",
-    "price": 265000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2022-04-21",
-    "event_name": "Listed",
-    "price": 320000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2022-03-29",
-    "event_name": "Listing removed",
-    "price": 270000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2022-03-29",
-    "event_name": "Listing removed",
-    "price": 270000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2019-04-12",
-    "event_name": "Price Changed",
-    "price": 365000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2019-02-03",
-    "event_name": "Listed",
-    "price": 375000,
-    "source_name": "MRED"
-   }
-  ],
-  "local_flood_score": 1,
-  "local_flood_severity": "minimal",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 2,
-  "local_heat_severity": "Minor",
-  "local_wind_score": 2,
-  "local_wind_severity": "Minor",
-  "local_air_score": 4,
-  "local_air_severity": "Moderate",
-  "estimates_current": [
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 506000,
-    "estimate_high": 566700,
-    "estimate_low": 445300,
-    "date": "2026-10-14"
-   }
-  ],
-  "_search": "Edgewater, Chicago, IL"
- },
- {
-  "property_id": "7442043633",
-  "listing_id": "3000115257",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/6242-N-Kenmore-Ave-Apt-D_Chicago_IL_60660_M74420-43633",
-  "list_price": 675000,
-  "last_sold_price": 150000,
-  "last_sold_date": "2023-08-11",
-  "last_price_change_amount": 24000,
-  "list_date": "2026-08-27T22:20:57Z",
-  "days_on_market": 99,
-  "photo_count": 61,
-  "address_line": "6242 N Kenmore Ave Apt D",
-  "address_city": "Chicago",
-  "address_state": "Illinois",
-  "address_state_code": "IL",
-  "address_postal_code": "60660",
-  "address_lat": 41.995831,
-  "address_lon": -87.657575,
-  "county_name": "Cook",
-  "county_fips": "17031",
-  "beds": 3,
-  "baths": 4,
-  "baths_full": 3,
-  "baths_half": 1,
-  "baths_consolidated": "3.5",
-  "sqft": 1332,
-  "year_built": 1959,
-  "property_type": "townhomes",
-  "property_sub_type": "townhouse",
-  "source_name": "MRED",
-  "source_type": "mls",
-  "source_listing_id": "12743779",
-  "primary_agent_name": "Elena-Ligia Florescu",
-  "primary_agent_email": "ligia.apostoaia@gmail.com",
-  "primary_agent_phone": "3129251168",
-  "primary_office_name": "Gnp Realty Partners, Llc",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Elena-Ligia Florescu",
-    "email": "ligia.apostoaia@gmail.com",
-    "fulfillment_id": "0",
-    "office": {
-     "name": "Gnp Realty Partners, Llc"
-    },
-    "phones": [
-     {
-      "number": "3129251168",
-      "type": "Mobile"
-     }
-    ]
-   }
-  ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1034835655s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1225819034s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m4021703830s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1025343818s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1062752050s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1655148150s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3822319763s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1317599964s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m4088330659s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3037986978s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1795254771s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m897460868s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3819236423s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m101054714s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m798309706s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2799817787s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3048630121s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2040026794s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1363395237s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m5332374s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1359625142s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3476266366s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m754580610s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2979296293s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1278683202s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1163176728s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1402261253s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2101627900s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1305184759s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m847006310s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3557179160s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3789598218s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m258061630s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1723722055s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1723722055s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m749737628s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3747589151s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1618300574s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m4051306613s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2815822252s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1391399119s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m4103690134s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m683325992s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m221285662s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3069784988s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3627988880s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m635848211s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2674819049s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m1074293710s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m208814554s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m61150461s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2952201371s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3130128183s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m870852314s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3610628804s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3097623292s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m2991305843s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3498633193s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m508755982s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m3784024626s.jpg",
-   "http://ap.rdcpix.com/6f8c583bf0b9e7e4b443acecedc7aeffl-m426437255s.jpg"
-  ],
-  "scraped_at": "2026-12-05T07:58:09Z",
-  "price_per_sqft": 507,
-  "address_unit": "Apt D",
-  "address_country": "USA",
-  "neighborhoods": "Edgewater, Edgewater Beach, Far North Side",
-  "description_text": "Exceptional opportunity to own a townhome in one of Edgewater's most desirable locations-just steps from Loyola University, Lake Michigan, and the Granville Red Line station. This spacious residence offers three above-grade bedrooms and three-and-a-half bathrooms (one full bathroom located in the basement), plus a finished lower level with a flex/office room, play room, full bathroom, laundry room, and mechanical room. The home was extensively updated in 2023 and is being offered fully furnished and equipped, providing a turnkey opportunity for either an owner-occupant or investor. It is currently operated as a licensed short-term rental and generated approximately $86,000 in rental income last year. Current-year bookings already exceed $94,000. The property is professionally marketed through Evolve and has earned more than 86 exceptional guest reviews, with an average rating of 4.95 out of 5. The existing rental listing may be transferable, subject to Evolve's policies and approval. Ideally located approximately 0.2 miles from the Granville Red Line station and 0.2 miles from Lake Michigan and the beach, with Loyola's campus, restaurants, shopping, cafes, and neighborhood amenities all nearby. A rare combination of location, flexibility, and proven income potential. Property is sold as-is. Seller makes no representation that the lower level, including its rooms and bathroom, is permitted or qualifies as legal living or sleeping space. Room use, square footage, permit history, short-term rental licensing, rental income, and listing transferability to be independently verified by buyer.",
-  "tags": [
-   "central_air",
-   "community_outdoor_space",
-   "dining_room",
-   "dishwasher",
-   "family_room",
-   "forced_air",
-   "game_room",
-   "hardwood_floors",
-   "laundry_room",
-   "pets_allowed",
-   "washer_dryer",
-   "basement",
-   "two_or_more_stories",
-   "rental_property",
-   "views",
-   "beach",
-   "lake",
-   "office",
-   "den",
-   "shopping"
-  ],
-  "details": [
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 3",
-     "Bedrooms Possible: 3",
-     "Primary Bedroom Dimensions: 14' x 11'",
-     "Bedroom 2 Dimensions: 13' x 11'",
-     "Bedroom 3 Dimensions: 10' x 10'",
-     "Primary Bedroom Level: Second",
-     "Bedroom 2 Level: Second",
-     "Bedroom 3 Level: Second"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 9",
-     "Bonus Room",
-     "Utility Room-Lower Level",
-     "Play Room",
-     "Bonus Room Dimensions: 10' x 10'",
-     "Bonus Room Level: Basement",
-     "Laundry Dimensions: 14' x 7'",
-     "Laundry Level: Basement",
-     "Play Room Dimensions: 11' x 12'",
-     "Play Room Level: Basement",
-     "Utility Room-Lower Level Dimensions: 5' x 8'",
-     "Utility Room-Lower Level Level: Basement",
-     "Basement Features: Finished, Full",
-     "Family Room Dimensions: 18' x 14'",
-     "Living Room Dimensions: 18' x 16'",
-     "Basement Sqft: 468",
-     "Family Room Level: Lower",
-     "Living Room Level: Main"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 4",
-     "Full Bathrooms: 3",
-     "1/2 Bathrooms: 1"
-    ]
-   },
-   {
     "category": "Appliances",
     "text": [
      "Range",
      "Microwave",
      "Dishwasher",
-     "High End Refrigerator",
-     "Freezer",
+     "Refrigerator",
      "Washer",
      "Dryer",
-     "Disposal",
-     "Stainless Steel Appliance(s)",
-     "Laundry Features: In Unit, Laundry Closet, Sink"
+     "Water Purifier"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
-     "Cooling Features: Central Air",
-     "Heating Features: Gas, Forced Air",
+     "Cooling Features: Central Air, Zoned",
+     "Heating Features: Gas, Forced Air, Heat Pump, Sep Heating Systems - 2+, Zoned",
      "Heating: Yes"
     ]
    },
    {
     "category": "Kitchen and Dining",
     "text": [
-     "Dining Room Dimensions: 10' x 10'",
+     "Dining Room Dimensions: 12' x 10'",
      "Dining Room Level: Main",
-     "Kitchen Dimensions: 10' x 10'",
+     "Kitchen Dimensions: 13' x 11'",
      "Kitchen Level: Main"
     ]
    },
    {
     "category": "Interior Features",
     "text": [
-     "Flooring: Hardwood, Ceramic Tile, Porcelain Tile"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Additional Parcels: No",
-     "Lot Size Dimensions: 2425"
-    ]
-   },
-   {
-    "category": "Exterior and Lot Features",
-    "text": [
-     "Patio And Porch Features: Patio",
-     "Patio: Yes"
+     "Flooring: Luxury Vinyl, Carpet, Hardwood"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
-     "Parking Features: Gravel, Off Alley, Assigned, Yes, Owned",
+     "Garage Spaces: 2",
+     "Parking Features: Yes, Detached, Garage",
      "Parking Total: 2"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Size Dimensions: 30X125"
     ]
    },
    {
@@ -724,45 +243,32 @@
     ]
    },
    {
-    "category": "Homeowners Association",
-    "text": [
-     "Pets Allowed: Cats OK, Dogs OK",
-     "Cats Allowed: Yes",
-     "Dogs Allowed: Yes"
-    ]
-   },
-   {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 7475",
+     "Annual Tax Amount: 9341",
      "Source Listing Status: Active",
      "County: Cook",
-     "Directions: Granville to Kenmore, North on Winthrop",
+     "Directions: Waveland between Austin and Central",
      "Tax Year: 2025",
      "Ownership: Fee Simple",
      "Source Property Type: Residential",
-     "Area: CHI - Edgewater",
-     "Property Subtype: townhouse",
-     "Source Neighborhood: CHI - Edgewater",
-     "Parcel Number: 14052050190000",
-     "Township: Lake View",
-     "Property Subtype: Attached Single"
+     "Area: CHI - Portage Park",
+     "Source Neighborhood: CHI - Portage Park",
+     "Parcel Number: 13202220320000",
+     "Township: Jefferson",
+     "Property Subtype: Detached Single"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 1332",
-     "Year Built: 1959",
-     "BelowGradeFinishedArea: 468",
-     "Common Walls: End Unit",
-     "Construction Materials: Brick",
-     "Entry Level: 1",
-     "Habitable Residence: Yes",
+     "Total Square Feet Living: 2050",
+     "Year Built: 1923",
+     "Construction Materials: Vinyl Siding",
      "Living Area Source: Estimated",
-     "Building Total Stories: 2",
-     "Structure Type: Townhouse-2 Story",
-     "Total Area Sqft: 1332"
+     "Property Age: 100",
+     "Levels or Stories: 1.5 Stories",
+     "Total Area Sqft: 2050"
     ]
    },
    {
@@ -777,19 +283,13 @@
     "text": [
      "Disabled Access: No"
     ]
-   },
-   {
-    "category": "Home Features",
-    "text": [
-     "Other Equipment: Security System, CO Detectors, Ceiling Fan(s), Sump Pump, Security Cameras"
-    ]
    }
   ],
-  "mortgage_monthly_payment": 4706,
+  "mortgage_monthly_payment": 4619,
   "assigned_schools": [
    {
-    "name": "Swift Elementary Specialty School",
-    "distance_in_miles": 0.5,
+    "name": "Gray Elementary School",
+    "distance_in_miles": 0.6,
     "education_levels": [
      "elementary",
      "middle"
@@ -806,11 +306,11 @@
      "7",
      "8"
     ],
-    "rating": 5
+    "rating": 4
    },
    {
-    "name": "Senn High School",
-    "distance_in_miles": 0.7,
+    "name": "Schurz High School",
+    "distance_in_miles": 1.8,
     "education_levels": [
      "high"
     ],
@@ -821,11 +321,399 @@
      "11",
      "12"
     ],
-    "rating": 3
+    "rating": 1
    },
    {
-    "name": "Sacred Heart Schools",
-    "distance_in_miles": 0.1,
+    "name": "Luther North College Prep",
+    "distance_in_miles": 0.6,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": null
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-12-04",
+    "event_name": "Listed",
+    "price": 635000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2022-02-23",
+    "event_name": "Sold",
+    "price": 532500,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2015-07-31",
+    "event_name": "Sold",
+    "price": 333000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2015-05-27",
+    "event_name": "Listed",
+    "price": 325000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2015-05-12",
+    "event_name": "Listing removed",
+    "price": 325000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2015-05-06",
+    "event_name": "Listed",
+    "price": 325000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2007-10-18",
+    "event_name": "Listing removed",
+    "price": 299000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2006-11-10",
+    "event_name": "Listed",
+    "price": 299000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "1991-05-17",
+    "event_name": "Sold",
+    "price": 115000,
+    "source_name": "Public Record"
+   }
+  ],
+  "local_flood_score": 1,
+  "local_flood_severity": "minimal",
+  "local_fire_score": 1,
+  "local_fire_severity": "Minimal",
+  "local_heat_score": 3,
+  "local_heat_severity": "Moderate",
+  "local_wind_score": 2,
+  "local_wind_severity": "Minor",
+  "local_air_score": 5,
+  "local_air_severity": "Major",
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 648214,
+    "estimate_high": 713035,
+    "estimate_low": 583392,
+    "date": "2026-12-02"
+   },
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 578500,
+    "estimate_high": 638900,
+    "estimate_low": 518000,
+    "date": "2026-11-09"
+   },
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 656000,
+    "estimate_high": 761000,
+    "estimate_low": 551000,
+    "date": "2026-12-04"
+   }
+  ],
+  "_search": "Portage Park, Chicago, IL"
+ },
+ {
+  "property_id": "7824198353",
+  "listing_id": "3004059889",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/4643-W-Warwick-Ave_Chicago_IL_60641_M78241-98353",
+  "list_price": 849000,
+  "last_sold_price": 215000,
+  "last_sold_date": "2020-11-23",
+  "list_date": "2026-12-01T23:04:34Z",
+  "days_on_market": 4,
+  "photo_count": 31,
+  "address_line": "4643 W Warwick Ave",
+  "address_city": "Chicago",
+  "address_state": "Illinois",
+  "address_state_code": "IL",
+  "address_postal_code": "60641",
+  "address_lat": 41.94863,
+  "address_lon": -87.744241,
+  "county_name": "Cook",
+  "county_fips": "17031",
+  "beds": 3,
+  "baths": 3,
+  "baths_full": 3,
+  "baths_consolidated": "3",
+  "sqft": 2500,
+  "year_built": 1903,
+  "garage": 2,
+  "property_type": "single_family",
+  "source_name": "MRED",
+  "source_type": "mls",
+  "source_listing_id": "12817253",
+  "primary_agent_name": "Jona Melendez",
+  "primary_agent_email": "jonamelendez@remax.net",
+  "primary_agent_phone": "7737566670",
+  "primary_office_name": "Remax Premier",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Jona Melendez",
+    "email": "jonamelendez@remax.net",
+    "fulfillment_id": "2114324",
+    "office": {
+     "name": "Remax Premier"
+    },
+    "phones": [
+     {
+      "number": "7737566670",
+      "type": "Office"
+     },
+     {
+      "number": "7737566670",
+      "type": "Mobile"
+     }
+    ]
+   }
+  ],
+  "photo_urls": [
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m538833156s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m697652370s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m2416567773s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m1833499615s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m180532003s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m2111106824s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m420793888s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m1516402605s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m993115815s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3095201455s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3696684532s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m872658685s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m145112100s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m690820823s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3232101253s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3740851524s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3421789450s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m2901473790s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m1050492538s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3065282330s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m1371243871s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3670381412s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m731660630s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m1156215563s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m879207618s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3762701229s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m417436954s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3815163970s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3147914310s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3063585194s.jpg",
+   "http://ap.rdcpix.com/80ee41bd6549ab1555985ad474823e9el-m3789782252s.jpg"
+  ],
+  "scraped_at": "2026-12-06T07:43:22Z",
+  "price_per_sqft": 340,
+  "address_country": "USA",
+  "neighborhoods": "Portage Park, Northwest Side, Old Irving Park",
+  "stories": 2,
+  "description_text": "Beautifully renovated Old Irving Park residence featuring 4 bedrooms, 3 full bathrooms, and approximately 2,500 sq. ft. of finished living space across three levels, with one full bathroom on each level. Stunning kitchen with black shaker cabinetry, white quartz countertops, an impressive 11-foot island, LG stainless steel appliances, and an adjoining sunroom. The main level features a bedroom with fireplace and a full bathroom with a spacious 5-by-3-foot shower. The second level features two bedrooms with skylights, a comfortable sitting area, a beautifully appointed full bathroom with a soaking tub and separate shower, and a primary bedroom with direct access to a private rooftop deck. The fully finished basement offers an additional bedroom, full bathroom, and recreational space. Extensive upgrades include new plumbing, electrical, casement windows, spray foam insulation on the first and second floors, James Hardie siding, rebuilt front porch, new decks, and concrete walkways. Fully remodeled two-car garage featuring a finished interior, surface-mounted LED lighting, and a new concrete floor. Exceptional modern living with multiple outdoor entertaining spaces. Move-in ready!",
+  "tags": [
+   "central_air",
+   "dining_room",
+   "family_room",
+   "fireplace",
+   "laundry_room",
+   "basement",
+   "two_or_more_stories",
+   "garage_1_or_more",
+   "garage_2_or_more",
+   "front_porch",
+   "porch",
+   "den",
+   "game_room",
+   "soaking_tub"
+  ],
+  "details": [
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 3",
+     "Bedrooms Possible: 4",
+     "Bedrooms On Basement Level: 1",
+     "Primary Bedroom Dimensions: 11' x 14'",
+     "Bedroom 2 Dimensions: 12' x 14'",
+     "Bedroom 3 Dimensions: 9' x 12'",
+     "Bedroom 4 Dimensions: 10' x 14'",
+     "Primary Bedroom Level: Second",
+     "Bedroom 2 Level: Second",
+     "Bedroom 3 Level: Main",
+     "Bedroom 4 Level: Basement"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 9",
+     "Sitting Room",
+     "Laundry Dimensions: 8' x 7'",
+     "Laundry Level: Basement",
+     "Sitting Room Dimensions: 11' x 10'",
+     "Sitting Room Level: Second",
+     "Basement Features: Finished, Full",
+     "Family Room Dimensions: 10' x 17'",
+     "Living Room Dimensions: 11' x 15'",
+     "Family Room Level: Main",
+     "Living Room Level: Main"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 3",
+     "Full Bathrooms: 3"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Cooling Features: Central Air",
+     "Heating Features: Gas",
+     "Number of Fireplaces: 2"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Room Dimensions: 11' x 10'",
+     "Dining Room Level: Main",
+     "Kitchen Dimensions: 11' x 17'",
+     "Kitchen Level: Main"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Garage Spaces: 2",
+     "Parking Features: Yes, Detached, Garage",
+     "Parking Total: 2"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Size Dimensions: 25x125"
+    ]
+   },
+   {
+    "category": "School Information",
+    "text": [
+     "Elementary School District: 299",
+     "High School District: 299",
+     "School District: 299",
+     "Middle or Junior School District: 299"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Annual Tax Amount: 5646",
+     "Source Listing Status: Active",
+     "County: Cook",
+     "Directions: MILWAUKEE TO KENTON SOUTH TO WARWICK",
+     "Tax Year: 2024",
+     "Ownership: Fee Simple",
+     "Source Property Type: Residential",
+     "Area: CHI - Portage Park",
+     "Source Neighborhood: CHI - Portage Park",
+     "Parcel Number: 13221150030000",
+     "Township: Jefferson",
+     "Property Subtype: Detached Single"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 2500",
+     "Year Built: 1903",
+     "Construction Materials: Fiber Cement",
+     "Living Area Source: Landlord/Tenant/Seller",
+     "Property Age: 100",
+     "Levels or Stories: 2 Stories",
+     "Total Area Sqft: 2500"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Sewer: Public Sewer",
+     "Water Source: Lake Michigan"
+    ]
+   },
+   {
+    "category": "Accessibility Features",
+    "text": [
+     "Disabled Access: No"
+    ]
+   }
+  ],
+  "mortgage_monthly_payment": 5606,
+  "assigned_schools": [
+   {
+    "name": "Schurz High School",
+    "distance_in_miles": 0.5,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 1
+   },
+   {
+    "name": "Gray Elementary School",
+    "distance_in_miles": 0.7,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 4
+   },
+   {
+    "name": "Midwestern Christian Academy",
+    "distance_in_miles": 0.4,
     "education_levels": [
      "elementary",
      "middle"
@@ -847,54 +735,30 @@
   ],
   "property_history": [
    {
-    "date": "2026-11-17",
-    "event_name": "Price Changed",
-    "price": 675000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-10-09",
-    "event_name": "Price Changed",
-    "price": 699000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-09-21",
-    "event_name": "Price Changed",
-    "price": 725000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-08-27",
+    "date": "2026-12-01",
     "event_name": "Listed",
-    "price": 749000,
+    "price": 849000,
     "source_name": "MRED"
    },
    {
-    "date": "2023-08-11",
+    "date": "2020-11-23",
     "event_name": "Sold",
-    "price": 150000,
+    "price": 215000,
     "source_name": "Public Record"
    },
    {
-    "date": "2023-08-10",
-    "event_name": "Listed",
-    "price": 150000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2023-08-08",
+    "date": "1996-10-30",
     "event_name": "Sold",
-    "price": 150000,
-    "source_name": "MRED"
+    "price": 136000,
+    "source_name": "Public Record"
    }
   ],
   "local_flood_score": 1,
   "local_flood_severity": "minimal",
   "local_fire_score": 1,
   "local_fire_severity": "Minimal",
-  "local_heat_score": 2,
-  "local_heat_severity": "Minor",
+  "local_heat_score": 3,
+  "local_heat_severity": "Moderate",
   "local_wind_score": 2,
   "local_wind_severity": "Minor",
   "local_air_score": 4,
@@ -902,35 +766,35 @@
   "estimates_current": [
    {
     "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
+     "name": "Cotality™",
+     "type": "corelogic"
     },
-    "estimate": 671452,
-    "estimate_high": 705024,
-    "estimate_low": 637879,
-    "date": "2026-11-25"
+    "estimate": 407900,
+    "estimate_high": 456400,
+    "estimate_low": 359400,
+    "date": "2026-11-09"
    },
    {
     "source": {
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 692000,
-    "estimate_high": 823500,
-    "estimate_low": 560500,
+    "estimate": 350000,
+    "estimate_high": 430500,
+    "estimate_low": 269500,
     "date": "2026-12-04"
    },
    {
     "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
+     "name": "Quantarium",
+     "type": "quantarium"
     },
-    "estimate": 662400,
-    "estimate_high": 728100,
-    "estimate_low": 596800,
-    "date": "2026-11-09"
+    "estimate": 414397,
+    "estimate_high": 497276,
+    "estimate_low": 331517,
+    "date": "2026-12-02"
    }
   ],
-  "_search": "Edgewater, Chicago, IL"
+  "_search": "Portage Park, Chicago, IL"
  }
 ]

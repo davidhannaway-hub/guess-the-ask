@@ -1,255 +1,169 @@
 [
  {
-  "property_id": "3035423714",
-  "listing_id": "3003722016",
+  "property_id": "3397706760",
+  "listing_id": "3002994879",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/276-Havre-St_East-Boston_MA_02128_M30354-23714",
-  "list_price": 749000,
-  "last_sold_price": 140000,
-  "last_sold_date": "1989-04-14",
-  "list_date": "2026-11-18T01:31:39Z",
-  "days_on_market": 16,
-  "photo_count": 35,
-  "address_line": "276 Havre St",
+  "href": "https://www.realtor.com/realestateandhomes-detail/22-Lawrence-St_Boston_MA_02116_M33977-06760",
+  "list_price": 2850000,
+  "last_price_change_amount": 200000,
+  "list_date": "2026-11-02T18:36:49Z",
+  "days_on_market": 33,
+  "photo_count": 20,
+  "address_line": "22 Lawrence St",
   "address_city": "Boston",
   "address_state": "Massachusetts",
   "address_state_code": "MA",
-  "address_postal_code": "02128",
-  "address_lat": 42.376185,
-  "address_lon": -71.034688,
+  "address_postal_code": "02116",
+  "address_lat": 42.346135,
+  "address_lon": -71.072449,
   "county_name": "Suffolk",
   "county_fips": "25025",
-  "beds": 3,
-  "baths": 4,
+  "beds": 4,
+  "baths": 3,
   "baths_full": 3,
-  "baths_half": 1,
-  "baths_consolidated": "3.5",
-  "sqft": 1637,
-  "lot_sqft": 814,
-  "year_built": 1900,
+  "baths_consolidated": "3",
+  "sqft": 2364,
+  "lot_sqft": 803,
+  "year_built": 1872,
   "property_type": "single_family",
   "source_name": "MLSPIN",
   "source_type": "mls",
-  "source_listing_id": "73603071",
-  "primary_agent_name": "Nina Dartnell",
-  "primary_agent_email": "nina@lyvrealty.com",
-  "primary_agent_phone": "6179576889",
-  "primary_office_name": "Lyv Realty",
+  "source_listing_id": "73597750",
+  "primary_agent_name": "Barbara Cowley",
+  "primary_agent_email": "bcowley@gibsonsir.com",
+  "primary_agent_phone": "6174266900",
+  "primary_office_name": "Gibson Sotheby's International Realty",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Nina Dartnell",
-    "email": "nina@lyvrealty.com",
-    "fulfillment_id": "0",
+    "name": "Barbara Cowley",
+    "email": "bcowley@gibsonsir.com",
+    "fulfillment_id": "332433",
     "office": {
-     "name": "Lyv Realty"
+     "name": "Gibson Sotheby's International Realty"
     },
     "phones": [
      {
-      "number": "6179576889",
-      "type": null
+      "number": "6174266900",
+      "type": "Office"
+     },
+     {
+      "number": "6174137777",
+      "type": "Mobile"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m1738782912s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m4100491867s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m3429873746s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m264105811s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m2447614995s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m4241381779s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m2380036789s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m1359258422s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m1538877356s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m2723223564s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m579065822s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m3366004241s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m3700957370s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m486161440s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m4232412081s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m4246933124s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m38302328s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m3671234361s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m2797918489s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m1938856715s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m1069507601s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m1769919718s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m3383627514s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m2003533600s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m3580090684s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m2138502883s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m1641638195s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m479030999s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m520488068s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m498064766s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m3690795791s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m1792766587s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m1594385793s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m1252050626s.jpg",
-   "http://ap.rdcpix.com/57d1ca4d473c16691a9f8e1a49874597l-m2632347436s.jpg"
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m3128918434s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m2575904969s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m967450357s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m3287039418s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m2713546737s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m530473254s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m4069524290s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m3816640782s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m3610657199s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m1289522442s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m944230229s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m1016387043s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m1904536242s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m1195004011s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m47598308s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m1442649156s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m1696596886s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m1719087219s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m4275246315s.jpg",
+   "http://ap.rdcpix.com/43bf0c93e19e76db19b220f271fcc074l-m3759125564s.jpg"
   ],
-  "scraped_at": "2026-12-04T05:36:06Z",
-  "price_per_sqft": 458,
+  "is_contingent": true,
+  "scraped_at": "2026-12-06T07:45:44Z",
+  "price_per_sqft": 1206,
   "address_country": "USA",
-  "neighborhoods": "Central Maverick Square - Paris Street, East Boston",
-  "stories": 2,
-  "description_text": "Contemporary style, exceptional versatility, and the freedom of single-family living come together at 276 Havre Street! Nestled in one of East Boston's most vibrant neighborhoods, this beautifully transformed end-unit row house offers 3 bedrooms, 3.5 baths and three thoughtfully reimagined levels of living where sophisticated finishes meet everyday comfort. An expansive, open-concept main level showcases a stunning kitchen with thin shaker cabinetry, an oversized wood-tone island topped with quartz, designer backsplash, layered lighting and new stainless steel appliances, flowing seamlessly into an inviting living room. Beautiful wide-plank flooring and sleek modern doors complement the space, adding warmth and a refined contemporary aesthetic. A half bath and full-size laundry complete the main level. Upstairs, two spacious bedrooms and two full baths include a private en-suite. A redesigned staircase leads to the finished lower level, where exposed brick adds character alongside a third bedroom, full bath and flexible bonus space ideal for a home office, gym or additional living area. Thoughtful upgrades include updated plumbing and electrical, six-zone heat pump heating and cooling, tankless hot water, keyless entry and Ring security features. A private enclosed backyard with alley access, porch and chimenea offers a welcoming outdoor retreat for relaxing and entertaining. The desirable end-unit configuration, combined with enhanced sound-reducing insulation along the shared wall, adds to the home's sense of privacy and comfort. Enjoy neighborhood cafes, restaurants, shops and parks, with convenient access to Maverick and Airport T stations, Logan Airport and Downtown Boston. A refreshing alternative to condo living-offering the privacy, flexibility and independence of a single-family home with no condo fees!",
+  "neighborhoods": "Fenway - Kenmore, South End, Columbus",
+  "description_text": "A serene, elegant and increasingly rare single-family townhouse offering on picturesque Lawrence Street in Boston's desirable South End-Back Bay neighborhood. The 2,200 square-foot 4-story home features dramatic floor-to-ceiling windows, stylish entertaining and outdoor space. A double-height sunken living room on the garden level with vaulted ceilings features a working fireplace and opens onto a zen patio with mature plantings that's ideal for your morning coffee or dinners al fresco. Also on the garden level, a newly renovated kitchen and dining area has been crafted with custom-made cabinetry, granite counters, radiant electric heat in the floor, a Liebhere fridge, Wolf induction cooktop, Bosch oven and dishwasher plus extensive pantry/closet space.The grand entry level has a catwalk gallery area that leads to a tucked-away bedroom and full bath that's ideal for an au pair or a secluded respite for visitors. The third floor has two bedrooms with built-in bookcases, washer, dryer and extra storage connected to a fully refurbished bath.The top floor is a bright, open and expansive space including a primary suite with bedroom area, updated ensuite bath and soaking tub. Built-in closets, bookshelves and storage areas are a keynote here. A stretch of glass extends across the entire back of this suite adding a unique tree-house atmosphere. It's a versatile open floor plan well suited to a family room, nursery, home office or workout area.This is where you want to live! Your own urban sanctuary, in the heart of theSouth End: Copley Place, Back Bay Station, The Boston Public Library, Tremont Street and all the best restaurants are walkable. An indoor garage parking spot one block up is available for sale separately.",
   "tags": [
-   "city_view",
    "community_outdoor_space",
-   "community_park",
    "dishwasher",
-   "energy_efficient",
+   "fireplace",
    "recreation_facilities",
-   "view",
    "washer_dryer",
    "basement",
    "two_or_more_stories",
-   "private_backyard",
-   "exposed_brick",
+   "garage_1_or_more",
+   "updated_kitchen",
+   "vaulted_ceiling",
+   "open_floor_plan",
+   "floor_plan",
+   "library",
    "ensuite",
-   "open_concept",
-   "porch",
+   "open_concept_floor_plan",
    "home_office",
    "office",
    "den",
-   "park",
-   "shopping"
+   "family_room",
+   "exercise_room",
+   "soaking_tub",
+   "patio",
+   "vaulted_ceilings"
   ],
   "details": [
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 3",
-     "Primary Bedroom Dimensions: 15' x 14'",
-     "Bedroom 2 Dimensions: 11' x 13'",
-     "Bedroom 3 Dimensions: 18' x 13'",
-     "Primary Bedroom Sqft: 210",
-     "Bedroom 2 Sqft: 143",
-     "Bedroom 3 Sqft: 234",
-     "Primary Bedroom Level: Second",
-     "Bedroom 2 Level: Second",
-     "Bedroom 3 Level: Basement",
-     "Primary Bedroom Features: Bathroom - Full,Closet,Flooring - Vinyl,Paints & Finishes - Low VOC,Recessed Lighting,Remodeled",
-     "Bedroom 2 Features: Closet, Flooring - Laminate, Paints & Finishes - Low VOC, Recessed Lighting",
-     "Bedroom 3 Features: Closet, Flooring - Laminate, Paints & Finishes - Low VOC, Recessed Lighting"
+     "Bedrooms: 4"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
      "Total Rooms: 6",
-     "Basement Features: Full, Finished, Walk-Out Access",
-     "Living Room Dimensions: 13' x 11'",
-     "Living Room Sqft: 143",
-     "Office/Study Room Sqft: 96",
-     "Living Room Level: First",
-     "Office/Study Room Level: Basement",
-     "Living Room Features: Flooring - Vinyl, Recessed Lighting"
+     "Basement Features: Partial"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 3.5",
-     "Full Bathrooms: 3",
-     "1/2 Bathrooms: 1",
-     "Bathroom 1 Dimensions: 4' x 5'",
-     "Bathroom 2 Dimensions: 7' x 7'",
-     "Bathroom 3 Dimensions: 8' x 6'",
-     "Bathroom 1 Sqft: 20",
-     "Bathroom 2 Sqft: 49",
-     "Bathroom 3 Sqft: 48",
-     "Bathroom 1 Level: First",
-     "Bathroom 2 Level: Second",
-     "Bathroom 3 Level: Second",
-     "Primary Bathroom Features: Yes",
-     "Bathroom 1 Features: Bathroom - Half",
-     "Bathroom 2 Features: Bathroom - Full, Bathroom - Tiled With Tub",
-     "Bathroom 3 Features: Bathroom - Full, Bathroom - Tiled With Shower Stall"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Bathroom",
-     "Home Office",
-     "Internet Available - Unknown",
-     "Door Features: Storm Door(s)",
-     "Flooring: Tile"
+     "Total Bathrooms: 3",
+     "Full Bathrooms: 3"
     ]
    },
    {
     "category": "Appliances",
     "text": [
-     "Tankless Water Heater",
+     "Electric Water Heater",
      "Range",
      "Dishwasher",
      "Disposal",
-     "Microwave",
      "Refrigerator",
+     "Freezer",
      "Washer",
      "Dryer",
-     "ENERGY STAR Qualified Refrigerator",
-     "ENERGY STAR Qualified Dryer",
-     "ENERGY STAR Qualified Dishwasher",
-     "ENERGY STAR Qualified Washer",
-     "Oven",
-     "Plumbed For Ice Maker",
-     "Laundry Features: First Floor, Electric Dryer Hookup, Washer Hookup"
+     "Laundry Features: Electric Dryer Hookup, Washer Hookup"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
-     "Cooling Features: Heat Pump",
-     "Heating Features: Heat Pump",
-     "Heating: Yes"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Kitchen Dimensions: 17' x 14'",
-     "Kitchen Features: Bathroom - Half,Flooring - Vinyl,Balcony - Exterior,Countertops - Stone/Granite/Solid,Kitchen Island,Cabinets - Upgraded,Open Floorplan,Paints & Finishes - Low VOC,Remodeled,Stainless Steel Appliances,Gas Stove,Lighting - Pendant,Lighting - Overhead",
-     "Kitchen Level: Main,First",
-     "Kitchen Sqft: 238"
+     "Cooling Features: Wall Unit(s)",
+     "Heating Features: Electric Baseboard",
+     "Heating: Yes",
+     "Number of Fireplaces: 1"
     ]
    },
    {
     "category": "Exterior and Lot Features",
     "text": [
-     "Porch",
-     "Patio",
-     "Patio - Enclosed",
-     "Fencing: Fenced/Enclosed",
-     "Patio And Porch Features: Porch, Patio, Enclosed",
-     "Road Frontage Type: Public",
-     "Patio: Yes",
-     "Porch: Yes"
+     "Fenced Yard",
+     "Fencing: Fenced"
     ]
    },
    {
     "category": "Land Info",
     "text": [
-     "Lot Description: Level",
-     "Lot Size Acres: 0.0186869",
-     "Lot Size Square Feet: 814"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Open Parking: Yes",
-     "Parking Features: On Street"
-    ]
-   },
-   {
-    "category": "Home Features",
-    "text": [
-     "View: City View(s)",
-     "Green Energy Efficient: Thermostat"
+     "Lot Description: Zero Lot Line",
+     "Lot Size Acres: 0.0184343",
+     "Lot Size Square Feet: 803"
     ]
    },
    {
@@ -262,91 +176,91 @@
    {
     "category": "Amenities and Community Features",
     "text": [
-     "Community Features: Public Transportation, Shopping, Park, Walk/Jog Trails, Laundromat, Bike Path, Highway Access, House of Worship, Public School, T-Station"
+     "Community Features: Public Transportation, Shopping, Walk/Jog Trails, Medical Facility, Highway Access, Public School, T-Station"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 7022",
-     "City Region: East Boston",
-     "Source Listing Status: Active",
+     "Annual Tax Amount: 22441",
+     "City Region: South End",
+     "Source Listing Status: Contingent",
      "County: Suffolk",
-     "Directions: Havre St - One Way. Street Parking only",
+     "Directions: One way from Clarendon to Berkeley Street",
      "Tax Year: 2027",
      "Source Property Type: Residential",
      "Home Warranty: No",
-     "Area: East Boston",
-     "Source Neighborhood: Central-Maverick Sq /Paris",
-     "Parcel Number: 1332702",
-     "Subdivision: Central-Maverick Sq /Paris",
-     "Zoning: EBR-3",
+     "Area: South End",
+     "Source Neighborhood: South End",
+     "Parcel Number: 3357841",
+     "Zoning: xxxxx",
      "Property Subtype: Single Family Residence"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 1637",
-     "Year Built: 1900",
-     "Above Grade Finished Area: 1181",
-     "BelowGradeFinishedArea: 456",
-     "Building Area Total: 1637",
+     "Total Square Feet Living: 2364",
+     "Year Built: 1872",
+     "Above Grade Finished Area: 2220",
+     "BelowGradeFinishedArea: 144",
+     "Building Area Total: 2364",
      "Building Area Units: Square Feet",
-     "Construction Materials: Frame",
-     "Foundation Details: Concrete Perimeter, Block, Brick/Mortar",
-     "Levels: Multi/Split",
-     "Property Age: 126",
+     "Foundation Details: Stone",
+     "Property Age: 154",
      "Property Attached: Yes",
-     "Roof: Rubber",
-     "Levels or Stories: Multi/Split",
-     "Year Built Details: Renovated Since",
-     "Year Built Source: Public Records"
+     "Year Built Details: Approximate",
+     "Year Built Source: Owner",
+     "Architectural Style: Victorian"
     ]
    },
    {
     "category": "Utilities",
     "text": [
-     "Electric: 200+ Amp Service",
+     "Electric: Circuit Breakers",
      "Sewer: Public Sewer",
-     "for Gas Range",
-     "for Gas Oven",
+     "for Electric Oven",
      "for Electric Dryer",
      "Washer Hookup",
-     "Icemaker Connection",
      "Water Source: Public"
     ]
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 4880,
+  "mortgage_monthly_payment": 18139,
   "assigned_schools": [
    {
-    "name": "Otis Elementary School",
+    "name": "Mel H King Elementary",
     "distance_in_miles": 0.1,
     "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6"
-    ],
-    "rating": 7
-   },
-   {
-    "name": "East Boston High School",
-    "distance_in_miles": 0.3,
-    "education_levels": [
+     "elementary",
      "middle",
      "high"
     ],
     "funding_type": "public",
+    "grades": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 4
+   },
+   {
+    "name": "Cathedral High School",
+    "distance_in_miles": 0.4,
+    "education_levels": [
+     "middle",
+     "high"
+    ],
+    "funding_type": "private",
     "grades": [
      "7",
      "8",
@@ -355,16 +269,488 @@
      "11",
      "12"
     ],
-    "rating": 2
+    "rating": null
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-11-15",
+    "event_name": "Price Changed",
+    "price": 2850000,
+    "source_name": "MLSPIN"
    },
    {
-    "name": "East Boston Central Catholic School",
-    "distance_in_miles": 0.4,
+    "date": "2026-11-02",
+    "event_name": "Listed",
+    "price": 3050000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2016-08-24",
+    "event_name": "Listing removed",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-08-14",
+    "event_name": "Listing removed",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-08-14",
+    "event_name": "Listed for rent",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-08-10",
+    "event_name": "Listing removed",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-08-10",
+    "event_name": "Listed for rent",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-30",
+    "event_name": "Listing removed",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-30",
+    "event_name": "Listed for rent",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-23",
+    "event_name": "Listing removed",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-23",
+    "event_name": "Listed for rent",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-15",
+    "event_name": "Listing removed",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-15",
+    "event_name": "Listed for rent",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-08",
+    "event_name": "Listing removed",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-08",
+    "event_name": "Listed for rent",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-01",
+    "event_name": "Listing removed",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-01",
+    "event_name": "Listed for rent",
+    "price": 2579,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-06-24",
+    "event_name": "Listed for rent",
+    "price": 2579,
+    "source_name": "Reallyo"
+   }
+  ],
+  "local_flood_score": 10,
+  "local_flood_severity": "extreme",
+  "local_fire_score": 1,
+  "local_fire_severity": "Minimal",
+  "local_heat_score": 6,
+  "local_heat_severity": "Major",
+  "local_wind_score": 6,
+  "local_wind_severity": "Major",
+  "local_air_score": 3,
+  "local_air_severity": "Moderate",
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 3042600,
+    "estimate_high": 3404400,
+    "estimate_low": 2680800,
+    "date": "2026-11-09"
+   },
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 2981689,
+    "estimate_high": 3279857,
+    "estimate_low": 2683520,
+    "date": "2026-12-02"
+   },
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 3050000,
+    "estimate_high": 3446500,
+    "estimate_low": 2653500,
+    "date": "2026-12-04"
+   }
+  ],
+  "_search": "South End, Boston, MA"
+ },
+ {
+  "property_id": "3033648767",
+  "listing_id": "3000760231",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/68-W-Rutland-Sq_Boston_MA_02118_M30336-48767",
+  "list_price": 6795000,
+  "last_sold_price": 2600000,
+  "last_sold_date": "2007-09-27",
+  "list_date": "2026-09-15T19:09:25Z",
+  "days_on_market": 81,
+  "photo_count": 42,
+  "address_line": "68 W Rutland Sq",
+  "address_city": "Boston",
+  "address_state": "Massachusetts",
+  "address_state_code": "MA",
+  "address_postal_code": "02118",
+  "address_lat": 42.343018,
+  "address_lon": -71.080091,
+  "county_name": "Suffolk",
+  "county_fips": "25025",
+  "beds": 5,
+  "baths": 6,
+  "baths_full": 3,
+  "baths_half": 3,
+  "baths_consolidated": "3.5+",
+  "sqft": 5135,
+  "lot_sqft": 1953,
+  "year_built": 1870,
+  "garage": 2,
+  "property_type": "single_family",
+  "source_name": "MLSPIN",
+  "source_type": "mls",
+  "source_listing_id": "73577426",
+  "primary_agent_name": "The Sarkis Team at Douglas Elliman Real Estate",
+  "primary_agent_email": "george.sarkis@elliman.com",
+  "primary_agent_phone": "6172276070",
+  "primary_office_name": "Douglas Elliman Real Estate - The Sarkis Team",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "The Sarkis Team at Douglas Elliman Real Estate",
+    "email": "george.sarkis@elliman.com",
+    "fulfillment_id": "3418014",
+    "office": {
+     "name": "Douglas Elliman Real Estate - The Sarkis Team"
+    },
+    "phones": [
+     {
+      "number": "6172276070",
+      "type": "Office"
+     }
+    ]
+   }
+  ],
+  "photo_urls": [
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m1587020578s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m4109191176s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m304283989s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2736135853s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m3231851402s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m1989616391s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2650952195s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2324893238s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m1531656305s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m4070105832s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m1264799450s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m841297762s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2865438542s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m182619012s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m440547060s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2901848281s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2973493865s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2829778450s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2704350859s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m3344875640s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2736022809s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m3631175498s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m1363601024s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m3598684621s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m1849920052s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m414501742s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2175186837s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m1799444582s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2457546996s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m577003002s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2629596491s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m748481802s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2354628991s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m1338625091s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m3528080676s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m3076838041s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m3785892430s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m2338319264s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m452604122s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m294301486s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m190366652s.jpg",
+   "http://ap.rdcpix.com/464331bf4fb853c28a8c22c943030e8fl-m3263109016s.jpg"
+  ],
+  "scraped_at": "2026-12-06T07:45:48Z",
+  "price_per_sqft": 1323,
+  "address_country": "USA",
+  "neighborhoods": "Fenway - Kenmore, South End, Columbus",
+  "stories": 2,
+  "description_text": "Located on a serene, tree-lined cul-de-sac and overlooking picturesque Sparrow Park with sweeping views of the Back Bay skyline, 68 W Rutland Square offers an elegant and expansive single-family residence boasting over 5,000 square feet of beautifully designed living space.Renovated from top to bottom, the home retains its original architectural details, such as soaring ceilings, decorative moldings, and grand bay windows, while offering every amenity for today's discerning buyer. The layout includes a full-floor primary suite, 4 additional bedrooms, 3 full baths, and 3 half baths, providing generous space for both family living and entertaining. Enjoy THREE private outdoor spaces, a state-of-the-art home gym, a climate-controlled wine cellar, and a heated garage and driveway, something few South End brownstone homes can match. With Sparrow Park just outside your door, this is a rare opportunity to enjoy gracious city living with the indoor-outdoor lifestyle every Bostonian dreams of.",
+  "tags": [
+   "central_air",
+   "central_heat",
+   "city_view",
+   "community_gym",
+   "community_outdoor_space",
+   "community_park",
+   "community_security_features",
+   "community_tennis_court",
+   "dishwasher",
+   "energy_efficient",
+   "fireplace",
+   "forced_air",
+   "hardwood_floors",
+   "recreation_facilities",
+   "view",
+   "washer_dryer",
+   "basement",
+   "two_or_more_stories",
+   "garage_1_or_more",
+   "garage_2_or_more",
+   "high_ceiling",
+   "wine_cellar",
+   "views",
+   "den"
+  ],
+  "details": [
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 5",
+     "Primary Bedroom Level: Third",
+     "Bedroom 2 Level: Fourth Floor",
+     "Bedroom 3 Level: Fourth Floor"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 12",
+     "Basement Features: Full, Finished, Garage Access",
+     "Family Room Level: Second",
+     "Living Room Level: First",
+     "Exercise Room: Yes"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 4.5",
+     "Full Bathrooms: 3",
+     "1/2 Bathrooms: 3",
+     "Primary Bathroom Features: Yes"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Exercise Room",
+     "Wired for Sound",
+     "Flooring: Hardwood"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Range",
+     "Oven",
+     "Dishwasher",
+     "Disposal",
+     "Microwave",
+     "Refrigerator",
+     "Freezer",
+     "Washer",
+     "Dryer",
+     "Wine Refrigerator",
+     "Range Hood",
+     "Laundry Features: In Basement"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Cooling Features: Central Air, Ductless",
+     "Heating Features: Central, Forced Air, Baseboard, Radiant",
+     "Heating: Yes",
+     "Number of Fireplaces: 4"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Room Level: First",
+     "Kitchen Level: First"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Deck",
+     "Deck - Roof",
+     "Balcony",
+     "City View(s)",
+     "Patio And Porch Features: Deck, Deck - Roof",
+     "Deck: Yes"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Attached Garage: Yes",
+     "Covered Spaces: 2",
+     "Garage Spaces: 2",
+     "Open Parking: Yes",
+     "Parking Features: Attached, Under, Heated Garage, Off Street, Driveway",
+     "Parking Total: 3"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Size Acres: 0.0448347",
+     "Lot Size Square Feet: 1953"
+    ]
+   },
+   {
+    "category": "Home Features",
+    "text": [
+     "View: City View(s), City",
+     "Green Energy Efficient: Thermostat",
+     "Other Equipment: Intercom",
+     "Security Features: Security System"
+    ]
+   },
+   {
+    "category": "Homeowners Association",
+    "text": [
+     "Association: No",
+     "Calculated Total Monthly Association Fees: 0"
+    ]
+   },
+   {
+    "category": "Amenities and Community Features",
+    "text": [
+     "Community Features: Public Transportation, Shopping, Tennis Court(s), Park, Walk/Jog Trails, Medical Facility, Laundromat, Bike Path, Highway Access, House of Worship, Private School, Public School, T-Station, University"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Annual Tax Amount: 65177",
+     "City Region: South End",
+     "Source Listing Status: Active",
+     "County: Suffolk",
+     "Directions: GPS",
+     "Tax Year: 2025",
+     "Source Property Type: Residential",
+     "Home Warranty: No",
+     "Area: South End",
+     "Source Neighborhood: South End",
+     "Zoning: 0101",
+     "Property Subtype: Single Family Residence"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 5135",
+     "Year Built: 1870",
+     "Above Grade Finished Area: 4268",
+     "BelowGradeFinishedArea: 867",
+     "Building Area Total: 5135",
+     "Building Area Units: Square Feet",
+     "Foundation Details: Granite",
+     "Levels: Multi/Split",
+     "Property Age: 156",
+     "Property Attached: Yes",
+     "Roof: Rubber",
+     "Levels or Stories: Multi/Split",
+     "Year Built Details: Approximate,Renovated Since",
+     "Year Built Source: Public Records",
+     "Architectural Style: Victorian"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Sewer: Public Sewer",
+     "for Gas Range",
+     "Water Source: Public"
+    ]
+   }
+  ],
+  "hoa_fee": 0,
+  "mortgage_monthly_payment": 44219,
+  "assigned_schools": [
+   {
+    "name": "Carter School",
+    "distance_in_miles": 0.3,
+    "education_levels": [
+     "middle",
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Hurley K-8 School",
+    "distance_in_miles": 0.3,
     "education_levels": [
      "elementary",
      "middle"
     ],
-    "funding_type": "private",
+    "funding_type": "public",
     "grades": [
      "K",
      "1",
@@ -376,27 +762,63 @@
      "7",
      "8"
     ],
+    "rating": 6
+   },
+   {
+    "name": "Kingsley Montessori School",
+    "distance_in_miles": 0.5,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
     "rating": null
    }
   ],
   "property_history": [
    {
-    "date": "2026-11-18",
+    "date": "2026-09-15",
     "event_name": "Listed",
-    "price": 749000,
+    "price": 6795000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "1989-04-14",
-    "event_name": "Sold",
-    "price": 140000,
-    "source_name": "Public Record"
+    "date": "2026-05-18",
+    "event_name": "Listing removed",
+    "price": 7495000,
+    "source_name": "MLSPIN"
    },
    {
-    "date": "1988-05-10",
+    "date": "2025-12-19",
+    "event_name": "Listing removed",
+    "price": 6995000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2025-09-03",
+    "event_name": "Listed",
+    "price": 6995000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2007-09-28",
     "event_name": "Sold",
-    "price": 87000,
-    "source_name": "Public Record"
+    "price": 2600000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2007-04-22",
+    "event_name": "Listed",
+    "price": 2850000,
+    "source_name": "MLSPIN"
    }
   ],
   "local_flood_score": 7,
@@ -415,19 +837,19 @@
      "name": "Quantarium",
      "type": "quantarium"
     },
-    "estimate": 734680,
-    "estimate_high": 955084,
-    "estimate_low": 514276,
-    "date": "2026-11-25"
+    "estimate": 6749358,
+    "estimate_high": 7221813,
+    "estimate_low": 6276902,
+    "date": "2026-12-02"
    },
    {
     "source": {
      "name": "Cotality™",
      "type": "corelogic"
     },
-    "estimate": 650800,
-    "estimate_high": 720500,
-    "estimate_low": 581200,
+    "estimate": 6784900,
+    "estimate_high": 7407600,
+    "estimate_low": 6162200,
     "date": "2026-11-09"
    },
    {
@@ -435,406 +857,12 @@
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 511000,
-    "estimate_high": 608100,
-    "estimate_low": 413900,
-    "date": "2026-10-14"
+    "estimate": 6727000,
+    "estimate_high": 7601500,
+    "estimate_low": 5852500,
+    "date": "2026-12-04"
    }
   ],
-  "_search": "East Boston, Boston, MA"
- },
- {
-  "property_id": "3471326593",
-  "listing_id": "3003525194",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/7-Everett-Pl_Boston_MA_02128_M34713-26593",
-  "list_price": 549000,
-  "last_price_change_amount": 50000,
-  "list_date": "2026-11-11T16:09:14Z",
-  "days_on_market": 22,
-  "photo_count": 34,
-  "address_line": "7 Everett Pl",
-  "address_city": "Boston",
-  "address_state": "Massachusetts",
-  "address_state_code": "MA",
-  "address_postal_code": "02128",
-  "address_lat": 42.365751,
-  "address_lon": -71.029819,
-  "county_name": "Suffolk",
-  "county_fips": "25025",
-  "beds": 4,
-  "baths": 1,
-  "baths_full": 1,
-  "baths_consolidated": "1",
-  "sqft": 1664,
-  "lot_sqft": 1406,
-  "year_built": 1900,
-  "garage": 1,
-  "property_type": "single_family",
-  "source_name": "MLSPIN",
-  "source_type": "mls",
-  "source_listing_id": "73601033",
-  "primary_agent_name": "Robert Cooper",
-  "primary_agent_email": "cn224231@mlspin.net",
-  "primary_agent_phone": "(781) 484-8722",
-  "primary_office_name": "Flow Realty, Inc.",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Robert Cooper",
-    "email": "cn224231@mlspin.net",
-    "fulfillment_id": "3162460",
-    "office": {
-     "name": "Flow Realty, Inc."
-    },
-    "phones": [
-     {
-      "number": "(781) 484-8722",
-      "type": "Home"
-     }
-    ]
-   }
-  ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m2019634083s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m3277949448s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m4218879208s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m959512633s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m3115805536s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m675771136s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m2253883599s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m1169577641s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m4163126405s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m400986s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m1267238992s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m2069152118s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m3927575118s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m1515956471s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m4003607649s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m204694151s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m196734309s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m2099236090s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m1700272968s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m2045519616s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m3689740058s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m3977741642s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m4126118978s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m3944685266s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m1740089458s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m3697309617s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m3007098395s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m1104137709s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m1626557674s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m1443014791s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m3803883909s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m1717014357s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m3983003877s.jpg",
-   "http://ap.rdcpix.com/ff581d99e1580f397b8a76def127a21bl-m2550883934s.jpg"
-  ],
-  "scraped_at": "2026-12-04T05:36:07Z",
-  "price_per_sqft": 330,
-  "address_country": "USA",
-  "neighborhoods": "Jeffries Point, East Boston",
-  "description_text": "Attention Developers!! Two lots on a private way in Jefferies Point - This cherished family home is ready for its new owner. Lots of memories and love in this home from three generations of the same family. Located in the heart of Jefferies Point, this single-family home is in walking distance to all the beautiful parks and waterfronts that Jefferies Point has to offer. With four beds and one bath as well as a garage and on a private way this property has many options for its new owner. Close to public transportation this property is ideal for anyone working in Boston with very easy access to the T Blue line. Renovate, develop or move right in and start a new journey. Recent updates - new roof October 2024, new oil tank June 2019 & new furnace November 2020.",
-  "tags": [
-   "community_outdoor_space",
-   "community_park",
-   "energy_efficient",
-   "forced_air",
-   "hardwood_floors",
-   "ocean_view",
-   "recreation_facilities",
-   "view",
-   "water_view",
-   "basement",
-   "garage_1_or_more",
-   "waterfront",
-   "new_roof",
-   "park"
-  ],
-  "details": [
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 4"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 6",
-     "Basement Features: Unfinished"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 1",
-     "Full Bathrooms: 1"
-    ]
-   },
-   {
-    "category": "Appliances",
-    "text": [
-     "Water Heater",
-     "Range"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Heating Features: Forced Air, Hot Water, Oil",
-     "Heating: Yes"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Door Features: Insulated Doors",
-     "Flooring: Wood, Carpet, Laminate, Hardwood",
-     "Window Features: Insulated Windows"
-    ]
-   },
-   {
-    "category": "Exterior and Lot Features",
-    "text": [
-     "Fenced Yard",
-     "Fencing: Fenced",
-     "Road Frontage Type: Private Road",
-     "Road Surface Type: Paved"
-    ]
-   },
-   {
-    "category": "Waterfront and Water Access",
-    "text": [
-     "Ocean",
-     "1/2 to 1 Mile To Beach",
-     "Beach Ownership(Public)"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Covered Spaces: 1",
-     "Garage Spaces: 1",
-     "Parking Features: Detached, Off Street",
-     "Parking Total: 2"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Lot Size Acres: 0.0322773",
-     "Lot Size Square Feet: 1406"
-    ]
-   },
-   {
-    "category": "Homeowners Association",
-    "text": [
-     "Association: No",
-     "Calculated Total Monthly Association Fees: 0"
-    ]
-   },
-   {
-    "category": "Amenities and Community Features",
-    "text": [
-     "Community Features: Public Transportation, Shopping, Park, Walk/Jog Trails, Medical Facility, Highway Access, House of Worship, Public School, T-Station"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Annual Tax Amount: 6525",
-     "City Region: East Boston's Jeffries Point",
-     "Source Listing Status: Price Changed",
-     "County: Suffolk",
-     "Directions: Everett St to Everett Place",
-     "Tax Year: 2025",
-     "Source Property Type: Residential",
-     "Home Warranty: No",
-     "Area: East Boston's Jeffries Point",
-     "Source Neighborhood: East Boston's Jeffries Point",
-     "Parcel Number: 1329344",
-     "Zoning: R1",
-     "Property Subtype: Single Family Residence"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 1664",
-     "Year Built: 1900",
-     "Above Grade Finished Area: 1664",
-     "Building Area Total: 1664",
-     "Building Area Units: Square Feet",
-     "Construction Materials: Brick",
-     "Foundation Details: Brick/Mortar",
-     "Property Age: 126",
-     "Roof: Shingle",
-     "Year Built Details: Actual",
-     "Year Built Source: Public Records",
-     "Architectural Style: Colonial"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Sewer: Public Sewer",
-     "for Gas Range",
-     "Water Source: Public"
-    ]
-   },
-   {
-    "category": "Home Features",
-    "text": [
-     "Green Energy Efficient: Thermostat"
-    ]
-   }
-  ],
-  "hoa_fee": 0,
-  "mortgage_monthly_payment": 3692,
-  "assigned_schools": [
-   {
-    "name": "Adams Elementary School",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6"
-    ],
-    "rating": 5
-   },
-   {
-    "name": "McKay K-8 School",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 3
-   },
-   {
-    "name": "East Boston Central Catholic School",
-    "distance_in_miles": 0.7,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": null
-   },
-   {
-    "name": "East Boston High School",
-    "distance_in_miles": 1.1,
-    "education_levels": [
-     "middle",
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 2
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-12-03",
-    "event_name": "Price Changed",
-    "price": 549000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-11-24",
-    "event_name": "Price Changed",
-    "price": 599000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-11-11",
-    "event_name": "Listed",
-    "price": 699000,
-    "source_name": "MLSPIN"
-   }
-  ],
-  "local_flood_score": 8,
-  "local_flood_severity": "severe",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 6,
-  "local_heat_severity": "Major",
-  "local_wind_score": 6,
-  "local_wind_severity": "Major",
-  "local_air_score": 3,
-  "local_air_severity": "Moderate",
-  "estimates_current": [
-   {
-    "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 697143,
-    "estimate_high": 725028,
-    "estimate_low": 669257,
-    "date": "2026-11-25"
-   },
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 628400,
-    "estimate_high": 675700,
-    "estimate_low": 581000,
-    "date": "2026-11-09"
-   },
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 576000,
-    "estimate_high": 731500,
-    "estimate_low": 420500,
-    "date": "2026-10-14"
-   }
-  ],
-  "_search": "East Boston, Boston, MA"
+  "_search": "South End, Boston, MA"
  }
 ]
