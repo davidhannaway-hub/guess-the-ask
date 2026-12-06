@@ -1,147 +1,181 @@
 {
- "country": "ie",
- "date": "2026-12-07",
- "day": 29,
- "v": 3,
- "houses": [
-  {
-   "id": "6704758",
-   "img": "img/ie/2026-12-07-6704758.jpg",
-   "title": "4 bed end-of-terrace house",
-   "area": "Ashbourne, Co. Meath",
-   "facts": [
-    "130 m²",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "B",
-   "el": "BER",
-   "ask": 450000,
-   "mat": "pebble",
-   "door": "#1F2A2E",
-   "blurb": "34 Millbourne Avenue to the market, an impressive four bedroom end terrace family home extending to approximately 130 sq.",
-   "tr": "Twenty photos. None of the street.",
-   "src": "Grimes",
-   "url": "https://www.daft.ie/for-sale/34-millbourne-avenue-ashbourne-co-meath/6704758"
-  },
-  {
-   "id": "6697215",
-   "img": "img/ie/2026-12-07-6697215.jpg",
-   "title": "3 bed end-of-terrace house",
-   "area": "Glanmire, Co. Cork",
-   "facts": [
-    "108 m²",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "B",
-   "el": "BER",
-   "ask": 405000,
-   "mat": "white",
-   "door": "#5B3A2E",
-   "blurb": "11 The Orchard, Woodville, a beautifully presented three-bedroom end-of-terrace residence, ideally situated within one of Glanmire's most…",
-   "tr": "You'll know the neighbours' names by Friday. And their arguments.",
-   "src": "H Property",
-   "url": "https://www.daft.ie/for-sale/11-the-orchard-woodville-glanmire-co-cork/6697215"
-  },
-  {
-   "id": "6732340",
-   "img": "img/ie/2026-12-07-6732340.jpg",
-   "title": "6 bed detached house",
-   "area": "Tuam, Co. Galway",
-   "facts": [
-    "197 m²",
-    "6 bed",
-    "3 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 395000,
-   "mat": "cream",
-   "door": "#2E6B4E",
-   "blurb": "Sometimes it seems that everybody is searching for that perfectly positioned home which affords all the benefits of town living and yet is bathed…",
-   "tr": "Picture-perfect. The pictures, anyway.",
-   "src": "Fair Deal Property Ltd -Galway",
-   "url": "https://www.daft.ie/for-sale/weir-road-tuam-co-galway/6732340"
-  },
-  {
-   "id": "6726183",
-   "img": "img/ie/2026-12-07-6726183.jpg",
-   "title": "3 bed end-of-terrace house",
-   "area": "Askeaton, Co. Limerick",
-   "facts": [
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 220000,
-   "mat": "red",
-   "door": "#4A2C5A",
-   "blurb": "The property offers well-proportioned accommodation throughout, comprising a welcoming living room, kitchen/dining area, three bedrooms and a main…",
-   "tr": "The survey will have notes. Many notes.",
-   "src": "GVM Auctioneers - Limerick",
-   "url": "https://www.daft.ie/for-sale/151-deel-manor-askeaton-co-limerick/6726183"
-  },
-  {
-   "id": "6722691",
-   "img": "img/ie/2026-12-07-6722691.jpg",
-   "title": "2 bed townhouse",
-   "area": "Aghadoe, Co. Kerry",
-   "facts": [
-    "83 m²",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "A2",
-   "el": "BER",
-   "ask": 515000,
-   "mat": "mixed",
-   "door": "#EFEDE6",
-   "blurb": "Discover the perfect balance of comfort, convenience and contemporary living at No 2 The Inches, Killarney.",
-   "tr": "The house number is the only thing that's new.",
-   "src": "DNG Ted Healy",
-   "url": "https://www.daft.ie/for-sale/2-the-inches-woodlawn-road-aghadoe-co-kerry/6722691"
-  },
-  {
-   "id": "6713347",
-   "img": "img/ie/2026-12-07-6713347.jpg",
-   "title": "4 bed detached house",
-   "area": "Newbridge, Co. Kildare",
-   "facts": [
-    "138 m²",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "A3",
-   "el": "BER",
-   "ask": 495000,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "37 The Hall, Curragh Grange, to the market for sale.",
-   "tr": "A great starter home. The start lasts thirty years.",
-   "src": "Byrne Malone Estate Agents",
-   "url": "https://www.daft.ie/for-sale/37-the-hall-curragh-grange-newbridge-co-kildare/6713347"
-  },
-  {
-   "id": "6723254",
-   "img": "img/ie/2026-12-07-6723254.jpg",
-   "title": "4 bed detached house",
-   "area": "Wexford Town, Co. Wexford",
-   "facts": [
-    "232 m²",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "D2",
-   "el": "BER",
-   "ask": 450000,
-   "mat": "pebble",
-   "door": "#EFEDE6",
-   "blurb": "An outstanding opportunity to acquire a substantial and highly versatile family residence, ideally positioned within approximately 3km of Wexford…",
-   "tr": "The hot press is the warmest room in the house.",
-   "src": "Keane Auctioneers",
-   "url": "https://www.daft.ie/for-sale/weatherly-ardcavan-wexford-town-co-wexford/6723254"
-  }
- ]
+  "country": "ie",
+  "date": "2026-12-07",
+  "day": 29,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-06eac68b091c8d50",
+      "img": "img/ie/2026-12-07/direct-06eac68b091c8d50-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-07/direct-06eac68b091c8d50-1.jpg",
+        "img/ie/2026-12-07/direct-06eac68b091c8d50-2.jpg",
+        "img/ie/2026-12-07/direct-06eac68b091c8d50-3.jpg"
+      ],
+      "title": "3 bed detached bungalow",
+      "area": "Bettystown, Co. Meath",
+      "facts": [
+        "102 m²",
+        "3 bed"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 375000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "a host of seaside amenities all within walking distance",
+      "tr": "Getting sand in the car is now a lifestyle choice, not a necessity.",
+      "src": "Shane Black Property",
+      "url": "https://shaneblackproperty.ie/property/33-fairways-lawns-bettystown-co-meath-a92-x6t2/"
+    },
+    {
+      "id": "direct-8e3fa5e51e92edd8",
+      "img": "img/ie/2026-12-07/direct-8e3fa5e51e92edd8-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-07/direct-8e3fa5e51e92edd8-1.jpg",
+        "img/ie/2026-12-07/direct-8e3fa5e51e92edd8-2.jpg",
+        "img/ie/2026-12-07/direct-8e3fa5e51e92edd8-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Naas, Co. Kildare",
+      "facts": [
+        "82 m²",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "C",
+      "el": "BER",
+      "ask": 350000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "an exceptional range of built-in storage throughout",
+      "tr": "You can shut the door on three hobbies you swore you’d stick with.",
+      "src": "MMWard Estate Agents",
+      "url": "https://mmward.ie/property/d16-garden-apartments-devoy-quarter-naas-co-kildare-w91-t653/"
+    },
+    {
+      "id": "direct-839d5da34cd5585c",
+      "img": "img/ie/2026-12-07/direct-839d5da34cd5585c-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-07/direct-839d5da34cd5585c-1.jpg",
+        "img/ie/2026-12-07/direct-839d5da34cd5585c-2.jpg",
+        "img/ie/2026-12-07/direct-839d5da34cd5585c-3.jpg"
+      ],
+      "title": "5 bed detached house",
+      "area": "Rosslare Strand, Co. Wexford",
+      "facts": [
+        "160 m²",
+        "5 bed"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 550000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "south-facing rear garden overlooking agricultural lands with no development immediately behind",
+      "tr": "The neighbours out the back are currently grass. Very good at keeping to themselves.",
+      "src": "Kehoe & Associates",
+      "url": "https://kehoeproperty.com/property/21-ard-aoibhinn-rosslare-strand-co-wexford/"
+    },
+    {
+      "id": "direct-3d788bc0296dd13d",
+      "img": "img/ie/2026-12-07/direct-3d788bc0296dd13d-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-07/direct-3d788bc0296dd13d-1.jpg",
+        "img/ie/2026-12-07/direct-3d788bc0296dd13d-2.jpg",
+        "img/ie/2026-12-07/direct-3d788bc0296dd13d-3.jpg"
+      ],
+      "title": "2 bed terraced house",
+      "area": "Blackpool, Cork",
+      "facts": [
+        "79 m²",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 245000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "first step onto the property ladder",
+      "tr": "The ladder is metaphorical. The sudden interest in bin day isn’t.",
+      "src": "Barry Auctioneers",
+      "url": "https://www.barryauctioneers.ie/property/18a-sunday-school-lane-blackpool-cork-t23d7d9/"
+    },
+    {
+      "id": "direct-772f0f2d2e3ad22b",
+      "img": "img/ie/2026-12-07/direct-772f0f2d2e3ad22b-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-07/direct-772f0f2d2e3ad22b-1.jpg",
+        "img/ie/2026-12-07/direct-772f0f2d2e3ad22b-2.jpg",
+        "img/ie/2026-12-07/direct-772f0f2d2e3ad22b-3.jpg"
+      ],
+      "title": "4 bed detached house",
+      "area": "Blessington, Co. Wicklow",
+      "facts": [
+        "346 m²",
+        "4 bed",
+        "3 bath"
+      ],
+      "ber": "C3",
+      "el": "BER",
+      "ask": 839000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "bay-window dining area that takes full advantage of the breathtaking lake views",
+      "tr": "Breakfast now comes with a seating plan. Nobody wants their back to the lake.",
+      "src": "Nugent Auctioneers",
+      "url": "https://nugents.ie/home/the-birches-knockieran-upper-blessington-co-wicklow-w91-rn20/"
+    },
+    {
+      "id": "direct-12aab389a4e48d2a",
+      "img": "img/ie/2026-12-07/direct-12aab389a4e48d2a-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-07/direct-12aab389a4e48d2a-1.jpg",
+        "img/ie/2026-12-07/direct-12aab389a4e48d2a-2.jpg",
+        "img/ie/2026-12-07/direct-12aab389a4e48d2a-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Galway City, Co. Galway",
+      "facts": [
+        "66 m²",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "D2",
+      "el": "BER",
+      "ask": 295000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "with tiled flooring and high ceilings",
+      "tr": "You’ll buy the tall Christmas tree, then spend January wondering where to keep it.",
+      "src": "Mullery Auctioneers",
+      "url": "https://www.mulleryauctioneers.ie/property/19-gleann-na-tra-sandy-road-galway-city/"
+    },
+    {
+      "id": "direct-326d806659d8b61a",
+      "img": "img/ie/2026-12-07/direct-326d806659d8b61a-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-07/direct-326d806659d8b61a-1.jpg",
+        "img/ie/2026-12-07/direct-326d806659d8b61a-2.jpg",
+        "img/ie/2026-12-07/direct-326d806659d8b61a-3.jpg"
+      ],
+      "title": "3 bed semi-detached bungalow",
+      "area": "Carnew, Co. Wicklow",
+      "facts": [
+        "100 m²",
+        "3 bed",
+        "1 bath"
+      ],
+      "ber": "F",
+      "el": "BER",
+      "ask": 250000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "benefit of a substantial unfinished extension",
+      "tr": "The house comes with a room your family can spend Christmas arguing over.",
+      "src": "Quinn Property",
+      "url": "https://www.quinnproperty.ie/property/no-4-emmet-place-carnew-co-wicklow-y14-cr62/"
+    }
+  ]
 }
