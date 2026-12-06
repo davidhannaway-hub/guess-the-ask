@@ -1265,7 +1265,7 @@ function lgFameControl(c,l){
 /* end screen: get a group onto the Hall of Fame, with today's top score as the number to beat */
 let hofTop;
 function drawHofCard(ls){const c=$('hofc');if(!c)return;
- if(IS_US()||ls.some(l=>l.fame)){c.hidden=true;return}
+ if(IS_US()||RENT||ls.some(l=>l.fame)){c.hidden=true;return}
  const owner=ls.some(l=>l.owner),show=()=>{$('hofcs').textContent=hofTop?`Today's top group scored ${hofTop}. Beat it.`:'Nobody is on the board yet today. Be the first.';c.hidden=false};
  if(!c.dataset.b){c.dataset.b='1';$('hofcb').addEventListener('click',()=>{track('hof_prompt_clicked',{owner,from:'results'});if(owner){try{$('lg').scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}}else openLg('create',null,'hall_of_fame')})}
  if(hofTop!==undefined){show();return}
@@ -1285,7 +1285,7 @@ function drawLeagues(){
  ls.forEach(l=>{const c=mk('div','lgc'),hd=mk('div','hd'),tabs=mk('div','tabs');hd.appendChild(mk('div','nm',l.name));
   [['today','Today'],['week','Week'],['stats','Stats']].forEach(([k,t])=>{const b=mk('button',null,t);b.type='button';b.setAttribute('aria-pressed',lgTab===k);b.onclick=()=>{lgTab=k;track('league_tab',{tab:k});drawLeagues()};tabs.appendChild(b)});
   hd.appendChild(tabs);c.appendChild(hd);
-  if(l.fame){const f=mk('a','fame');f.href='/hall-of-fame#'+DK();const h=l.hall;
+  if(l.fame&&!RENT){const f=mk('a','fame');f.href='/hall-of-fame#'+DK();const h=l.hall;
    f.textContent=h?`\u{1F451} #${h.rank} in the Hall of Fame today`:'\u{1F451} In the Hall of Fame';
    f.appendChild(mk('small',null,!h?'Nobody has scored today. Get them in.':h.ahead?`${h.ahead.gap} ${h.ahead.gap===1?'point':'points'} behind ${h.ahead.name}.`:'Top group today. Hold on to it.'));c.appendChild(f)}
   if(lgTab==='stats')lgStats(c,l);else{
@@ -1301,7 +1301,7 @@ function drawLeagues(){
   c.appendChild(ol);
   if(l.members.length<2)c.appendChild(mk('p','solo',"Just you so far. Send the link to the group chat."));
   else{const n=l.members.filter(m=>val(m)!=null).length;c.appendChild(mk('p','solo',(l.members.length>10?`${n} of ${l.members.length} played ${wk?'this week':'today'}. `:'')+(wk?`${place} scores, Monday to Sunday. Play every day to stay on top.`:`${place} scores. Everyone gets the same seven houses.`)))}}
-  if(l.owner)lgFameControl(c,l);
+  if(l.owner&&!RENT)lgFameControl(c,l);
   const acts=mk('div','acts'),inv=mk('a','inv');inv.innerHTML=invIcon()+'<span>'+'Invite to league'+'</span>';if(IS_US())inv.classList.add('sms');else{inv.target='_blank';inv.rel='noopener'}inv.href=invHref(lgText(l));
   inv.addEventListener('click',()=>track('league_invited',{via:invVia(),size:l.members.length}));
   const cp=mk('button','alt cp','Copy link');cp.type='button';cp.onclick=()=>{track('league_invited',{via:'copy',size:l.members.length});const done=()=>{cp.textContent='Copied'};try{navigator.clipboard.writeText(lgText(l)).then(done,()=>{cp.textContent=lgLink(l)})}catch(e){cp.textContent=lgLink(l)}};
@@ -1315,7 +1315,7 @@ function drawLeagues(){
 function openLg(mode,info,from){lgMode=mode;lgInfo=info||null;lgFrom=from||(mode==='create'?'leagues_section':'invite_link');
  $('lgsh').textContent=mode==='create'?'Start a league':'Join '+info.name;
  $('lgsp').textContent=mode==='create'?'Name it, then send the link to your group chat.':(info.by?(`${info.by} started this. Same seven houses, one table.`):'Same seven houses, one table.')+(mode==='join'&&info.fame?' This group is in the public Hall of Fame, so your nickname may show there.':'');
- $('lgfamel').hidden=mode!=='create';$('lgfame').checked=mode==='create'&&from==='hall_of_fame';
+ $('lgfamel').hidden=mode!=='create'||!!RENT;$('lgfame').checked=mode==='create'&&from==='hall_of_fame';
  $('lgnamel').hidden=mode!=='create';$('lgname').value='';$('lgnick').value=LG.nick();$('lgerr').textContent='';
  $('lgf').hidden=false;$('lginv').hidden=true;$('lgx').textContent='Not now';
  $('lgok').textContent=mode==='create'?'Create league':'Join league';$('lgok').disabled=false;$('lgs').hidden=false;

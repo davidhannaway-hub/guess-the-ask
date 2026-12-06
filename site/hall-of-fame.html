@@ -106,13 +106,14 @@ function track(ev,p){try{if(POSTHOG_KEY&&window.posthog)posthog.capture(ev,p||{}
 var G={ie:['Ireland','ie'],uk:['UK','uk'],us:['USA','us'],ier:['Irish rentals','rent',1],ukr:['UK rentals','rent-uk',1],'usc-nyc':['New York','us-nyc'],'usc-boston':['Boston','us-boston'],'usc-chicago':['Chicago','us-chicago'],'usc-sf':['San Francisco','us-sf'],'usc-seattle':['Seattle','us-seattle']};
 function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
 var c=location.hash.slice(1);if(!G[c])c=get('gta-country');if(!G[c])c='ie';
+if(c==='ier')c='ie';if(c==='ukr')c='uk';   // house prices only: no rentals in the Hall of Fame
 var $=function(i){return document.getElementById(i)};
 function el(t,cls,txt){var e=document.createElement(t);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 $('kick').textContent='Guess the Ask · '+G[c][0];
 $('back').href='/#'+G[c][1];
 $('join').href='/?newleague=1#'+G[c][1];$('join').target='_top';
 var US=c==='us'||/^usc-/.test(c);
-['ie','uk','us','ier','ukr'].forEach(function(k){if(k==='us'){var s=el('a',null,'USA \u00b7 soon');s.href='#us';if(US)s.setAttribute('aria-current','true');$('chips').appendChild(s);return}var a=el('a',null,G[k][0]);a.href='#'+k;if(k===c)a.setAttribute('aria-current','true');$('chips').appendChild(a)});
+['ie','uk','us'].forEach(function(k){if(k==='us'){var s=el('a',null,'USA \u00b7 soon');s.href='#us';if(US)s.setAttribute('aria-current','true');$('chips').appendChild(s);return}var a=el('a',null,G[k][0]);a.href='#'+k;if(k===c)a.setAttribute('aria-current','true');$('chips').appendChild(a)});
 addEventListener('hashchange',function(){location.reload()});
 function pid(){var v=get('gta-pid');if(!v){v=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Math.random()).slice(2)+Date.now();try{localStorage.setItem('gta-pid',v)}catch(e){}}return v}
 function codes(){try{var v=JSON.parse(get('gta-leagues')||'[]');return Array.isArray(v)?v:[]}catch(e){return[]}}
