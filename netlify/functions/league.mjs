@@ -5,11 +5,13 @@
 //   p/<id>            {nick, s:{ie:{date:score}}, t:{ie:{...}}}  a player's name, recent scores and running totals
 //   f/<CODE>          '1'                    leagues whose creator put them in the public Hall of Fame
 //   hc/<country>      {at, date, groups}     short cache of the Hall of Fame
+//   hf/<id>           {name, at}             a player who put just themselves on the Hall of Fame
+//   hs/<country>      {at, date, solos}      short cache of those players' numbers
 // Scores land in p/<id> from /api/scores, or here from the player's own report of today's
 // game, which is only accepted if the matching score blob exists in the "scores" store.
 import { getStore } from '@netlify/blobs';
 import { recordPlayerScore, playerStats, today, COUNTRIES } from '../lib/players.mjs';
-import { buildGroups, hallFor, blocked } from '../lib/hall.mjs';
+import { buildGroups, hallFor, blocked, cleanSolo } from '../lib/hall.mjs';
 
 const MAX_MEMBERS = 500, MAX_LEAGUES = 10, NAME_LEN = 32, HALL_TTL = 60e3;
 const ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
@@ -69,6 +71,25 @@ async function groups(store, country, fresh) {
   return out;
 }
 
+// Players who put just themselves on the Hall of Fame, with their numbers for one country. Cached briefly.
+async function solos(store, country, fresh) {
+  const date = today(country), key = `hs/${country}`;
+  if (!fresh) {
+    const c = await store.get(key, { type: 'json' });
+    if (c && c.date === date && Date.now() - c.at < HALL_TTL) return c.solos;
+  }
+  const week = weekDates(date), { blobs } = await store.list({ prefix: 'hf/' });
+  const out = cleanSolo((await inBatches(blobs.map(b => b.key.slice(3)), async id => {
+    const f = await store.get(`hf/${id}`, { type: 'json' });
+    if (!f || !f.name) return null;
+    const p = await player(store, id), s = (p.s && p.s[country]) || {}, wk = week.filter(d => s[d] != null);
+    if (s[date] == null && !wk.length) return null;
+    return { nick: f.name, today: s[date] ?? null, days: wk.length, wtot: wk.length ? wk.reduce((a, d) => a + s[d], 0) : null };
+  })).filter(Boolean));
+  await store.setJSON(key, { at: Date.now(), date, solos: out });
+  return out;
+}
+
 async function board(store, code, country, me) {
   const meta = await store.get(`l/${code}`, { type: 'json' });
   if (!meta) return null;
@@ -87,7 +108,7 @@ export default async (req) => {
     const hall = url.searchParams.get('hall');
     if (hall !== null) {
       if (!okCountry(hall)) return json({ error: 'bad country' }, 400);
-      return json({ date: today(hall), ...hallFor(await groups(store, hall), []) });
+      return json({ date: today(hall), ...hallFor(await groups(store, hall), [], await solos(store, hall)) });
     }
     const code = String(url.searchParams.get('code') || '').toUpperCase();
     if (!okCode(code)) return json({ error: 'bad code' }, 400);
@@ -160,6 +181,17 @@ export default async (req) => {
     return json({ code, name, fame: on });
   }
 
+  // A player puts just themselves on the Hall of Fame (or takes themselves off). Public: a name and a best score.
+  if (b.action === 'solo') {
+    if (b.on !== true) { await store.delete(`hf/${id}`); for (const c of COUNTRIES) await store.delete(`hs/${c}`); return json({ on: false }); }
+    const name = clean(b.name, 16);
+    if (!name) return json({ error: 'name needed' }, 400);
+    if (blocked('', name)) return json({ error: 'name not allowed' }, 422);
+    await store.setJSON(`hf/${id}`, { name, at: new Date().toISOString() });
+    for (const c of COUNTRIES) await store.delete(`hs/${c}`);
+    return json({ on: true, name });
+  }
+
   // The Hall of Fame as one player sees it: the public tables, plus where their own leagues stand.
   if (b.action === 'hall') {
     if (!okCountry(b.country)) return json({ error: 'bad country' }, 400);
@@ -170,7 +202,8 @@ export default async (req) => {
       if (!meta || (await store.get(`m/${code}/${id}`)) == null) return null;
       return { code, name: meta.name, fame: !!meta.fame, owner: meta.by === id };
     }))).filter(Boolean);
-    return json({ date: today(b.country), ...hallFor(list, mine) });
+    const me = await store.get(`hf/${id}`, { type: 'json' });
+    return json({ date: today(b.country), ...hallFor(list, mine, await solos(store, b.country)), solo: me && me.name ? { on: true, name: me.name } : { on: false } });
   }
 
   if (b.action === 'view') {
