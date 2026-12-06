@@ -79,13 +79,26 @@ async function solos(store, country, fresh) {
     if (c && c.date === date && Date.now() - c.at < HALL_TTL) return c.solos;
   }
   const week = weekDates(date), { blobs } = await store.list({ prefix: 'hf/' });
-  const out = cleanSolo((await inBatches(blobs.map(b => b.key.slice(3)), async id => {
-    const f = await store.get(`hf/${id}`, { type: 'json' });
-    if (!f || !f.name) return null;
+  const entry = async (id, name) => {
     const p = await player(store, id), s = (p.s && p.s[country]) || {}, wk = week.filter(d => s[d] != null);
     if (s[date] == null && !wk.length) return null;
-    return { nick: f.name, today: s[date] ?? null, days: wk.length, wtot: wk.length ? wk.reduce((a, d) => a + s[d], 0) : null };
-  })).filter(Boolean));
+    return { id, nick: name, today: s[date] ?? null, days: wk.length, wtot: wk.length ? wk.reduce((a, d) => a + s[d], 0) : null };
+  };
+  const own = (await inBatches(blobs.map(b => b.key.slice(3)), async id => {
+    const f = await store.get(`hf/${id}`, { type: 'json' });
+    return f && f.name ? entry(id, f.name) : null;
+  })).filter(Boolean);
+  // Whoever started a league and ticked the Hall of Fame before it went individuals-only was told their nickname
+  // would be public, so they stay on as an individual under that nickname (unless they've put a name on themselves).
+  const fame = await store.list({ prefix: 'f/' }), have = new Set(own.map(o => o.id));
+  const legacy = (await inBatches(fame.blobs.map(b => b.key.slice(2)), async code => {
+    const meta = await store.get(`l/${code}`, { type: 'json' });
+    if (!meta || !meta.fame || !meta.by || blocked(code, meta.name) || have.has(meta.by)) return null;
+    have.add(meta.by);
+    const nick = clean((await player(store, meta.by)).nick, 16);
+    return nick ? entry(meta.by, nick) : null;
+  }, 5)).filter(Boolean);
+  const out = cleanSolo([...own, ...legacy].map(({ id, ...rest }) => rest));
   await store.setJSON(key, { at: Date.now(), date, solos: out });
   return out;
 }
