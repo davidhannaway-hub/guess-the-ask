@@ -117,13 +117,13 @@ function api(body){return fetch('/api/league',{method:'POST',headers:{'content-t
 var data=null;
 function plural(n){return n===1?'player':'players'}
 function waLink(m){var url='https://guesstheask.com/l/'+m.code+(G[c][2]?'?m=rent':''),p=m.today;
- var t=!p?'We’re in the Guess the Ask Hall of Fame but we need more of '+m.name+' playing today. Get on it: ':p.ahead?m.name+' is '+ord(p.rank)+' in the Guess the Ask Hall of Fame. '+p.ahead.gap+' '+(p.ahead.gap===1?'point':'points')+' and we beat '+p.ahead.name+'. ':m.name+' is TOP of the Guess the Ask Hall of Fame. Help us stay there: ';
+ var t=!p?'We’re in the Guess the Ask Hall of Fame but nobody from '+m.name+' has scored today. Get on it: ':p.ahead?m.name+' is '+ord(p.rank)+' in the Guess the Ask Hall of Fame. '+p.ahead.gap+' '+(p.ahead.gap===1?'point':'points')+' and we beat '+p.ahead.name+'. ':m.name+' is TOP of the Guess the Ask Hall of Fame. Help us stay there: ';
  return c==='us'||/^usc-/.test(c)?'sms:?&body='+encodeURIComponent(t+url):'https://wa.me/?text='+encodeURIComponent(t+url)}
 function ord(n){var s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])}
 function drawMine(){var box=$('mine');box.textContent='';
  (data.mine||[]).forEach(function(m){var d=el('div','mine'),when='today',p=m.today;
-  if(m.fame){d.appendChild(el('b',null,p?'You’re '+ord(p.rank)+' '+when+': '+m.name:m.name+' isn’t ranked '+when+' yet.'));
-   d.appendChild(el('p',null,!p?'Needs '+((m.need&&m.need.today)||3)+' more players today to be ranked.':p.ahead?p.ahead.gap+' '+(p.ahead.gap===1?'point':'points')+' behind '+p.ahead.name+'.':'Top group today. Keep them playing.'));
+  if(m.fame){d.appendChild(el('b',null,p?'You’re '+ord(p.rank)+' '+when+': '+m.name:m.name+' hasn’t scored '+when+' yet.'));
+   d.appendChild(el('p',null,!p?'Nobody from the group has scored today yet.':p.ahead?p.ahead.gap+' '+(p.ahead.gap===1?'point':'points')+' behind '+p.ahead.name+'.':'Top group today. Keep them playing.'));
    var a=el('a','btn wa',c==='us'||/^usc-/.test(c)?'Text the group':'Send to WhatsApp');a.href=waLink(m);a.target='_blank';a.rel='noopener';a.onclick=function(){track('hof_shared',{country:c,rank:p?p.rank:null})};d.appendChild(a)}
   else if(m.owner){d.appendChild(el('b',null,m.name+' isn’t on here yet.'));var b=el('button','btn gold','Put us in the Hall of Fame');b.type='button';
    b.onclick=function(){var i=el('input');i.maxLength=32;i.value=m.name==='Group chat league'?'':m.name;i.placeholder='Group name, e.g. Elm Park Residents';i.setAttribute('aria-label','Group name');
@@ -139,14 +139,14 @@ var TILES=[['gt','today','groups','Top groups today','#F4C300','#141005'],['pt',
  ['gw','week','groups','Top groups this week','#7C3AED','#fff'],['pw','week','people','Top players this week','#D9303A','#fff']];
 function tile(t){var s=data[t[1]][t[2]],full=!!open[t[0]],rows=s.slice(0,full?10:5),d=el('section','tile');d.style.background=t[4];d.style.color=t[5];
  d.appendChild(el('h2',null,t[3]));
- if(!rows.length){d.appendChild(el('p','none',t[2]==='groups'?'No group ranked yet. A group needs three players to appear.':'Nobody yet.'));return d}
- var ol=el('ol');rows.forEach(function(r,i){var li=el('li'),n=el('span','n',String(i+1)),w=el('span','w',t[2]==='groups'?r.name:r.nick),v=el('span','v',String(t[2]==='groups'?r.avg:r.score));
+ if(!rows.length){d.appendChild(el('p','none',t[2]==='groups'?'No group on the board yet. Be the first.':'Nobody yet.'));return d}
+ var ol=el('ol');rows.forEach(function(r,i){var li=el('li'),n=el('span','n',String(i+1)),w=el('span','w',t[2]==='groups'?r.name:r.nick),v=el('span','v',String(r.score));
   if(t[2]==='people')w.appendChild(el('small',null,r.group));li.append(n,w,v);ol.appendChild(li)});
  d.appendChild(ol);
  if(s.length>5){var b=el('button','more',full?'Show top 5':'Show top '+Math.min(10,s.length));b.type='button';b.onclick=function(){open[t[0]]=!open[t[0]];track('hof_expand',{tile:t[0],open:!!open[t[0]]});draw()};d.appendChild(b)}
  return d}
 function draw(){var box=$('board');box.textContent='';drawMine();TILES.forEach(function(t){box.appendChild(tile(t))});
- box.appendChild(el('p','fine','Groups are ranked by their average score. Players are ranked by score today, and by average score across the week.'))}
+ box.appendChild(el('p','fine','Groups are ranked by their best score. Today is the top score on the day. This week is the best average across the week.'))}
 function load(){api({action:'hall',country:c,codes:codes()}).then(function(r){if(!r.ok||!r.d.today){$('board').textContent='';$('board').appendChild(el('p','fine','Couldn’t load the Hall of Fame just now. Refresh to try again.'));return}data=r.d;draw()})}
 track('hof_viewed',{country:c});
 if(US){$('mine').textContent='';$('join').hidden=true;var soon=el('section','tile');soon.style.background='#17171a';soon.style.border='3px dashed #F4C300';soon.appendChild(el('h2',null,'USA: coming soon'));soon.appendChild(el('p','none','The US Hall of Fame is on its way. Play the Irish or UK game and get your group on there in the meantime.'));$('board').textContent='';$('board').appendChild(soon)}

@@ -1273,7 +1273,7 @@ function drawLeagues(){
   hd.appendChild(tabs);c.appendChild(hd);
   if(l.fame){const f=mk('a','fame');f.href='/hall-of-fame#'+DK();const h=l.hall;
    f.textContent=h?`\u{1F451} #${h.rank} in the Hall of Fame today`:'\u{1F451} In the Hall of Fame';
-   f.appendChild(mk('small',null,!h?'Get three players in today to be ranked.':h.ahead?`${h.ahead.gap} ${h.ahead.gap===1?'point':'points'} behind ${h.ahead.name}.`:'Top group today. Hold on to it.'));c.appendChild(f)}
+   f.appendChild(mk('small',null,!h?'Nobody has scored today. Get them in.':h.ahead?`${h.ahead.gap} ${h.ahead.gap===1?'point':'points'} behind ${h.ahead.name}.`:'Top group today. Hold on to it.'));c.appendChild(f)}
   if(lgTab==='stats')lgStats(c,l);else{
   const wk=lgTab==='week',val=m=>wk?(m.days?m.week:null):m.today;
   const rows=l.members.slice().sort((a,b)=>(val(b)??-1)-(val(a)??-1)||(wk?b.days-a.days:0)||a.nick.localeCompare(b.nick));
