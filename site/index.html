@@ -893,9 +893,12 @@ function drawStart(){
  ctx.setTransform(s.dpr,0,0,s.dpr,0,0);ctx.clearRect(0,0,s.W,s.H);
  drawWall(startWall,1e9);
  const bg=$('hbg');bg.width=cv.width;bg.height=cv.height;bg.getContext('2d').drawImage(cv,0,0);ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);
- homeCard(h);app.classList.add('ready');
+ homeCard(showcase(h));app.classList.add('ready');
  placeAixs();
 }
+/* the home card shows today's most inviting house: detached first, then semis, terraces last (the game itself still starts at house 1) */
+function showcase(h0){const sc=h=>{const t=(h.title||'').toLowerCase();return /terrace|townhouse|apartment|flat|duplex/.test(t)?0:/semi/.test(t)?2:/detached/.test(t)?3:1};
+ let best=h0,b=sc(h0);deck.forEach(h=>{if(h.img&&sc(h)>b){best=h;b=sc(h)}});return best}
 function homeCard(h){const locked=!!window.GTA_NOCITY,im=$('himg'),ld=$('lede');
  if(!window.GTA_DONE&&ld.textContent===GTA[ctry()].lede)ld.textContent=ld.textContent.split('\n')[0];
  if(locked){lockedCard();return}
@@ -923,7 +926,11 @@ function placeAixs(){const a=$('aixs');if(!a)return;const pk=!$('choose').hidden
 function fitSign(md){md.querySelectorAll('.face').forEach(f=>{f.style.fontSize='';const pad=12;let fs=parseFloat(getComputedStyle(f).fontSize),n=0;
  const over=()=>{let w=0;f.childNodes.forEach(c=>{if(c.nodeType===3&&c.textContent.trim()){const r=document.createRange();r.selectNodeContents(c);w=Math.max(w,r.getBoundingClientRect().width)}});return w>f.clientWidth-pad||f.scrollHeight>f.clientHeight};
  while(over()&&n++<12){fs*=.93;f.style.fontSize=fs+'px'}})}
-function newDeck(){deck=HOUSES.slice(0,ROUNDS);round=0;results=[]}
+function newDeck(){deck=HOUSES.slice(0,ROUNDS);round=0;results=[];
+ /* a fresh game opens on the day's most inviting house, the one on the home card. A game already started keeps its saved order so guesses still line up */
+ try{if(!RENT&&!window.GTA_NOCITY){const sv=dayLoad(),key=h=>h.id||h.title;
+  if(sv&&sv.ids&&sv.ids.length){const at=h=>{const i=sv.ids.indexOf(key(h));return i<0?99:i};deck=deck.map((h,i)=>[h,i]).sort((x,y)=>at(x[0])-at(y[0])||x[1]-y[1]).map(x=>x[0])}
+  else if(!sv){const b=showcase(deck[0]),i=deck.indexOf(b);if(i>0){deck.splice(i,1);deck.unshift(b)}}}}catch(e){}}
 function ctry(){if(window.GTA_MODE==='rent')return window.GTA_RC;if(window.GTA_CITY)return'us';const h=(location.hash||'').slice(1);if(GTA[h])return h;let c=null;try{c=localStorage.getItem('gta-country')}catch(e){}if(GTA[c])return c;return gtaGuess()||'ie'}
 function goCountry(c){try{localStorage.setItem('gta-country',c);localStorage.setItem('gta-chosen','1')}catch(e){}location.hash=c;location.reload()}
 const TODAY=gtaDate(ctry()),dayKey=c=>'gta-day-'+(RENT?'rent-':'')+c+'-'+gtaDate(c),DAYKEY=GTA_CITY?'gta-day-'+CITY[GTA_CITY].k+'-'+gtaDate('us'):dayKey(ctry());

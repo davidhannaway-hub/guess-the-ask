@@ -21,7 +21,7 @@ html.strip{--striph:42px}
 #hcard img{flex:1 1 0;min-height:0;width:100%;object-fit:cover;background:#ddd;border-radius:2px}
 #hcard b{flex:none;margin-top:5px;font-size:clamp(18px,5.6vw,23px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
 #hcard span{flex:none;max-width:100%;font-size:13px;font-weight:600;line-height:1.3;text-align:center}
-#app #start #knock{position:static;flex:none;width:min(82%,320px);min-height:60px;margin:16px 0 0;padding:0 14px;background:#F4C300;color:#121212;border:3px solid #121212;border-radius:32px;box-shadow:5px 5px 0 #121212;font:800 20px/1.1 var(--font)}
+#app #start #knock{position:static;flex:none;width:min(82%,320px);min-height:60px;margin:16px 0 0;padding:0 14px;background:#00A651;color:#fff;border:3px solid #121212;border-radius:32px;box-shadow:5px 5px 0 #121212;font:800 20px/1.1 var(--font)}
 #knock:active{transform:translate(2px,2px);box-shadow:3px 3px 0 #121212}
 #knock:disabled{opacity:.6}
 #app.done-door #start #knock{background:#00A651;color:#fff}
@@ -37,8 +37,8 @@ html.strip{--striph:42px}
 #cv.busy{z-index:7}
 
 /* Ask Index strip, home only */
-#istrip{position:absolute;left:0;right:0;bottom:var(--tabh);z-index:12;height:42px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 16px;background:#121212;color:#fff;border-top:3px solid #121212;font:800 14px var(--font);text-decoration:none}
-#istrip span:last-child{color:#F4C300;font-size:18px}
+#istrip{position:absolute;left:0;right:0;bottom:var(--tabh);z-index:12;height:42px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 16px;background:#5d646b;color:#fff;border-top:3px solid #121212;font:800 14px var(--font);text-decoration:none}
+#istrip span:last-child{color:#fff;font-size:18px}
 #istrip[hidden]{display:none}
 
 /* bottom menu: always there, except while a game is being played */
