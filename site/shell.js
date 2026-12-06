@@ -104,11 +104,13 @@ function stats(page){
  const l=el('p','plinks');l.innerHTML='<a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a>';page.append(a,l);
 }
 
+/* ---------- the Hall of Fame tab: the public page, embedded so the menu stays ---------- */
+function fame(page){page.classList.add('famepage');const f=el('iframe');f.title='Hall of Fame';f.setAttribute('allow','web-share; clipboard-write');f.src='/hall-of-fame?embed=1#'+(typeof DK==='function'?DK():'ie');page.appendChild(f)}
 /* ---------- the menu ---------- */
 const ICON={play:'<path d="M3 11l9-7 9 7M5 10v10h14V10"/>',editions:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
- leagues:'<path d="M8 4h8v5a4 4 0 01-8 0zM8 6H4c0 3 2 4 4 4M16 6h4c0 3-2 4-4 4M12 13v4M8 20h8"/>',stats:'<path d="M5 20v-7M12 20V5M19 20v-10"/>'};
+ leagues:'<path d="M8 4h8v5a4 4 0 01-8 0zM8 6H4c0 3 2 4 4 4M16 6h4c0 3-2 4-4 4M12 13v4M8 20h8"/>',stats:'<path d="M5 20v-7M12 20V5M19 20v-10"/>',fame:'<path d="M4 18L2.5 7l5.5 4L12 4l4 7 5.5-4L20 18zM4 21h16"/>'};
 const nav=el('nav');nav.id='tabs';nav.setAttribute('aria-label','Main');
-[['play','Play'],['editions','Editions'],['leagues','Leagues'],['stats','Stats']].forEach(([k,t])=>{const b=btn(null,null,()=>{track('tab_tapped',{tab:k});show(k)});b.dataset.t=k;b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+ICON[k]+'</svg>'+t;nav.appendChild(b)});
+[['play','Play'],['editions','Editions'],['leagues','Leagues'],['fame','Fame'],['stats','Stats']].forEach(([k,t])=>{const b=btn(null,null,()=>{track('tab_tapped',{tab:k});show(k)});b.dataset.t=k;b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+ICON[k]+'</svg>'+t;nav.appendChild(b)});
 const page=el('div');page.id='page';page.hidden=true;
 const ps=el('div');ps.id='psheet';ps.hidden=true;ps.onclick=e=>{if(e.target===ps)ps.hidden=true};
 const strip=el('a');strip.id='istrip';strip.hidden=true;strip.innerHTML='<span>The Ask Index: your guesses v theirs</span><span aria-hidden="true">→</span>';
@@ -128,7 +130,7 @@ function hidePage(){putLeaguesBack();page.hidden=true;ps.hidden=true;tab='play';
 function show(k){
  if(k==='play'){const again=tab==='play';hidePage();if(again&&$('start').hidden&&!$('end').hidden)location.reload();return}
  putLeaguesBack();tab=k;mark(k);page.innerHTML='';ps.hidden=true;page.hidden=false;page.scrollTop=0;
- ({editions,leagues,stats})[k](page);sync();
+ page.classList.remove('famepage');({editions,leagues,stats,fame})[k](page);sync();
 }
 mark('play');
 /* after joining or creating a league from the tab, redraw it */
