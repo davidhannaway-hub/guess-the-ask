@@ -43,16 +43,27 @@ function normalise(o) {
   const raw = num(pick(o, 'priceValue', 'priceNumeric', 'price')) || num(txt);
   const ask = raw && RATE[cur] ? Math.round(raw * RATE[cur] / 100) * 100 : null;
   const beds = num(pick(o, 'bedrooms', 'beds', 'rooms')), baths = num(pick(o, 'bathrooms', 'baths'));
-  const sqm = num(pick(o, 'surface', 'size', 'area', 'livingArea'));
+  const sqm = num(String(pick(o, 'surface', 'size', 'area', 'livingArea') || '').replace(/,/g, ''));
   const facts = [beds && `${beds} bedrooms`, baths && `${baths} bathrooms`, sqm && `${sqm} m²`].filter(Boolean).join(' · ');
-  const place = String(pick(o, 'location', 'address', 'city', 'locationName') || '').replace(/\s+/g, ' ').trim();
-  const a = pick(o, 'images', 'imageUrls', 'photos', 'gallery') || [];
+  const place = String(pick(o, 'location', 'address', 'city', 'locationName') || (String(o.title || '').split(/\s+in\s+/).slice(1).join(' in '))).replace(/\s+/g, ' ').trim();
+  const a = pick(o, 'images', 'imageUrls', 'photos', 'gallery') || [o.imageUrl].filter(Boolean);
   const photos = (Array.isArray(a) ? a : [a]).map(x => typeof x === 'string' ? x : x && (x.url || x.src)).filter(u => /^https?:/.test(u || ''));
-  const type = String(pick(o, 'propertyType', 'type', 'title') || 'Villa').toLowerCase();
-  if (!ask || ask < MIN_ASK || !place || !facts || photos.length < 3 || /land|plot|hotel|apartment|penthouse|flat/.test(type)) return null;
+  const type = String(o.title || 'Villa').split(/\s+in\s+/)[0].toLowerCase();
+  if (!ask || ask < MIN_ASK || !place || !facts || photos.length < 1 || o.error || /land|plot|hotel|apartment|penthouse|flat/.test(type)) return null;
   return { id, place, ask, facts, tease: '', quip: '', agent: null, url, photos };
 }
 
+const big = u => u.replace(/\/thumbs\/\d+x\d+\//, '/thumbs/1920x1080/');
+async function gallery(h) {
+  try {
+    const r = await fetch(h.url, { headers: { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', accept: 'text/html' } });
+    if (!r.ok) { log(`page ${r.status} ${h.url}`); return h.photos; }
+    const html = await r.text();
+    const re = new RegExp(`https://pic\\.le-cdn\\.com/thumbs/\\d+x\\d+/[^"'\\s)]*?Property-[0-9a-f]+-${h.id}\\.jpg`, 'g');
+    const found = [...new Set((html.match(re) || []).map(big))];
+    return found.length ? found : h.photos;
+  } catch (e) { log(`page ${e.message}`); return h.photos; }
+}
 async function refill(bank, need) {
   if (!TOKEN) { log('no APIFY_TOKEN; skipping refill'); return; }
   const { outsideScore, THRESHOLD } = await import('./exterior.mjs');
@@ -65,8 +76,10 @@ async function refill(bank, need) {
     if (rows[0] && !globalThis.__shown) { globalThis.__shown = 1; log('SAMPLE ' + JSON.stringify(rows[0]).slice(0, 2500)); }
     for (const o of rows) {
       const h = normalise(o); if (!h || have.has(h.id)) continue;
+      h.photos = (await gallery(h)).map(big);
+      if (h.photos.length < 3) { log(`skip ${h.id}: ${h.photos.length} photos`); continue; }
       const ok = [];
-      for (const u of h.photos.slice(0, 12)) {
+      for (const u of h.photos.slice(0, 14)) {
         if (ok.length >= 3) break;
         try { const r = await fetch(u); if (!r.ok) continue; if (await outsideScore(Buffer.from(await r.arrayBuffer())) >= THRESHOLD) ok.push(u); } catch {}
       }
