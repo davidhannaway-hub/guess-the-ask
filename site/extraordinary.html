@@ -88,10 +88,14 @@ const step=v=>v<1e5?5000:v<1e6?25000:v<2e6?50000:v<1e7?100000:v<3e7?500000:v<1e8
 const price=p=>{if(p<=0)return 0;const r=A*(Math.exp(K*p/1000)-1),s=step(r);return Math.round(r/s)*s};
 const posFor=v=>Math.max(0,Math.min(1000,1000*Math.log(v/A+1)/K));
 /* Ireland sees euros, the UK pounds, everyone else dollars. The euro asking prices are converted once, when the day loads (about 0.85 pounds and 1.15 dollars to the euro), and the whole game then runs in that currency. Scoring is by percentage, so it is the same either way */
-const CUR=(()=>{try{const c=localStorage.getItem('gta-country'),tz=Intl.DateTimeFormat().resolvedOptions().timeZone;
+let CUR='EUR',SYM='€',RATE=1;
+const setCur=c=>{CUR=c;SYM={EUR:'€',GBP:'£',USD:'$'}[c];RATE={EUR:1,GBP:.85,USD:1.15}[c]};
+/* the visitor's country comes from their IP (the same /api/geo the rest of the game uses); only if that fails does the chosen country or the phone's time zone decide */
+const fallbackCur=()=>{try{const c=localStorage.getItem('gta-country'),tz=Intl.DateTimeFormat().resolvedOptions().timeZone;
  if(c==='ie')return'EUR';if(c==='uk')return'GBP';if(c==='us')return'USD';
- return tz==='Europe/Dublin'?'EUR':tz==='Europe/London'?'GBP':'USD'}catch(e){return'EUR'}})();
-const SYM={EUR:'€',GBP:'£',USD:'$'}[CUR],RATE={EUR:1,GBP:.85,USD:1.15}[CUR];
+ return tz==='Europe/Dublin'?'EUR':tz==='Europe/London'?'GBP':'USD'}catch(e){return'EUR'}};
+const curFor=code=>code==='IE'?'EUR':code==='GB'?'GBP':'USD';
+const geoCur=()=>{const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),2000);return fetch('/api/geo',{signal:ctl.signal,cache:'no-store'}).then(r=>r.json()).then(j=>{clearTimeout(t);return j&&j.c?curFor(j.c):fallbackCur()}).catch(()=>fallbackCur())};
 const money=v=>SYM+Math.round(v).toLocaleString(CUR==='EUR'?'en-IE':CUR==='GBP'?'en-GB':'en-US');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let H=[],DAY='',results=[],timer,anim;
@@ -205,7 +209,7 @@ $('#cp').onclick=e=>{track('result_copied',{from:'extraordinary'});makeShareLeag
 view.querySelectorAll('[data-s]').forEach(el=>el.onclick=()=>{const i=+el.dataset.s,h=H[i];track('house_shared',{area:h.place,from:'extraordinary'});share({text:`${h.place}. Asking ${money(h.ask)}. ${results[i]==null?'I did not dare guess':'I guessed '+money(results[i])} on Guess the Ask: Extraordinary.`,url:'https://guesstheask.com/extraordinary'},$('#msg'),'Copied. Send it to whoever needs to see this.')});
 view.querySelectorAll('[data-h]').forEach(el=>el.onclick=()=>track('listing_clicked',{area:H[+el.dataset.h].place,from:'extraordinary'}));
 drawLeagues();compare(t)}
-fetch('/xtra/days.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{const k=Object.keys(d.days).sort(),t=today();DAY=k.filter(x=>x<=t).pop()||k[0];H=d.days[DAY];if(CUR!=='EUR')H=H.map(h=>Object.assign({},h,{askEur:h.ask,ask:Math.round(h.ask*RATE/1000)*1000}));track('xtra_opened',{day:DAY});const s=store();if(s&&s.length===H.length){results=s;finale()}else intro();invited()}).catch(()=>{view.innerHTML='<div class="panel" style="margin:auto"><div class="serif" style="font-size:30px">The gates are stuck.</div><button class="btn" onclick="location.reload()">Try again</button></div>'});
+geoCur().then(c=>{setCur(c);return fetch('/xtra/days.json',{cache:'no-store'})}).then(r=>r.json()).then(d=>{const k=Object.keys(d.days).sort(),t=today();DAY=k.filter(x=>x<=t).pop()||k[0];H=d.days[DAY];if(CUR!=='EUR')H=H.map(h=>Object.assign({},h,{askEur:h.ask,ask:Math.round(h.ask*RATE/1000)*1000}));track('xtra_opened',{day:DAY});const s=store();if(s&&s.length===H.length){results=s;finale()}else intro();invited()}).catch(()=>{view.innerHTML='<div class="panel" style="margin:auto"><div class="serif" style="font-size:30px">The gates are stuck.</div><button class="btn" onclick="location.reload()">Try again</button></div>'});
 </script>
 </body>
 </html>
