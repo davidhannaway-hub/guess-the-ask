@@ -1265,7 +1265,8 @@ function lgFameControl(c,l){
  c.appendChild(b)}
 /* end screen: get a group onto the Hall of Fame, with today's top score as the number to beat */
 let hofTop,hofOn=false;
-function drawHofCard(ls){const c=$('hofc');if(!c)return;
+function drawHofCard(ls){const c=$('hofc');if(!c)return;c.hidden=true;return;   // Hall of Fame tab removed for now (no real entries yet)
+
  if(IS_US()||RENT){c.hidden=true;return}
  const owner=false,show=()=>{if(hofOn){c.hidden=true;return}$('hofcs').textContent=hofTop?`Today's top score is ${hofTop}. Beat it.`:'Nobody is on the board yet today. Be the first.';c.hidden=false};
  if(!c.dataset.b){c.dataset.b='1';$('hofcb').addEventListener('click',()=>{track('hof_prompt_clicked',{owner,from:'results'});const t=document.querySelector('#tabs [data-t="fame"]');if(t)t.click()})}
