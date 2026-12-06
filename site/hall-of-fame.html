@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Hall of Fame · Guess the Ask</title>
-<meta name="description" content="The biggest and sharpest groups playing Guess the Ask today and this week. Get your street, club or office on here.">
+<meta name="description" content="The top scores playing Guess the Ask today and this week. Put your name on the board.">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="Guess the Ask: Hall of Fame">
-<meta property="og:description" content="Which group is on top today? Get your street, club or office on here.">
+<meta property="og:description" content="Who is on top today? Put your name on the Hall of Fame.">
 <meta property="og:url" content="https://guesstheask.com/hall-of-fame">
 <meta property="og:image" content="https://guesstheask.com/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -89,8 +89,7 @@ html.embed main{padding-top:max(20px,env(safe-area-inset-top,0px))}
  <nav class="chips" id="chips" aria-label="Country"></nav>
  <div id="mine"></div>
  <div id="board" aria-live="polite"><p class="fine">Loading…</p></div>
- <div class="foot"><a class="btn wa" id="join" href="/?newleague=1">Get your group on here</a>
-  <p class="fine">Start a league, tick “Hall of Fame”, send the link to your group. Only groups that opt in appear. Keep names clean: rude or fake names are removed, and so are scores that look cheated. <a href="/privacy.html">Privacy</a></p></div>
+ <div class="foot"><p class="fine">Only people who put their name on appear. Keep it clean: rude names are blocked and cheated scores are removed. <a href="/privacy.html">Privacy</a></p></div>
 </main>
 <script>
 (function(){
@@ -111,7 +110,7 @@ var $=function(i){return document.getElementById(i)};
 function el(t,cls,txt){var e=document.createElement(t);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 $('kick').textContent='Guess the Ask · '+G[c][0];
 $('back').href='/#'+G[c][1];
-$('join').href='/?newleague=1#'+G[c][1];$('join').target='_top';
+
 var US=c==='us'||/^usc-/.test(c);
 ['ie','uk','us'].forEach(function(k){if(k==='us'){var s=el('a',null,'USA \u00b7 soon');s.href='#us';if(US)s.setAttribute('aria-current','true');$('chips').appendChild(s);return}var a=el('a',null,G[k][0]);a.href='#'+k;if(k===c)a.setAttribute('aria-current','true');$('chips').appendChild(a)});
 addEventListener('hashchange',function(){location.reload()});
@@ -137,28 +136,37 @@ function drawMine(){var box=$('mine');box.textContent='';
     b.replaceWith(i,note,go);i.focus()};d.appendChild(b)}
   else{d.appendChild(el('b',null,m.name+' isn’t on here yet.'));d.appendChild(el('p',null,'Ask whoever started the league to add it.'))}
   box.appendChild(d)});
- $('join').hidden=(data.mine||[]).some(function(m){return m.fame||m.owner})}
-var TILES=[['gt','today','groups','Top groups today','#F4C300','#141005'],['pt','today','people','Top players today','#2F5BFF','#fff'],
- ['gw','week','groups','Top groups this week','#7C3AED','#fff'],['pw','week','people','Top players this week','#D9303A','#fff']];
+ }
+var TILES=[['pt','today','people','Top players today','#2F5BFF','#fff'],['pw','week','people','Top players this week','#D9303A','#fff']];
 function tile(t){var s=data[t[1]][t[2]],rows=s.slice(0,5),d=el('section','tile');d.style.background=t[4];d.style.color=t[5];
  d.appendChild(el('h2',null,t[3]));
  if(!rows.length){d.appendChild(el('p','none',t[2]==='groups'?'No group on the board yet. Be the first.':'Nobody yet.'));return d}
  var ol=el('ol');rows.forEach(function(r,i){var li=el('li'),n=el('span','n',String(i+1)),w=el('span','w',t[2]==='groups'?r.name:r.nick),v=el('span','v',String(r.score));
-  if(t[2]==='people')w.appendChild(el('small',null,r.group));li.append(n,w,v);ol.appendChild(li)});
+  li.append(n,w,v);ol.appendChild(li)});
  d.appendChild(ol);
  return d}
-function shareHof(btn){var g=data&&data.today.groups[0],url='https://guesstheask.com/hall-of-fame#'+G[c][1],
-  text=g?'Guess the Ask Hall of Fame: '+g.name+' is top today with '+g.score+'. Think you can beat it?':'The Guess the Ask Hall of Fame is open. Get your group on the board.';
+function shareHof(btn){var g=data&&data.today.people[0],url='https://guesstheask.com/hall-of-fame#'+G[c][1],
+  text=g?'Guess the Ask Hall of Fame: '+g.nick+' is top today with '+g.score+'. Think you can beat it?':'The Guess the Ask Hall of Fame is open. Put your name on the board.';
  track('hof_shared',{country:c,from:'page'});
  if(navigator.share){navigator.share({title:'Guess the Ask Hall of Fame',text:text,url:url}).catch(function(){});return}
  var done=function(){btn.querySelector('b').textContent='Link copied'};
  try{navigator.clipboard.writeText(text+' '+url).then(done,function(){btn.querySelector('small').textContent=url})}catch(e){btn.querySelector('small').textContent=url}}
-function draw(){var box=$('board');box.textContent='';drawMine();TILES.forEach(function(t){box.appendChild(tile(t))});
+function drawSolo(box){var s=data.solo,d=el('div','mine');
+ if(s&&s.on){d.appendChild(el('b',null,'You’re on the Hall of Fame as '+s.name));d.appendChild(el('p',null,'Your best score shows once you’ve played.'));
+  var off=el('button','btn','Take me off');off.type='button';off.onclick=function(){off.disabled=true;api({action:'solo',on:false}).then(function(){track('hof_opt_out',{from:'solo'});load()})};d.appendChild(off);box.appendChild(d);return}
+ d.appendChild(el('b',null,'Put your name on the Hall of Fame'));
+ var note=el('p',null,'Your name and your best score will be public. Keep it clean: rude names are blocked, and cheated scores get you removed.');d.appendChild(note);
+ var i=el('input');i.maxLength=16;i.placeholder='Your name';i.setAttribute('aria-label','Your name');i.autocomplete='nickname';d.appendChild(i);
+ var go=el('button','btn gold','Put me on the Hall of Fame');go.type='button';
+ go.onclick=function(){var n=i.value.trim();if(!n){note.textContent='Add your name first.';i.focus();return}go.disabled=true;
+  api({action:'solo',on:true,name:n}).then(function(r){if(!r.ok){go.disabled=false;note.textContent=r.status===422?'That name isn’t allowed. Try another.':'Something went wrong. Try again.';return}track('hof_opt_in',{from:'solo'});load()})};
+ d.appendChild(go);box.appendChild(d)}
+function draw(){var box=$('board');box.textContent='';drawSolo(box);TILES.forEach(function(t){box.appendChild(tile(t))});
  var sh=el('button','sharehof');sh.type='button';sh.appendChild(el('b',null,'Immortalise this moment'));sh.appendChild(el('small',null,'Share the Hall of Fame with your friends and family'));sh.onclick=function(){shareHof(sh)};box.appendChild(sh);
- box.appendChild(el('p','fine','Groups are ranked by their best score. Today is the top score on the day. This week is the best average across the week.'))}
+ box.appendChild(el('p','fine','Today is the top score on the day. This week is the running total, Monday to Sunday, so play every day.'))}
 function load(){api({action:'hall',country:c,codes:codes()}).then(function(r){if(!r.ok||!r.d.today){$('board').textContent='';$('board').appendChild(el('p','fine','Couldn’t load the Hall of Fame just now. Refresh to try again.'));return}data=r.d;draw()})}
 track('hof_viewed',{country:c});
-if(US){$('mine').textContent='';$('join').hidden=true;var soon=el('section','tile');soon.style.background='#17171a';soon.style.border='3px dashed #F4C300';soon.appendChild(el('h2',null,'USA: coming soon'));soon.appendChild(el('p','none','The US Hall of Fame is on its way. Play the Irish or UK game and get your group on there in the meantime.'));$('board').textContent='';$('board').appendChild(soon)}
+if(US){$('mine').textContent='';var soon=el('section','tile');soon.style.background='#17171a';soon.style.border='3px dashed #F4C300';soon.appendChild(el('h2',null,'USA: coming soon'));soon.appendChild(el('p','none','The US Hall of Fame is on its way. Play the Irish or UK game and put your name on there in the meantime.'));$('board').textContent='';$('board').appendChild(soon)}
 else load();
 })();
 </script>
