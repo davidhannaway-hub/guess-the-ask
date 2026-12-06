@@ -87,7 +87,12 @@ const step=v=>v<1e5?5000:v<1e6?25000:v<2e6?50000:v<1e7?100000:v<3e7?500000:v<1e8
 /* the slider starts at nothing and stretches as it climbs, so €300k and €30m both have room */
 const price=p=>{if(p<=0)return 0;const r=A*(Math.exp(K*p/1000)-1),s=step(r);return Math.round(r/s)*s};
 const posFor=v=>Math.max(0,Math.min(1000,1000*Math.log(v/A+1)/K));
-const money=v=>'€'+Math.round(v).toLocaleString('en-IE');
+/* Ireland sees euros, the UK pounds, everyone else dollars. The euro asking prices are converted once, when the day loads (about 0.85 pounds and 1.15 dollars to the euro), and the whole game then runs in that currency. Scoring is by percentage, so it is the same either way */
+const CUR=(()=>{try{const c=localStorage.getItem('gta-country'),tz=Intl.DateTimeFormat().resolvedOptions().timeZone;
+ if(c==='ie')return'EUR';if(c==='uk')return'GBP';if(c==='us')return'USD';
+ return tz==='Europe/Dublin'?'EUR':tz==='Europe/London'?'GBP':'USD'}catch(e){return'EUR'}})();
+const SYM={EUR:'€',GBP:'£',USD:'$'}[CUR],RATE={EUR:1,GBP:.85,USD:1.15}[CUR];
+const money=v=>SYM+Math.round(v).toLocaleString(CUR==='EUR'?'en-IE':CUR==='GBP'?'en-GB':'en-US');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let H=[],DAY='',results=[],timer,anim;
 const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Dublin'}).format(new Date());
@@ -106,12 +111,12 @@ function play(n){stop();const h=H[n];let pos=0,val=0,locked=false;
 view.innerHTML=gallery(h,`House ${n+1} of ${H.length}`)+`<div style="height:2px;flex:none;background:var(--line)"><div id="bar" style="height:2px;width:100%;background:var(--gold)"></div></div>
 <div class="panel"><div class="eyebrow">${esc(h.place)}</div><div class="it" style="font-size:19px;color:#e4dfd4">${esc(h.tease)}</div><div style="font-size:12px;color:var(--mute)">${esc(h.facts)}</div>
 <div style="display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px"><button class="round" id="dn" aria-label="Lower guess">−</button><output id="g" class="serif" style="font-size:40px;line-height:1"></output><button class="round" id="up" aria-label="Raise guess">+</button></div>
-<input id="r" type="range" min="0" max="1000" step="1" aria-label="Your guess in euro"><div class="marks">${[[0,'€0'],[1e6,'€1m'],[5e6,'€5m'],[25e6,'€25m'],[TOP,'€200m']].map(([v,t])=>`<span style="left:${posFor(v)/10}%">${t}</span>`).join('')}</div><button class="btn solid" id="lock">Name your price</button></div>`;wire();
+<input id="r" type="range" min="0" max="1000" step="1" aria-label="Your guess"><div class="marks">${[[0,SYM+'0'],[1e6,SYM+'1m'],[5e6,SYM+'5m'],[25e6,SYM+'25m'],[TOP,SYM+'200m']].map(([v,t])=>`<span style="left:${posFor(v)/10}%">${t}</span>`).join('')}</div><button class="btn solid" id="lock">Name your price</button></div>`;wire();
 const show=()=>{$('#g').textContent=money(val);$('#r').value=pos;$('#lock').disabled=!val};show();
 $('#r').oninput=e=>{pos=+e.target.value;val=price(pos);show()};
 const nudge=d=>{val=Math.max(0,Math.min(TOP,val+d*step(d>0?val:val-1)));pos=posFor(val);show()};
 $('#dn').onclick=()=>nudge(-1);$('#up').onclick=()=>nudge(1);
-const lock=()=>{if(locked)return;locked=true;stop();results[n]=val||null;track('xtra_house_scored',{day:DAY,house:h.id,place:h.place,ask:h.ask,guess:results[n],points:pts(results[n],h.ask)});reveal(n)};
+const lock=()=>{if(locked)return;locked=true;stop();results[n]=val||null;track('xtra_house_scored',{day:DAY,house:h.id,place:h.place,ask:h.askEur||h.ask,currency:CUR,guess:results[n],points:pts(results[n],h.ask)});reveal(n)};
 $('#lock').onclick=()=>lock();
 const t0=Date.now();timer=setInterval(()=>{const left=Math.max(0,SECS-(Date.now()-t0)/1000);$('#bar').style.width=left/SECS*100+'%';if(!left)lock()},200)}
 function verdict(g,a){if(g===null)return'No guess. Very aloof.';const d=(g-a)/a,p=Math.round(Math.abs(d)*100);if(p===0)return'Exactly right. Have you been reading their post?';if(p<=8)return p+'% out. Suspiciously well connected.';return d<0?p+'% under. How terribly sensible of you.':p+'% over. The agent would love your number.'}
@@ -200,7 +205,7 @@ $('#cp').onclick=e=>{track('result_copied',{from:'extraordinary'});makeShareLeag
 view.querySelectorAll('[data-s]').forEach(el=>el.onclick=()=>{const i=+el.dataset.s,h=H[i];track('house_shared',{area:h.place,from:'extraordinary'});share({text:`${h.place}. Asking ${money(h.ask)}. ${results[i]==null?'I did not dare guess':'I guessed '+money(results[i])} on Guess the Ask: Extraordinary.`,url:'https://guesstheask.com/extraordinary'},$('#msg'),'Copied. Send it to whoever needs to see this.')});
 view.querySelectorAll('[data-h]').forEach(el=>el.onclick=()=>track('listing_clicked',{area:H[+el.dataset.h].place,from:'extraordinary'}));
 drawLeagues();compare(t)}
-fetch('/xtra/days.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{const k=Object.keys(d.days).sort(),t=today();DAY=k.filter(x=>x<=t).pop()||k[0];H=d.days[DAY];track('xtra_opened',{day:DAY});const s=store();if(s&&s.length===H.length){results=s;finale()}else intro();invited()}).catch(()=>{view.innerHTML='<div class="panel" style="margin:auto"><div class="serif" style="font-size:30px">The gates are stuck.</div><button class="btn" onclick="location.reload()">Try again</button></div>'});
+fetch('/xtra/days.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{const k=Object.keys(d.days).sort(),t=today();DAY=k.filter(x=>x<=t).pop()||k[0];H=d.days[DAY];if(CUR!=='EUR')H=H.map(h=>Object.assign({},h,{askEur:h.ask,ask:Math.round(h.ask*RATE/1000)*1000}));track('xtra_opened',{day:DAY});const s=store();if(s&&s.length===H.length){results=s;finale()}else intro();invited()}).catch(()=>{view.innerHTML='<div class="panel" style="margin:auto"><div class="serif" style="font-size:30px">The gates are stuck.</div><button class="btn" onclick="location.reload()">Try again</button></div>'});
 </script>
 </body>
 </html>
