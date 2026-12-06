@@ -175,7 +175,9 @@ async function refill(c, pool, used, sweep = false, mixOnly = false) {
     // sweep = every place at once (when the pool covers too few places), run five at a time.
     const state = await readJSON(`data/${c}-rotation.json`, { next: 0 });
     const runs = sweep ? Math.min(cfg.locations.length, cfg.sweepMax || 99) : (cfg.dailyRuns || cfg.runsPerRefill);   // cfg.sweepMax: slow scrapers sweep fewer places at once
-    const locs = Array.from({ length: runs }, (_, i) => cfg.locations[(state.next + i) % cfg.locations.length]);
+    const rotating = Array.from({ length: runs }, (_, i) => cfg.locations[(state.next + i) % cfg.locations.length]);
+    // cfg.alwaysSearch: places searched on every refill on top of the rotation (UK: London, so its two houses a day never run dry)
+    const locs = [...rotating, ...(sweep ? [] : cfg.alwaysSearch || []).filter(x => !rotating.includes(x))];
     for (let i = 0; i < locs.length && !mixOnly; i += 5) {
       await Promise.all(locs.slice(i, i + 5).map(async loc => {
         const input = { ...cfg.input, ...((cfg.inputFor || {})[loc] || {}), ...(cfg.areaInput ? { [cfg.areaInput]: [loc] } : BASE(c) === 'us' ? { searchLocations: [loc] } : { searchLocation: loc }) };

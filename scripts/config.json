@@ -67,7 +67,9 @@
       "Oxford",
       "Cambridge",
       "Lake District",
-      "Belfast"
+      "Belfast",
+      "Aberdeen",
+      "Swansea"
     ],
     "input": {
       "channel": "BUY",
@@ -83,7 +85,14 @@
     "highBand": 800000,
     "perPlaceCap": 1,
     "tz": "Europe/London",
-    "dailyRuns": 2
+    "dailyRuns": 2,
+    "bigFirst": true,
+    "bigCount": 2,
+    "alwaysSearch": ["London"],
+    "quotas": [
+      { "places": ["Edinburgh", "Glasgow", "Aberdeen"], "count": 1 },
+      { "places": ["Cardiff", "Swansea"], "count": 1 }
+    ]
   },
   "us": {
     "tz": "America/New_York",
