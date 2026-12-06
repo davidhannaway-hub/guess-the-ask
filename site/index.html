@@ -893,9 +893,12 @@ function drawStart(){
  ctx.setTransform(s.dpr,0,0,s.dpr,0,0);ctx.clearRect(0,0,s.W,s.H);
  drawWall(startWall,1e9);
  const bg=$('hbg');bg.width=cv.width;bg.height=cv.height;bg.getContext('2d').drawImage(cv,0,0);ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);
- homeCard(h);app.classList.add('ready');
+ homeCard(showcase(h));app.classList.add('ready');
  placeAixs();
 }
+/* the home card shows today's most inviting house: detached first, then semis, terraces last (the game itself still starts at house 1) */
+function showcase(h0){const sc=h=>{const t=(h.title||'').toLowerCase();return /terrace|townhouse|apartment|flat|duplex/.test(t)?0:/semi/.test(t)?2:/detached/.test(t)?3:1};
+ let best=h0,b=sc(h0);deck.forEach(h=>{if(h.img&&sc(h)>b){best=h;b=sc(h)}});return best}
 function homeCard(h){const locked=!!window.GTA_NOCITY,im=$('himg'),ld=$('lede');
  if(!window.GTA_DONE&&ld.textContent===GTA[ctry()].lede)ld.textContent=ld.textContent.split('\n')[0];
  if(locked){lockedCard();return}
