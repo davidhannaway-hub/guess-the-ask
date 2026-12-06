@@ -108,7 +108,8 @@ function el(t,cls,txt){var e=document.createElement(t);if(cls)e.className=cls;if
 $('kick').textContent='Guess the Ask · '+G[c][0];
 $('back').href='/#'+G[c][1];
 $('join').href='/?newleague=1#'+G[c][1];$('join').target='_top';
-['ie','uk','us','ier','ukr'].concat(G[c]&&/^usc-/.test(c)?[c]:[]).forEach(function(k){var a=el('a',null,G[k][0]);a.href='#'+k;if(k===c)a.setAttribute('aria-current','true');$('chips').appendChild(a)});
+var US=c==='us'||/^usc-/.test(c);
+['ie','uk','us','ier','ukr'].forEach(function(k){if(k==='us'){var s=el('a',null,'USA \u00b7 soon');s.href='#us';if(US)s.setAttribute('aria-current','true');$('chips').appendChild(s);return}var a=el('a',null,G[k][0]);a.href='#'+k;if(k===c)a.setAttribute('aria-current','true');$('chips').appendChild(a)});
 addEventListener('hashchange',function(){location.reload()});
 function pid(){var v=get('gta-pid');if(!v){v=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Math.random()).slice(2)+Date.now();try{localStorage.setItem('gta-pid',v)}catch(e){}}return v}
 function codes(){try{var v=JSON.parse(get('gta-leagues')||'[]');return Array.isArray(v)?v:[]}catch(e){return[]}}
@@ -147,7 +148,9 @@ function tile(t){var s=data[t[1]][t[2]],full=!!open[t[0]],rows=s.slice(0,full?10
 function draw(){var box=$('board');box.textContent='';drawMine();TILES.forEach(function(t){box.appendChild(tile(t))});
  box.appendChild(el('p','fine','Groups are ranked by their average score. Players are ranked by score today, and by average score across the week.'))}
 function load(){api({action:'hall',country:c,codes:codes()}).then(function(r){if(!r.ok||!r.d.today){$('board').textContent='';$('board').appendChild(el('p','fine','Couldn’t load the Hall of Fame just now. Refresh to try again.'));return}data=r.d;draw()})}
-track('hof_viewed',{country:c});load();
+track('hof_viewed',{country:c});
+if(US){$('mine').textContent='';$('join').hidden=true;var soon=el('section','tile');soon.style.background='#17171a';soon.style.border='3px dashed #F4C300';soon.appendChild(el('h2',null,'USA: coming soon'));soon.appendChild(el('p','none','The US Hall of Fame is on its way. Play the Irish or UK game and get your group on there in the meantime.'));$('board').textContent='';$('board').appendChild(soon)}
+else load();
 })();
 </script>
 </body>
