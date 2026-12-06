@@ -89,6 +89,7 @@
     "bigFirst": true,
     "bigCount": 2,
     "alwaysSearch": ["London"],
+    "inputFor": { "London": { "maxItems": 8 } },
     "quotas": [
       { "places": ["Edinburgh", "Glasgow", "Aberdeen"], "count": 1 },
       { "places": ["Cardiff", "Swansea"], "count": 1 }
