@@ -70,7 +70,7 @@ async function refill(bank, need) {
   const { outsideScore, THRESHOLD } = await import('./exterior.mjs');
   const have = new Set(bank.map(h => h.id));
   const day = Math.floor(Date.now() / 864e5);
-  for (let i = 0; i < SEARCHES.length && need > 0; i++) {
+  for (let i = 0; i < 3 && need > 0; i++) {
     const s = SEARCHES[(day + i) % SEARCHES.length];
     let rows; try { rows = await runActor('parseforge~luxuryestate-scraper', { searchUrl: `https://www.luxuryestate.com/${s}`, maxItems: 60 }); } catch (e) { log(`${s}: ${e.message}`); continue; }
     log(`${s}: ${rows.length} rows`);
@@ -101,7 +101,7 @@ const used = () => new Set(Object.values(days).flat().map(h => h.id));
 const last = () => Object.keys(days).sort().pop() || addDays(today, -1);
 const want = Math.max(0, (AHEAD + 1) - Math.round((new Date(last()) - new Date(today)) / 864e5) - 1);
 const unused = () => bank.filter(h => !used().has(h.id));
-if (!process.argv.includes('--no-refill') && unused().length < 35) await refill(bank, 56 - unused().length);
+if (!process.argv.includes('--no-refill') && unused().length < 21) await refill(bank, 28 - unused().length);
 
 // schedule forward until the last scheduled day is at least AHEAD days after today
 while (new Date(last()) < new Date(addDays(today, AHEAD))) {
