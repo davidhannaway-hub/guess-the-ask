@@ -701,7 +701,7 @@ async function buildDay(c, date, ahead) {
   for (let step = 0; ; step++) {
     try { return await doCountry(c, usedFor(c), avoid, date, ahead); }
     catch (e) {
-      if (!cfg.city || !/only \d+ houses/.test(e.message) || !TOKEN || (cfg.input.maxItems || 0) >= 100 || step >= 6) throw e;
+      if (!(cfg.city || c === 'uk') || !/only \d+ houses/.test(e.message) || !TOKEN || (cfg.input.maxItems || 0) >= 100 || step >= 6) throw e;
       cfg.input.maxItems = (cfg.input.maxItems || 30) + 10;
       forced.add(c); refilled.delete(c);
       log(`${c}: short of houses for ${date}, pulling ${cfg.input.maxItems} listings and trying again`);
