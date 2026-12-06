@@ -88,12 +88,40 @@
     "dailyRuns": 2,
     "bigFirst": true,
     "bigCount": 2,
-    "alwaysSearch": ["London"],
-    "inputFor": { "London": { "maxItems": 8 } },
+    "alwaysSearch": [
+      "London",
+      "Glasgow",
+      "Cardiff"
+    ],
+    "inputFor": {
+      "London": {
+        "maxItems": 8
+      },
+      "Glasgow": {
+        "maxItems": 6
+      },
+      "Cardiff": {
+        "maxItems": 6
+      }
+    },
     "quotas": [
-      { "places": ["Edinburgh", "Glasgow", "Aberdeen"], "count": 1 },
-      { "places": ["Cardiff", "Swansea"], "count": 1 }
-    ]
+      {
+        "places": [
+          "Edinburgh",
+          "Glasgow",
+          "Aberdeen"
+        ],
+        "count": 1
+      },
+      {
+        "places": [
+          "Cardiff",
+          "Swansea"
+        ],
+        "count": 1
+      }
+    ],
+    "poolMaxAgeDays": 3
   },
   "us": {
     "tz": "America/New_York",
