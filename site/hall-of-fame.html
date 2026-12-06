@@ -76,6 +76,9 @@ html.embed main{padding-top:max(20px,env(safe-area-inset-top,0px))}
 .tile .v{flex:none;font-size:24px;font-weight:800;letter-spacing:-.02em}
 .tile .none{margin:0;font-size:15px;font-weight:700;line-height:1.4;opacity:.85}
 .tile .more{margin-top:6px;border:0;background:none;color:inherit;font:inherit;font-size:14px;font-weight:800;text-decoration:underline;padding:8px 0;cursor:pointer}
+.sharehof{display:flex;flex-direction:column;gap:3px;width:100%;margin:2px 0 12px;border:0;border-radius:20px;padding:16px;text-align:center;font:inherit;color:#3b2a02;cursor:pointer;background:linear-gradient(115deg,#a67f27,#f3d985 30%,#c9a23f 52%,#f8e39a 72%,#99731f);box-shadow:inset 0 0 0 3px #a98428,inset 0 0 0 5px #f6e3a0}
+.sharehof b{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.sharehof small{font-size:14px;font-weight:700}
 </style>
 </head>
 <body>
@@ -145,7 +148,14 @@ function tile(t){var s=data[t[1]][t[2]],full=!!open[t[0]],rows=s.slice(0,full?10
  d.appendChild(ol);
  if(s.length>5){var b=el('button','more',full?'Show top 5':'Show top '+Math.min(10,s.length));b.type='button';b.onclick=function(){open[t[0]]=!open[t[0]];track('hof_expand',{tile:t[0],open:!!open[t[0]]});draw()};d.appendChild(b)}
  return d}
+function shareHof(btn){var g=data&&data.today.groups[0],url='https://guesstheask.com/hall-of-fame#'+G[c][1],
+  text=g?'Guess the Ask Hall of Fame: '+g.name+' is top today with '+g.score+'. Think you can beat it?':'The Guess the Ask Hall of Fame is open. Get your group on the board.';
+ track('hof_shared',{country:c,from:'page'});
+ if(navigator.share){navigator.share({title:'Guess the Ask Hall of Fame',text:text,url:url}).catch(function(){});return}
+ var done=function(){btn.querySelector('b').textContent='Link copied'};
+ try{navigator.clipboard.writeText(text+' '+url).then(done,function(){btn.querySelector('small').textContent=url})}catch(e){btn.querySelector('small').textContent=url}}
 function draw(){var box=$('board');box.textContent='';drawMine();TILES.forEach(function(t){box.appendChild(tile(t))});
+ var sh=el('button','sharehof');sh.type='button';sh.appendChild(el('b',null,'Immortalise this moment'));sh.appendChild(el('small',null,'Share the Hall of Fame with your friends and family'));sh.onclick=function(){shareHof(sh)};box.appendChild(sh);
  box.appendChild(el('p','fine','Groups are ranked by their best score. Today is the top score on the day. This week is the best average across the week.'))}
 function load(){api({action:'hall',country:c,codes:codes()}).then(function(r){if(!r.ok||!r.d.today){$('board').textContent='';$('board').appendChild(el('p','fine','Couldn’t load the Hall of Fame just now. Refresh to try again.'));return}data=r.d;draw()})}
 track('hof_viewed',{country:c});

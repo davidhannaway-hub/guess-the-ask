@@ -105,7 +105,7 @@ function stats(page){
 }
 
 /* ---------- the Hall of Fame tab: the public page, embedded so the menu stays ---------- */
-function fame(page){page.classList.add('famepage');const f=el('iframe');f.title='Hall of Fame';f.src='/hall-of-fame?embed=1#'+(typeof DK==='function'?DK():'ie');page.appendChild(f)}
+function fame(page){page.classList.add('famepage');const f=el('iframe');f.title='Hall of Fame';f.setAttribute('allow','web-share; clipboard-write');f.src='/hall-of-fame?embed=1#'+(typeof DK==='function'?DK():'ie');page.appendChild(f)}
 /* ---------- the menu ---------- */
 const ICON={play:'<path d="M3 11l9-7 9 7M5 10v10h14V10"/>',editions:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
  leagues:'<path d="M8 4h8v5a4 4 0 01-8 0zM8 6H4c0 3 2 4 4 4M16 6h4c0 3-2 4-4 4M12 13v4M8 20h8"/>',stats:'<path d="M5 20v-7M12 20V5M19 20v-10"/>',fame:'<path d="M4 18L2.5 7l5.5 4L12 4l4 7 5.5-4L20 18zM4 21h16"/>'};
