@@ -59,8 +59,8 @@ async function gallery(h) {
     const r = await fetch(h.url, { headers: { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', accept: 'text/html' } });
     if (!r.ok) { log(`page ${r.status} ${h.url}`); return h.photos; }
     const html = await r.text();
-    const re = new RegExp(`https://pic\\.le-cdn\\.com/thumbs/\\d+x\\d+/[^"'\\s)]*?Property-[0-9a-f]+-${h.id}\\.jpg`, 'g');
-    const found = [...new Set((html.match(re) || []).map(big))];
+    const re = new RegExp(`//pic\\.le-cdn\\.com/thumbs/\\d+x\\d+/[^"'\\s)]*?properties/Property-[0-9a-f]{32}-${h.id}\\.jpg`, 'g');
+    const found = [...new Set((html.match(re) || []).map(x => big('https:' + x)))];
     return found.length ? found : h.photos;
   } catch (e) { log(`page ${e.message}`); return h.photos; }
 }
