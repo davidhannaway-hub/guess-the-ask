@@ -9,6 +9,8 @@ const BLOCKED_CODES = [];
 const RUDE = /(fuck|cunt|nigg|fagg|wank|bollock|shite?\b|rape|paedo|pedo|nazi|hitler)/i;
 export const blocked = (code, name) => BLOCKED_CODES.includes(code) || RUDE.test(name);
 
+// Individuals only for now: groups stay out of the Hall of Fame until it's time to launch them.
+const INDIVIDUALS_ONLY = true;
 const TOP = 5;          // rows per board. Raise to 10 (and add a show-more button) once the board has enough groups
 const avg = a => a.length ? Math.round(a.reduce((x, y) => x + y, 0) / a.length) : null;
 
@@ -30,6 +32,7 @@ export function buildGroups(list) {
 }
 
 function board(groups, span, solos) {
+  if (INDIVIDUALS_ONLY) groups = [];
   const ranked = groups.filter(g => g[span].top != null && g[span].top >= 0)
     .sort((a, b) => b[span].top - a[span].top || a.name.localeCompare(b.name));
   const rows = [];
