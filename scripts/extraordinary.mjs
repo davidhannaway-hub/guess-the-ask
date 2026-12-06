@@ -1,0 +1,107 @@
+// Extraordinary: keeps a bank of luxury houses (data/extraordinary-bank.json), tops it up from
+// Apify (parseforge/luxuryestate-scraper) when fewer than 49 are unused, and always keeps at least
+// 7 days of 7 houses scheduled ahead in site/xtra/days.json. Quips come from data/extraordinary-quips.json.
+// Usage: APIFY_TOKEN=... node scripts/extraordinary.mjs [--no-refill]
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const J = async (p, d) => { try { return JSON.parse(await fs.readFile(path.join(ROOT, p), 'utf8')); } catch { return d; } };
+const W = (p, v) => fs.writeFile(path.join(ROOT, p), JSON.stringify(v, null, 1));
+const log = (...a) => console.log('[xtra]', ...a);
+const TOKEN = process.env.APIFY_TOKEN;
+const PER_DAY = 7, AHEAD = 7, MIN_ASK = 3e6;
+const SEARCHES = ['united-states', 'france', 'italy', 'spain', 'switzerland', 'united-kingdom', 'greece', 'portugal', 'united-arab-emirates', 'thailand', 'south-africa', 'caribbean', 'australia', 'mexico'];
+const RATE = { EUR: 1, USD: 0.92, GBP: 1.17, CHF: 1.06, AUD: 0.6, AED: 0.25, THB: 0.026, ZAR: 0.05, MXN: 0.05, CAD: 0.67 };
+const hash = s => parseInt(crypto.createHash('md5').update(s).digest('hex').slice(0, 8), 16);
+const dublinToday = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Dublin' }).format(new Date());
+const addDays = (d, n) => { const t = new Date(d + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+
+async function runActor(actor, input) {
+  const base = 'https://api.apify.com/v2';
+  const s = await fetch(`${base}/acts/${actor}/runs?token=${TOKEN}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(input) });
+  if (!s.ok) throw new Error(`Apify ${s.status} ${await s.text()}`);
+  let run = (await s.json()).data; const t0 = Date.now();
+  while (['READY', 'RUNNING'].includes(run.status)) {
+    if (Date.now() - t0 > 20 * 60e3) throw new Error('Apify timed out');
+    await new Promise(r => setTimeout(r, 10e3));
+    run = (await (await fetch(`${base}/actor-runs/${run.id}?token=${TOKEN}`)).json()).data;
+  }
+  return await (await fetch(`${base}/datasets/${run.defaultDatasetId}/items?token=${TOKEN}&clean=true&format=json`)).json();
+}
+
+const pick = (o, ...keys) => { for (const k of keys) { const v = k.split('.').reduce((a, p) => (a == null ? a : a[p]), o); if (v != null && v !== '') return v; } return null; };
+const num = v => { if (typeof v === 'number') return v; if (typeof v !== 'string') return null; const n = Number(v.replace(/[^0-9.]/g, '')); return Number.isFinite(n) && n > 0 ? n : null; };
+
+function normalise(o) {
+  const url = pick(o, 'url', 'propertyUrl', 'link', 'listingUrl');
+  if (!url) return null;
+  const id = String(pick(o, 'id', 'listingId', 'propertyId') || (url.match(/\/p(\d+)/) || [])[1] || url);
+  const txt = String(pick(o, 'price', 'priceText', 'priceValue') || '');
+  const cur = (String(pick(o, 'currency', 'priceCurrency') || '') || (/£/.test(txt) ? 'GBP' : /\$/.test(txt) ? 'USD' : /CHF/.test(txt) ? 'CHF' : '€')).replace('€', 'EUR').toUpperCase().slice(0, 3);
+  const raw = num(pick(o, 'priceValue', 'priceNumeric', 'price')) || num(txt);
+  const ask = raw && RATE[cur] ? Math.round(raw * RATE[cur] / 100) * 100 : null;
+  const beds = num(pick(o, 'bedrooms', 'beds', 'rooms')), baths = num(pick(o, 'bathrooms', 'baths'));
+  const sqm = num(pick(o, 'surface', 'size', 'area', 'livingArea'));
+  const facts = [beds && `${beds} bedrooms`, baths && `${baths} bathrooms`, sqm && `${sqm} m²`].filter(Boolean).join(' · ');
+  const place = String(pick(o, 'location', 'address', 'city', 'locationName') || '').replace(/\s+/g, ' ').trim();
+  const a = pick(o, 'images', 'imageUrls', 'photos', 'gallery') || [];
+  const photos = (Array.isArray(a) ? a : [a]).map(x => typeof x === 'string' ? x : x && (x.url || x.src)).filter(u => /^https?:/.test(u || ''));
+  const type = String(pick(o, 'propertyType', 'type', 'title') || 'Villa').toLowerCase();
+  if (!ask || ask < MIN_ASK || !place || !facts || photos.length < 3 || /land|plot|hotel|apartment|penthouse|flat/.test(type)) return null;
+  return { id, place, ask, facts, tease: '', quip: '', agent: null, url, photos };
+}
+
+async function refill(bank, need) {
+  if (!TOKEN) { log('no APIFY_TOKEN; skipping refill'); return; }
+  const { outsideScore, THRESHOLD } = await import('./exterior.mjs');
+  const have = new Set(bank.map(h => h.id));
+  const day = Math.floor(Date.now() / 864e5);
+  for (let i = 0; i < SEARCHES.length && need > 0; i++) {
+    const s = SEARCHES[(day + i) % SEARCHES.length];
+    let rows; try { rows = await runActor('parseforge~luxuryestate-scraper', { searchUrl: `https://www.luxuryestate.com/${s}`, maxItems: 60 }); } catch (e) { log(`${s}: ${e.message}`); continue; }
+    log(`${s}: ${rows.length} rows`);
+    for (const o of rows) {
+      const h = normalise(o); if (!h || have.has(h.id)) continue;
+      const ok = [];
+      for (const u of h.photos.slice(0, 12)) {
+        if (ok.length >= 3) break;
+        try { const r = await fetch(u); if (!r.ok) continue; if (await outsideScore(Buffer.from(await r.arrayBuffer())) >= THRESHOLD) ok.push(u); } catch {}
+      }
+      if (ok.length < 3) continue;
+      h.photos = ok; have.add(h.id); bank.push(h); need--;
+      log(`+ ${h.place} €${h.ask}`);
+      if (need <= 0) break;
+    }
+  }
+}
+
+const bank = (await J('data/extraordinary-bank.json', { houses: [] })).houses;
+const Q = (await J('data/extraordinary-quips.json', { quips: [] })).quips;
+const doc = await J('site/xtra/days.json', { days: {} });
+const days = doc.days;
+const today = dublinToday();
+const used = () => new Set(Object.values(days).flat().map(h => h.id));
+const last = () => Object.keys(days).sort().pop() || addDays(today, -1);
+const want = Math.max(0, (AHEAD + 1) - Math.round((new Date(last()) - new Date(today)) / 864e5) - 1);
+const unused = () => bank.filter(h => !used().has(h.id));
+if (!process.argv.includes('--no-refill') && unused().length < (AHEAD + 2) * PER_DAY) await refill(bank, (AHEAD + 4) * PER_DAY - unused().length);
+
+// schedule forward until the last scheduled day is at least AHEAD days after today
+while (new Date(last()) < new Date(addDays(today, AHEAD))) {
+  const d = addDays(last() < today ? addDays(today, -1) : last(), 1);
+  const pool = unused().sort((a, b) => hash(a.id + d) - hash(b.id + d));
+  if (pool.length < PER_DAY) { log(`bank short: ${pool.length} unused, cannot fill ${d}`); break; }
+  // varied day: spread asks, then shuffle order by hash
+  const today7 = pool.slice(0, PER_DAY).map(h => ({ ...h }));
+  const qs = [...Q].sort((a, b) => hash(a + d) - hash(b + d));
+  today7.forEach((h, i) => { h.quip = h.quip || qs[i % qs.length]; h.tease = h.tease || `A ${h.facts.split(' · ')[0]} home in ${h.place}. Discretion not included.`; });
+  days[d] = today7;
+  log(`scheduled ${d}`);
+}
+for (const d of Object.keys(days)) if (d < addDays(today, -14)) delete days[d];
+await W('data/extraordinary-bank.json', { houses: bank });
+await fs.mkdir(path.join(ROOT, 'site/xtra'), { recursive: true });
+await W('site/xtra/days.json', { days });
+log(`days: ${Object.keys(days).sort().join(', ')} · bank ${bank.length} (${unused().length} unused)`);
