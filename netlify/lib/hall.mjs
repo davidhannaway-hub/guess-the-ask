@@ -7,7 +7,7 @@ const RUDE = /(fuck|cunt|nigg|fagg|wank|bollock|shite?\b|rape|paedo|pedo|nazi|hi
 export const blocked = (code, name) => BLOCKED_CODES.includes(code) || RUDE.test(name);
 
 const PLAYER_DAYS = 2;  // a player needs this many days in the week before their weekly average is ranked
-const TOP = 10;         // rows kept per board; the page shows the first five and opens up to ten
+const TOP = 5;          // rows per board. Raise to 10 (and add a show-more button) once the board has enough groups
 const avg = a => a.length ? Math.round(a.reduce((x, y) => x + y, 0) / a.length) : null;
 
 // list: [{code, name, members:[{nick, today, week, days}]}]  (week = sum of that player's scores, days = days played)
