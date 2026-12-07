@@ -1,66 +1,88 @@
 {
  "country": "ukr",
- "date": "2026-12-06",
- "day": 22,
+ "date": "2026-12-07",
+ "day": 23,
  "v": 3,
  "houses": [
   {
-   "id": "96131127",
-   "img": "img/ukr/2026-12-06-96131127.jpg",
+   "id": "96096123",
+   "img": "img/ukr/2026-12-07-96096123.jpg",
    "imgs": [
-    "img/ukr/2026-12-06-96131127.jpg",
-    "img/ukr/2026-12-06-96131127-2.jpg",
-    "img/ukr/2026-12-06-96131127-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Woodside, Glasgow",
-   "facts": [
-    "710 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 1700,
-   "mat": "red",
-   "door": "#EFEDE6",
-   "blurb": "Moda, Holland Park is in the heart of the city centre, just a few minutes walk from Charing Cross, Sauchiehall Street, and the King's Theatre.",
-   "tr": "The landlord lives in Spain.",
-   "src": "Moda Living (Holland Park) Limited, Moda, Holland Park",
-   "url": "https://www.rightmove.co.uk/properties/96131127"
-  },
-  {
-   "id": "95951790",
-   "img": "img/ukr/2026-12-06-95951790.jpg",
-   "imgs": [
-    "img/ukr/2026-12-06-95951790.jpg",
-    "img/ukr/2026-12-06-95951790-2.jpg",
-    "img/ukr/2026-12-06-95951790-3.jpg"
+    "img/ukr/2026-12-07-96096123.jpg",
+    "img/ukr/2026-12-07-96096123-2.jpg",
+    "img/ukr/2026-12-07-96096123-3.jpg"
    ],
    "title": "1 bed apartment",
-   "area": "Y Rhodfa Ganolog, Cardiff",
+   "area": "Park Central, Birmingham",
    "facts": [
-    "538 sq ft",
     "1 bed",
     "1 bath"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 1285,
-   "mat": "newred",
-   "door": "#4A2C5A",
-   "blurb": "These spacious furnished one-bedroom apartments at Tai Afon feature generous open-plan living areas, modern kitchens, and comfortable bedrooms,…",
-   "tr": "Bring two forms of ID and your dignity.",
-   "src": "urbanbubble, Tai Afon",
-   "url": "https://www.rightmove.co.uk/properties/95951790"
+   "ask": 1020,
+   "mat": "red",
+   "door": "#1B3A5C",
+   "blurb": "Set across three distinctive buildings — Silverworks, Button Building and the Grade II listed Iron Lofts — this thoughtfully curated collection of…",
+   "tr": "You'll need the council's permission to change a lightbulb.",
+   "src": "Home Made, London",
+   "url": "https://www.rightmove.co.uk/properties/96096123"
   },
   {
-   "id": "93912222",
-   "img": "img/ukr/2026-12-06-93912222.jpg",
+   "id": "95946597",
+   "img": "img/ukr/2026-12-07-95946597.jpg",
    "imgs": [
-    "img/ukr/2026-12-06-93912222.jpg",
-    "img/ukr/2026-12-06-93912222-2.jpg",
-    "img/ukr/2026-12-06-93912222-3.jpg"
+    "img/ukr/2026-12-07-95946597.jpg",
+    "img/ukr/2026-12-07-95946597-2.jpg",
+    "img/ukr/2026-12-07-95946597-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "Chelsea, London",
+   "facts": [
+    "646 sq ft",
+    "2 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 3600,
+   "mat": "newred",
+   "door": "#0B2A4A",
+   "blurb": "Located on the sought-after Finborough Road (SW10), the property is just a 5-minute walk from Earl's Court Underground Station, with West Brompton…",
+   "tr": "Very quiet. The neighbours work nights.",
+   "src": "OpenRent, London",
+   "url": "https://www.rightmove.co.uk/properties/95946597"
+  },
+  {
+   "id": "96028719",
+   "img": "img/ukr/2026-12-07-96028719.jpg",
+   "imgs": [
+    "img/ukr/2026-12-07-96028719.jpg",
+    "img/ukr/2026-12-07-96028719-2.jpg",
+    "img/ukr/2026-12-07-96028719-3.jpg"
+   ],
+   "title": "3 bed penthouse",
+   "area": "Vauxhall, Liverpool",
+   "facts": [
+    "3 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 3100,
+   "mat": "mixed",
+   "door": "#8C1C13",
+   "blurb": "This luxurious top floor, duplex penthouse offers incredible views of the River Mersey, the Liver Building, the Albert Dock, the Welsh mountains…",
+   "tr": "Penthouse: the lift stops one floor below.",
+   "src": "OpenRent, London",
+   "url": "https://www.rightmove.co.uk/properties/96028719"
+  },
+  {
+   "id": "94382922",
+   "img": "img/ukr/2026-12-07-94382922.jpg",
+   "imgs": [
+    "img/ukr/2026-12-07-94382922.jpg",
+    "img/ukr/2026-12-07-94382922-2.jpg"
    ],
    "title": "Studio apartment",
    "area": "Kensington, London",
@@ -69,110 +91,85 @@
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 1700,
-   "mat": "mixed",
-   "door": "#8C1C13",
-   "blurb": "This well-presented studio apartment in a charming period building on the sought-after Bina Gardens, SW5.",
-   "tr": "One room. Many purposes. No door.",
-   "src": "Interlet Sales and Lettings, Kensington",
-   "url": "https://www.rightmove.co.uk/properties/93912222"
-  },
-  {
-   "id": "95249586",
-   "img": "img/ukr/2026-12-06-95249586.jpg",
-   "imgs": [
-    "img/ukr/2026-12-06-95249586.jpg",
-    "img/ukr/2026-12-06-95249586-2.jpg",
-    "img/ukr/2026-12-06-95249586-3.jpg"
-   ],
-   "title": "1 bed apartment",
-   "area": "Poplar, London",
-   "facts": [
-    "1 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 1900,
+   "ask": 1250,
    "mat": "red",
-   "door": "#1B3A5C",
-   "blurb": "Available to move in from 29 November 2026.",
-   "tr": "The 'utility room' is a cupboard.",
-   "src": "OpenRent, London",
-   "url": "https://www.rightmove.co.uk/properties/95249586"
+   "door": "#4A2C5A",
+   "blurb": "The property is suitable for a professional single looking for a nice quiet studio flat, whilst still being within easy reach of the vibrant…",
+   "tr": "You can make toast from your bed.",
+   "src": "Sheraton Management Ltd, London",
+   "url": "https://www.rightmove.co.uk/properties/94382922"
   },
   {
-   "id": "95949015",
-   "img": "img/ukr/2026-12-06-95949015.jpg",
+   "id": "95949033",
+   "img": "img/ukr/2026-12-07-95949033.jpg",
    "imgs": [
-    "img/ukr/2026-12-06-95949015.jpg",
-    "img/ukr/2026-12-06-95949015-2.jpg",
-    "img/ukr/2026-12-06-95949015-3.jpg"
+    "img/ukr/2026-12-07-95949033.jpg",
+    "img/ukr/2026-12-07-95949033-2.jpg",
+    "img/ukr/2026-12-07-95949033-3.jpg"
    ],
-   "title": "1 bed apartment",
-   "area": "Toxteth, Liverpool",
+   "title": "6 bed semi-detached house",
+   "area": "Roundhay, Leeds",
    "facts": [
-    "398 sq ft",
-    "1 bed",
-    "1 bath"
+    "6 bed",
+    "4 bath"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 995,
+   "ask": 3500,
    "mat": "cream",
    "door": "#D4A017",
-   "blurb": "Designed for modern city living, Baltic Yard provides a collection of high-quality one, two and three-bedroom apartments, combining thoughtful…",
-   "tr": "Your deposit is going nowhere. Ever.",
-   "src": "Colby River, Baltic Yard",
-   "url": "https://www.rightmove.co.uk/properties/95949015"
+   "blurb": "Lovely spacious 6 bed house on a leafy street, just off Street Lane near Roundhay Park, with off road parking, EV charging and great commuting…",
+   "tr": "Minutes from everything. By helicopter.",
+   "src": "OpenRent, London",
+   "url": "https://www.rightmove.co.uk/properties/95949033"
   },
   {
-   "id": "95682426",
-   "img": "img/ukr/2026-12-06-95682426.jpg",
+   "id": "95952189",
+   "img": "img/ukr/2026-12-07-95952189.jpg",
    "imgs": [
-    "img/ukr/2026-12-06-95682426.jpg",
-    "img/ukr/2026-12-06-95682426-2.jpg",
-    "img/ukr/2026-12-06-95682426-3.jpg"
+    "img/ukr/2026-12-07-95952189.jpg",
+    "img/ukr/2026-12-07-95952189-2.jpg",
+    "img/ukr/2026-12-07-95952189-3.jpg"
    ],
-   "title": "2 bed terraced house",
-   "area": "Morningside, Edinburgh",
+   "title": "2 bed end-of-terrace house",
+   "area": "Gorton, Manchester",
    "facts": [
     "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 1700,
-   "mat": "white",
-   "door": "#B03A2E",
-   "blurb": "Just minutes from bustling Morningside Road, a short distance from Edinburgh City Centre, this superb two bed, two bath terraced house is quietly…",
-   "tr": "Tenant must love beige.",
-   "src": "OpenRent, London",
-   "url": "https://www.rightmove.co.uk/properties/95682426"
-  },
-  {
-   "id": "95948826",
-   "img": "img/ukr/2026-12-06-95948826.jpg",
-   "imgs": [
-    "img/ukr/2026-12-06-95948826.jpg",
-    "img/ukr/2026-12-06-95948826-2.jpg",
-    "img/ukr/2026-12-06-95948826-3.jpg"
-   ],
-   "title": "Studio apartment",
-   "area": "Holbeck, Leeds",
-   "facts": [
-    "312 sq ft",
     "1 bath"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 850,
+   "ask": 1000,
+   "mat": "white",
+   "door": "#1F2A2E",
+   "blurb": "A two double bedroom end terrace family home, close to excellent amenities in Gorton, with a larger than average patio garden.",
+   "tr": "Damp? That's character.",
+   "src": "eXp UK, North West",
+   "url": "https://www.rightmove.co.uk/properties/95952189"
+  },
+  {
+   "id": "95925171",
+   "img": "img/ukr/2026-12-07-95925171.jpg",
+   "imgs": [
+    "img/ukr/2026-12-07-95925171.jpg",
+    "img/ukr/2026-12-07-95925171-2.jpg",
+    "img/ukr/2026-12-07-95925171-3.jpg"
+   ],
+   "title": "4 bed semi-detached house",
+   "area": "Headington, Oxford",
+   "facts": [
+    "4 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 2800,
    "mat": "newred",
    "door": "#B03A2E",
-   "blurb": "Located in the sought-after Holbeck area, just a short walk from Leeds city centre, Leodis Square offers a range of beautifully designed studio,…",
-   "tr": "Natural light, between 1 and 1.15pm.",
-   "src": "Colby River, Leeds, Leodis Square",
-   "url": "https://www.rightmove.co.uk/properties/95948826"
+   "blurb": "STUDENT HMO PROPERTY 2027/2028- This 4 bedroom house in central Headington has good access to Oxford Brookes University and benefits from off…",
+   "tr": "Close to everything, including the bins.",
+   "src": "Chancellors, Oxford Student Lettings",
+   "url": "https://www.rightmove.co.uk/properties/95925171"
   }
  ]
 }

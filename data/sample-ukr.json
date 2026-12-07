@@ -1,193 +1,212 @@
 [
  {
-  "id": "96178176",
-  "url": "https://www.rightmove.co.uk/properties/96178176",
+  "id": "96102975",
+  "url": "https://www.rightmove.co.uk/properties/96102975",
   "channel": "RENT",
-  "propertyTitle": "1 bedroom apartment",
-  "displayAddress": "Wellsway",
-  "postcode": "BA2 4QL",
-  "outcode": "BA2",
-  "price": 1250,
+  "propertyTitle": "2 bedroom apartment",
+  "displayAddress": "Hermitage Wall, Tower Hill, London, E1W",
+  "postcode": "E1W 1LW",
+  "outcode": "E1W",
+  "price": 2550,
   "priceCurrency": "GBP",
   "priceFrequency": "PER_MONTH",
-  "priceDisplay": "£1,250 pcm",
+  "priceDisplay": "£2,550 pcm",
   "priceQualifier": null,
   "propertyType": "Apartment",
   "propertySubType": "Apartment",
-  "bedrooms": 1,
+  "bedrooms": 2,
   "bathrooms": 1,
   "tenure": null,
   "sizeSqFt": null,
-  "latitude": 51.37431,
-  "longitude": -2.3663,
+  "latitude": 51.505066,
+  "longitude": -0.065051,
   "listingStatus": "AVAILABLE",
-  "listedDate": "2026-12-05T13:01:49Z",
+  "listedDate": "2026-12-03",
   "listingUpdateReason": "new",
-  "listingUpdateDate": "2026-12-05T13:07:04Z",
-  "addedOrReduced": "Added yesterday",
-  "availableFrom": "2027-01-11T00:00:00Z",
+  "listingUpdateDate": "2026-12-03T09:18:06Z",
+  "addedOrReduced": "Added on 03/12/2026",
+  "availableFrom": "2026-12-14T00:00:00Z",
   "soldDate": null,
-  "description": "** Zero Deposit Guarantee Available **\nA well presented One Bedroom apartment located in the popular location of Wellsway, The property is close to local amenities including shops, cafe's and independent buisnesses.Close to bus routes and easy access to the City Centre.\n\nAvailable January Council Tax Band: B Holding Deposit: £288.00",
+  "description": "A fantastic opportunity to rent this beautifully presented, modern two-bedroom apartment in the sought-after location of Hermitage Wall, Tower Hill.\n\nThe property offers contemporary living throughout, featuring a bright and spacious open-plan living and kitchen area, two well-proportioned bedrooms and a modern bathroom. Finished to a modern standard, the apartment provides comfortable and stylish living, ideal for professionals, couples or sharers.\n\nConveniently located in Tower Hill, the property benefits from excellent transport links, with a variety of local shops, restaurants and amenities nearby.\n\nEarly viewings are highly recommended. Contact us today to arrange a viewing!",
   "keyFeatures": [
-   "Available January",
-   "GAS CENTRAL HEATING",
-   "CLOSE TO SHOPS",
-   "EASY ACCESS TO THE CITY"
+   "Two well-proportioned bedrooms",
+   "Modern bathroom",
+   "Spacious open-plan living and kitchen area",
+   "Contemporary finish throughout",
+   "Excellent location close to local amenities",
+   "Short walk to: Tower Hill, Tower Gateway and Aldgate East"
   ],
   "images": [
-   "https://media.rightmove.co.uk/property-photo/1fa580a12/96178176/1fa580a12520362d3e28deeee7ca22e0.jpeg",
-   "https://media.rightmove.co.uk/property-photo/f8b519ba0/96178176/f8b519ba0ee63f6a6c86cacb1dd84caf.jpeg",
-   "https://media.rightmove.co.uk/property-photo/c7272c721/96178176/c7272c7215941f4e5cd2cebadb8aa9f2.jpeg",
-   "https://media.rightmove.co.uk/property-photo/4e28d1097/96178176/4e28d1097e19a10eeab7656f8fa5cf59.jpeg",
-   "https://media.rightmove.co.uk/property-photo/a948ee6d1/96178176/a948ee6d1dbd61ea92344079863baf38.jpeg"
+   "https://media.rightmove.co.uk/property-photo/f75d643a5/96102975/f75d643a5455af86e8e11ad57fcfe168.jpeg",
+   "https://media.rightmove.co.uk/property-photo/84d4f6624/96102975/84d4f662413e302e3dcf8a9a77ca4db7.jpeg",
+   "https://media.rightmove.co.uk/property-photo/776b267fe/96102975/776b267fed968f7648606cff9281333e.jpeg",
+   "https://media.rightmove.co.uk/property-photo/0fc375418/96102975/0fc375418d8e849d5135b86d89fe21a6.jpeg",
+   "https://media.rightmove.co.uk/property-photo/ddee8a24e/96102975/ddee8a24ecec7ba594c00d43ddb8b201.jpeg"
   ],
   "floorplans": [],
   "imageCount": 5,
   "floorplanCount": 0,
   "isPremiumListing": false,
-  "isFeaturedListing": false,
+  "isFeaturedListing": true,
   "isAuction": false,
   "isNewHome": false,
   "isStudent": false,
-  "agentName": "Allen & Harris, Bath",
-  "agentBranchName": "Bath",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Allen-and-Harris/Bath-63107.html",
+  "agentName": "The Chant Group, Bank",
+  "agentBranchName": "Bank",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/The-Chant-Group/Bank-222842.html",
   "agentLogoUrl": null,
-  "agentPhone": "01225 434452",
-  "councilTaxBand": "B",
+  "agentPhone": "01483 967984",
+  "councilTaxBand": "TBC",
   "councilTaxIncluded": false,
   "nearestStations": [
    {
-    "name": "Bath Spa Station",
+    "name": "Wapping Station",
     "types": [
-     "NATIONAL_TRAIN"
+     "LONDON_OVERGROUND"
     ],
-    "distanceMiles": 0.46
+    "distanceMiles": 0.4
    },
    {
-    "name": "Oldfield Park Station",
+    "name": "Tower Hill Station",
     "types": [
-     "NATIONAL_TRAIN"
+     "LONDON_UNDERGROUND"
     ],
-    "distanceMiles": 0.71
+    "distanceMiles": 0.48
    },
    {
-    "name": "Freshford Station",
+    "name": "Bermondsey Station",
     "types": [
-     "NATIONAL_TRAIN"
+     "LONDON_UNDERGROUND"
     ],
-    "distanceMiles": 3.6
+    "distanceMiles": 0.5
    }
   ],
   "propertyFeatures": {},
   "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/ba2-4ql.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E116&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
-  "scrapedAt": "2026-12-06T00:12:43.319Z",
-  "_search": "Bath"
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/e1w-1lw.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E87490&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
+  "scrapedAt": "2026-12-07T00:13:45.777Z",
+  "_search": "London"
  },
  {
-  "id": "96174585",
-  "url": "https://www.rightmove.co.uk/properties/96174585",
+  "id": "96187035",
+  "url": "https://www.rightmove.co.uk/properties/96187035",
   "channel": "RENT",
-  "propertyTitle": "5 bedroom terraced house",
-  "displayAddress": "Herbert Road, Bath, BA2",
-  "postcode": "BA2 3PP",
-  "outcode": "BA2",
-  "price": 4250,
+  "propertyTitle": "2 bedroom apartment",
+  "displayAddress": "Eades Apartments, Selborne Road, London, E17 7GD",
+  "postcode": "E17 7GD",
+  "outcode": "E17",
+  "price": 3200,
   "priceCurrency": "GBP",
   "priceFrequency": "PER_MONTH",
-  "priceDisplay": "£4,250 pcm",
+  "priceDisplay": "£3,200 pcm",
   "priceQualifier": null,
-  "propertyType": "Terraced",
-  "propertySubType": "Terraced",
-  "bedrooms": 5,
+  "propertyType": "Apartment",
+  "propertySubType": "Apartment",
+  "bedrooms": 2,
   "bathrooms": 2,
   "tenure": null,
-  "sizeSqFt": null,
-  "latitude": 51.376537,
-  "longitude": -2.379361,
+  "sizeSqFt": 80,
+  "latitude": 51.58293,
+  "longitude": -0.02335,
   "listingStatus": "AVAILABLE",
-  "listedDate": "2026-12-05T09:06:22Z",
+  "listedDate": "2026-12-06T23:06:06Z",
   "listingUpdateReason": "new",
-  "listingUpdateDate": "2026-12-05T09:12:09Z",
+  "listingUpdateDate": "2026-12-06T23:12:05Z",
   "addedOrReduced": "Added yesterday",
-  "availableFrom": "2027-07-06T00:00:00Z",
+  "availableFrom": "2026-10-01T00:00:00Z",
   "soldDate": null,
-  "description": "Property Reference: 3136017.\n\n5-Bed Student House with 2 shower rooms on Herbert Road in Oldfield Park – Available 5 July 2027\n Just a 1-minute walk from Moorland Road’s shops, cafés, restaurants, and Sainsbury’s. Easy access to the University of Bath and city centre via nearby bus routes (1, U1, U3, U4) and a 5-minute walk to Oldfield Park train station.\n The House\n 5 Furnished Bedrooms: 1 full double and 4 small doubles across three floors.\nLiving room & Kitchen: Separate living/dining room\n2 Shower Rooms with 2 toilets: Located on the first and second floors\nGarden & Utility: Rear lawned garden with access to a lower-ground utility space featuring a second washing machine, tumble dryer, and bike storage.\nSpecs: Gas central heating and double glazing throughout.\n Tenancy Details\n Available: 5 July 2027\nRent: £850 pppm / £4,250 pcm (bills excluded)\nDeposit: £850 per person (£4,250 total)\nFees: No letting charges\n Trusted Local Landlords\n NRLA-accredited landlords with 15+ years housing Bath students, known for fast repairs and high tenant renewal rates. Looking for tidy, respectful tenants.\n To Apply\n Get in touch to arrange a viewing and tell us a bit about your group: what you’re studying, what year you’re in, your hobbies, and the mix of men and women.\n  \n  \n\nSummary & Exclusions:\n- Rent Amount: £4,250.00 per month (£980.77 per week)\n- Deposit / Bond: £4,250.00\n- 5 Bedrooms\n- 2 Bathrooms\n- Property comes furnished\n- Available to move in from 06 July 2027\n- Maximum number of tenants is 5\n- Students welcome to enquire\n- No Smokers\n- Bills not included\n- No Parking Available\n- Property has garden access\n- EPC Rating: D\n\n  If calling, please quote reference: 3136017\n\nFees:\nYou will not be charged any admin fees.\n\n ** Contact today to book a viewing and have the landlord show you round! **\nRequest Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.",
+  "description": "Incentives available on selected apartments. Up to 2 weeks' rent-free available on select 1-bed apartments and up to 4 weeks' rent-free available on select 2-bed apartments. Book a viewing and explore our latest offers available. Terms and conditions apply.\n This thoughtfully designed, two bedroom furnished apartment is located on the 24th floor of The Eades, a cosmopolitan residence in the centre of Walthamstow.\n\nEach of our rental homes is consciously designed - down to the light fixtures and floorboards - for easy living no matter your style. Whether you're rooming with your bestie, growing from two to three, or looking for a friendly space for your pup.\nHere the possibilities are endless. And the amenities, abundant.\n\nFrom the in-house gym to the rooftop dining room, a multitude of first-class facilities are included in your rent - along with the Wi-Fi - so you don't just move in but spread out. And cultivate a new community in the common spaces too.\n\nGather friends for drinks overlooking London, find your centre in the yoga studio, or brainstorm in our dedicated co-working space. And when you need a change of scenery, head out and discover Wetlands for a picnic or a morning run.\nStroll the shops in Walthamstow or hop on a tube to the city centre in less than twenty.\n\nIt's all quite literally steps from your door.\n\nYour living room\n\nDesigned by award-winning architects, all our apartments come with spacious and intuitive, open-plan layouts, floods of natural light, and tasteful interiors - from the floorboards to the light fixtures.\n\nThanks to our full-length windows and dimmable spotlights, all our rooms receive generous amounts of light, even in the deepest winter. That means there's a lot more living to be done in your new living room.\n\nYour kitchen\n\nIt's called \"the heart of the home\" for a reason. All our studio, 1-bed, and 2-bed apartments are designed with kitchens equipped with top-of-the-line Smeg appliances, fridge-freezers, washer-dryers, and generous, smart cabinet storage.\n\nBreakfast tastes (or at least looks better) in your kitchen fitted with sleek bronze fixtures, wide Silestone countertops, and an elegant porcelain sink.\n\nYour bathroom\n\nSave on the spa and unwind into luxury right here at home. Our bathroom is fitted with a full-size tub, rainfall shower and a demister mirror with storage for beauty and skincare essentials.\n\nWith smooth brass appliances, mood-lighting, and tasteful tiles, this space is easy on the eyes and even easier to clean.\n\nYour bedrooms\n\nThe spacious bedrooms at The Eades are made for ultimate R&R. Imagine waking up to views over London - once you've raised your black-out blinds - and enjoying a morning coffee in the soft light of dawn.\n\nBut what's a bedroom without a wardrobe? Each bedroom features custom cupboards with built-in lights so you can get your rest and illuminate your style in the same stretch of space.\n\nOur roomiest options, the 2-bedroom apartments at The Eades are homes you can truly grow into thanks to high-end kitchens that flow effortlessly into living rooms, more than enough wardrobe storage, and designer bathrooms that give you plenty of space to play with.\n All photos are for illustrative purposes only and may not reflect exact apartment.",
   "keyFeatures": [
-   "No Agent Fees",
-   "Students Can Enquire",
-   "Property Reference Number: 3136017"
+   "Private Dining Room",
+   "Gym",
+   "Yoga Studio",
+   "Residents Lounge",
+   "Bespoke Events Programme",
+   "Pets Allowed",
+   "Free Wi-Fi",
+   "Co-working Spaces",
+   "Well Connected",
+   "Communal Spaces"
   ],
   "images": [
-   "https://media.rightmove.co.uk/property-photo/0f5d93e2b/96174585/0f5d93e2b139cdb7c35c987ac05b371c.jpeg",
-   "https://media.rightmove.co.uk/property-photo/2f37be9ff/96174585/2f37be9ffb61e57053dcdb2cbe250a71.jpeg",
-   "https://media.rightmove.co.uk/property-photo/23ef032f6/96174585/23ef032f6dab8606027715582e135a3b.jpeg",
-   "https://media.rightmove.co.uk/property-photo/7f206c209/96174585/7f206c2099094dcc8da378f647d535e1.jpeg",
-   "https://media.rightmove.co.uk/property-photo/8264388ed/96174585/8264388ed211000d2d251e39ce9568c7.jpeg",
-   "https://media.rightmove.co.uk/property-photo/59ec83790/96174585/59ec837906cf341aa7a1647870afe9f4.jpeg",
-   "https://media.rightmove.co.uk/property-photo/723ff9e01/96174585/723ff9e01289e312fb9fa6e05061b684.jpeg",
-   "https://media.rightmove.co.uk/property-photo/ac00bebf2/96174585/ac00bebf272cfb896cb7ad0fceb27a05.jpeg",
-   "https://media.rightmove.co.uk/property-photo/5f7bc5a65/96174585/5f7bc5a6592644df99ad5d8f008cb9f7.jpeg",
-   "https://media.rightmove.co.uk/property-photo/c3694d8af/96174585/c3694d8afa2387904c868a24139c70ad.jpeg",
-   "https://media.rightmove.co.uk/property-photo/8b4d42bf7/96174585/8b4d42bf72326d25bb3092ec4efaf3ff.jpeg",
-   "https://media.rightmove.co.uk/property-photo/b58c71222/96174585/b58c7122247e9a3c27251375bcd1d2e4.jpeg",
-   "https://media.rightmove.co.uk/property-photo/83020da96/96174585/83020da96eb8838023379f3cde4d915a.jpeg",
-   "https://media.rightmove.co.uk/property-photo/5aaf4288b/96174585/5aaf4288b24e6f7e030faeca59a33074.jpeg",
-   "https://media.rightmove.co.uk/property-photo/e3c7eec4b/96174585/e3c7eec4bb4c72d00dbad33d18cda7b3.jpeg",
-   "https://media.rightmove.co.uk/property-photo/9eb122fa7/96174585/9eb122fa736ed3cffbb35af14896fb02.jpeg",
-   "https://media.rightmove.co.uk/property-photo/847bdf124/96174585/847bdf124609f2957e6cfd43b906aa39.jpeg",
-   "https://media.rightmove.co.uk/property-photo/72b339228/96174585/72b339228bd3b8710157e1da02f4df1d.jpeg",
-   "https://media.rightmove.co.uk/property-photo/29cfa5ffc/96174585/29cfa5ffc9d8cbf0d16684f420d8fbd8.jpeg",
-   "https://media.rightmove.co.uk/property-photo/61b8831aa/96174585/61b8831aa4997aecc203068169d16bd0.jpeg"
+   "https://media.rightmove.co.uk/property-photo/dc12eb73e/96187035/dc12eb73ef8311d9f242b889a42244e2.jpeg",
+   "https://media.rightmove.co.uk/property-photo/9e7bfbd3b/96187035/9e7bfbd3b5bb79787ae3b64381923a4b.jpeg",
+   "https://media.rightmove.co.uk/property-photo/910888229/96187035/910888229ef4e0dbea783e1686e3e57b.jpeg",
+   "https://media.rightmove.co.uk/property-photo/81917da9f/96187035/81917da9f2a5df9a9a305b1c5329dec2.jpeg",
+   "https://media.rightmove.co.uk/property-photo/ef4acf28b/96187035/ef4acf28b0f7f7f97e5ab4fe2e467555.jpeg",
+   "https://media.rightmove.co.uk/property-photo/127e77571/96187035/127e775719937ae599e7407a7a8623f1.jpeg",
+   "https://media.rightmove.co.uk/property-photo/627493674/96187035/6274936740e69603613b043d6e3d74a6.jpeg",
+   "https://media.rightmove.co.uk/property-photo/4a5e4cb82/96187035/4a5e4cb82c6ef90ac014776b11cbc37a.jpeg",
+   "https://media.rightmove.co.uk/property-photo/b58c3eba2/96187035/b58c3eba274677b47d43e7010b6df377.jpeg",
+   "https://media.rightmove.co.uk/property-photo/4347b3827/96187035/4347b38277fe2a6c74172860087713dd.jpeg",
+   "https://media.rightmove.co.uk/property-photo/aec570f4f/96187035/aec570f4f2e5d2a67c8e38768ca21088.jpeg",
+   "https://media.rightmove.co.uk/property-photo/a84ff7696/96187035/a84ff7696b14efbc6bf806ce7c410033.jpeg",
+   "https://media.rightmove.co.uk/property-photo/6c354fa36/96187035/6c354fa364e4d83d724dff0887b08ebd.jpeg",
+   "https://media.rightmove.co.uk/property-photo/8a83ed346/96187035/8a83ed346c62c2b34a5e819b89182e82.jpeg",
+   "https://media.rightmove.co.uk/property-photo/30ecf3d17/96187035/30ecf3d1784bfc6203b8786f7e0d5f97.jpeg",
+   "https://media.rightmove.co.uk/property-photo/c005328dc/96187035/c005328dc6d51dbe39a22239e092590e.jpeg",
+   "https://media.rightmove.co.uk/property-photo/43286f8b1/96187035/43286f8b16eb496653eef121221327ce.jpeg",
+   "https://media.rightmove.co.uk/property-photo/b14cf107c/96187035/b14cf107c4953443168f7508e2beb0e1.jpeg",
+   "https://media.rightmove.co.uk/property-photo/72d9cc2a9/96187035/72d9cc2a930eb99df2578ef0fd6ea002.jpeg",
+   "https://media.rightmove.co.uk/property-photo/c39a5a33e/96187035/c39a5a33e3757f672e3890fa7cf4e624.jpeg",
+   "https://media.rightmove.co.uk/property-photo/3ac3f37a5/96187035/3ac3f37a552b363fe24f627dd46d5e93.jpeg",
+   "https://media.rightmove.co.uk/property-photo/d5b543da2/96187035/d5b543da22ee87dcbaa9011ac25cd2d7.jpeg"
   ],
-  "floorplans": [],
-  "imageCount": 20,
-  "floorplanCount": 0,
+  "floorplans": [
+   "https://media.rightmove.co.uk/property-floorplan/ce79f6314/96187035/ce79f6314f1f73ae732358619cef0408.jpeg"
+  ],
+  "imageCount": 22,
+  "floorplanCount": 1,
   "isPremiumListing": false,
   "isFeaturedListing": false,
   "isAuction": false,
   "isNewHome": false,
   "isStudent": false,
-  "agentName": "OpenRent, London",
-  "agentBranchName": "London",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/OpenRent/London-96668.html",
+  "agentName": "Way of Life - The Eades, The Eades",
+  "agentBranchName": "The Eades",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Way-of-Life---The-Eades/The-Eades-285674.html",
   "agentLogoUrl": null,
-  "agentPhone": "020 3322 3265",
+  "agentPhone": "020 8068 0490",
   "councilTaxIncluded": false,
   "nearestStations": [
    {
-    "name": "Oldfield Park Station",
+    "name": "Walthamstow Queens Road Station",
     "types": [
-     "NATIONAL_TRAIN"
+     "LONDON_OVERGROUND"
     ],
-    "distanceMiles": 0.19
+    "distanceMiles": 0.09
    },
    {
-    "name": "Bath Spa Station",
+    "name": "Walthamstow Central Station",
     "types": [
-     "NATIONAL_TRAIN"
+     "NATIONAL_TRAIN",
+     "LONDON_UNDERGROUND"
     ],
-    "distanceMiles": 0.97
+    "distanceMiles": 0.14
    },
    {
-    "name": "Freshford Station",
+    "name": "St. James Street Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 4.15
+    "distanceMiles": 0.41
    }
   ],
-  "propertyFeatures": {
-   "garden": [
-    "Private garden"
-   ]
-  },
+  "brochures": [
+   {
+    "caption": "Brochure 1",
+    "url": "https://media.rightmove.co.uk/property-brochure/1db10a821/96187035/1db10a82124124876f987b53626e2a55.pdf"
+   }
+  ],
+  "epcGraphUrls": [
+   "https://media.rightmove.co.uk/property-epc/62c4f312a/96187035/62c4f312a2a7035f644b4352bae80fd6.pdf"
+  ],
+  "propertyFeatures": {},
   "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/ba2-3pp.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E116&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
-  "scrapedAt": "2026-12-06T00:12:43.451Z",
-  "_search": "Bath"
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/e17-7gd.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E87490&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
+  "scrapedAt": "2026-12-07T00:13:45.937Z",
+  "_search": "London"
  }
 ]
