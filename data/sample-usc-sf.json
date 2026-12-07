@@ -1,249 +1,232 @@
 [
  {
-  "property_id": "1208470244",
-  "listing_id": "3003970785",
+  "property_id": "2572458675",
+  "listing_id": "3003992893",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/218-Union-St-Apt-5_San-Francisco_CA_94133_M12084-70244",
-  "list_price": 799000,
-  "last_sold_price": 961500,
-  "last_sold_date": "2002-04-12",
-  "list_date": "2026-11-27T08:08:20Z",
-  "days_on_market": 9,
-  "photo_count": 68,
-  "address_line": "218 Union St Apt 5",
+  "href": "https://www.realtor.com/realestateandhomes-detail/36-Graystone-Ter_San-Francisco_CA_94114_M25724-58675",
+  "list_price": 2495000,
+  "list_date": "2026-11-29T01:44:13Z",
+  "days_on_market": 8,
+  "photo_count": 41,
+  "address_line": "36 Graystone Ter",
   "address_city": "San Francisco",
   "address_state": "California",
   "address_state_code": "CA",
-  "address_postal_code": "94133",
-  "address_lat": 37.801308,
-  "address_lon": -122.403705,
+  "address_postal_code": "94114",
+  "address_lat": 37.758491,
+  "address_lon": -122.447631,
   "county_name": "San Francisco",
   "county_fips": "06075",
-  "beds": 1,
-  "baths": 1,
-  "baths_full": 1,
-  "baths_consolidated": "1",
-  "sqft": 793,
-  "lot_sqft": 2993,
-  "year_built": 1963,
+  "beds": 3,
+  "baths": 2,
+  "baths_full": 2,
+  "baths_consolidated": "2",
+  "sqft": 2100,
+  "lot_sqft": 2495,
+  "year_built": 1927,
   "garage": 1,
   "property_type": "single_family",
-  "source_name": "SanFrancisco",
+  "source_name": "Bareis",
   "source_type": "mls",
-  "source_listing_id": "426177409",
-  "primary_agent_name": "David S. Ayerdi",
-  "primary_agent_email": "dayerdi@mcguire.com",
-  "primary_agent_phone": "4157943212",
-  "primary_office_name": "Sotheby's International Realty - San Francisco Brokerage â€“ Eureka Valley",
+  "source_listing_id": "426177581",
+  "primary_agent_name": "MADELINE SCHAIDER",
+  "primary_agent_email": "madeline@livinginmarin.com",
+  "primary_agent_phone": "4155159357",
+  "primary_office_name": "Madeline Schaider Real Estate",
   "advertisers": [
    {
     "type": "seller",
-    "name": "David S. Ayerdi",
-    "email": "dayerdi@mcguire.com",
-    "fulfillment_id": "3771029",
+    "name": "MADELINE SCHAIDER",
+    "email": "madeline@livinginmarin.com",
+    "fulfillment_id": "69306",
     "office": {
-     "name": "Sotheby's International Realty - San Francisco Brokerage â€“ Eureka Valley"
+     "name": "Madeline Schaider Real Estate"
     },
     "phones": [
      {
-      "number": "4157943212",
-      "type": "Cell"
+      "number": "4155159357",
+      "type": "Mobile"
+     },
+     {
+      "number": "4159245099",
+      "type": "Office"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3676844609s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3433265632s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1006661708s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3864856489s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3329044269s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3829523836s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m25458831s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1349913911s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3143480098s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m319242626s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1539749293s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m165153574s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m4134990370s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m2589719054s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m384594165s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3221214460s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1227396335s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m429061470s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1275201299s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m411637103s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m423889594s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1035556253s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3275466689s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1031669940s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m639095015s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m2519789447s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m929199858s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3735912865s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m628297207s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m4161885301s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1160609347s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3595043381s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m4220462208s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1528742724s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m2441689081s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m2944965542s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m2163123346s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3496547319s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3908136226s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m4100183467s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1556102265s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m4012650635s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1384504492s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1195784720s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3979698742s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3639430101s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m840939226s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1695344971s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1210068281s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3633557935s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m546132173s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m2887409350s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m2008543623s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m2199545017s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m4282810422s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1514936782s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3244385848s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m345838762s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1477997641s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m3500632476s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m399094866s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m2215852734s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1172984244s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1997366528s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m784544825s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m829999072s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1890518491s.jpg",
-   "http://ap.rdcpix.com/ef4b6a662264ad54cec0460c8ff7a4fel-m1885206784s.jpg"
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m3404637610s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m1910852756s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m139530802s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m2060899621s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m2652852807s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m2291766226s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m875366301s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m786547046s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m2832452562s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m2191784213s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m3335181327s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m3211460754s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m1960924465s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m983711424s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m1397337399s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m1668843741s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m1505642120s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m2111492761s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m3850690815s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m2053988813s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m238365620s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m1861550084s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m4179886930s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m3279256425s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m845356602s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m3565571125s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m1958347511s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m3366226539s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m729192541s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m2709336408s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m742804468s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m1335002570s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m1743171489s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m3645978894s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m3938377543s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m1014858355s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m2011774866s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m4130301263s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m924751709s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m921047792s.jpg",
+   "http://ap.rdcpix.com/fcb06bcd28f444d38ea3e5680ab0d25cl-m2992932611s.jpg"
   ],
-  "scraped_at": "2026-12-06T09:30:55Z",
-  "price_per_sqft": 1008,
-  "address_unit": "Apt 5",
+  "scraped_at": "2026-12-07T08:26:15Z",
+  "price_per_sqft": 1188,
   "address_country": "USA",
-  "neighborhoods": "Northeast San Francisco, Telegraph Hill",
-  "description_text": "Built in 1963 and located on one of Telegraph Hill's most desirable cul-de-sacs, this exceptional Mid-Century corner apartment showcases breathtaking views of the Bay Bridge, San Francisco Bay, Treasure Island, and the Downtown skyline. Situated in a boutique 7-unit building, this residence offers a rare advantage, no unit above, providing added privacy. The home is sun-drenched and open, creating a bright, inviting space that is perfect for entertaining while enjoying the spectacular views. Adding to the neighborhood's character, the famous wild parrots of Telegraph Hill are frequently seen and heard flying overhead and directly across from the apartment. One large view bedroom with spacious closet, view entrance hallway, view formal living room with woodburning fireplace, view dining room, view kitchen with new stainless-steel appliances, large walk-in closet off hallway, balcony, one car garage parking space, storage, building lobby. Solar panels for interior stairways. Newly painted interior, new baseboards and new carpeting. Common roof deck with jaw dropping views that showcase Coit Tower, Alcatraz Island, Angel Island, Marin Headlands, Treasure Island, East Bay, Bay Bridge, the Ferry Building and Downtown skyline. Walk Score of 98! A walker's paradise! Located in Telegraph Hill, this historic San Francisco neighborhood is known for its charming hillside homes, lush gardens, and iconic city views. Close to the landmark Coit Tower, the area blends quiet residential streets with easy access to the vibrant dining and cafes of North Beach. Residents enjoy scenic walking routes along the famous Filbert Street Steps and Greenwich Steps, Calhoun Terrace steps, hillside stairways lined with gardens and views of the Bay. Julius Castle restaurant, The Embarcadero, Levi's Plaza, Financial District, Ferry building, and the waterfront are just minutes away, offering parks, restaurants, and convenient transportation options.",
+  "neighborhoods": "Southwest San Francisco, Clarendon Heights, Ashbury Park",
+  "description_text": "Welcome to 36 Graystone Terrace, a classic 1927 Marina /Mediterranean Revival style home in Clarendon Heights. Enjoy sweeping views of downtown SF & Bay, including Bay Bridge, Salesforce Tower & Transamerica Pyramid, to Mt. Diablo in the E Bay. Period details include arched doorways, mahogany trim & front door, decorative corbels, & classic tile. From the generous foyer step down into the light-filled LR, w its picture windows framing stunning views & a wood-burning F/P. The formal DR has partial views & direct access to outside patio. Recent upgrades include kit:new quartz countertops, tile backsplash, stainless-steel appliances, farmhouse sink, faucet, & light fixture. Adjacent is a large room/pantry. A full bath completes this level. A gracefully curved staircase leads up to a large landing surrounded by three spacious, high-ceiling bedrooms. The primary BR enjoys epic views, & the central hallway bath has a tub & separate shower w classic tile. Oak H/W on both levels were recently refinished, the interior is freshly painted, & new light fixtures throughout. The terraced backyard has steps up to Crown Terrace. Located on a charming residential close to Twin Peaks, Kite Hill Open Space,Cole Valley,& Castro shops/transit. BLending quiet living w central SF convenience.",
   "tags": [
+   "central_heat",
    "city_view",
+   "community_outdoor_space",
+   "community_security_features",
+   "dining_room",
+   "dishwasher",
    "fireplace",
+   "hardwood_floors",
+   "hill_or_mountain_view",
    "ocean_view",
    "view",
    "water_view",
    "garage_1_or_more",
+   "two_or_more_stories",
    "waterfront",
-   "solar_system",
-   "solar_panels",
-   "breathtaking_views",
+   "high_ceiling",
+   "stunning_views",
    "views",
-   "beach",
-   "walk_in_closet",
-   "balcony",
+   "marina",
    "den",
-   "park"
+   "patio",
+   "shopping"
   ],
   "details": [
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 1"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 1",
-     "Full Bathrooms: 1",
-     "Bathroom 1 Features: Marble, Tile, Tub w/Shower Over, Window"
-    ]
-   },
-   {
-    "category": "Appliances",
-    "text": [
-     "Disposal",
-     "Free-Standing Refrigerator",
-     "Range Hood"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Granite Counters",
-     "Stone Counters",
-     "Dining Room Features: Dining/Living Combo",
-     "Kitchen Features: Granite Counters,Stone Counters"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Fireplace Features: Living Room, Wood Burning",
-     "Number of Fireplaces: 1"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Flooring: Carpet, Tile"
+     "Bedrooms: 3",
+     "Primary Bedroom Features: Balcony"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
+     "Total Rooms: 6",
+     "Main Level: Living Room,Kitchen,Full Bath(s),Dining Room",
+     "Upper Level: Full Bath(s),Bedroom(s)",
      "Living Room Features: View"
     ]
    },
    {
-    "category": "Garage and Parking",
+    "category": "Bathrooms",
     "text": [
-     "Attached Garage: Yes",
-     "Covered Spaces: 1",
-     "Garage Spaces: 1",
-     "Open Parking: No",
-     "Parking Features: Attached, Independent",
-     "Parking Total: 1"
+     "Total Bathrooms: 2",
+     "Partial Bathrooms: 0",
+     "Full Bathrooms: 2",
+     "Bathroom 1 Features: Window, Tub, Tile, Shower Stall(s)"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Storage",
+     "Formal Entry",
+     "Flooring: Wood, Vinyl, Tile, Carpet"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Tankless Water Heater",
+     "Free-Standing Refrigerator",
+     "Free-Standing Gas Range",
+     "Dishwasher",
+     "Laundry Features: Washer Included, In Garage, Dryer Included"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Fireplace Features: Wood Burning, Living Room, Brick",
+     "Heating Features: Fireplace(s), Central",
+     "Heating: Yes",
+     "Number of Fireplaces: 1"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Area Features: Formal Area",
+     "Dining Room Features: Formal Area",
+     "Kitchen Features: Slab Counter,Quartz Counter,Pantry Closet"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Balcony",
+     "Fencing: Wood, Masonry, Full, Fenced, Back Yard",
+     "Patio And Porch Features: Uncovered Patio",
+     "Patio: Yes"
     ]
    },
    {
     "category": "Land Info",
     "text": [
-     "Lot Size Acres: 0.0687",
-     "Lot Size Square Feet: 2993"
+     "Land Lease: No",
+     "Lot Description: Landscape Misc, Landscape Back",
+     "Lot Size Acres: 0.0572773",
+     "Lot Size Source: Assessor Auto-Fill",
+     "Lot Size Square Feet: 2495"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Garage Spaces: 1",
+     "Open Parking: No",
+     "Parking Features: Inside Entrance, Garage Faces Front, Garage Door Opener, Attached",
+     "Parking Total: 1"
     ]
    },
    {
     "category": "Home Features",
     "text": [
-     "View: Bay, Bay Bridge, City, City Lights, Downtown, San Francisco"
-    ]
-   },
-   {
-    "category": "Rental Info",
-    "text": [
-     "Existing Lease Type: Net",
-     "Leasable Area Units: Square Feet"
+     "View: San Francisco, Panoramic, Mt Diablo, Hills, City Lights, City, Bay Bridge, Bay",
+     "Security Features: Smoke Detector(s), Carbon Monoxide Detector(s)"
     ]
    },
    {
     "category": "Homeowners Association",
     "text": [
-     "Association: Yes",
-     "Association Amenities: Roof Deck",
-     "Association Fee: 229",
-     "Association Fee Frequency: Monthly",
-     "Association Fee Includes: Insurance, Trash, Water",
-     "Calculated Total Monthly Association Fees: 229",
-     "Senior Community: No"
-    ]
-   },
-   {
-    "category": "Multi-Unit Info",
-    "text": [
-     "Number of Units In Community: 7"
+     "Association: No",
+     "Calculated Total Monthly Association Fees: 0"
     ]
    },
    {
@@ -251,49 +234,49 @@
     "text": [
      "Source Listing Status: Active",
      "County: San Francisco",
-     "Cross Street: Calhoun",
-     "Disclaimer: Information is not verified or guaranteed and is subject to change. Offers of compensation are made exclusively to Participants of the MLS and their data-share partners where the subject listing is filed. Copyright (C)2026 SFAR MLS and Rapattoni Corp. All rights reserved.",
-     "List Price Low: 799000",
+     "Cross Street: Clarendon Ave",
+     "Directions: Twin Peaks Blvd to Graystone Terrace - first block of Graystone; one way street.",
+     "Disclaimer: All data, photos, visualizations, and information regarding a property, including the property's compliance with state and local legal requirements and all measurements and calculations of area, have been obtained from various sources, and may include such material that has been generated by use of artificial intelligence. Such information and material have not been and will not be verified for accuracy by the listing broker or the multiple listing service, and are not guaranteed as complete, ac",
      "Source Property Type: Residential",
-     "Area: SF District 8",
-     "MLS Area Minor: Telegraph Hill",
-     "Source Neighborhood: SF District 8",
-     "Parcel Number: 0106038",
-     "Property Subtype: Tenancy in Common"
-    ]
-   },
-   {
-    "category": "Farm Info",
-    "text": [
-     "Irrigation Water Rights: No"
+     "Area: SF District 5",
+     "MLS Area Minor: 5",
+     "Source Neighborhood: SF District 5",
+     "Parcel Number: 2705006",
+     "Property Subtype: Single Family Residence"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 793",
-     "Year Built: 1963",
-     "Building Area Source: Graphic Artist",
-     "Building Area Total: 793",
-     "Building Area Units: Square Feet",
-     "Entry Level: 0",
-     "Living Area Source: Graphic Artist",
-     "Living Area Units: Square Feet",
-     "Property Age: 63",
-     "Property Attached: Yes",
+     "Total Square Feet Living: 2100",
+     "Year Built: 1927",
+     "Construction Materials: Wood, Stucco",
+     "Foundation Details: Concrete Perimeter",
+     "Living Area Source: Assessor Auto-Fill",
+     "Property Age: 99",
+     "Property Condition: Updated/Remodeled",
+     "Roof: Spanish Tile, Flat",
      "Levels or Stories: 0",
-     "Elevation Units: Feet",
+     "Structure Type: Detached",
      "Year Built Source: Assessor Auto-Fill",
-     "Architectural Style: Mid-Century"
+     "Architectural Style: Vintage, Mediterranean"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Sewer: Public Sewer",
+     "Public",
+     "Water Source: Water District"
     ]
    }
   ],
-  "hoa_fee": 229,
-  "mortgage_monthly_payment": 5622,
+  "hoa_fee": 0,
+  "mortgage_monthly_payment": 16841,
   "assigned_schools": [
    {
-    "name": "Garfield Elementary School",
-    "distance_in_miles": 0.2,
+    "name": "Clarendon Alternative Elementary School",
+    "distance_in_miles": 0.6,
     "education_levels": [
      "elementary"
     ],
@@ -309,146 +292,402 @@
     "rating": 9
    },
    {
-    "name": "Fusion Academy San Francisco",
-    "distance_in_miles": 0.1,
+    "name": "Rooftop Elementary School",
+    "distance_in_miles": 0.3,
     "education_levels": [
-     "middle",
-     "high"
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 8
+   },
+   {
+    "name": "San Francisco Friends School",
+    "distance_in_miles": 0.6,
+    "education_levels": [
+     "elementary",
+     "middle"
     ],
     "funding_type": "private",
     "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
      "6",
      "7",
-     "8",
+     "8"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Asawa (Ruth) San Francisco School Of The Arts, A Public School.",
+    "distance_in_miles": 0.9,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
      "9",
      "10",
      "11",
      "12"
     ],
-    "rating": null
-   },
-   {
-    "name": "Francisco Middle School",
-    "distance_in_miles": 0.5,
-    "education_levels": [
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 5
-   },
-   {
-    "name": "Cooper (Sarah B.) Children Center",
-    "distance_in_miles": 0.6,
-    "education_levels": [
-     "elementary",
-     "middle",
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": null,
-    "rating": null
+    "rating": 10
    }
   ],
   "property_history": [
    {
-    "date": "2026-11-27",
+    "date": "2026-11-29",
     "event_name": "Listed",
-    "price": 799000,
-    "source_name": "SanFrancisco"
+    "price": 2495000,
+    "source_name": "Bareis"
+   }
+  ],
+  "local_flood_score": 1,
+  "local_flood_severity": "minimal",
+  "local_fire_score": 1,
+  "local_fire_severity": "Minimal",
+  "local_heat_score": 1,
+  "local_heat_severity": "Minimal",
+  "local_wind_score": 1,
+  "local_wind_severity": "Minimal",
+  "local_air_score": 8,
+  "local_air_severity": "Severe",
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 2525100,
+    "estimate_high": 3064900,
+    "estimate_low": 1985400,
+    "date": "2026-11-09"
    },
    {
-    "date": "2026-03-27",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "SanFrancisco"
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 3321000,
+    "estimate_high": 3819200,
+    "estimate_low": 2822900,
+    "date": "2026-12-04"
    },
    {
-    "date": "2026-03-18",
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 2159867,
+    "estimate_high": 2807827,
+    "estimate_low": 1511906,
+    "date": "2026-12-02"
+   }
+  ],
+  "_search": "94114"
+ },
+ {
+  "property_id": "1310846085",
+  "listing_id": "3003984188",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/188-Corbett-Ave_San-Francisco_CA_94114_M13108-46085",
+  "list_price": 1315000,
+  "last_sold_price": 77500,
+  "last_sold_date": "1977-08-08",
+  "list_date": "2026-11-28T04:55:20Z",
+  "days_on_market": 9,
+  "photo_count": 29,
+  "address_line": "188 Corbett Ave",
+  "address_city": "San Francisco",
+  "address_state": "California",
+  "address_state_code": "CA",
+  "address_postal_code": "94114",
+  "address_lat": 37.761875,
+  "address_lon": -122.442479,
+  "county_name": "San Francisco",
+  "county_fips": "06075",
+  "beds": 2,
+  "baths": 1,
+  "baths_full": 1,
+  "baths_consolidated": "1",
+  "sqft": 945,
+  "lot_sqft": 1363,
+  "year_built": 1948,
+  "garage": 1,
+  "property_type": "single_family",
+  "source_name": "MetroList",
+  "source_type": "mls",
+  "source_listing_id": "426178085",
+  "primary_agent_name": "Travis Azevedo",
+  "primary_agent_email": "team@travisazevedo.com",
+  "primary_agent_phone": "8887734547",
+  "primary_office_name": "A 2 Z Homes, Inc.",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Travis Azevedo",
+    "email": "team@travisazevedo.com",
+    "fulfillment_id": "1215002",
+    "office": {
+     "name": "A 2 Z Homes, Inc."
+    },
+    "phones": [
+     {
+      "number": "8887734547",
+      "type": "Office"
+     }
+    ]
+   }
+  ],
+  "photo_urls": [
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m691452244s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m355797239s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m4039852923s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m2857320641s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m3520616079s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m3714280942s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m2980504406s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m3368141628s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m1137675758s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m429067485s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m1379854347s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m2187505775s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m1781514546s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m593592737s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m2438945443s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m3082824895s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m2701636903s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m706781708s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m3104905709s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m4005070692s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m2054781078s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m3982450426s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m1761210602s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m4268071558s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m2607775857s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m3689453556s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m3194620901s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m3087306632s.jpg",
+   "http://ap.rdcpix.com/1f830395c58f58ff71bcfba08d05068al-m1884903399s.jpg"
+  ],
+  "is_foreclosure": true,
+  "scraped_at": "2026-12-07T08:26:18Z",
+  "price_per_sqft": 1392,
+  "address_country": "USA",
+  "neighborhoods": "Southwest San Francisco, Eureka Valley",
+  "description_text": "Bring your vision to this San Francisco home nestled in the Castro District. A gated street-level entrance opens to a quaint front patio and interior foyer, with stairs leading to the main living area. Offering approximately 945 square feet of living space per county records, the home features an expanded living area with hardwood flooring, large picture windows and a corner fireplace. Vintage details throughout include built-in cabinetry, a wet bar, a skylight in the dining area and a full bathroom with classic pink tile. Additional features include a garage and rear patio area. Ready for renovation and revitalization, this property offers a wonderful opportunity to restore its character or create a space uniquely your own in one of San Francisco's most distinctive neighborhoods.",
+  "tags": [
+   "fireplace",
+   "garage_1_or_more",
+   "single_story",
+   "wet_bar",
+   "hardwood_floors",
+   "patio"
+  ],
+  "details": [
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 2"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 4"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 1",
+     "Full Bathrooms: 1"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Fireplace Features: Brick",
+     "Number of Fireplaces: 1"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Size Acres: 0.0313",
+     "Lot Size Source: Assessor Auto-Fill",
+     "Lot Size Square Feet: 1363"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Garage Spaces: 1",
+     "Parking Features: Attached",
+     "Parking Total: 1"
+    ]
+   },
+   {
+    "category": "Homeowners Association",
+    "text": [
+     "Association: No",
+     "Calculated Total Monthly Association Fees: 0"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Source Listing Status: Active",
+     "County: San Francisco",
+     "Availability Date: 1800-01-01",
+     "Cross Street: Douglass",
+     "Directions: Douglass to Corbett to property",
+     "Disclaimer: All data, photos, visualizations and information regarding a property, including all measurements and calculations of area, has been obtained from various sources and has not been, and will not be verified by the listing broker, except as required by the MLS Rules, or MLS. Information on this website may be from sources other than broker, sellers and/or MLS, may include information generated using artificial intelligence, digitally altered photographs or images, and is not guaranteed as complete",
+     "Source Property Type: Residential",
+     "Area: SF District 5",
+     "Source Neighborhood: SF District 5",
+     "Parcel Number: 2652-023A",
+     "Zoning: Rh2",
+     "Property Subtype: Single Family Residence"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 945",
+     "Year Built: 1948",
+     "Entry Level: 0",
+     "Living Area Source: Assessor Auto-Fill",
+     "Property Age: 78",
+     "Levels or Stories: 0"
+    ]
+   }
+  ],
+  "hoa_fee": 0,
+  "mortgage_monthly_payment": 8877,
+  "assigned_schools": [
+   {
+    "name": "McKinley Elementary School",
+    "distance_in_miles": 0.5,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "rating": 9
+   },
+   {
+    "name": "German International School of Silicon Valley - San Francisco Campus",
+    "distance_in_miles": 0.3,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Marin Preparatory School",
+    "distance_in_miles": 0.3,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Rooftop Elementary School",
+    "distance_in_miles": 0.5,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 8
+   },
+   {
+    "name": "Mission High School",
+    "distance_in_miles": 0.8,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 3
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-11-28",
     "event_name": "Listed",
-    "price": 849000,
-    "source_name": "SanFrancisco"
+    "price": 1315000,
+    "source_name": "MetroList"
    },
    {
-    "date": "2021-07-08",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "SanFrancisco"
-   },
-   {
-    "date": "2020-07-06",
-    "event_name": "Listed",
-    "price": 1400000,
-    "source_name": "SanFrancisco"
-   },
-   {
-    "date": "2020-06-08",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "SanFrancisco"
-   },
-   {
-    "date": "2020-01-24",
-    "event_name": "Relisted",
-    "price": 900000,
-    "source_name": "SanFrancisco"
-   },
-   {
-    "date": "2020-01-03",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "SanFrancisco"
-   },
-   {
-    "date": "2019-06-22",
-    "event_name": "Listed",
-    "price": 900000,
-    "source_name": "SanFrancisco"
-   },
-   {
-    "date": "2002-04-12",
+    "date": "1977-08-08",
     "event_name": "Sold",
-    "price": 961500,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "2001-05-25",
-    "event_name": "Sold",
-    "price": 935000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1995-10-24",
-    "event_name": "Sold",
-    "price": 500000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1991-01-04",
-    "event_name": "Sold",
-    "price": 260000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1990-08-21",
-    "event_name": "Sold",
-    "price": 31000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1989-09-13",
-    "event_name": "Sold",
-    "price": 1066000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1979-01-01",
-    "event_name": "Sold",
-    "price": 50000,
+    "price": 77500,
     "source_name": "Public Record"
    }
   ],
@@ -468,309 +707,32 @@
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 1063000,
-    "estimate_high": 1594500,
-    "estimate_low": 531500,
+    "estimate": 1483000,
+    "estimate_high": 1720300,
+    "estimate_low": 1245700,
     "date": "2026-12-04"
-   }
-  ],
-  "_search": "94133"
- },
- {
-  "property_id": "9525562922",
-  "listing_id": "3002032848",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/380-Union-St-B_San-Francisco_CA_94133_M95255-62922",
-  "list_price": 799000,
-  "last_price_change_amount": 50000,
-  "list_date": "2026-10-21T07:19:34Z",
-  "days_on_market": 46,
-  "photo_count": 25,
-  "address_line": "380 Union St Unit B",
-  "address_city": "San Francisco",
-  "address_state": "California",
-  "address_state_code": "CA",
-  "address_postal_code": "94133",
-  "address_lat": 37.801098,
-  "address_lon": -122.405693,
-  "county_name": "San Francisco",
-  "county_fips": "06075",
-  "beds": 2,
-  "baths": 1,
-  "baths_full": 1,
-  "baths_consolidated": "1",
-  "lot_sqft": 1838,
-  "year_built": 1907,
-  "property_type": "single_family",
-  "source_name": "SanFrancisco",
-  "source_type": "mls",
-  "source_listing_id": "426171078",
-  "primary_agent_name": "John Farnham",
-  "primary_agent_email": "john@house-sf.com",
-  "primary_agent_phone": "(415) 515-9211",
-  "primary_office_name": "COMPASS",
-  "advertisers": [
+   },
    {
-    "type": "seller",
-    "name": "John Farnham",
-    "email": "john@house-sf.com",
-    "fulfillment_id": "1559325",
-    "office": {
-     "name": "COMPASS"
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
     },
-    "phones": [
-     {
-      "number": "(415) 515-9211",
-      "type": "Home"
-     }
-    ]
+    "estimate": 1398800,
+    "estimate_high": 1788700,
+    "estimate_low": 1008900,
+    "date": "2026-11-09"
    },
    {
-    "type": "co_seller",
-    "name": "Laura Rogers",
-    "email": "laura@house-sf.com",
-    "fulfillment_id": "1108563",
-    "office": {
-     "name": "COMPASS"
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
     },
-    "phones": [
-     {
-      "number": "(415) 990-0221",
-      "type": "Home"
-     }
-    ]
+    "estimate": 1532262,
+    "estimate_high": 1991940,
+    "estimate_low": 1072583,
+    "date": "2026-12-02"
    }
   ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m2994261202s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m3293374602s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m2200972183s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m493693622s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m955453370s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m3720716191s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m2328809508s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m1995551246s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m2134542541s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m4071857976s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m4239057618s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m907662965s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m1634429186s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m3568583838s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m490805105s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m4280434274s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m877959349s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m3882067721s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m447764545s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m3959408405s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m998458392s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m406376654s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m355511035s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m3890094106s.jpg",
-   "http://ap.rdcpix.com/82b10e9f40b6fcee8d4038b983b3c366l-m2896123495s.jpg"
-  ],
-  "is_pending": true,
-  "scraped_at": "2026-12-06T09:30:58Z",
-  "address_unit": "Unit B",
-  "address_country": "USA",
-  "neighborhoods": "Northeast San Francisco, Telegraph Hill",
-  "description_text": "Perched atop the intimate Telegraph Hill Collection, this beautifully reimagined two-bedroom penthouse combines sophisticated finishes, abundant natural light, and exceptional private outdoor spaces, including an exclusive-use rooftop deck with panoramic San Francisco views. Warm oak floors, recessed lighting, and elegant brass hardware complement the thoughtfully designed interiors. Two light-filled bedrooms offer ample closet space, while views of Coit Tower from the second bedroom and entryway provide a quintessential San Francisco backdrop. The beautifully appointed eat-in kitchen features oak-finish cabinetry, an integrated cabinet-faced Bertazzoni refrigerator, a 24-inch Bertazzoni four-burner gas range, and a deep sink. A charming breakfast nook provides an inviting spot for morning coffee, while a private deck just off the kitchen offers an additional outdoor retreat. A front-loading stacked washer and dryer adds everyday convenience. The spa-inspired bathroom showcases a floating vanity with a custom integrated marble countertop and sink, Duravit toilet, waterfall showerhead, and integrated LED lighting. The residence's crowning feature is its exclusive-use rooftop deck with planters, offering sweeping panoramic views toward Russian Hill and the Golden Gate Bridge, along with iconic perspectives of Coit Tower, the Transamerica Pyramid, and Salesforce Tower. An extraordinary setting for outdoor entertaining or simply enjoying the city's remarkable skyline. Part of a boutique collection of thoughtfully renovated residences, 380B enjoys a coveted Telegraph Hill location just steps from North Beach's celebrated cafs, restaurants, boutiques, and Washington Square Park. The Embarcadero waterfront, Jackson Square, Downtown, and the Financial District are all within easy reach. An exceptional opportunity to experience penthouse living with private outdoor space, iconic views, and the very best of San Francisco at your doorstep. First showing: Saturday, 10/24 from 2-4pm.",
-  "tags": [
-   "laundry_room",
-   "washer_dryer",
-   "waterfront",
-   "water_view",
-   "views",
-   "beach",
-   "den",
-   "soaking_tub"
-  ],
-  "details": [
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 2"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 1",
-     "Full Bathrooms: 1"
-    ]
-   },
-   {
-    "category": "Appliances",
-    "text": [
-     "Washer/Dryer Stacked",
-     "Laundry Features: Laundry Closet"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Lot Size Acres: 0.0422",
-     "Lot Size Square Feet: 1838"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Open Parking: No"
-    ]
-   },
-   {
-    "category": "Rental Info",
-    "text": [
-     "Existing Lease Type: Net",
-     "Leasable Area Units: Square Feet"
-    ]
-   },
-   {
-    "category": "Homeowners Association",
-    "text": [
-     "Association: Yes",
-     "Association Fee: 622",
-     "Association Fee Frequency: Monthly",
-     "Calculated Total Monthly Association Fees: 622",
-     "Senior Community: No"
-    ]
-   },
-   {
-    "category": "Multi-Unit Info",
-    "text": [
-     "Number of Units In Community: 7"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Source Listing Status: Pending",
-     "County: San Francisco",
-     "Cross Street: Kearny",
-     "Disclaimer: Information is not verified or guaranteed and is subject to change. Offers of compensation are made exclusively to Participants of the MLS and their data-share partners where the subject listing is filed. Copyright (C)2026 SFAR MLS and Rapattoni Corp. All rights reserved.",
-     "List Price Low: 799000",
-     "Source Property Type: Residential",
-     "Area: SF District 8",
-     "MLS Area Minor: Telegraph Hill",
-     "Source Neighborhood: SF District 8",
-     "Parcel Number: 0105022",
-     "Property Subtype: Tenancy in Common"
-    ]
-   },
-   {
-    "category": "Farm Info",
-    "text": [
-     "Irrigation Water Rights: No"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 0",
-     "Year Built: 1907",
-     "Building Area Source: Not Available",
-     "Building Area Units: Square Feet",
-     "Entry Level: 0",
-     "Living Area Source: Not Available",
-     "Living Area Units: Square Feet",
-     "Property Age: 119",
-     "Property Condition: Updated/Remodeled",
-     "Levels or Stories: 0",
-     "Elevation Units: Feet",
-     "Year Built Source: Assessor Auto-Fill"
-    ]
-   }
-  ],
-  "hoa_fee": 622,
-  "mortgage_monthly_payment": 6015,
-  "assigned_schools": [
-   {
-    "name": "Garfield Elementary School",
-    "distance_in_miles": 0.1,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5"
-    ],
-    "rating": 9
-   },
-   {
-    "name": "Fusion Academy San Francisco",
-    "distance_in_miles": 0.2,
-    "education_levels": [
-     "middle",
-     "high"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "6",
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": null
-   },
-   {
-    "name": "Francisco Middle School",
-    "distance_in_miles": 0.4,
-    "education_levels": [
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 5
-   },
-   {
-    "name": "Cooper (Sarah B.) Children Center",
-    "distance_in_miles": 0.5,
-    "education_levels": [
-     "elementary",
-     "middle",
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": null,
-    "rating": null
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-11-13",
-    "event_name": "Price Changed",
-    "price": 799000,
-    "source_name": "SanFrancisco"
-   },
-   {
-    "date": "2026-10-21",
-    "event_name": "Listed",
-    "price": 849000,
-    "source_name": "SanFrancisco"
-   }
-  ],
-  "local_flood_score": 1,
-  "local_flood_severity": "minimal",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 2,
-  "local_heat_severity": "Minor",
-  "local_wind_score": 1,
-  "local_wind_severity": "Minimal",
-  "local_air_score": 8,
-  "local_air_severity": "Severe",
-  "_search": "94133"
+  "_search": "94114"
  }
 ]
