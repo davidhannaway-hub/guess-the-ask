@@ -70,7 +70,8 @@ async function refill(bank, need) {
   const { outsideScore, THRESHOLD } = await import('./exterior.mjs');
   const have = new Set(bank.map(h => h.id));
   const day = Math.floor(Date.now() / 864e5);
-  for (let i = 0; i < 3 && need > 0; i++) {
+  // keep going through every search until the bank is topped up (was 3 searches, which ran dry when photos were poor)
+  for (let i = 0; i < SEARCHES.length && need > 0; i++) {
     const s = SEARCHES[(day + i) % SEARCHES.length];
     let rows; try { rows = await runActor('parseforge~luxuryestate-scraper', { searchUrl: `https://www.luxuryestate.com/${s}`, maxItems: 60 }); } catch (e) { log(`${s}: ${e.message}`); continue; }
     log(`${s}: ${rows.length} rows`);
@@ -101,7 +102,8 @@ const used = () => new Set(Object.values(days).flat().map(h => h.id));
 const last = () => Object.keys(days).sort().pop() || addDays(today, -1);
 const want = Math.max(0, (AHEAD + 1) - Math.round((new Date(last()) - new Date(today)) / 864e5) - 1);
 const unused = () => bank.filter(h => !used().has(h.id));
-if (!process.argv.includes('--no-refill') && unused().length < 21) await refill(bank, 28 - unused().length);
+// top up early (below 5 days' worth) and fill to 7 days' worth, so one bad scrape never empties the game
+if (!process.argv.includes('--no-refill') && unused().length < 35) await refill(bank, 49 - unused().length);
 
 // schedule forward until the last scheduled day is at least AHEAD days after today
 while (new Date(last()) < new Date(addDays(today, AHEAD))) {
@@ -120,3 +122,5 @@ await W('data/extraordinary-bank.json', { houses: bank });
 await fs.mkdir(path.join(ROOT, 'site/xtra'), { recursive: true });
 await W('site/xtra/days.json', { days });
 log(`days: ${Object.keys(days).sort().join(', ')} · bank ${bank.length} (${unused().length} unused)`);
+// fail loudly (GitHub emails a failed run) if today or tomorrow has no game, instead of reporting success
+for (const d of [today, addDays(today, 1)]) if (!days[d]) { console.error(`::error::Extraordinary has no houses for ${d}: bank ran short of listings with outside photos`); process.exitCode = 1; }

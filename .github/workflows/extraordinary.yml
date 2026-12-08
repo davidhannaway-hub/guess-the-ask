@@ -34,6 +34,7 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: node scripts/extraordinary.mjs
       - name: Commit
+        if: always()   # save whatever was found even when the run fails for being short
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
