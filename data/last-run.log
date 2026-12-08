@@ -1,27 +1,174 @@
-[16:18:05] ie: today's game already exists, left unchanged
-[16:18:05] ie: tomorrow's game already made
-[16:18:05] ie: day after tomorrow's game already made
-[16:18:05] uk: today's game already exists, left unchanged
-[16:18:05] uk: tomorrow's game already made
-[16:18:05] uk: day after tomorrow's game already made
-[16:18:05] ier: today's game already exists, left unchanged
-[16:18:05] ier: tomorrow's game already made
-[16:18:05] ier: day after tomorrow's game already made
-[16:18:05] ukr: today's game already exists, left unchanged
-[16:18:05] ukr: tomorrow's game already made
-[16:18:05] ukr: day after tomorrow's game already made
-[16:18:05] usc-nyc: today's game already exists, left unchanged
-[16:18:05] usc-nyc: tomorrow's game already made
-[16:18:05] usc-nyc: day after tomorrow's game already made
-[16:18:05] usc-sf: today's game already exists, left unchanged
-[16:18:05] usc-sf: tomorrow's game already made
-[16:18:05] usc-sf: day after tomorrow's game already made
-[16:18:05] usc-chicago: today's game already exists, left unchanged
-[16:18:05] usc-chicago: tomorrow's game already made
-[16:18:05] usc-chicago: day after tomorrow's game already made
-[16:18:05] usc-seattle: today's game already exists, left unchanged
-[16:18:05] usc-seattle: tomorrow's game already made
-[16:18:05] usc-seattle: day after tomorrow's game already made
-[16:18:05] usc-boston: today's game already exists, left unchanged
-[16:18:05] usc-boston: tomorrow's game already made
-[16:18:05] usc-boston: day after tomorrow's game already made
+[00:07:21] ie: today's game was made ahead, now promoted to latest
+[00:07:21] ie: tomorrow's game already made
+[00:07:21] ie: day after tomorrow's game already made
+[00:07:21] uk: today's game was made ahead, now promoted to latest
+[00:07:21] uk: tomorrow's game already made
+[00:07:22] started khadinakbar~rightmove-all-in-one-scraper run hZNf6N2iUw6k08f6i
+[00:07:22] started khadinakbar~rightmove-all-in-one-scraper run FYSvugzKrBIczcEha
+[00:07:22] started khadinakbar~rightmove-all-in-one-scraper run wELU1AJ0s7vcKSyLj
+[00:07:22] started khadinakbar~rightmove-all-in-one-scraper run Ni5wrTQL0V47E4Rvn
+[00:07:22] started khadinakbar~rightmove-all-in-one-scraper run YtEz066l9xRvqRQTo
+[00:08:32] khadinakbar~rightmove-all-in-one-scraper run wELU1AJ0s7vcKSyLj finished: SUCCEEDED
+[00:08:42] khadinakbar~rightmove-all-in-one-scraper run hZNf6N2iUw6k08f6i finished: SUCCEEDED
+[00:09:13] khadinakbar~rightmove-all-in-one-scraper run Ni5wrTQL0V47E4Rvn finished: SUCCEEDED
+[00:09:33] khadinakbar~rightmove-all-in-one-scraper run FYSvugzKrBIczcEha finished: SUCCEEDED
+[00:09:43] khadinakbar~rightmove-all-in-one-scraper run YtEz066l9xRvqRQTo finished: SUCCEEDED
+[00:09:43] uk: 50 rows from Apify
+[00:09:43] uk: 24 usable new listings added to pool
+[00:09:43] uk: what the 50 rows were {"bad type apartment":11,"new":24,"bad type flat":4,"other unusable":1,"already used":1,"already in pool":8,"bad type retirement property":1}
+[00:09:43] uk: house types in the pull {"apartment":11,"semi-detached":13,"terraced":8,"detached":6,"flat":4,"end of terrace":3,"retirement property":1,"house":1,"town house":1,"detached bungalow":2}
+[00:09:44] not the front of the house (0.12) https://media.rightmove.co.uk/property-photo/03bbf26e7/96181704/03bbf26e754c3cafacf0086067abf247.jpeg
+[00:09:44] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/56d96c81f/96181704/56d96c81fe8260b8a1eceef6e00a411f.jpeg
+[00:09:44] not the front of the house (0.03) https://media.rightmove.co.uk/property-photo/0ec1494a6/96181704/0ec1494a660b5e719c2403f0008fd3f6.jpeg
+[00:09:45] not the front of the house (0.10) https://media.rightmove.co.uk/property-photo/7a6aedfda/96181704/7a6aedfda0c0de7d23249a9d6c0d77e2.jpeg
+[00:09:45] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/8de712bf7/96181704/8de712bf73b11594c5479b1bd21221a0.jpeg
+[00:09:45] not the front of the house (0.11) https://media.rightmove.co.uk/property-photo/22461f1a7/96181704/22461f1a7421ffdda3b52fdf5eeb58a7.jpeg
+[00:09:45] not the front of the house (0.11) https://media.rightmove.co.uk/property-photo/f69a0063c/96181704/f69a0063c532691d33b748595c7a895d.jpeg
+[00:09:45] not the front of the house (0.09) https://media.rightmove.co.uk/property-photo/f9992b754/96181704/f9992b7541e427a98e9469ab07969f1e.jpeg
+[00:09:46] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/fa48a9afc/96181704/fa48a9afc418a8cc3c464a80971a571c.jpeg
+[00:09:46] not the front of the house (0.02) https://media.rightmove.co.uk/property-photo/da92ebf90/96181704/da92ebf9032771d523a015c04a6ab676.jpeg
+[00:09:46] uk: no outside photo for 96181704 (Egerton Place, Egerton, Ashford, Kent, TN27), skipped
+[00:09:46] 92764851: area district from the map: Upper Norwood
+[00:09:48] not the front of the house (0.17) https://media.rightmove.co.uk/property-photo/8eeb3cb78/94168620/8eeb3cb785af0da3a969800646f43ada.jpeg
+[00:09:49] 94168620: area district from the map: Tremorfa
+[00:09:49] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/f2364a5e6/89354454/f2364a5e68d53d11d8c5f3782916d5c8.jpeg
+[00:09:49] not the front of the house (0.03) https://media.rightmove.co.uk/property-photo/c609c9869/89354454/c609c9869b20d85337b164c69e4f0693.jpeg
+[00:09:50] uk: game No. 32 for 2026-12-10 written (made ahead), 270 left in pool
+[00:09:50]   Upper Norwood, London · 4 bed terraced house · 600000 · The listing says "unique". So will the survey.
+[00:09:50]   Gilmerton, Edinburgh · 2 bed terraced house · 230000 · It has a story. Ask the neighbours, they'll tell you.
+[00:09:50]   Norwich, Norfolk · 3 bed detached house · 325000 · You'll want it. That's how they get you.
+[00:09:50]   South Molton, Devon · 2 bed terraced house · 229500 · Priced to start a fight.
+[00:09:50]   Tremorfa, Cardiff · 3 bed semi-detached house · 220000 · Lots of character. Character is expensive.
+[00:09:50]   Hampstead, London · 3 bed house · 1595000 · The garden has a name.
+[00:09:50]   Margate, Kent · 3 bed end-of-terrace house · 260000 · A house so tidy nobody can live in it.
+[00:09:50] ier: today's game was made ahead, now promoted to latest
+[00:09:50] ier: tomorrow's game already made
+[00:09:51]   skip photo 1 (0.47, a photo of a bedroom with a bed)
+[00:09:51]   skip photo 4 (0.10, a photo of a bathroom with a toilet)
+[00:09:52]   skip photo 5 (0.33, a photo of stairs)
+[00:09:52]   photo 1: #3 0.98 a photo of a bright spacious living room with a sofa
+[00:09:52]   photo 2: #0 0.94 a photo of a bright spacious living room with a sofa
+[00:09:52]   photo 3: #2 0.88 a photo of a modern kitchen
+[00:09:53]   photo 1: #1 0.94 a photo of a bright spacious living room with a sofa
+[00:09:54]   photo 2: #0 0.84 a photo of a stylish living room
+[00:09:54]   photo 3: #2 0.77 a photo of a bright spacious living room with a sofa
+[00:09:54]   skip photo 0 (0.18, a photo of a bedroom with a bed)
+[00:09:55]   skip photo 2 (0.48, a photo of a stylish living room)
+[00:09:55]   skip photo 3 (0.06, a photo of a shower or bath)
+[00:09:56]   skip photo 4 (0.08, a photo of a shower or bath)
+[00:09:57]   skip photo 6 (0.49, a photo of a stylish living room)
+[00:09:59]   photo 1: #8 0.97 a photo of a bright spacious living room with a sofa
+[00:09:59]   photo 2: #1 0.75 a photo of a bright spacious living room with a sofa
+[00:09:59]   photo 3: #5 0.84 a photo of a modern kitchen
+[00:10:00]   skip photo 1 (0.09, a photo of stairs)
+[00:10:02]   photo 1: #0 0.98 a photo of a garden behind a house
+[00:10:02]   photo 2: #2 0.80 a photo of a bright spacious living room with a sofa
+[00:10:02]   photo 3: #3 0.83 a photo of a bright spacious living room with a sofa
+[00:10:03]   skip photo 1 (0.27, a photo of stairs)
+[00:10:04]   skip photo 3 (0.06, a photo of a bathroom with a toilet)
+[00:10:06]   photo 1: #4 0.96 a photo of a modern kitchen
+[00:10:06]   photo 2: #0 0.88 a photo of a period house exterior
+[00:10:06]   photo 3: #2 0.95 a photo of a bright spacious living room with a sofa
+[00:10:07]   skip photo 2 (0.48, a photo of a garden behind a house)
+[00:10:09]   photo 1: #5 0.95 a photo of a period house exterior
+[00:10:09]   photo 2: #0 0.91 a photo of a bright spacious living room with a sofa
+[00:10:09]   photo 3: #1 0.93 a photo of a bright spacious living room with a sofa
+[00:10:09]   skip photo 1 (0.43, a floor plan)
+[00:10:11]   photo 1: #3 0.98 a photo of a bright spacious living room with a sofa
+[00:10:11]   photo 2: #0 0.95 a photo of a period house exterior
+[00:10:11]   photo 3: #2 0.94 a photo of a bright spacious living room with a sofa
+[00:10:11] ier: game No. 26 for 2026-12-10 written (made ahead), 26 left in pool
+[00:10:11]   Drumcondra, Dublin 9 · 1 bed apartment · 1800 · Very quiet. The neighbours work nights.
+[00:10:11]   Athlone, Co. Westmeath · 2 bed house · 1750 · Photos taken on the one sunny day.
+[00:10:11]   Clonee, Co. Meath · Studio apartment · 1300 · A view of the car park, if you lean.
+[00:10:11]   Milltown, Dublin 6 · 4 bed house · 3800 · Damp? That's character.
+[00:10:11]   Grantstown, Co. Waterford · 3 bed house · 2300 · The landlord 'pops round'. Often.
+[00:10:11]   Galway City, Co. Galway · 2 bed apartment · 2100 · Close to everything, including the bins.
+[00:10:11]   Shanakiel, Co. Cork · 3 bed house · 2500 · Minutes from everything. By helicopter.
+[00:10:11] ukr: today's game was made ahead, now promoted to latest
+[00:10:11] ukr: tomorrow's game already made
+[00:10:11] started khadinakbar~rightmove-all-in-one-scraper run PaTuVQR0GCZncfdWi
+[00:10:11] started khadinakbar~rightmove-all-in-one-scraper run RInBf5EXH8TzUaThz
+[00:11:01] khadinakbar~rightmove-all-in-one-scraper run RInBf5EXH8TzUaThz finished: SUCCEEDED
+[00:11:42] khadinakbar~rightmove-all-in-one-scraper run PaTuVQR0GCZncfdWi finished: SUCCEEDED
+[00:11:42] ukr: 24 rows from Apify
+[00:11:42] ukr: 23 usable new listings added to pool
+[00:11:42] ukr: what the 24 rows were {"new":23,"bad type flat":1}
+[00:11:42] ukr: house types in the pull {"apartment":11,"flat":9,"not specified":1,"end of terrace":2,"terraced":1}
+[00:11:42] ukr: why listings were kept or skipped {"ok":23,"few photos":1}
+[00:11:42] ukr: rows by seller type {"PER_MONTH":24}
+[00:11:43]   photo 1: #4 0.87 a photo of a bright spacious living room with a sofa
+[00:11:43]   photo 2: #0 0.76 a photo of a bright spacious living room with a sofa
+[00:11:43]   photo 3: #1 0.59 a photo of a bright spacious living room with a sofa
+[00:11:43] 96128634: area district from the map: Brunswick
+[00:11:44]   skip photo 3 (0.41, a photo of a bedroom with a bed)
+[00:11:44]   skip photo 4 (0.07, a photo of a shower or bath)
+[00:11:44]   photo 1: #1 0.97 a photo of a modern kitchen
+[00:11:44]   photo 2: #0 0.97 a photo of a bright spacious living room with a sofa
+[00:11:45]   photo 3: #2 0.91 a photo of an apartment building exterior
+[00:11:45]   skip photo 3 (0.18, a photo of a bedroom with a bed)
+[00:11:46]   skip photo 4 (0.22, a photo of a bedroom with a bed)
+[00:11:46]   skip photo 5 (0.16, a photo of a bedroom with a bed)
+[00:11:46]   skip photo 6 (0.07, a photo of a bedroom with a bed)
+[00:11:46]   skip photo 7 (0.17, a photo of a bathroom with a toilet)
+[00:11:47]   skip photo 8 (0.10, a photo of a bathroom with a toilet)
+[00:11:47]   skip photo 9 (0.05, a photo of a washing machine or utility room)
+[00:11:47]   skip photo 10 (0.18, a floor plan)
+[00:11:48]   photo 1: #0 0.91 a photo of an apartment building exterior
+[00:11:48]   photo 2: #1 0.90 a photo of a modern kitchen
+[00:11:48]   photo 3: #2 0.77 a photo of a stylish living room
+[00:11:48] 95441199: area district from the map: Piccadilly
+[00:11:49]   skip photo 2 (0.19, a photo of a shower or bath)
+[00:11:49]   skip photo 4 (0.22, a photo of a bedroom with a bed)
+[00:11:50]   skip photo 6 (0.02, a photo of a gym or communal room)
+[00:11:50]   photo 1: #7 0.96 a photo of an apartment building exterior
+[00:11:50]   photo 2: #0 0.88 a photo of a stylish living room
+[00:11:50]   photo 3: #1 0.85 a photo of a bright spacious living room with a sofa
+[00:11:50] 96097413: area district from the map: Park Central
+[00:11:51]   photo 1: #3 0.93 a photo of a bright spacious living room with a sofa
+[00:11:52]   photo 2: #0 0.90 a photo of a period house exterior
+[00:11:52]   photo 3: #1 0.90 a photo of a bright spacious living room with a sofa
+[00:11:52] 96186951: area district from the map: West Hampstead
+[00:11:52]   skip photo 1 (0.02, a photo of a bathroom with a toilet)
+[00:11:52]   skip photo 2 (0.39, a photo of a bedroom with a bed)
+[00:11:53]   skip photo 3 (0.13, a photo of a bedroom with a bed)
+[00:11:53]   skip photo 5 (0.09, a photo of a bathroom with a toilet)
+[00:11:54]   photo 1: #0 0.94 a photo of a bright spacious living room with a sofa
+[00:11:54]   photo 2: #4 0.76 a photo of a bright spacious living room with a sofa
+[00:11:54]   photo 3: #6 0.53 a photo of a bright spacious living room with a sofa
+[00:11:54] 95952114: area district from the map: Roundhay
+[00:11:55]   skip photo 3 (0.05, a photo of a bathroom with a toilet)
+[00:11:55]   skip photo 4 (0.07, a photo of a bedroom with a bed)
+[00:11:56]   skip photo 6 (0.20, a photo of a bedroom with a bed)
+[00:11:56]   skip photo 7 (0.03, a photo of a bathroom with a toilet)
+[00:11:56]   skip photo 8 (0.30, a photo of a bedroom with a bed)
+[00:11:56]   skip photo 9 (0.03, a photo of a bathroom with a toilet)
+[00:11:56]   skip photo 10 (0.18, a photo of a bedroom with a bed)
+[00:11:57]   skip photo 11 (0.03, a photo of a bathroom with a toilet)
+[00:11:57]   photo 1: #5 0.95 a photo of a dining room with a table
+[00:11:57]   photo 2: #0 0.93 a photo of a period house exterior
+[00:11:57]   photo 3: #1 0.80 a photo of a bright spacious living room with a sofa
+[00:11:57] 94627455: area district from the map: New Hinksey
+[00:11:57] ukr: game No. 26 for 2026-12-10 written (made ahead), 161 left in pool
+[00:11:57]   Brunswick, Brighton · Studio apartment · 932 · It's the nicest place you'll lose out on this week.
+[00:11:57]   Kensington SW7 · 1 bed apartment · 3600 · Viewing at 6pm. Forty other people also at 6pm.
+[00:11:57]   Piccadilly, Manchester · 2 bed apartment · 1700 · Every cupboard door sticks.
+[00:11:57]   Park Central, Birmingham · 1 bed apartment · 1150 · Viewings strictly by queue down the street.
+[00:11:57]   West Hampstead, London · 2 bed apartment · 2700 · Rent review: every Tuesday.
+[00:11:57]   Roundhay, Leeds · 1 bed apartment · 800 · The window doesn't open. It's a feature.
+[00:11:57]   New Hinksey, Oxford · 7 bed terraced house · 4400 · WiFi included. Reaches the kitchen.
+[00:11:57] usc-nyc: today's game already exists, left unchanged
+[00:11:57] usc-nyc: tomorrow's game already made
+[00:11:57] usc-nyc: day after tomorrow's game already made
+[00:11:57] usc-sf: today's game already exists, left unchanged
+[00:11:57] usc-sf: tomorrow's game already made
+[00:11:57] usc-sf: day after tomorrow's game already made
+[00:11:57] usc-chicago: today's game already exists, left unchanged
+[00:11:57] usc-chicago: tomorrow's game already made
+[00:11:57] usc-chicago: day after tomorrow's game already made
+[00:11:57] usc-seattle: today's game already exists, left unchanged
+[00:11:57] usc-seattle: tomorrow's game already made
+[00:11:57] usc-seattle: day after tomorrow's game already made
+[00:11:57] usc-boston: today's game already exists, left unchanged
+[00:11:57] usc-boston: tomorrow's game already made
+[00:11:57] usc-boston: day after tomorrow's game already made

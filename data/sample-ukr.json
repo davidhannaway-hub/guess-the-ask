@@ -1,212 +1,195 @@
 [
  {
-  "id": "96102975",
-  "url": "https://www.rightmove.co.uk/properties/96102975",
+  "id": "95441199",
+  "url": "https://www.rightmove.co.uk/properties/95441199",
   "channel": "RENT",
   "propertyTitle": "2 bedroom apartment",
-  "displayAddress": "Hermitage Wall, Tower Hill, London, E1W",
-  "postcode": "E1W 1LW",
-  "outcode": "E1W",
-  "price": 2550,
+  "displayAddress": "Block A, One Port Street, 80 Port Street, Manchester, M1",
+  "postcode": "M1 2FP",
+  "outcode": "M1",
+  "price": 1700,
   "priceCurrency": "GBP",
   "priceFrequency": "PER_MONTH",
-  "priceDisplay": "£2,550 pcm",
-  "priceQualifier": null,
-  "propertyType": "Apartment",
-  "propertySubType": "Apartment",
-  "bedrooms": 2,
-  "bathrooms": 1,
-  "tenure": null,
-  "sizeSqFt": null,
-  "latitude": 51.505066,
-  "longitude": -0.065051,
-  "listingStatus": "AVAILABLE",
-  "listedDate": "2026-12-03",
-  "listingUpdateReason": "new",
-  "listingUpdateDate": "2026-12-03T09:18:06Z",
-  "addedOrReduced": "Added on 03/12/2026",
-  "availableFrom": "2026-12-14T00:00:00Z",
-  "soldDate": null,
-  "description": "A fantastic opportunity to rent this beautifully presented, modern two-bedroom apartment in the sought-after location of Hermitage Wall, Tower Hill.\n\nThe property offers contemporary living throughout, featuring a bright and spacious open-plan living and kitchen area, two well-proportioned bedrooms and a modern bathroom. Finished to a modern standard, the apartment provides comfortable and stylish living, ideal for professionals, couples or sharers.\n\nConveniently located in Tower Hill, the property benefits from excellent transport links, with a variety of local shops, restaurants and amenities nearby.\n\nEarly viewings are highly recommended. Contact us today to arrange a viewing!",
-  "keyFeatures": [
-   "Two well-proportioned bedrooms",
-   "Modern bathroom",
-   "Spacious open-plan living and kitchen area",
-   "Contemporary finish throughout",
-   "Excellent location close to local amenities",
-   "Short walk to: Tower Hill, Tower Gateway and Aldgate East"
-  ],
-  "images": [
-   "https://media.rightmove.co.uk/property-photo/f75d643a5/96102975/f75d643a5455af86e8e11ad57fcfe168.jpeg",
-   "https://media.rightmove.co.uk/property-photo/84d4f6624/96102975/84d4f662413e302e3dcf8a9a77ca4db7.jpeg",
-   "https://media.rightmove.co.uk/property-photo/776b267fe/96102975/776b267fed968f7648606cff9281333e.jpeg",
-   "https://media.rightmove.co.uk/property-photo/0fc375418/96102975/0fc375418d8e849d5135b86d89fe21a6.jpeg",
-   "https://media.rightmove.co.uk/property-photo/ddee8a24e/96102975/ddee8a24ecec7ba594c00d43ddb8b201.jpeg"
-  ],
-  "floorplans": [],
-  "imageCount": 5,
-  "floorplanCount": 0,
-  "isPremiumListing": false,
-  "isFeaturedListing": true,
-  "isAuction": false,
-  "isNewHome": false,
-  "isStudent": false,
-  "agentName": "The Chant Group, Bank",
-  "agentBranchName": "Bank",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/The-Chant-Group/Bank-222842.html",
-  "agentLogoUrl": null,
-  "agentPhone": "01483 967984",
-  "councilTaxBand": "TBC",
-  "councilTaxIncluded": false,
-  "nearestStations": [
-   {
-    "name": "Wapping Station",
-    "types": [
-     "LONDON_OVERGROUND"
-    ],
-    "distanceMiles": 0.4
-   },
-   {
-    "name": "Tower Hill Station",
-    "types": [
-     "LONDON_UNDERGROUND"
-    ],
-    "distanceMiles": 0.48
-   },
-   {
-    "name": "Bermondsey Station",
-    "types": [
-     "LONDON_UNDERGROUND"
-    ],
-    "distanceMiles": 0.5
-   }
-  ],
-  "propertyFeatures": {},
-  "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/e1w-1lw.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E87490&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
-  "scrapedAt": "2026-12-07T00:13:45.777Z",
-  "_search": "London"
- },
- {
-  "id": "96187035",
-  "url": "https://www.rightmove.co.uk/properties/96187035",
-  "channel": "RENT",
-  "propertyTitle": "2 bedroom apartment",
-  "displayAddress": "Eades Apartments, Selborne Road, London, E17 7GD",
-  "postcode": "E17 7GD",
-  "outcode": "E17",
-  "price": 3200,
-  "priceCurrency": "GBP",
-  "priceFrequency": "PER_MONTH",
-  "priceDisplay": "£3,200 pcm",
+  "priceDisplay": "£1,700 pcm",
   "priceQualifier": null,
   "propertyType": "Apartment",
   "propertySubType": "Apartment",
   "bedrooms": 2,
   "bathrooms": 2,
   "tenure": null,
-  "sizeSqFt": 80,
-  "latitude": 51.58293,
-  "longitude": -0.02335,
+  "sizeSqFt": 66,
+  "latitude": 53.482395,
+  "longitude": -2.230108,
   "listingStatus": "AVAILABLE",
-  "listedDate": "2026-12-06T23:06:06Z",
-  "listingUpdateReason": "new",
-  "listingUpdateDate": "2026-12-06T23:12:05Z",
-  "addedOrReduced": "Added yesterday",
-  "availableFrom": "2026-10-01T00:00:00Z",
+  "listedDate": "2026-11-13T11:15:51Z",
+  "listingUpdateReason": "price_reduced",
+  "listingUpdateDate": "2026-12-07T22:38:17Z",
+  "addedOrReduced": "Reduced yesterday",
+  "availableFrom": "2026-11-13T00:00:00Z",
   "soldDate": null,
-  "description": "Incentives available on selected apartments. Up to 2 weeks' rent-free available on select 1-bed apartments and up to 4 weeks' rent-free available on select 2-bed apartments. Book a viewing and explore our latest offers available. Terms and conditions apply.\n This thoughtfully designed, two bedroom furnished apartment is located on the 24th floor of The Eades, a cosmopolitan residence in the centre of Walthamstow.\n\nEach of our rental homes is consciously designed - down to the light fixtures and floorboards - for easy living no matter your style. Whether you're rooming with your bestie, growing from two to three, or looking for a friendly space for your pup.\nHere the possibilities are endless. And the amenities, abundant.\n\nFrom the in-house gym to the rooftop dining room, a multitude of first-class facilities are included in your rent - along with the Wi-Fi - so you don't just move in but spread out. And cultivate a new community in the common spaces too.\n\nGather friends for drinks overlooking London, find your centre in the yoga studio, or brainstorm in our dedicated co-working space. And when you need a change of scenery, head out and discover Wetlands for a picnic or a morning run.\nStroll the shops in Walthamstow or hop on a tube to the city centre in less than twenty.\n\nIt's all quite literally steps from your door.\n\nYour living room\n\nDesigned by award-winning architects, all our apartments come with spacious and intuitive, open-plan layouts, floods of natural light, and tasteful interiors - from the floorboards to the light fixtures.\n\nThanks to our full-length windows and dimmable spotlights, all our rooms receive generous amounts of light, even in the deepest winter. That means there's a lot more living to be done in your new living room.\n\nYour kitchen\n\nIt's called \"the heart of the home\" for a reason. All our studio, 1-bed, and 2-bed apartments are designed with kitchens equipped with top-of-the-line Smeg appliances, fridge-freezers, washer-dryers, and generous, smart cabinet storage.\n\nBreakfast tastes (or at least looks better) in your kitchen fitted with sleek bronze fixtures, wide Silestone countertops, and an elegant porcelain sink.\n\nYour bathroom\n\nSave on the spa and unwind into luxury right here at home. Our bathroom is fitted with a full-size tub, rainfall shower and a demister mirror with storage for beauty and skincare essentials.\n\nWith smooth brass appliances, mood-lighting, and tasteful tiles, this space is easy on the eyes and even easier to clean.\n\nYour bedrooms\n\nThe spacious bedrooms at The Eades are made for ultimate R&R. Imagine waking up to views over London - once you've raised your black-out blinds - and enjoying a morning coffee in the soft light of dawn.\n\nBut what's a bedroom without a wardrobe? Each bedroom features custom cupboards with built-in lights so you can get your rest and illuminate your style in the same stretch of space.\n\nOur roomiest options, the 2-bedroom apartments at The Eades are homes you can truly grow into thanks to high-end kitchens that flow effortlessly into living rooms, more than enough wardrobe storage, and designer bathrooms that give you plenty of space to play with.\n All photos are for illustrative purposes only and may not reflect exact apartment.",
+  "description": "Premium 3rd Floor Two-Bedroom Two-Bathroom Apartment at One Port Street – Available NOW!\n\nSituated on the 3rd floor of the highly anticipated One Port Street development, this exceptional two-bedroom, two-bathroom apartment offers contemporary living within one of Manchester’s most exciting new residential addresses. Rent on an unfurnished basis, the property features a spacious open-plan layout, designed to provide both comfort and style, making it ideal for professionals, couples, or sharers.\n\n‘Current Listing Price is already inclusive of a 1-month rent free inventive applied to a higher actual Monthly Rental Price’\n\nOne Port Street is known for its modern design, high-quality interiors, and strong focus on lifestyle, offering residents a well-balanced living environment in the heart of the city. Perfectly positioned within easy reach of Manchester city centre, the development benefits from excellent access to a wide range of restaurants, bars, retail options, and transport links.\n\nThe apartment presents a fantastic opportunity to secure a high-specification home in one of Manchester’s most sought-after new developments.\n\nParking on enquiry at £160 per month.\n\nUnfurnished/Furnished basis. 710 Sq Ft. Council Tax Band - E. EPC Rating - B.\n\nDeposit replacement option available.\n\n1 Week Rent as Holding Deposit. 5 Weeks Rent as Security Deposit. Subject to Contract.",
   "keyFeatures": [
-   "Private Dining Room",
-   "Gym",
-   "Yoga Studio",
-   "Residents Lounge",
-   "Bespoke Events Programme",
-   "Pets Allowed",
-   "Free Wi-Fi",
-   "Co-working Spaces",
-   "Well Connected",
-   "Communal Spaces"
+   "Resident gym with fitness studio",
+   "Prime - Northern Quarter Location",
+   "Comfortable Co-working Spaces",
+   "Indoor swimming pool &amp; spa pool",
+   "7th floor roof terrace,",
+   "residents lounge",
+   "360 fireplace",
+   "Communal garden",
+   "Private Hire Space"
   ],
   "images": [
-   "https://media.rightmove.co.uk/property-photo/dc12eb73e/96187035/dc12eb73ef8311d9f242b889a42244e2.jpeg",
-   "https://media.rightmove.co.uk/property-photo/9e7bfbd3b/96187035/9e7bfbd3b5bb79787ae3b64381923a4b.jpeg",
-   "https://media.rightmove.co.uk/property-photo/910888229/96187035/910888229ef4e0dbea783e1686e3e57b.jpeg",
-   "https://media.rightmove.co.uk/property-photo/81917da9f/96187035/81917da9f2a5df9a9a305b1c5329dec2.jpeg",
-   "https://media.rightmove.co.uk/property-photo/ef4acf28b/96187035/ef4acf28b0f7f7f97e5ab4fe2e467555.jpeg",
-   "https://media.rightmove.co.uk/property-photo/127e77571/96187035/127e775719937ae599e7407a7a8623f1.jpeg",
-   "https://media.rightmove.co.uk/property-photo/627493674/96187035/6274936740e69603613b043d6e3d74a6.jpeg",
-   "https://media.rightmove.co.uk/property-photo/4a5e4cb82/96187035/4a5e4cb82c6ef90ac014776b11cbc37a.jpeg",
-   "https://media.rightmove.co.uk/property-photo/b58c3eba2/96187035/b58c3eba274677b47d43e7010b6df377.jpeg",
-   "https://media.rightmove.co.uk/property-photo/4347b3827/96187035/4347b38277fe2a6c74172860087713dd.jpeg",
-   "https://media.rightmove.co.uk/property-photo/aec570f4f/96187035/aec570f4f2e5d2a67c8e38768ca21088.jpeg",
-   "https://media.rightmove.co.uk/property-photo/a84ff7696/96187035/a84ff7696b14efbc6bf806ce7c410033.jpeg",
-   "https://media.rightmove.co.uk/property-photo/6c354fa36/96187035/6c354fa364e4d83d724dff0887b08ebd.jpeg",
-   "https://media.rightmove.co.uk/property-photo/8a83ed346/96187035/8a83ed346c62c2b34a5e819b89182e82.jpeg",
-   "https://media.rightmove.co.uk/property-photo/30ecf3d17/96187035/30ecf3d1784bfc6203b8786f7e0d5f97.jpeg",
-   "https://media.rightmove.co.uk/property-photo/c005328dc/96187035/c005328dc6d51dbe39a22239e092590e.jpeg",
-   "https://media.rightmove.co.uk/property-photo/43286f8b1/96187035/43286f8b16eb496653eef121221327ce.jpeg",
-   "https://media.rightmove.co.uk/property-photo/b14cf107c/96187035/b14cf107c4953443168f7508e2beb0e1.jpeg",
-   "https://media.rightmove.co.uk/property-photo/72d9cc2a9/96187035/72d9cc2a930eb99df2578ef0fd6ea002.jpeg",
-   "https://media.rightmove.co.uk/property-photo/c39a5a33e/96187035/c39a5a33e3757f672e3890fa7cf4e624.jpeg",
-   "https://media.rightmove.co.uk/property-photo/3ac3f37a5/96187035/3ac3f37a552b363fe24f627dd46d5e93.jpeg",
-   "https://media.rightmove.co.uk/property-photo/d5b543da2/96187035/d5b543da22ee87dcbaa9011ac25cd2d7.jpeg"
+   "https://media.rightmove.co.uk/property-photo/7249fc370/95441199/7249fc370292c8fea45e9978b7cf25eb.jpeg",
+   "https://media.rightmove.co.uk/property-photo/54edd7a5d/95441199/54edd7a5d13bd5d5832f027ffaf05f20.jpeg",
+   "https://media.rightmove.co.uk/property-photo/b818e6dad/95441199/b818e6dade6bce4e4adf792deee6181b.jpeg",
+   "https://media.rightmove.co.uk/property-photo/33f96f89b/95441199/33f96f89be1997acd0a05b520e06e261.jpeg",
+   "https://media.rightmove.co.uk/property-photo/05a89a74d/95441199/05a89a74d6baa92e7d6cfcd40b45b673.jpeg",
+   "https://media.rightmove.co.uk/property-photo/fe92fe4af/95441199/fe92fe4af3c214390a9329b08edfa37b.jpeg",
+   "https://media.rightmove.co.uk/property-photo/5bea11fe5/95441199/5bea11fe5b811bdf6e013e2fd5523475.jpeg",
+   "https://media.rightmove.co.uk/property-photo/11e2dca85/95441199/11e2dca8501c8d3146604dabb6856c4e.jpeg",
+   "https://media.rightmove.co.uk/property-photo/f6c2ed387/95441199/f6c2ed3870785a957ff65a9074694156.jpeg",
+   "https://media.rightmove.co.uk/property-photo/97f7c68ef/95441199/97f7c68efe17eb8f7065bda2a09a5ed2.jpeg",
+   "https://media.rightmove.co.uk/property-photo/ca4d6a0f1/95441199/ca4d6a0f1f89d4423f9a44838fc1599d.jpeg",
+   "https://media.rightmove.co.uk/property-photo/38fa6f97d/95441199/38fa6f97db78ecfadca9efebf9566e4a.jpeg",
+   "https://media.rightmove.co.uk/property-photo/0a0c04568/95441199/0a0c04568460d9025989b556122ea308.jpeg",
+   "https://media.rightmove.co.uk/property-photo/0f3d866ab/95441199/0f3d866ab2c70c6dbc1f9d1400850b71.jpeg",
+   "https://media.rightmove.co.uk/property-photo/93f3f333d/95441199/93f3f333d71009fb6ccd592955448298.jpeg",
+   "https://media.rightmove.co.uk/property-photo/7ee49c0ca/95441199/7ee49c0cae604c3412518ffb100c9e62.jpeg",
+   "https://media.rightmove.co.uk/property-photo/8ead66027/95441199/8ead66027f1937c697aed7fdc954bca0.jpeg",
+   "https://media.rightmove.co.uk/property-photo/a812a0a42/95441199/a812a0a42c70ec0cb1039a568b31dbf6.jpeg"
   ],
   "floorplans": [
-   "https://media.rightmove.co.uk/property-floorplan/ce79f6314/96187035/ce79f6314f1f73ae732358619cef0408.jpeg"
+   "https://media.rightmove.co.uk/property-floorplan/84ed3058c/95441199/84ed3058c811672aeb2801b0f865c26e.png"
   ],
-  "imageCount": 22,
+  "imageCount": 18,
   "floorplanCount": 1,
   "isPremiumListing": false,
   "isFeaturedListing": false,
   "isAuction": false,
   "isNewHome": false,
   "isStudent": false,
-  "agentName": "Way of Life - The Eades, The Eades",
-  "agentBranchName": "The Eades",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Way-of-Life---The-Eades/The-Eades-285674.html",
+  "agentName": "NEXIS Property, Manchester",
+  "agentBranchName": "Manchester",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/NEXIS-Property/Manchester-229262.html",
   "agentLogoUrl": null,
-  "agentPhone": "020 8068 0490",
+  "agentPhone": "0161 524 4068",
+  "councilTaxBand": "E",
   "councilTaxIncluded": false,
   "nearestStations": [
    {
-    "name": "Walthamstow Queens Road Station",
+    "name": "Piccadilly Gardens Tram Stop",
     "types": [
-     "LONDON_OVERGROUND"
+     "TRAM"
     ],
-    "distanceMiles": 0.09
+    "distanceMiles": 0.32
    },
    {
-    "name": "Walthamstow Central Station",
-    "types": [
-     "NATIONAL_TRAIN",
-     "LONDON_UNDERGROUND"
-    ],
-    "distanceMiles": 0.14
-   },
-   {
-    "name": "St. James Street Station",
+    "name": "Manchester Piccadilly Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 0.41
-   }
-  ],
-  "brochures": [
+    "distanceMiles": 0.37
+   },
    {
-    "caption": "Brochure 1",
-    "url": "https://media.rightmove.co.uk/property-brochure/1db10a821/96187035/1db10a82124124876f987b53626e2a55.pdf"
+    "name": "Market Street Tram Stop",
+    "types": [
+     "TRAM"
+    ],
+    "distanceMiles": 0.38
    }
   ],
-  "epcGraphUrls": [
-   "https://media.rightmove.co.uk/property-epc/62c4f312a/96187035/62c4f312a2a7035f644b4352bae80fd6.pdf"
+  "propertyFeatures": {
+   "parking": [
+    "Yes"
+   ]
+  },
+  "isSharedOwnership": false,
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/m1-2fp.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E904&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
+  "scrapedAt": "2026-12-08T00:10:19.133Z",
+  "_search": "Manchester"
+ },
+ {
+  "id": "94388487",
+  "url": "https://www.rightmove.co.uk/properties/94388487",
+  "channel": "RENT",
+  "propertyTitle": "1 bedroom flat",
+  "displayAddress": "Moxley Road, Manchester, M8",
+  "postcode": "M8 4HJ",
+  "outcode": "M8",
+  "price": 775,
+  "priceCurrency": "GBP",
+  "priceFrequency": "PER_MONTH",
+  "priceDisplay": "£775 pcm",
+  "priceQualifier": null,
+  "propertyType": "Flat",
+  "propertySubType": "Flat",
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "tenure": null,
+  "sizeSqFt": null,
+  "latitude": 53.51758,
+  "longitude": -2.250297,
+  "listingStatus": "AVAILABLE",
+  "listedDate": "2026-10-16T11:46:31Z",
+  "listingUpdateReason": "price_reduced",
+  "listingUpdateDate": "2026-12-07T21:08:04Z",
+  "addedOrReduced": "Reduced yesterday",
+  "availableFrom": "2026-12-07T00:00:00Z",
+  "soldDate": null,
+  "description": "Property Reference: 3076813.\n\nOne bedroom ground floor flat, the flat is ideally located, close to town centre, local amenities and public transport link.\n\nthe property boasts a modern kitchen and lounge in one, the kitchen has an inbuilt fridge/freezer, integrated cooker/hob. The bedroom is a double size bedroom and has an en-suit modern bathroom.\n\nThe flat is available immediately to view.\n\nSummary & Exclusions:\n- Rent Amount: £775.00 per month (£178.85 per week)\n- Deposit / Bond: £775.00\n- 1 Bedrooms\n- 1 Bathrooms\n- Property comes unfurnished\n- Available to move in from 07 December 2026\n- Maximum number of tenants is 1\n- No Students\n- No Smokers\n- Bills not included\n- No Parking Available\n- No Garden Access\n- EPC Rating: D\n\n  If calling, please quote reference: 3076813\n\nFees:\nYou will not be charged any admin fees.\n\n ** Contact today to book a viewing and have the landlord show you round! **\nRequest Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.",
+  "keyFeatures": [
+   "No Agent Fees",
+   "Property Reference Number: 3076813"
+  ],
+  "images": [
+   "https://media.rightmove.co.uk/property-photo/87682a8d2/94388487/87682a8d29319af0c08d0c57ce8a3b9d.jpeg",
+   "https://media.rightmove.co.uk/property-photo/2c3df6120/94388487/2c3df6120d0fca324c389dd88705879e.jpeg",
+   "https://media.rightmove.co.uk/property-photo/ed64d2338/94388487/ed64d2338f11d442f5e379918926f579.jpeg"
+  ],
+  "floorplans": [],
+  "imageCount": 3,
+  "floorplanCount": 0,
+  "isPremiumListing": false,
+  "isFeaturedListing": false,
+  "isAuction": false,
+  "isNewHome": false,
+  "isStudent": false,
+  "agentName": "OpenRent, London",
+  "agentBranchName": "London",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/OpenRent/London-96668.html",
+  "agentLogoUrl": null,
+  "agentPhone": "020 3322 3265",
+  "councilTaxIncluded": false,
+  "nearestStations": [
+   {
+    "name": "Crumpsall Tram Stop",
+    "types": [
+     "TRAM"
+    ],
+    "distanceMiles": 0.38
+   },
+   {
+    "name": "Bowker Vale Tram Stop",
+    "types": [
+     "TRAM"
+    ],
+    "distanceMiles": 0.48
+   },
+   {
+    "name": "Woodlands Road Tram Stop",
+    "types": [
+     "TRAM"
+    ],
+    "distanceMiles": 0.94
+   }
   ],
   "propertyFeatures": {},
   "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/e17-7gd.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E87490&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
-  "scrapedAt": "2026-12-07T00:13:45.937Z",
-  "_search": "London"
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/m8-4hj.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E904&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
+  "scrapedAt": "2026-12-08T00:10:19.156Z",
+  "_search": "Manchester"
  }
 ]

@@ -1,178 +1,180 @@
 {
  "country": "ie",
- "date": "2026-12-07",
- "day": 29,
+ "date": "2026-12-08",
+ "day": 30,
  "v": 3,
  "houses": [
   {
-   "id": "direct-06eac68b091c8d50",
-   "img": "img/ie/2026-12-07/direct-06eac68b091c8d50-1.jpg",
+   "id": "direct-75796aa7e4df67ae",
+   "img": "img/ie/2026-12-08/direct-75796aa7e4df67ae-1.jpg",
    "imgs": [
-    "img/ie/2026-12-07/direct-06eac68b091c8d50-1.jpg",
-    "img/ie/2026-12-07/direct-06eac68b091c8d50-2.jpg",
-    "img/ie/2026-12-07/direct-06eac68b091c8d50-3.jpg"
+    "img/ie/2026-12-08/direct-75796aa7e4df67ae-1.jpg",
+    "img/ie/2026-12-08/direct-75796aa7e4df67ae-2.jpg",
+    "img/ie/2026-12-08/direct-75796aa7e4df67ae-3.jpg"
    ],
-   "title": "3 bed detached bungalow",
-   "area": "Bettystown, Co. Meath",
+   "title": "4 bed detached cottage",
+   "area": "Kilmuckridge, Co. Wexford",
    "facts": [
-    "102 m²",
-    "3 bed"
+    "100 m²",
+    "4 bed",
+    "2 bath"
    ],
-   "ber": "",
+   "ber": "E1",
    "el": "BER",
-   "ask": 375000,
+   "ask": 300000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "a host of seaside amenities all within walking distance",
-   "tr": "Getting sand in the car is now a lifestyle choice, not a necessity.",
-   "src": "Shane Black Property",
-   "url": "https://shaneblackproperty.ie/property/33-fairways-lawns-bettystown-co-meath-a92-x6t2/"
+   "blurb": "stylish kitchen with double doors to a rear decking area",
+   "tr": "The barbecue is close enough for you to shout for the tongs without leaving the grill.",
+   "src": "Quinn Property",
+   "url": "https://www.quinnproperty.ie/property/rial-cottage-killincooley-kilmuckridge-gorey-co-wexford-y25-ey72/"
   },
   {
-   "id": "direct-d07978b5e7dfbb99",
-   "img": "img/ie/2026-12-07/direct-d07978b5e7dfbb99-1.jpg",
+   "id": "direct-f4b4b3ab39485faa",
+   "img": "img/ie/2026-12-08/direct-f4b4b3ab39485faa-1.jpg",
    "imgs": [
-    "img/ie/2026-12-07/direct-d07978b5e7dfbb99-1.jpg",
-    "img/ie/2026-12-07/direct-d07978b5e7dfbb99-2.jpg",
-    "img/ie/2026-12-07/direct-d07978b5e7dfbb99-3.jpg"
-   ],
-   "title": "3 bed terraced house",
-   "area": "Keenagh, Co. Longford",
-   "facts": [
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 165000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "could serve as a fourth bedroom, reception room, home office, or playroom",
-   "tr": "The spare room has applied for four jobs and is happy to take whichever offers first.",
-   "src": "Raymond White Auctioneering",
-   "url": "https://raymondwhite.ie/property/19-derryhaun-estate-keenagh-c-longford/"
-  },
-  {
-   "id": "direct-b1f60b4a5f7e12cb",
-   "img": "img/ie/2026-12-07/direct-b1f60b4a5f7e12cb-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-07/direct-b1f60b4a5f7e12cb-1.jpg",
-    "img/ie/2026-12-07/direct-b1f60b4a5f7e12cb-2.jpg",
-    "img/ie/2026-12-07/direct-b1f60b4a5f7e12cb-3.jpg"
-   ],
-   "title": "3 bed semi-detached house",
-   "area": "Grantstown Park, Waterford",
-   "facts": [
-    "3 bed"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 295000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "Tesco Ardkeen, Lidl, Aldi and Ardkeen Quality Food Store are all within walking distance",
-   "tr": "Forgetting one thing on the shopping list now comes with four separate recovery plans.",
-   "src": "Liberty Blue Estate Agents",
-   "url": "https://libertyblue.ie/properties-for-sale/3-bedrooms-semi-detached-house-in-20-the-haven-grantstown-park-waterford-x91/766687-4616/"
-  },
-  {
-   "id": "direct-3d788bc0296dd13d",
-   "img": "img/ie/2026-12-07/direct-3d788bc0296dd13d-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-07/direct-3d788bc0296dd13d-1.jpg",
-    "img/ie/2026-12-07/direct-3d788bc0296dd13d-2.jpg",
-    "img/ie/2026-12-07/direct-3d788bc0296dd13d-3.jpg"
-   ],
-   "title": "2 bed terraced house",
-   "area": "Blackpool, Cork",
-   "facts": [
-    "79 m²",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 245000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "first step onto the property ladder",
-   "tr": "The ladder is metaphorical. The sudden interest in bin day isn’t.",
-   "src": "Barry Auctioneers",
-   "url": "https://www.barryauctioneers.ie/property/18a-sunday-school-lane-blackpool-cork-t23d7d9/"
-  },
-  {
-   "id": "direct-772f0f2d2e3ad22b",
-   "img": "img/ie/2026-12-07/direct-772f0f2d2e3ad22b-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-07/direct-772f0f2d2e3ad22b-1.jpg",
-    "img/ie/2026-12-07/direct-772f0f2d2e3ad22b-2.jpg",
-    "img/ie/2026-12-07/direct-772f0f2d2e3ad22b-3.jpg"
+    "img/ie/2026-12-08/direct-f4b4b3ab39485faa-1.jpg",
+    "img/ie/2026-12-08/direct-f4b4b3ab39485faa-2.jpg",
+    "img/ie/2026-12-08/direct-f4b4b3ab39485faa-3.jpg"
    ],
    "title": "4 bed detached house",
-   "area": "Blessington, Co. Wicklow",
+   "area": "Ballymakenny, Co. Louth",
    "facts": [
-    "346 m²",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "C3",
-   "el": "BER",
-   "ask": 839000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "bay-window dining area that takes full advantage of the breathtaking lake views",
-   "tr": "Breakfast now comes with a seating plan. Nobody wants their back to the lake.",
-   "src": "Nugent Auctioneers",
-   "url": "https://nugents.ie/home/the-birches-knockieran-upper-blessington-co-wicklow-w91-rn20/"
-  },
-  {
-   "id": "direct-245c4cc5426f9cc8",
-   "img": "img/ie/2026-12-07/direct-245c4cc5426f9cc8-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-07/direct-245c4cc5426f9cc8-1.jpg",
-    "img/ie/2026-12-07/direct-245c4cc5426f9cc8-2.jpg",
-    "img/ie/2026-12-07/direct-245c4cc5426f9cc8-3.jpg"
-   ],
-   "title": "4 bed detached bungalow",
-   "area": "Barna, Co. Galway",
-   "facts": [
-    "213 m²",
+    "150 m²",
     "4 bed"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 695000,
+   "ask": 495000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "a beautifully landscaped 0.6-acre site",
-   "tr": "You’ll need to start mowing on Friday if you want to sit down on Sunday.",
-   "src": "Colleran Auctioneers",
-   "url": "https://collerans.com/property/aille-barna-galway-h91v3pd/"
+   "blurb": "large brick-finished driveway providing ample off-street parking",
+   "tr": "Family visits no longer begin with three people shouting “a bit more to the left.”",
+   "src": "Shane Black Property",
+   "url": "https://shaneblackproperty.ie/property/carntown-ballymakenny-drogheda-co-louth-a92-fp78/"
   },
   {
-   "id": "direct-8e3fa5e51e92edd8",
-   "img": "img/ie/2026-12-07/direct-8e3fa5e51e92edd8-1.jpg",
+   "id": "direct-1e7d5d837808c613",
+   "img": "img/ie/2026-12-08/direct-1e7d5d837808c613-1.jpg",
    "imgs": [
-    "img/ie/2026-12-07/direct-8e3fa5e51e92edd8-1.jpg",
-    "img/ie/2026-12-07/direct-8e3fa5e51e92edd8-2.jpg",
-    "img/ie/2026-12-07/direct-8e3fa5e51e92edd8-3.jpg"
+    "img/ie/2026-12-08/direct-1e7d5d837808c613-1.jpg",
+    "img/ie/2026-12-08/direct-1e7d5d837808c613-2.jpg",
+    "img/ie/2026-12-08/direct-1e7d5d837808c613-3.jpg"
+   ],
+   "title": "4 bed detached stone farmhouse",
+   "area": "Schull, West Cork",
+   "facts": [
+    "177 m²",
+    "4 bed",
+    "4 bath"
+   ],
+   "ber": "E1",
+   "el": "BER",
+   "ask": 440000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "detached one-bedroom guest cottage with ensuite facilities",
+   "tr": "Your guests get their own front door. You get to keep yours shut.",
+   "src": "Martin Kelleher Property Services",
+   "url": "https://martinkelleher.ie/property/sleepy-hollow-gubbeen-lowertown-co-cork-p81-v524/"
+  },
+  {
+   "id": "direct-b7c198de31a690d4",
+   "img": "img/ie/2026-12-08/direct-b7c198de31a690d4-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-08/direct-b7c198de31a690d4-1.jpg",
+    "img/ie/2026-12-08/direct-b7c198de31a690d4-2.jpg",
+    "img/ie/2026-12-08/direct-b7c198de31a690d4-3.jpg"
+   ],
+   "title": "3 bed semi-detached house",
+   "area": "Rahoon, Co. Galway",
+   "facts": [
+    "3 bed",
+    "3 bath"
+   ],
+   "ber": "B",
+   "el": "BER",
+   "ask": 525000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "a substantial central island and a separate built-in dresser",
+   "tr": "You’ll need to ring ahead to get a seat at your own kitchen island.",
+   "src": "Mullery Auctioneers",
+   "url": "https://www.mulleryauctioneers.ie/property/29-caiseal-ur-bothar-stiofan-rahoon-galway/"
+  },
+  {
+   "id": "direct-7516b40244b29d32",
+   "img": "img/ie/2026-12-08/direct-7516b40244b29d32-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-08/direct-7516b40244b29d32-1.jpg",
+    "img/ie/2026-12-08/direct-7516b40244b29d32-2.jpg",
+    "img/ie/2026-12-08/direct-7516b40244b29d32-3.jpg"
+   ],
+   "title": "4 bed semi-detached house",
+   "area": "Clonard, Co. Wexford",
+   "facts": [
+    "4 bed",
+    "3 bath"
+   ],
+   "ber": "B",
+   "el": "BER",
+   "ask": 410000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "Exceptionally well maintained by its current owners",
+   "tr": "You’ll feel obliged to wipe your shoes before you’ve even been invited in.",
+   "src": "Kehoe & Associates",
+   "url": "https://kehoeproperty.com/property/14-carrig-haven-clonard-wexford/"
+  },
+  {
+   "id": "direct-15d5e7afdefed9d6",
+   "img": "img/ie/2026-12-08/direct-15d5e7afdefed9d6-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-08/direct-15d5e7afdefed9d6-1.jpg",
+    "img/ie/2026-12-08/direct-15d5e7afdefed9d6-2.jpg",
+    "img/ie/2026-12-08/direct-15d5e7afdefed9d6-3.jpg"
    ],
    "title": "2 bed apartment",
-   "area": "Naas, Co. Kildare",
+   "area": "Douglas, Cork",
    "facts": [
-    "82 m²",
+    "72 m²",
     "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 320000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "a spacious living and dining area, a well-appointed kitchen",
+   "tr": "There’s room for the dinner guests. They’ll all stand in the kitchen anyway.",
+   "src": "Barry Auctioneers",
+   "url": "https://www.barryauctioneers.ie/property/66-welwyn-road-maryborough-woods-douglas-cork-t12tn84/"
+  },
+  {
+   "id": "direct-be260dda3be3b547",
+   "img": "img/ie/2026-12-08/direct-be260dda3be3b547-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-08/direct-be260dda3be3b547-1.jpg",
+    "img/ie/2026-12-08/direct-be260dda3be3b547-2.jpg",
+    "img/ie/2026-12-08/direct-be260dda3be3b547-3.jpg"
+   ],
+   "title": "3 bed semi-detached house",
+   "area": "Sallins, Co. Kildare",
+   "facts": [
+    "104 m²",
+    "3 bed",
     "2 bath"
    ],
    "ber": "C",
    "el": "BER",
-   "ask": 350000,
+   "ask": 425000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "an exceptional range of built-in storage throughout",
-   "tr": "You can shut the door on three hobbies you swore you’d stick with.",
-   "src": "MMWard Estate Agents",
-   "url": "https://mmward.ie/property/d16-garden-apartments-devoy-quarter-naas-co-kildare-w91-t653/"
+   "blurb": "extra-large southwest facing rear garden",
+   "tr": "Even hanging out the washing feels like you’ve booked the sunny table.",
+   "src": "Nugent Auctioneers",
+   "url": "https://nugents.ie/home/8-the-court-sallins-park-sallins-co-kildare-w91-hx81/"
   }
  ]
 }
