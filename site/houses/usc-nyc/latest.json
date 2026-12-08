@@ -1,147 +1,148 @@
 {
  "country": "usc-nyc",
- "date": "2026-12-07",
- "day": 22,
+ "date": "2026-12-08",
+ "day": 23,
  "v": 3,
  "houses": [
   {
-   "id": "3262146040",
-   "img": "img/usc-nyc/2026-12-07-3262146040.jpg",
-   "title": "4 bed house",
-   "area": "Bay Ridge, Brooklyn, NY",
-   "facts": [
-    "4,182 sq ft",
-    "4 bed",
-    "5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 4999999,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "Magnificent Center Hall Colonial with Breathtaking Harbor Views Welcome to this extraordinary Center Hall Colonial situated on one of Bay Ridge's…",
-   "tr": "You'll never find all the keys.",
-   "src": "Compass Greater New York, LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/8025-Shore-Rd_Brooklyn_NY_11209_M32621-46040"
-  },
-  {
-   "id": "3546940536",
-   "img": "img/usc-nyc/2026-12-07-3546940536.jpg",
-   "title": "2 bed house",
-   "area": "Great Kills, Staten Island, NY",
-   "facts": [
-    "1,142 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 519000,
-   "mat": "sidingBlue",
-   "door": "#B03A2E",
-   "blurb": "Welcome to beautiful Historic Richmondtown!",
-   "tr": "For people who like their weekends full of jobs.",
-   "src": "DiTommaso Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/6-Revere-Ln-Apt-B_Staten-Island_NY_10306_M35469-40536"
-  },
-  {
-   "id": "3304680725",
-   "img": "img/usc-nyc/2026-12-07-3304680725.jpg",
-   "title": "4 bed townhouse",
-   "area": "Sheepshead Bay, Brooklyn, NY",
-   "facts": [
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1298000,
-   "mat": "sidingSage",
-   "door": "#8C1C13",
-   "blurb": "Rarely Available Solid Brick Corner Home in the Heart of Sheepshead Bay!",
-   "tr": "The listing says \"unique\". So will the inspection.",
-   "src": "Brown Harris Stevens - 100 Seventh Avenue",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1824-Avenue-W_Brooklyn_NY_11229_M33046-80725"
-  },
-  {
-   "id": "4744572637",
-   "img": "img/usc-nyc/2026-12-07-4744572637.jpg",
+   "id": "4723067926",
+   "img": "img/usc-nyc/2026-12-08-4723067926.jpg",
    "title": "3 bed house",
-   "area": "Southwestern Brooklyn, Brooklyn, NY",
+   "area": "City Island, Bronx, NY",
    "facts": [
-    "1,618 sq ft",
+    "1,741 sq ft",
     "3 bed",
     "3 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 999999,
-   "mat": "sidingYellow",
-   "door": "#D4A017",
-   "blurb": "Prime Corner-Lot Opportunity!",
-   "tr": "\"Up and coming\". It's been coming a while.",
-   "src": "eXp Realty BKNY",
-   "url": "https://www.realtor.com/realestateandhomes-detail/7423-11th-Ave_Brooklyn_NY_11228_M47445-72637"
+   "ask": 765000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "Cozy City Island home with 3 bedrooms, 2.5 baths.",
+   "tr": "A house. With walls. The agent is thrilled.",
+   "src": "City Island Real Estate Ltd",
+   "url": "https://www.realtor.com/realestateandhomes-detail/44-Winters-St_Bronx_NY_10464_M47230-67926"
   },
   {
-   "id": "4627073273",
-   "img": "img/usc-nyc/2026-12-07-4627073273.jpg",
-   "title": "4 bed house",
-   "area": "Northeastern Queens, Fresh Meadows, NY",
+   "id": "4072876922",
+   "img": "img/usc-nyc/2026-12-08-4072876922.jpg",
+   "title": "5 bed house",
+   "area": "Northeastern Queens, Bellerose, NY",
    "facts": [
-    "1,831 sq ft",
-    "4 bed",
+    "1,500 sq ft",
+    "5 bed",
     "4 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1083000,
-   "mat": "sidingGray",
-   "door": "#1B3A5C",
-   "blurb": "Fresh Meadows | Prime School District 26 | Exceptional Opportunity!",
-   "tr": "Everything is walking distance if you like walking.",
-   "src": "B Square Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/17615-76th-Ave_Fresh-Meadows_NY_11366_M46270-73273"
-  },
-  {
-   "id": "4602656560",
-   "img": "img/usc-nyc/2026-12-07-4602656560.jpg",
-   "title": "2 bed house",
-   "area": "Whitestone, NY",
-   "facts": [
-    "1,643 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1448000,
-   "mat": "sidingWhite",
-   "door": "#8C1C13",
-   "blurb": "Welcome to 1482 Utopia Parkway, a beautifully Whitestone residence where timeless elegance, architectural character, and modern sophistication…",
-   "tr": "You'll get to know the plumber by name.",
-   "src": "Signature Premier Properties",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1482-Utopia-Pkwy_Whitestone_NY_11357_M46026-56560"
-  },
-  {
-   "id": "4256237801",
-   "img": "img/usc-nyc/2026-12-07-4256237801.jpg",
-   "title": "2 bed house",
-   "area": "Southwestern Brooklyn, Brooklyn, NY",
-   "facts": [
-    "1,072 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1180000,
+   "ask": 950000,
    "mat": "sidingBlue",
-   "door": "#1F2A2E",
-   "blurb": "Prime Dyker Heights Location!",
-   "tr": "A perfect blank canvas. The canvas is beige.",
-   "src": "Ashford Homes LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1240-78th-St_Brooklyn_NY_11228_M42562-37801"
+   "door": "#B03A2E",
+   "blurb": "Welcome to 89-35 239th Street, a stunning, completely gut-renovated home in the heart of Bellerose!",
+   "tr": "Twenty photos. None of the street.",
+   "src": "RE/MAX Luxe",
+   "url": "https://www.realtor.com/realestateandhomes-detail/8935-239th-St_Bellerose_NY_11426_M40728-76922"
+  },
+  {
+   "id": "3285544833",
+   "img": "img/usc-nyc/2026-12-08-3285544833.jpg",
+   "title": "6 bed house",
+   "area": "Kew Gardens Hills, NY",
+   "facts": [
+    "1,792 sq ft",
+    "6 bed",
+    "4 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 2599000,
+   "mat": "sidingSage",
+   "door": "#EFEDE6",
+   "blurb": "Location, location, location!",
+   "tr": "There's a lot of house here. There's a lot of price too.",
+   "src": "Astor Brokerage Ltd",
+   "url": "https://www.realtor.com/realestateandhomes-detail/7310-137th-St_Flushing_NY_11367_M32855-44833"
+  },
+  {
+   "id": "4944575955",
+   "img": "img/usc-nyc/2026-12-08-4944575955.jpg",
+   "title": "6 bed house",
+   "area": "Grymes Hill, Staten Island, NY",
+   "facts": [
+    "2,024 sq ft",
+    "6 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 889000,
+   "mat": "sidingYellow",
+   "door": "#D4A017",
+   "blurb": "Welcome to 12 Pearl Street, a bright and spacious, newly renovated detached one-family home.",
+   "tr": "In the sweet spot between nice and a bit too far out.",
+   "src": "Trans Continental Realty Group Inc",
+   "url": "https://www.realtor.com/realestateandhomes-detail/12-Pearl-St_Staten-Island_NY_10304_M49445-75955"
+  },
+  {
+   "id": "3485783485",
+   "img": "img/usc-nyc/2026-12-08-3485783485.jpg",
+   "title": "4 bed house",
+   "area": "Prince's Bay, Staten Island, NY",
+   "facts": [
+    "970 sq ft",
+    "4 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 729000,
+   "mat": "sidingGray",
+   "door": "#B03A2E",
+   "blurb": "311 Vogel Ave: Become a part of the sought-after quaint side of Prince's Bay.",
+   "tr": "A great starter home. The start lasts thirty years.",
+   "src": "Taranto Realty",
+   "url": "https://www.realtor.com/realestateandhomes-detail/311-Vogel-Ave_Staten-Island_NY_10309_M34857-83485"
+  },
+  {
+   "id": "4366838044",
+   "img": "img/usc-nyc/2026-12-08-4366838044.jpg",
+   "title": "3 bed house",
+   "area": "Canarsie, Brooklyn, NY",
+   "facts": [
+    "1,120 sq ft",
+    "3 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 700000,
+   "mat": "sidingWhite",
+   "door": "#EFEDE6",
+   "blurb": "This Townhouse Style Home Features 3 Bedrooms, 1 Full Bath, Formal Dining Room, & Eat In Kitchen.",
+   "tr": "Picture-perfect. The pictures, anyway.",
+   "src": "Island Advantage Realty Llc",
+   "url": "https://www.realtor.com/realestateandhomes-detail/1170-E-82nd-St_Brooklyn_NY_11236_M43668-38044"
+  },
+  {
+   "id": "4918704954",
+   "img": "img/usc-nyc/2026-12-08-4918704954.jpg",
+   "title": "3 bed house",
+   "area": "Bergen Beach, Brooklyn, NY",
+   "facts": [
+    "1,400 sq ft",
+    "3 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1425000,
+   "mat": "sidingBlue",
+   "door": "#B03A2E",
+   "blurb": "Located near Shopping centers Restaurants.",
+   "tr": "The house number is the only thing that's new.",
+   "src": "TALK OF THE TOWN REALTY C",
+   "url": "https://www.realtor.com/realestateandhomes-detail/1350-E-66th-St_Brooklyn_NY_11234_M49187-04954"
   }
  ]
 }

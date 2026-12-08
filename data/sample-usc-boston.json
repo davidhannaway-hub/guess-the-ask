@@ -1,161 +1,320 @@
 [
  {
-  "property_id": "4317855891",
-  "listing_id": "3004127321",
+  "property_id": "3249012501",
+  "listing_id": "3004105832",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/352-Marlborough-St_Boston_MA_02115_M43178-55891",
-  "list_price": 7200000,
-  "list_date": "2026-12-03T21:38:40Z",
-  "days_on_market": 3,
-  "photo_count": 30,
-  "address_line": "352 Marlborough St",
+  "href": "https://www.realtor.com/realestateandhomes-detail/1-Stonecrest-Rd_Boston_MA_02126_M32490-12501",
+  "list_price": 699900,
+  "last_sold_price": 239900,
+  "last_sold_date": "2001-10-02",
+  "list_date": "2026-12-03T08:29:43Z",
+  "days_on_market": 5,
+  "photo_count": 35,
+  "address_line": "1 Stonecrest Rd",
   "address_city": "Boston",
   "address_state": "Massachusetts",
   "address_state_code": "MA",
-  "address_postal_code": "02115",
-  "address_lat": 42.350662,
-  "address_lon": -71.085955,
+  "address_postal_code": "02126",
+  "address_lat": 42.27763,
+  "address_lon": -71.107434,
   "county_name": "Suffolk",
   "county_fips": "25025",
   "beds": 4,
-  "baths": 6,
-  "baths_full": 4,
-  "baths_half": 3,
-  "baths_consolidated": "4.5+",
-  "sqft": 4806,
-  "year_built": 1878,
+  "baths": 3,
+  "baths_full": 2,
+  "baths_half": 1,
+  "baths_consolidated": "2.5",
+  "sqft": 2336,
+  "lot_sqft": 6594,
+  "year_built": 1998,
   "property_type": "single_family",
-  "source_name": "LINKBoston",
+  "source_name": "MLSPIN",
   "source_type": "mls",
-  "source_listing_id": "246530",
-  "primary_agent_name": "TRACY CAMPION",
-  "primary_agent_email": "bb904054@mlspin.net",
-  "primary_agent_phone": "6172360711",
-  "primary_office_name": "Campion & Company Back Bay",
+  "source_listing_id": "73606862",
+  "primary_agent_name": "Vip Group",
+  "primary_agent_email": "vip@moorrealty.com",
+  "primary_agent_phone": "7819890305",
+  "primary_office_name": "Moor Realty Group",
   "advertisers": [
    {
     "type": "seller",
-    "name": "TRACY CAMPION",
-    "email": "bb904054@mlspin.net",
-    "fulfillment_id": "37015",
+    "name": "Vip Group",
+    "email": "vip@moorrealty.com",
+    "fulfillment_id": "100622361",
     "office": {
-     "name": "Campion & Company Back Bay"
+     "name": "Moor Realty Group"
     },
     "phones": [
      {
-      "number": "6172360711",
-      "type": "Office"
+      "number": "7819890305",
+      "type": "BUSINESS_MOBILE"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m2150921751s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m2244930842s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m2120569633s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m3447433172s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m3096467270s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m4258560385s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m166795272s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m3907717892s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m1341938340s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m788392587s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m1304595613s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m3871067351s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m1632441307s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m1893912666s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m2151960376s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m3054440568s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m339105078s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m3159195445s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m1316450487s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m2563212330s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m2141142434s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m2524705930s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m71334079s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m2084418149s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m883153874s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m422827436s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m1658117610s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m3986554995s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m1722207554s.jpg",
-   "http://ap.rdcpix.com/1e05125e50ff2096cd805d9a2839528el-m4094425114s.jpg"
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3374076382s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m4274166529s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m1383367320s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m2782346735s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m2230989786s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3992111856s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3344943085s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3085635762s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m1827321720s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m1135858497s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m4222826945s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m1886242282s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3800775733s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m2131780550s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3991830299s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m521002092s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m4240065341s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3097565788s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3313203840s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m1548444208s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m1413419218s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3545322773s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3353300632s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m656553873s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3445382340s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3562917561s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m749886372s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3170537143s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m2060210435s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m3577371086s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m999167729s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m2017668504s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m2303495167s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m2518399901s.jpg",
+   "http://ap.rdcpix.com/148d41a84582718f8b1435ef95b97af1l-m204577972s.jpg"
   ],
-  "scraped_at": "2026-12-07T08:36:48Z",
-  "price_per_sqft": 1498,
+  "scraped_at": "2026-12-08T11:28:34Z",
+  "price_per_sqft": 300,
   "address_country": "USA",
-  "neighborhoods": "Back Bay, Fenway - Kenmore, Back Bay West",
-  "description_text": "A showcase Marlborough Street townhouse, completely renovated to blend modern comfort with Back Bay's historic grandeur. Elevator service reaches every level, culminating in a stunning family/media room with a private deck and city views. The tastefully appointed interiors include four bedrooms, four full baths, and three half baths, with the entire third level devoted to the luxurious primary suite. In addition to the primary bedroom, there is an oversized dressing room, a sitting room or home office, and a lavish marble bath.The parlor level has a beautiful custom eat-in kitchen, along with elegant formal living and dining rooms. Other details include three gas fireplaces, two wet bars, handsome walnut built-ins, and chevron flooring. The garden level has a full suite, perfect for an au pair or guest room with access to the private, heated garden patio. Three heated parking spaces complete this exquisite single family home.",
+  "neighborhoods": "Southern Mattapan, Mattapan",
+  "description_text": "Welcome to 1 Stonecrest Road, a beautifully refreshed 4-bedroom, 2.5-bath Colonial tucked away on a lovely, quiet side street in Boston! This move-in ready home offers nearly 2,400 square feet of living space across three levels, including a finished basement, plus a fully fenced backyard and a large driveway that can fit multiple cars. Step inside to freshly painted interiors and brand-new flooring flowing throughout the main level. The spacious living room opens to a dedicated dining area, giving the home a coveted open-concept feel, while the kitchen showcases refinished cabinetry and all-new appliances, including a gas range, dishwasher and microwave. A new sliding glass door leads out to the back deck and private fenced-in yard, an ideal setting for summer barbecues or quiet evenings outdoors. Upstairs, plush new carpeting leads to four bedrooms, including a primary suite with its own full bath and a double-door closet. The finished lower level adds a spacious bonus room ready for a home office, gym or media room, along with a separate laundry room, and bulkhead access to the backyard. Additional highlights include a brand-new high-efficiency gas furnace, a new 50-gallon hot water tank and solar panels. And then there's the location! Enjoy being about 20 minutes from Downtown Boston by car, with easy access to I-93, American Legion Highway and Morton Street. Commuters will appreciate being under a mile from the Blue Hill Avenue commuter rail station on the Fairmount Line, with Orange Line service at Forest Hills just minutes away. You'll also be less than a mile from Mass Audubon's 67-acre Boston Nature Center and its trails, and just minutes from Roslindale Village and the Arnold Arboretum. Don't miss this opportunity to own a move-in ready single family in Boston!",
   "tags": [
+   "community_outdoor_space",
+   "community_park",
+   "dishwasher",
+   "forced_air",
+   "recreation_facilities",
+   "basement",
    "two_or_more_stories",
+   "fenced_yard",
    "media_room",
-   "elevator",
-   "views",
-   "wet_bar",
-   "fireplace",
+   "solar_system",
+   "big_lot",
+   "efficient",
+   "solar_panels",
+   "trails",
+   "open_concept_living",
+   "open_concept",
    "home_office",
-   "office",
-   "den",
-   "patio"
+   "office"
   ],
   "details": [
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 4"
+     "Bedrooms: 4",
+     "Primary Bedroom Dimensions: 13' x 12'",
+     "Bedroom 2 Dimensions: 12' x 12'",
+     "Bedroom 3 Dimensions: 8' x 13'",
+     "Bedroom 4 Dimensions: 11' x 8'",
+     "Primary Bedroom Sqft: 156",
+     "Bedroom 2 Sqft: 144",
+     "Bedroom 3 Sqft: 104",
+     "Bedroom 4 Sqft: 88",
+     "Primary Bedroom Level: Second",
+     "Bedroom 2 Level: Second",
+     "Bedroom 3 Level: Second",
+     "Bedroom 4 Level: Second",
+     "Primary Bedroom Features: Bathroom - Full,Flooring - Wall to Wall Carpet,Closet - Double",
+     "Bedroom 2 Features: Flooring - Wall to Wall Carpet, Closet - Double",
+     "Bedroom 3 Features: Closet, Flooring - Wall to Wall Carpet",
+     "Bedroom 4 Features: Closet, Flooring - Wall to Wall Carpet"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
-     "Total Rooms: 11"
+     "Total Rooms: 8",
+     "Basement Features: Full, Finished, Interior Entry, Bulkhead",
+     "Family Room Dimensions: 27' x 23'",
+     "Living Room Dimensions: 20' x 12'",
+     "Family Room Sqft: 621",
+     "Living Room Sqft: 240",
+     "Family Room Level: Basement",
+     "Living Room Level: First",
+     "Family Room Features: Flooring - Wall to Wall Carpet, Recessed Lighting",
+     "Living Room Features: Flooring - Vinyl, Open Floorplan"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 5.5",
-     "Full Bathrooms: 4",
-     "1/2 Bathrooms: 3"
+     "Total Bathrooms: 2.5",
+     "Full Bathrooms: 2",
+     "1/2 Bathrooms: 1",
+     "Bathroom 1 Dimensions: 5' x 5'",
+     "Bathroom 2 Dimensions: 6' x 8'",
+     "Bathroom 3 Dimensions: 5' x 8'",
+     "Bathroom 1 Sqft: 25",
+     "Bathroom 2 Sqft: 48",
+     "Bathroom 3 Sqft: 40",
+     "Bathroom 1 Level: First",
+     "Bathroom 2 Level: Second",
+     "Bathroom 3 Level: Second",
+     "Primary Bathroom Features: Yes",
+     "Bathroom 1 Features: Bathroom - Half",
+     "Bathroom 2 Features: Bathroom - Full, Bathroom - With Shower Stall, Flooring - Vinyl",
+     "Bathroom 3 Features: Bathroom - Full, Bathroom - With Tub & Shower, Flooring - Vinyl"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Electric Water Heater",
+     "Water Heater",
+     "Range",
+     "Dishwasher",
+     "Microwave",
+     "Laundry Features: Washer Hookup, In Basement"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Heating Features: Forced Air, Natural Gas",
+     "Heating: Yes"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Room Dimensions: 10' x 12'",
+     "Dining Room Features: Flooring - Vinyl, Deck - Exterior, Exterior Access, Open Floorplan, Slider",
+     "Dining Room Level: First",
+     "Dining Room Sqft: 120",
+     "Kitchen Dimensions: 16' x 12'",
+     "Kitchen Features: Flooring - Vinyl,Dining Area,Open Floorplan,Recessed Lighting,Stainless Steel Appliances,Gas Stove",
+     "Kitchen Level: First",
+     "Kitchen Sqft: 192"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Flooring: Carpet"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Deck",
+     "Rain Gutters",
+     "Fenced Yard",
+     "Fencing: Fenced/Enclosed, Fenced",
+     "Patio And Porch Features: Deck",
+     "Road Frontage Type: Public",
+     "Road Surface Type: Paved",
+     "Deck: Yes"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Size Acres: 0.1513774",
+     "Lot Size Square Feet: 6594"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
+     "Open Parking: Yes",
+     "Parking Features: Paved Drive, Off Street, Paved",
      "Parking Total: 3"
+    ]
+   },
+   {
+    "category": "Homeowners Association",
+    "text": [
+     "Association: No",
+     "Calculated Total Monthly Association Fees: 0"
+    ]
+   },
+   {
+    "category": "School Information",
+    "text": [
+     "Elementary School: Bps",
+     "High School: Bps",
+     "Middle School: Bps"
+    ]
+   },
+   {
+    "category": "Amenities and Community Features",
+    "text": [
+     "Community Features: Public Transportation, Shopping, Park, Medical Facility, Highway Access, House of Worship, Public School"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "City Region: 3",
+     "Annual Tax Amount: 6272",
      "Source Listing Status: Active",
-     "Source Property Type: 1 Family",
-     "Area: 3",
-     "Source Neighborhood: 3",
+     "County: Suffolk",
+     "Directions: GPS",
+     "Tax Year: 2026",
+     "Source Property Type: Residential",
+     "Exclusions: Staging.",
+     "Home Warranty: No",
+     "Parcel Number: W:18 P:03370 S:740,1364378",
+     "Zoning: R1",
      "Property Subtype: Single Family Residence"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 4806",
-     "Year Built: 1878",
-     "Building Area Total: 4806",
+     "Total Square Feet Living: 2336",
+     "Year Built: 1998",
+     "Above Grade Finished Area: 1644",
+     "BelowGradeFinishedArea: 692",
+     "Building Area Total: 2336",
      "Building Area Units: Square Feet",
-     "Property Age: 148"
+     "Construction Materials: Frame",
+     "Foundation Details: Concrete Perimeter",
+     "Property Age: 28",
+     "Roof: Shingle",
+     "Year Built Details: Actual",
+     "Year Built Source: Public Records",
+     "Architectural Style: Colonial"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Electric: Circuit Breakers, 100 Amp Service",
+     "Power Production Type: B",
+     "Sewer: Public Sewer",
+     "for Gas Range",
+     "Washer Hookup",
+     "Water Source: Public"
     ]
    }
   ],
-  "mortgage_monthly_payment": 47123,
+  "hoa_fee": 0,
+  "mortgage_monthly_payment": 4501,
   "assigned_schools": [
    {
-    "name": "Kingsley Montessori School",
+    "name": "Mattahunt Elementary School",
     "distance_in_miles": 0.2,
     "education_levels": [
      "elementary"
     ],
-    "funding_type": "private",
+    "funding_type": "public",
     "grades": [
      "K",
      "1",
@@ -165,42 +324,51 @@
      "5",
      "6"
     ],
-    "rating": null
+    "rating": 4
    },
    {
-    "name": "Snowden Int'L High School",
-    "distance_in_miles": 0.4,
+    "name": "Haley Pilot School",
+    "distance_in_miles": 0.6,
     "education_levels": [
-     "high"
+     "elementary",
+     "middle"
     ],
     "funding_type": "public",
     "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "8"
     ],
-    "rating": 2
+    "rating": 4
    },
    {
-    "name": "Carter School",
+    "name": "Sacred Heart School",
     "distance_in_miles": 0.7,
     "education_levels": [
-     "middle",
-     "high"
+     "elementary",
+     "middle"
     ],
-    "funding_type": "public",
+    "funding_type": "private",
     "grades": [
-     "8",
-     "9",
-     "10",
-     "11",
-     "12"
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
     ],
     "rating": null
    },
    {
-    "name": "Mel H King Elementary",
+    "name": "Brooke Roslindale",
     "distance_in_miles": 0.8,
     "education_levels": [
      "elementary",
@@ -209,6 +377,8 @@
     ],
     "funding_type": "public",
     "grades": [
+     "K",
+     "1",
      "2",
      "3",
      "4",
@@ -221,193 +391,426 @@
      "11",
      "12"
     ],
-    "rating": 4
+    "rating": 8
    }
   ],
   "property_history": [
    {
     "date": "2026-12-03",
     "event_name": "Listed",
-    "price": 7200000,
-    "source_name": "LINKBoston"
-   },
-   {
-    "date": "2026-12-03",
-    "event_name": "Listed",
-    "price": 7200000,
+    "price": 699900,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2026-11-30",
-    "event_name": "Listing removed",
-    "price": 7995000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-11-06",
-    "event_name": "Price Changed",
-    "price": 7995000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-07-22",
-    "event_name": "Price Changed",
-    "price": 8475000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-05-01",
-    "event_name": "Listing removed",
-    "price": 35000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-02-23",
-    "event_name": "Listed",
-    "price": 8995000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-02-21",
-    "event_name": "Listing removed",
-    "price": 9450000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-01-27",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2025-09-03",
-    "event_name": "Price Changed for rent",
-    "price": 35000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2025-06-03",
-    "event_name": "Listed for rent",
-    "price": 40000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2025-03-28",
-    "event_name": "Listed",
-    "price": 9450000,
-    "source_name": "LINKBoston"
-   },
-   {
-    "date": "2025-02-14",
-    "event_name": "Listed",
-    "price": 9450000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2025-01-27",
-    "event_name": "Listing removed",
-    "price": 9750000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2024-07-08",
-    "event_name": "Relisted",
-    "price": 9750000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2024-07-06",
-    "event_name": "Listing removed",
-    "price": 9750000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2024-01-05",
-    "event_name": "Listed",
-    "price": 9750000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2023-06-09",
-    "event_name": "Listing removed",
-    "price": 30000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2023-05-27",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "LINKBoston"
-   },
-   {
-    "date": "2023-05-05",
-    "event_name": "Listing removed",
-    "price": 9490000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2023-05-04",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2023-01-23",
-    "event_name": "Listed for rent",
-    "price": 30000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2022-10-19",
-    "event_name": "Listed",
-    "price": 9490000,
-    "source_name": "LINKBoston"
-   },
-   {
-    "date": "2022-10-18",
-    "event_name": "Listed",
-    "price": 9490000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2022-09-08",
-    "event_name": "Listing removed",
-    "price": 9750000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2021-03-16",
-    "event_name": "Price Changed",
-    "price": 9750000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2021-02-03",
-    "event_name": "Price Changed",
-    "price": 9875000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2020-09-12",
-    "event_name": "Listed",
-    "price": 9995000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2015-07-29",
+    "date": "2001-10-02",
     "event_name": "Sold",
-    "price": 3500000,
-    "source_name": "MLSPIN"
+    "price": 239900,
+    "source_name": "Public Record"
    },
    {
-    "date": "2015-06-01",
-    "event_name": "Listed",
-    "price": 3500000,
-    "source_name": "MLSPIN"
+    "date": "1998-10-30",
+    "event_name": "Sold",
+    "price": 155250,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "1990-06-29",
+    "event_name": "Sold",
+    "price": 450687,
+    "source_name": "Public Record"
    }
   ],
-  "local_flood_score": 9,
-  "local_flood_severity": "extreme",
+  "local_flood_score": 1,
+  "local_flood_severity": "minimal",
+  "local_fire_score": 3,
+  "local_fire_severity": "Moderate",
+  "local_heat_score": 6,
+  "local_heat_severity": "Major",
+  "local_wind_score": 6,
+  "local_wind_severity": "Major",
+  "local_air_score": 3,
+  "local_air_severity": "Moderate",
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 624500,
+    "estimate_high": 673400,
+    "estimate_low": 575600,
+    "date": "2026-11-09"
+   },
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 649758,
+    "estimate_high": 753719,
+    "estimate_low": 545796,
+    "date": "2026-12-02"
+   },
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 474000,
+    "estimate_high": 545100,
+    "estimate_low": 402900,
+    "date": "2026-12-04"
+   }
+  ],
+  "_search": "Mattapan, Boston, MA"
+ },
+ {
+  "property_id": "3775066769",
+  "listing_id": "3003747270",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/101-Mattapan-St_Boston_MA_02126_M37750-66769",
+  "list_price": 679000,
+  "last_sold_price": 370000,
+  "last_sold_date": "2006-03-17",
+  "list_date": "2026-11-18T20:40:32Z",
+  "days_on_market": 19,
+  "photo_count": 24,
+  "address_line": "101 Mattapan St",
+  "address_city": "Boston",
+  "address_state": "Massachusetts",
+  "address_state_code": "MA",
+  "address_postal_code": "02126",
+  "address_lat": 42.279396,
+  "address_lon": -71.09714,
+  "county_name": "Suffolk",
+  "county_fips": "25025",
+  "beds": 5,
+  "baths": 3,
+  "baths_full": 2,
+  "baths_half": 1,
+  "baths_consolidated": "2.5",
+  "sqft": 1440,
+  "lot_sqft": 3948,
+  "year_built": 1960,
+  "property_type": "single_family",
+  "source_name": "MLSPIN",
+  "source_type": "mls",
+  "source_listing_id": "73603201",
+  "primary_agent_name": "PHAEDRA UDOR",
+  "primary_agent_email": "PhaedraU@gmail.com",
+  "primary_agent_phone": "5088407516",
+  "primary_office_name": "MIG",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "PHAEDRA UDOR",
+    "email": "PhaedraU@gmail.com",
+    "fulfillment_id": "1909383",
+    "office": {
+     "name": "MIG"
+    },
+    "phones": [
+     {
+      "number": "5088407516",
+      "type": "Mobile"
+     }
+    ]
+   }
+  ],
+  "photo_urls": [
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m1515950285s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m117794882s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m1710997714s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m755774134s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m993475224s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m4002999599s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m2160502984s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m763466543s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m1996743778s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m3724446084s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m1539593254s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m821115544s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m1198640203s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m150435722s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m3229964459s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m2168663439s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m1167049348s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m2889179916s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m3205340223s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m938535158s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m2590725749s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m683654079s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m3964610717s.jpg",
+   "http://ap.rdcpix.com/aaa70e3133c959b77d6d66793ce564bbl-m1738675739s.jpg"
+  ],
+  "scraped_at": "2026-12-08T11:28:35Z",
+  "price_per_sqft": 472,
+  "address_country": "USA",
+  "neighborhoods": "Mattapan, Wellington Hill",
+  "description_text": "Multifamily Living for the Price of a Single-Family Home! Discover an exceptional opportunity in Boston's Mattapan neighborhood! This charming two-story Colonial offers 5 bedrooms, 2.5 bathrooms, featuring an eat-in kitchen with a fenced in backyard. This permitted accessory dwelling unit (ADU) space gives homeowners an opportunity with the potential to earn extra monthly income. This feature is what truly sets this home apart with the flexibility for multigenerational living, extended family, or potential rental income. Situated near public transportation, local schools, and parks, this home provides an opportunity to enjoy the benefits of multifamily-style living at a single-family price point. This home is ideal for the new owner who is seeking flexibility and long-term investment potential. One property with multiple possibilities.",
+  "tags": [
+   "community_park",
+   "hardwood_floors",
+   "recreation_facilities",
+   "basement",
+   "two_or_more_stories",
+   "fenced_yard",
+   "rental_property",
+   "park"
+  ],
+  "details": [
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 5",
+     "Primary Bedroom Level: Second",
+     "Bedroom 2 Level: Second",
+     "Bedroom 3 Level: Second",
+     "Bedroom 4 Level: Second",
+     "Primary Bedroom Features: Flooring - Hardwood",
+     "Bedroom 2 Features: Flooring - Hardwood",
+     "Bedroom 3 Features: Flooring - Hardwood",
+     "Bedroom 4 Features: Flooring - Hardwood"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 9",
+     "Basement Features: Full, Finished",
+     "Living Room Level: First",
+     "Living Room Features: Flooring - Hardwood"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 2.5",
+     "Full Bathrooms: 2",
+     "1/2 Bathrooms: 1",
+     "Primary Bathroom Features: Yes"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Laundry Features: In Basement"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Cooling Features: Window Unit(s)",
+     "Heating Features: Baseboard",
+     "Heating: Yes"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Room Features: Flooring - Hardwood",
+     "Dining Room Level: First",
+     "Kitchen Level: First"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Flooring: Wood, Tile"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Size Acres: 0.0906336",
+     "Lot Size Square Feet: 3948"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Road Frontage Type: Public"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Open Parking: Yes",
+     "Parking Features: Paved Drive, Off Street, On Street, Paved",
+     "Parking Total: 3"
+    ]
+   },
+   {
+    "category": "Homeowners Association",
+    "text": [
+     "Association: No",
+     "Calculated Total Monthly Association Fees: 0"
+    ]
+   },
+   {
+    "category": "School Information",
+    "text": [
+     "Elementary School: Kipp Academy",
+     "High School: Bps High School",
+     "Middle School: Kipp Academy"
+    ]
+   },
+   {
+    "category": "Amenities and Community Features",
+    "text": [
+     "Community Features: Public Transportation, Shopping, Park, Walk/Jog Trails, Medical Facility, Laundromat, Highway Access, Public School, T-Station"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Annual Tax Amount: 7180",
+     "Source Listing Status: Active",
+     "County: Suffolk",
+     "Directions: Blue Hills Pkwy to Walk Hill Street",
+     "Tax Year: 2026",
+     "Source Property Type: Residential",
+     "Home Warranty: No",
+     "Parcel Number: W:18 P:03245 S:001,1360209",
+     "Postal Code Plus 4: 3145",
+     "Zoning: R1",
+     "Property Subtype: Single Family Residence"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 1440",
+     "Year Built: 1960",
+     "Above Grade Finished Area: 1440",
+     "Building Area Total: 1440",
+     "Building Area Units: Square Feet",
+     "Foundation Details: Concrete Perimeter",
+     "Property Age: 66",
+     "Year Built Details: Actual",
+     "Year Built Source: Public Records",
+     "Architectural Style: Colonial"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Power Production Type: B",
+     "Sewer: Public Sewer",
+     "Water Source: Public"
+    ]
+   }
+  ],
+  "hoa_fee": 0,
+  "mortgage_monthly_payment": 4457,
+  "assigned_schools": [
+   {
+    "name": "Young Achievers Science and Math School",
+    "distance_in_miles": 0.2,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 3
+   },
+   {
+    "name": "Pope John Paul Ii Catholic Academy Mattapan Campus",
+    "distance_in_miles": 0.3,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "PK",
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Boston International  High School",
+    "distance_in_miles": 0.8,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 1
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-11-18",
+    "event_name": "Listed",
+    "price": 679000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2016-11-18",
+    "event_name": "Sold",
+    "price": 375000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2016-08-30",
+    "event_name": "Listed",
+    "price": 359000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2009-06-16",
+    "event_name": "Listing removed",
+    "price": 164000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2008-06-06",
+    "event_name": "Listed",
+    "price": 164000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2006-03-17",
+    "event_name": "Sold",
+    "price": 370000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "1997-10-31",
+    "event_name": "Sold",
+    "price": 125000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "1997-03-27",
+    "event_name": "Sold",
+    "price": 42000,
+    "source_name": "Public Record"
+   }
+  ],
+  "local_flood_score": 1,
+  "local_flood_severity": "minimal",
   "local_fire_score": 1,
   "local_fire_severity": "Minimal",
   "local_heat_score": 6,
@@ -419,368 +822,35 @@
   "estimates_current": [
    {
     "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
+     "name": "Cotality™",
+     "type": "corelogic"
     },
-    "estimate": 9145275,
-    "estimate_high": 11523046,
-    "estimate_low": 6767503,
-    "date": "2026-12-02"
+    "estimate": 668000,
+    "estimate_high": 719200,
+    "estimate_low": 616800,
+    "date": "2026-11-09"
    },
    {
     "source": {
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 8390000,
-    "estimate_high": 9480700,
-    "estimate_low": 7299300,
+    "estimate": 609000,
+    "estimate_high": 676000,
+    "estimate_low": 542000,
     "date": "2026-12-04"
-   }
-  ],
-  "_search": "Back Bay, Boston, MA"
- },
- {
-  "property_id": "9259660230",
-  "listing_id": "3003486958",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/18-Commonwealth-Ave_Boston_MA_02116_M92596-60230",
-  "list_price": 22500000,
-  "list_date": "2026-11-10T12:36:05Z",
-  "days_on_market": 26,
-  "photo_count": 25,
-  "address_line": "18 Commonwealth Ave",
-  "address_city": "Boston",
-  "address_state": "Massachusetts",
-  "address_state_code": "MA",
-  "address_postal_code": "02116",
-  "address_lat": 42.353004,
-  "address_lon": -71.072311,
-  "county_name": "Suffolk",
-  "county_fips": "25025",
-  "beds": 5,
-  "baths": 8,
-  "baths_full": 5,
-  "baths_half": 3,
-  "baths_consolidated": "5.5+",
-  "sqft": 8101,
-  "lot_sqft": 2178,
-  "year_built": 1864,
-  "garage": 2,
-  "property_type": "single_family",
-  "source_name": "MLSPIN",
-  "source_type": "mls",
-  "source_listing_id": "73600506",
-  "primary_agent_name": "Joshua Stephens",
-  "primary_agent_email": "cn204754@mlspin.net",
-  "primary_agent_phone": "(617) 682-9661",
-  "primary_office_name": "Berkshire Hathaway Homeservices Warren Residential",
-  "advertisers": [
+   },
    {
-    "type": "seller",
-    "name": "Joshua Stephens",
-    "email": "cn204754@mlspin.net",
-    "fulfillment_id": "3238031",
-    "office": {
-     "name": "Berkshire Hathaway Homeservices Warren Residential"
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
     },
-    "phones": [
-     {
-      "number": "(617) 682-9661",
-      "type": "Home"
-     }
-    ]
+    "estimate": 671704,
+    "estimate_high": 698572,
+    "estimate_low": 644835,
+    "date": "2026-12-02"
    }
   ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m3221780253s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m1590067274s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m2872338042s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m3381196326s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m729306985s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m3788302098s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m4163315333s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m1148089050s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m1638922161s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m2169839652s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m228594697s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m3020103208s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m3213274289s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m3607915758s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m2389970051s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m2410475483s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m1353525935s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m2317394840s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m3718614799s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m1526705180s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m107393065s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m2399901953s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m3531397235s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m2679598375s.jpg",
-   "http://ap.rdcpix.com/c5ab0c32111b98a1c9054131442649c4l-m2110083989s.jpg"
-  ],
-  "scraped_at": "2026-12-07T08:36:50Z",
-  "price_per_sqft": 2777,
-  "address_country": "USA",
-  "neighborhoods": "Back Bay, Fenway - Kenmore, Back Bay East",
-  "description_text": "Situated on the coveted first block of Commonwealth Avenue, steps from the Public Garden, the historic Ward Mansion blends architectural grandeur with modern luxury. Built in 1864 and meticulously restored, this approximately 8,100-square-foot single-family offers six elevator-served levels, five en-suite bedrooms, and three powder rooms. Exquisite interiors feature custom millwork, quartersawn white oak floors, ornamental ironwork, and exceptional marble. A chef's kitchen showcases Calacatta Vagli marble, Wolf and Sub-Zero appliances, and dual Cove dishwashers. Elegant living and dining rooms, a private library, and multiple fireplaces offer refined entertaining. The full-floor primary suite features dual dressing rooms and a marble bath with steam shower. An au pair suite and top-floor lounge with kitchenette and wine storage add versatility. A private roof deck with outdoor kitchen and skyline views, two-car garage, two additional parking spaces, and heated exterior pavers complete this rare Back Bay offering.",
-  "tags": [
-   "central_air",
-   "community_outdoor_space",
-   "community_park",
-   "dishwasher",
-   "fireplace",
-   "hardwood_floors",
-   "recreation_facilities",
-   "washer_dryer",
-   "basement",
-   "garage_1_or_more",
-   "garage_2_or_more",
-   "two_or_more_stories",
-   "modern_kitchen",
-   "outdoor_kitchen",
-   "library",
-   "elevator",
-   "ensuite",
-   "views",
-   "wine_storage",
-   "chefs_kitchen",
-   "den"
-  ],
-  "details": [
-   {
-    "category": "Appliances",
-    "text": [
-     "Range",
-     "Dishwasher",
-     "Refrigerator",
-     "Washer",
-     "Dryer"
-    ]
-   },
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 5"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 15",
-     "Basement Features: Finished"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 6.5",
-     "Full Bathrooms: 5",
-     "1/2 Bathrooms: 3",
-     "Primary Bathroom Features: Yes"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Cooling Features: Central Air",
-     "Heating Features: Hydro Air",
-     "Heating: Yes",
-     "Number of Fireplaces: 3"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Door Features: Insulated Doors",
-     "Flooring: Tile, Hardwood, Stone / Slate",
-     "Window Features: Insulated Windows"
-    ]
-   },
-   {
-    "category": "Exterior and Lot Features",
-    "text": [
-     "Deck",
-     "Deck - Roof",
-     "Patio And Porch Features: Deck, Deck - Roof",
-     "Road Frontage Type: Public",
-     "Deck: Yes"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Attached Garage: Yes",
-     "Covered Spaces: 2",
-     "Garage Spaces: 2",
-     "Open Parking: Yes",
-     "Parking Features: Attached, Paved Drive, Off Street, Driveway",
-     "Parking Total: 4"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Lot Size Acres: 0.05",
-     "Lot Size Square Feet: 2178"
-    ]
-   },
-   {
-    "category": "Homeowners Association",
-    "text": [
-     "Association: No",
-     "Calculated Total Monthly Association Fees: 0"
-    ]
-   },
-   {
-    "category": "Amenities and Community Features",
-    "text": [
-     "Community Features: Public Transportation, Shopping, Park, Walk/Jog Trails, Medical Facility, Highway Access, T-Station, University"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Annual Tax Amount: 83561",
-     "City Region: Back Bay",
-     "Source Listing Status: Active",
-     "County: Suffolk",
-     "Directions: Arlington to Commonwealth Ave",
-     "Tax Year: 2026",
-     "Source Property Type: Residential",
-     "Home Warranty: No",
-     "Area: Back Bay",
-     "Source Neighborhood: Back Bay",
-     "Parcel Number: W:05 P:01219 S:000,3358357",
-     "Postal Code Plus 4: 3112",
-     "Zoning: A",
-     "Property Subtype: Single Family Residence"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 8101",
-     "Year Built: 1864",
-     "Above Grade Finished Area: 6697",
-     "BelowGradeFinishedArea: 1404",
-     "Building Area Total: 8101",
-     "Building Area Units: Square Feet",
-     "Construction Materials: Brick",
-     "Foundation Details: Concrete Perimeter, Brick/Mortar",
-     "Property Age: 162",
-     "Property Attached: Yes",
-     "Roof: Rubber",
-     "Year Built Details: Renovated Since,Finished, Never Occupied",
-     "Year Built Source: Public Records"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Sewer: Public Sewer",
-     "for Gas Range",
-     "Water Source: Public"
-    ]
-   },
-   {
-    "category": "Home Features",
-    "text": [
-     "Other Equipment: Intercom"
-    ]
-   }
-  ],
-  "hoa_fee": 0,
-  "mortgage_monthly_payment": 135399,
-  "assigned_schools": [
-   {
-    "name": "Park Street School",
-    "distance_in_miles": 0.2,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6"
-    ],
-    "rating": null
-   },
-   {
-    "name": "Snowden Int'L High School",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 2
-   },
-   {
-    "name": "Quincy Upper School",
-    "distance_in_miles": 0.4,
-    "education_levels": [
-     "middle",
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "6",
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 3
-   },
-   {
-    "name": "Josiah Quincy Elementary School",
-    "distance_in_miles": 0.5,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5"
-    ],
-    "rating": 8
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-11-10",
-    "event_name": "Listed",
-    "price": 22500000,
-    "source_name": "MLSPIN"
-   }
-  ],
-  "local_flood_score": 6,
-  "local_flood_severity": "major",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 6,
-  "local_heat_severity": "Major",
-  "local_wind_score": 6,
-  "local_wind_severity": "Major",
-  "local_air_score": 3,
-  "local_air_severity": "Moderate",
-  "_search": "Back Bay, Boston, MA"
+  "_search": "Mattapan, Boston, MA"
  }
 ]
