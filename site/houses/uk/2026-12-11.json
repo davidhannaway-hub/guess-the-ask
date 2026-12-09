@@ -5,150 +5,185 @@
   "v": 3,
   "houses": [
     {
-      "id": "96180495",
-      "img": "img/uk/2026-12-11-96180495.jpg",
-      "title": "3 bed semi-detached house",
-      "area": "Roby, Liverpool",
+      "id": "direct-1e1cfa76ae343044",
+      "img": "img/uk/2026-12-11-direct-1e1cfa76ae343044-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-11-direct-1e1cfa76ae343044-gallery-1.jpg",
+        "img/uk/2026-12-11-direct-1e1cfa76ae343044-gallery-2.jpg",
+        "img/uk/2026-12-11-direct-1e1cfa76ae343044-gallery-3.jpg"
+      ],
+      "title": "3 bed house",
+      "area": "Upper Norwood, London",
       "facts": [
-        "797 sq ft",
         "3 bed",
-        "1 bath"
+        "1 bath",
+        "Garage"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 220000,
+      "ask": 700000,
       "mat": "red",
       "door": "#5B3A2E",
-      "blurb": "two reception rooms, providing flexible living and dining space",
-      "tr": "Two reception rooms: one for having guests over and one for the reason you needed to tidy first.",
-      "src": "Whitegates, Huyton",
-      "url": "https://www.rightmove.co.uk/properties/96180495",
+      "blurb": "108ft garden with decking",
+      "tr": "The garden is over a hundred feet long. By the time you reach the end, it counts as a walk.",
+      "src": "Winkworth, Crystal Palace",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/beulah-hill-london-se19/CRY260249",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "96184485",
-      "img": "img/uk/2026-12-11-96184485.jpg",
-      "title": "2 bed semi-detached house",
-      "area": "Gilmerton, Edinburgh",
+      "id": "direct-cb8067be73cee14e",
+      "img": "img/uk/2026-12-11-direct-cb8067be73cee14e-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-11-direct-cb8067be73cee14e-gallery-1.jpg",
+        "img/uk/2026-12-11-direct-cb8067be73cee14e-gallery-2.jpg",
+        "img/uk/2026-12-11-direct-cb8067be73cee14e-gallery-3.jpg"
+      ],
+      "title": "4 bed house",
+      "area": "Ealing Common, London",
       "facts": [
-        "678 sq ft",
-        "2 bed",
-        "1 bath"
+        "4 bed",
+        "2 bath",
+        "Garden studio"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 190000,
+      "ask": 1360000,
       "mat": "newred",
       "door": "#0B2A4A",
-      "blurb": "a separate utility room with garden access",
-      "tr": "The washing can get to the garden without passing through the living room like a parade.",
-      "src": "Ralph Sayer, Edinburgh",
-      "url": "https://www.rightmove.co.uk/properties/96184485",
+      "blurb": "spacious studio within the private rear garden",
+      "tr": "The garden studio can be an office, a gym or the room where the treadmill holds your coats.",
+      "src": "Winkworth, Ealing & Acton",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/warwick-road-london-w5/EAL260246",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "96227718",
-      "img": "img/uk/2026-12-11-96227718.jpg",
-      "title": "4 bed semi-detached house",
-      "area": "Newbridge, Bath",
-      "facts": [
-        "1,928 sq ft",
-        "4 bed",
-        "2 bath"
+      "id": "direct-a53b9356e789b6e5",
+      "img": "img/uk/2026-12-11-direct-a53b9356e789b6e5-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-11-direct-a53b9356e789b6e5-gallery-1.jpg",
+        "img/uk/2026-12-11-direct-a53b9356e789b6e5-gallery-2.jpg",
+        "img/uk/2026-12-11-direct-a53b9356e789b6e5-gallery-3.jpg"
       ],
-      "ber": "",
+      "title": "3 bed flat",
+      "area": "Wester Hailes, Edinburgh",
+      "facts": [
+        "3 bed",
+        "1 bath",
+        "Balcony"
+      ],
+      "ber": "C",
       "el": "EPC",
-      "ask": 850000,
+      "ask": 180000,
       "mat": "mixed",
       "door": "#1B3A5C",
-      "blurb": "a breakfast room and conservatory that overlooks the enclosed rear garden",
-      "tr": "The kitchen leads to a breakfast room and then a conservatory. You can spend all morning moving your coffee one room at a time.",
-      "src": "Carter Jonas, Bath",
-      "url": "https://www.rightmove.co.uk/properties/96227718",
+      "blurb": "a bathroom and a separate WC",
+      "tr": "One loo, one bathroom. Finally, a floor plan that takes the morning queue seriously.",
+      "src": "Ralph Sayer",
+      "url": "https://ralphsayer.com/property/76/5-harvesters-way-wester-hailes-edinburgh-eh14-3jj-300060",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "94633920",
-      "img": "img/uk/2026-12-11-94633920.jpg",
-      "title": "2 bed semi-detached house",
-      "area": "Pengam Green, Cardiff",
+      "id": "direct-f0faddbd4a8f04d0",
+      "img": "img/uk/2026-12-11-direct-f0faddbd4a8f04d0-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-11-direct-f0faddbd4a8f04d0-gallery-1.jpg",
+        "img/uk/2026-12-11-direct-f0faddbd4a8f04d0-gallery-2.jpg",
+        "img/uk/2026-12-11-direct-f0faddbd4a8f04d0-gallery-3.jpg"
+      ],
+      "title": "4 bed terraced house",
+      "area": "Barry, Vale of Glamorgan",
       "facts": [
-        "581 sq ft",
-        "2 bed",
-        "1 bath"
+        "1,302 sq ft",
+        "4 bed",
+        "2 baths"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 215000,
+      "ask": 275000,
       "mat": "red",
       "door": "#D4A017",
-      "blurb": "large rear garden",
-      "tr": "A large back garden behind a 581-square-foot house. The barbecue is doing a lot of the hosting.",
-      "src": "Jeffrey Ross, Roath",
-      "url": "https://www.rightmove.co.uk/properties/94633920",
+      "blurb": "ground floor shower room and upstairs bathroom",
+      "tr": "There’s a shower downstairs, so muddy football boots don’t have to do the grand staircase tour.",
+      "src": "MGY",
+      "url": "https://mgy.co.uk/properties/4-bedroom-house-on-george-street-barry-cf63-422ad974-dc79-4674-a7c6-c9dd8258a49d/",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "170575409",
-      "img": "img/uk/2026-12-11-170575409.jpg",
-      "title": "15 bed detached house",
-      "area": "Park Royal, London",
+      "id": "direct-408a184a5c93c879",
+      "img": "img/uk/2026-12-11-direct-408a184a5c93c879-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-11-direct-408a184a5c93c879-gallery-1.jpg",
+        "img/uk/2026-12-11-direct-408a184a5c93c879-gallery-2.jpg",
+        "img/uk/2026-12-11-direct-408a184a5c93c879-gallery-3.jpg"
+      ],
+      "title": "8 bed Georgian townhouse",
+      "area": "The Circus, Bath",
       "facts": [
-        "3,800 sq ft",
-        "15 bed",
-        "9 bath"
+        "6,415 sq ft",
+        "8 bed",
+        "Wine cellar"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 2700000,
+      "ask": 2500000,
       "mat": "cream",
       "door": "#4A2C5A",
-      "blurb": "three four-bedroom flats and one three-bedroom flat",
-      "tr": "Four flats under one roof. The real investment opportunity is a label maker for the doorbells.",
-      "src": "Winkworth, Ealing & Acton",
-      "url": "https://www.rightmove.co.uk/properties/170575409",
+      "blurb": "original inlaid mahogany handrail",
+      "tr": "The staircase has an inlaid mahogany handrail. Even going upstairs feels like you should be wearing a waistcoat.",
+      "src": "Carter Jonas",
+      "url": "https://www.carterjonas.co.uk/house/for-sale/bath/bth240254",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "96175479",
-      "img": "img/uk/2026-12-11-96175479.jpg",
-      "title": "4 bed detached house",
-      "area": "Charfield, Cotswolds",
+      "id": "direct-af4568203e6a430e",
+      "img": "img/uk/2026-12-11-direct-af4568203e6a430e-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-11-direct-af4568203e6a430e-gallery-1.jpg",
+        "img/uk/2026-12-11-direct-af4568203e6a430e-gallery-2.jpg",
+        "img/uk/2026-12-11-direct-af4568203e6a430e-gallery-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Dunmurry, County Antrim",
       "facts": [
-        "1,239 sq ft",
-        "4 bed",
-        "2 bath"
+        "3 bed",
+        "2 receptions",
+        "Detached garage"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 465000,
+      "ask": 249950,
       "mat": "white",
       "door": "#EFEDE6",
-      "blurb": "a bioethanol log burner creating a cosy focal point",
-      "tr": "A log burner without the log pile. Nobody gets sent outside in slippers to fetch another one.",
-      "src": "Milburys, Wotton-Under-Edge",
-      "url": "https://www.rightmove.co.uk/properties/96175479",
+      "blurb": "rear garden backing onto mature trees",
+      "tr": "The back neighbours are trees. They’re excellent at minding their own business.",
+      "src": "Templeton Robinson",
+      "url": "https://www.templetonrobinson.com/property/dunmurry/trlistrl39965/30-glenariff-drive/",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "92497884",
-      "img": "img/uk/2026-12-11-92497884.jpg",
-      "title": "3 bed terraced house",
-      "area": "Penge, London",
+      "id": "direct-092885689fc32c6e",
+      "img": "img/uk/2026-12-11-direct-092885689fc32c6e-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-11-direct-092885689fc32c6e-gallery-1.jpg",
+        "img/uk/2026-12-11-direct-092885689fc32c6e-gallery-2.jpg",
+        "img/uk/2026-12-11-direct-092885689fc32c6e-gallery-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Orangefield, Belfast",
       "facts": [
-        "1,065 sq ft",
         "3 bed",
-        "1 bath"
+        "2 receptions",
+        "Deck"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 500000,
+      "ask": 255000,
       "mat": "newred",
       "door": "#B03A2E",
-      "blurb": "Beautifully Presented Victorian Terraced Home",
-      "tr": "Victorian terrace: kerb appeal from the 1800s, right up until the wheelie bins come out.",
-      "src": "Winkworth, Crystal Palace",
-      "url": "https://www.rightmove.co.uk/properties/92497884",
+      "blurb": "double doors to deck area",
+      "tr": "Double doors onto the deck. Carrying the barbecue plates out no longer requires a sideways shuffle.",
+      "src": "Templeton Robinson",
+      "url": "https://www.templetonrobinson.com/property/orangefield/tretre103680/71-sandhill-park/",
       "copyStyle": "bespoke-v1"
     }
   ]

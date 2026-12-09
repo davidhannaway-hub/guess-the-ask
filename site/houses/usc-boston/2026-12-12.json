@@ -1,0 +1,205 @@
+{
+  "country": "usc-boston",
+  "date": "2026-12-12",
+  "day": 27,
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "bos-cp-2kgc60",
+      "img": "img/usc-boston/2026-12-12-bos-cp-2kgc60-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-12-bos-cp-2kgc60-1.jpg",
+        "img/usc-boston/2026-12-12-bos-cp-2kgc60-2.jpg",
+        "img/usc-boston/2026-12-12-bos-cp-2kgc60-3.jpg"
+      ],
+      "title": "1 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "East Boston",
+      "area": "East Boston, Boston, MA",
+      "facts": [
+        "641 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 529000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "video intercom with facial recognition",
+      "tr": "The video intercom can recognize faces. At least one thing in the building knows who you are before you’ve had coffee.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/28-Geneva-St-Unit-203-Boston-MA-02128/2KGC60_pid/"
+    },
+    {
+      "id": "bos-mls-73606505",
+      "img": "img/usc-boston/2026-12-12-bos-mls-73606505-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-12-bos-mls-73606505-1.jpg",
+        "img/usc-boston/2026-12-12-bos-mls-73606505-2.jpg",
+        "img/usc-boston/2026-12-12-bos-mls-73606505-3.jpg"
+      ],
+      "title": "3 bed detached house",
+      "propertyType": "house",
+      "neighborhood": "Roslindale",
+      "area": "Roslindale, Boston, MA",
+      "facts": [
+        "1,300 sq ft",
+        "3 bed",
+        "1.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 620000,
+      "mat": "sidingBlue",
+      "door": "#6E3434",
+      "blurb": "front-to-back living room with its brick fireplace",
+      "tr": "The living room runs from front to back. Nobody gets to claim there wasn’t room for a second couch.",
+      "copyStyle": "bespoke-v1",
+      "src": "Coldwell Banker Realty",
+      "url": "https://www.coldwellbanker.com/ma/boston/65-fawndale-rd/lid-P00800000HLNcu5TsjwTZKaYOcVzCQWRH5E0P4nM"
+    },
+    {
+      "id": "bos-cp-1z4n8f",
+      "img": "img/usc-boston/2026-12-12-bos-cp-1z4n8f-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-12-bos-cp-1z4n8f-1.jpg",
+        "img/usc-boston/2026-12-12-bos-cp-1z4n8f-2.jpg",
+        "img/usc-boston/2026-12-12-bos-cp-1z4n8f-3.jpg"
+      ],
+      "title": "Studio condo",
+      "propertyType": "condo",
+      "neighborhood": "Back Bay",
+      "area": "Back Bay, Boston, MA",
+      "facts": [
+        "410 sq ft",
+        "Studio",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 619000,
+      "mat": "sidingSage",
+      "door": "#34576A",
+      "blurb": "The loft offers creative space for sleeping or lounge area",
+      "tr": "You can sleep in the loft. Getting up for a midnight snack is technically a climbing sport.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/364-Marlborough-St-Unit-1-Boston-MA-02115/1Z4N8F_pid/"
+    },
+    {
+      "id": "bos-cp-1zg7bm",
+      "img": "img/usc-boston/2026-12-12-bos-cp-1zg7bm-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-12-bos-cp-1zg7bm-1.jpg",
+        "img/usc-boston/2026-12-12-bos-cp-1zg7bm-2.jpg",
+        "img/usc-boston/2026-12-12-bos-cp-1zg7bm-3.jpg"
+      ],
+      "title": "2 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Brighton",
+      "area": "Brighton, Boston, MA",
+      "facts": [
+        "1,062 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 969000,
+      "mat": "sidingYellow",
+      "door": "#335746",
+      "blurb": "A private balcony with turf flooring",
+      "tr": "The private balcony has grass you don’t have to mow. Finally, a lawn with a sensible workload.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/163-165-Chestnut-Hill-Ave-Unit-PH5-Boston-MA-02135/1ZG7BM_pid/"
+    },
+    {
+      "id": "bos-cp-2ajqzq",
+      "img": "img/usc-boston/2026-12-12-bos-cp-2ajqzq-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-12-bos-cp-2ajqzq-1.jpg",
+        "img/usc-boston/2026-12-12-bos-cp-2ajqzq-2.jpg",
+        "img/usc-boston/2026-12-12-bos-cp-2ajqzq-3.jpg"
+      ],
+      "title": "2 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Dorchester",
+      "area": "Dorchester, Boston, MA",
+      "facts": [
+        "1,605 sq ft",
+        "2 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1199000,
+      "mat": "sidingGray",
+      "door": "#2F4F4F",
+      "blurb": "a dedicated office with a closet",
+      "tr": "The home office has a closet. When the video call starts, your laundry has somewhere to hide.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/37-Pearl-St-Unit-6-Boston-MA-02125/2AJQZQ_pid/"
+    },
+    {
+      "id": "bos-cp-1zogp4",
+      "img": "img/usc-boston/2026-12-12-bos-cp-1zogp4-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-12-bos-cp-1zogp4-1.jpg",
+        "img/usc-boston/2026-12-12-bos-cp-1zogp4-2.jpg",
+        "img/usc-boston/2026-12-12-bos-cp-1zogp4-3.jpg"
+      ],
+      "title": "5 bed three-family home",
+      "propertyType": "multi-family",
+      "neighborhood": "Charlestown",
+      "area": "Charlestown, Boston, MA",
+      "facts": [
+        "2,413 sq ft",
+        "5 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1399000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "separately metered utilities for each unit",
+      "tr": "Three apartments, three utility meters. Nobody has to draft a group text about who left the AC on.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/25-Allston-St-Boston-MA-02129/1ZOGP4_pid/"
+    },
+    {
+      "id": "bos-mls-73573491",
+      "img": "img/usc-boston/2026-12-12-bos-mls-73573491-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-12-bos-mls-73573491-1.jpg",
+        "img/usc-boston/2026-12-12-bos-mls-73573491-2.jpg",
+        "img/usc-boston/2026-12-12-bos-mls-73573491-3.jpg"
+      ],
+      "title": "6 bed townhouse",
+      "propertyType": "townhouse",
+      "neighborhood": "Beacon Hill",
+      "area": "Beacon Hill, Boston, MA",
+      "facts": [
+        "6,106 sq ft",
+        "6 bed",
+        "6 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 5950000,
+      "mat": "sidingBlue",
+      "door": "#85392B",
+      "blurb": "a bespoke custom range hood that anchors the space",
+      "tr": "The range hood was custom-made. Yes, even the thing that deals with burnt toast has a designer.",
+      "copyStyle": "bespoke-v1",
+      "src": "Coldwell Banker Realty",
+      "url": "https://www.coldwellbanker.com/ma/boston/1-w-hill-pl/lid-P00800000HGz8QoRTiGxUUr3vEpq5BcL9Lrdgpsj"
+    }
+  ]
+}

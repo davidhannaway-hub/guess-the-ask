@@ -3,154 +3,202 @@
   "date": "2026-12-10",
   "day": 25,
   "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
   "houses": [
     {
-      "id": "8530079685",
-      "img": "img/usc-chicago/2026-12-10-8530079685.jpg",
-      "title": "3 bed house",
-      "area": "Portage Park, Chicago, IL",
-      "facts": [
-        "2,262 sq ft",
-        "3 bed",
-        "2 bath"
+      "id": "chi-cp-1whl0x",
+      "img": "img/usc-chicago/2026-12-10-chi-cp-1whl0x-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-10-chi-cp-1whl0x-1.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1whl0x-2.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1whl0x-3.jpg"
       ],
-      "ber": "",
-      "el": "",
-      "ask": 569000,
-      "mat": "sidingWhite",
-      "door": "#1B3A5C",
-      "blurb": "An extra wide lot, sun-filled gathering spaces, and a backyard made for entertaining, this 3 BED | 2 Bath home pairs vintage charm with modern…",
-      "tr": "An extra-wide lot and a backyard built for company. The person grilling might finally get a seat.",
-      "src": "Keller Williams ONEChicago",
-      "url": "https://www.realtor.com/realestateandhomes-detail/5843-W-Patterson-Ave_Chicago_IL_60634_M85300-79685",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "8708883420",
-      "img": "img/usc-chicago/2026-12-10-8708883420.jpg",
-      "title": "3 bed house",
-      "area": "Far Southwest Side, Chicago, IL",
-      "facts": [
-        "1,812 sq ft",
-        "3 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 579000,
-      "mat": "sidingBlue",
-      "door": "#8C1C13",
-      "blurb": "Welcome to this exceptionally refurbished residence in the heart of North Beverly.",
-      "tr": "The place has already been refurbished. Your first weekend project can be figuring out where the couch goes.",
-      "src": "FITZGERALD REAL ESTATE INC.",
-      "url": "https://www.realtor.com/realestateandhomes-detail/9412-S-Hoyne-Ave_Chicago_IL_60643_M87088-83420",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "7810132277",
-      "img": "img/usc-chicago/2026-12-10-7810132277.jpg",
-      "title": "1 bed condo",
-      "area": "Portage Park, Chicago, IL",
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "East Rogers Park, Chicago, IL",
+      "neighborhood": "East Rogers Park",
+      "ask": 209000,
       "facts": [
         "900 sq ft",
-        "1 bed",
-        "1 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 214700,
-      "mat": "sidingSage",
-      "door": "#1F2A2E",
-      "blurb": "",
-      "tr": "Nine hundred square feet with one bedroom. You can have people over without making the bed the main seating area.",
-      "src": "Circle One Realty",
-      "url": "https://www.realtor.com/realestateandhomes-detail/5332-W-Windsor-Ave-Apt-2F_Chicago_IL_60630_M78101-32277",
-      "copyStyle": "bespoke-v1",
-      "propertyType": "condo"
-    },
-    {
-      "id": "8749767366",
-      "img": "img/usc-chicago/2026-12-10-8749767366.jpg",
-      "title": "4 bed house",
-      "area": "Bridgeport, Chicago, IL",
-      "facts": [
-        "4,300 sq ft",
-        "4 bed",
-        "4 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 928000,
-      "mat": "sidingYellow",
-      "door": "#4A2C5A",
-      "blurb": "A truly one-of-a-kind opportunity to own a beautifully remodeled, all-brick two-story home situated on an oversized 50' x 125' double lot on a…",
-      "tr": "A brick house on a double lot. The backyard cookout can have a separate department for lawn chairs.",
-      "src": "Century 21 Realty Associates",
-      "url": "https://www.realtor.com/realestateandhomes-detail/3017-S-Canal-St_Chicago_IL_60616_M87497-67366",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "7091139997",
-      "img": "img/usc-chicago/2026-12-10-7091139997.jpg",
-      "title": "3 bed house",
-      "area": "Northwest Side, Chicago, IL",
-      "facts": [
-        "2,200 sq ft",
-        "3 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 449900,
-      "mat": "sidingGray",
-      "door": "#5B3A2E",
-      "blurb": "Rare find and first time in the market in 40 years, second owner.",
-      "tr": "Only two owners, and this one held on for 40 years. Whoever buys it should probably like settling in.",
-      "src": "eXp Realty, LLC",
-      "url": "https://www.realtor.com/realestateandhomes-detail/5210-W-Dakin-St_Chicago_IL_60641_M70911-39997",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "8977382793",
-      "img": "img/usc-chicago/2026-12-10-8977382793.jpg",
-      "title": "2 bed house",
-      "area": "Portage Park, Chicago, IL",
-      "facts": [
-        "933 sq ft",
         "2 bed",
         "1 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 379000,
       "mat": "sidingWhite",
-      "door": "#2E6B4E",
-      "blurb": "1950's brick bungalow in desirable Portage Park!",
-      "tr": "A 1950s brick bungalow. That’s the kind of exterior that doesn’t care what color the internet is painting houses this year.",
-      "src": "@properties Evanston",
-      "url": "https://www.realtor.com/realestateandhomes-detail/4831-W-Berenice-Ave_Chicago_IL_60641_M89773-82793",
-      "copyStyle": "bespoke-v1",
-      "propertyType": "house"
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1645-W-Farwell-Ave-Unit-3B-Chicago-IL-60626/1WHL0X_pid/",
+      "src": "Compass",
+      "blurb": "in-unit laundry",
+      "tr": "The washer’s in the unit. You can wash one sock without making it a trip.",
+      "copyStyle": "bespoke-v1"
     },
     {
-      "id": "7259711342",
-      "img": "img/usc-chicago/2026-12-10-7259711342.jpg",
-      "title": "3 bed house",
-      "area": "Far Southwest Side, Chicago, IL",
+      "id": "chi-cp-1x5n0b",
+      "img": "img/usc-chicago/2026-12-10-chi-cp-1x5n0b-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-10-chi-cp-1x5n0b-1.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1x5n0b-2.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1x5n0b-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "5-bed house",
+      "area": "New City, Chicago, IL",
+      "neighborhood": "New City",
+      "ask": 349000,
       "facts": [
-        "1,632 sq ft",
+        "1,800 sq ft",
+        "5 bed",
+        "2 bath",
+        "Detached garage"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/853-W-51st-St-Chicago-IL-60609/1X5N0B_pid/",
+      "src": "Compass",
+      "blurb": "",
+      "tr": "Five bedrooms and a detached garage. There’s still somewhere to go when the whole house is full.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1vpkvp",
+      "img": "img/usc-chicago/2026-12-10-chi-cp-1vpkvp-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-10-chi-cp-1vpkvp-1.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1vpkvp-2.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1vpkvp-3.jpg"
+      ],
+      "propertyType": "townhouse",
+      "title": "3-bed townhouse",
+      "area": "Hyde Park, Chicago, IL",
+      "neighborhood": "Hyde Park",
+      "ask": 489000,
+      "facts": [
+        "1,700 sq ft",
         "3 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/5218-S-Berkeley-Ave-Unit-D-Chicago-IL-60615/1VPKVP_pid/",
+      "src": "Compass",
+      "blurb": "four-level townhome",
+      "tr": "Four floors. You’ll go back for your charger once, and after that you’ll buy another charger.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1w6a8m",
+      "img": "img/usc-chicago/2026-12-10-chi-cp-1w6a8m-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-10-chi-cp-1w6a8m-1.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1w6a8m-2.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1w6a8m-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "1-bed loft",
+      "area": "West Town, Chicago, IL",
+      "neighborhood": "West Town",
+      "ask": 375000,
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "Separate den"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/525-N-Ada-St-Unit-35-Chicago-IL-60642/1W6A8M_pid/",
+      "src": "Compass",
+      "blurb": "14-foot timber ceilings",
+      "tr": "The ceilings are 14 feet high. You can put the Christmas tree in without taking the top off it.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1xsw84",
+      "img": "img/usc-chicago/2026-12-10-chi-cp-1xsw84-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-10-chi-cp-1xsw84-1.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1xsw84-2.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1xsw84-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Two-flat",
+      "area": "East Humboldt Park, Chicago, IL",
+      "neighborhood": "East Humboldt Park",
+      "ask": 699500,
+      "facts": [
+        "4 bed total",
         "3 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 350000,
-      "mat": "sidingBlue",
-      "door": "#1B3A5C",
-      "blurb": "Spacious 4-bedroom, 2.5-bath Beverly home situated on over a quarter-acre lot.",
-      "tr": "Over a quarter-acre. You’re allowed to love the yard and still start shopping for a mower with a seat.",
-      "src": "HOMETRADE REALTY LLC",
-      "url": "https://www.realtor.com/realestateandhomes-detail/1700-W-103rd-St_Chicago_IL_60643_M72597-11342",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/2532-W-Haddon-Ave-Chicago-IL-60622/1XSW84_pid/",
+      "src": "Compass",
+      "blurb": "front patio & awesome back yard",
+      "tr": "Coffee out front, dinner out back. You can move twice a day without packing a box.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1vzw97",
+      "img": "img/usc-chicago/2026-12-10-chi-cp-1vzw97-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-10-chi-cp-1vzw97-1.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1vzw97-2.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1vzw97-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed penthouse condo",
+      "area": "Wrightwood Neighbors, Chicago, IL",
+      "neighborhood": "Wrightwood Neighbors",
+      "ask": 695000,
+      "facts": [
+        "1,250 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/2700-N-Halsted-St-Unit-PH5-Chicago-IL-60614/1VZW97_pid/",
+      "src": "Compass",
+      "blurb": "Two heated garage parking spaces",
+      "tr": "Both cars get heated parking. The one parked on the street isn’t getting invited to Christmas.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1y36sf",
+      "img": "img/usc-chicago/2026-12-10-chi-cp-1y36sf-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-10-chi-cp-1y36sf-1.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1y36sf-2.jpg",
+        "img/usc-chicago/2026-12-10-chi-cp-1y36sf-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "6-bed house",
+      "area": "Smith Park, Chicago, IL",
+      "neighborhood": "Smith Park",
+      "ask": 2199000,
+      "facts": [
+        "4,000 sq ft",
+        "6 bed",
+        "3.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/2522-W-Huron-St-Chicago-IL-60612/1Y36SF_pid/",
+      "src": "Compass",
+      "blurb": "a 2 car masonry garage with roofdeck and outdoor fireplace",
+      "tr": "The garage has an outdoor fireplace on its roof. The cars downstairs have no idea how nice they’ve got it.",
       "copyStyle": "bespoke-v1"
     }
   ]
