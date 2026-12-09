@@ -1,0 +1,201 @@
+{
+  "country": "usc-nyc",
+  "date": "2026-12-12",
+  "day": 27,
+  "v": 3,
+  "houses": [
+    {
+      "id": "nyc-cp-20nn4h",
+      "area": "Tudor City, Manhattan, NY",
+      "neighborhood": "Tudor City",
+      "ask": 350000,
+      "title": "Studio co-op",
+      "propertyType": "co-op",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/5-Tudor-City-Pl-Unit-818-Manhattan-NY-10017/20NN4H_pid/",
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "img": "img/usc-nyc/2026-12-12-nyc-cp-20nn4h-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-12-nyc-cp-20nn4h-1.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-20nn4h-2.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-20nn4h-3.jpg"
+      ],
+      "facts": [
+        "Studio",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "blurb": "two burner cooktop",
+      "tr": "Two burners. Dinner parties are officially a staggered-seating operation.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20ob8p",
+      "area": "Great Kills, Staten Island, NY",
+      "neighborhood": "Great Kills",
+      "ask": 800000,
+      "title": "3 bed detached Colonial",
+      "propertyType": "house",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/81-David-St-Staten-Island-NY-10308/20OB8P_pid/",
+      "mat": "sidingBlue",
+      "door": "#6E3434",
+      "img": "img/usc-nyc/2026-12-12-nyc-cp-20ob8p-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-12-nyc-cp-20ob8p-1.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-20ob8p-2.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-20ob8p-3.jpg"
+      ],
+      "facts": [
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "blurb": "A pull-down attic provides additional storage space.",
+      "tr": "Pull-down attic stairs: a great way to turn “where should we put it?” into next year’s problem.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-2kydg3",
+      "area": "Jackson Heights, Queens, NY",
+      "neighborhood": "Jackson Heights",
+      "ask": 249000,
+      "title": "1 bed co-op",
+      "propertyType": "co-op",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/34-10-94th-St-Unit-2F-Queens-NY-11372/2KYDG3_pid/",
+      "mat": "sidingSage",
+      "door": "#34576A",
+      "img": "img/usc-nyc/2026-12-12-nyc-cp-2kydg3-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-12-nyc-cp-2kydg3-1.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-2kydg3-2.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-2kydg3-3.jpg"
+      ],
+      "facts": [
+        "600 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "blurb": "a full gym for just $10 a month",
+      "tr": "The gym’s ten bucks a month. At that price, you’ll have to come up with a different reason not to go.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20f2jg",
+      "area": "Bay Ridge, Brooklyn, NY",
+      "neighborhood": "Bay Ridge",
+      "ask": 1200000,
+      "title": "Two-family home",
+      "propertyType": "multi-family",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/13-70th-St-Brooklyn-NY-11209/20F2JG_pid/",
+      "mat": "sidingYellow",
+      "door": "#335746",
+      "img": "img/usc-nyc/2026-12-12-nyc-cp-20f2jg-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-12-nyc-cp-20f2jg-1.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-20f2jg-2.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-20f2jg-3.jpg"
+      ],
+      "facts": [
+        "1,606 sq ft",
+        "2 units",
+        "2 full baths"
+      ],
+      "ber": "",
+      "el": "",
+      "blurb": "a two-zone sprinkler system",
+      "tr": "Even the lawn has zones. You can water the lilacs without giving the whole backyard a shower.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20ndz0",
+      "area": "City Island, Bronx, NY",
+      "neighborhood": "City Island",
+      "ask": 575000,
+      "title": "1 bed condo",
+      "propertyType": "condo",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/190-Schofield-St-Unit-3A-Bronx-NY-10464/20NDZ0_pid/",
+      "mat": "sidingGray",
+      "door": "#2F4F4F",
+      "img": "img/usc-nyc/2026-12-12-nyc-cp-20ndz0-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-12-nyc-cp-20ndz0-1.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-20ndz0-2.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-20ndz0-3.jpg"
+      ],
+      "facts": [
+        "1,056 sq ft",
+        "1 bed",
+        "1.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "blurb": "a massive 17’ balcony overlooking the pool and harbor",
+      "tr": "A 17-foot bedroom balcony over the harbor. The coffee can go outside before you’ve found your shoes.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20k8c8",
+      "area": "Pelham Gardens, Bronx, NY",
+      "neighborhood": "Pelham Gardens",
+      "ask": 1199998,
+      "title": "5 bed house",
+      "propertyType": "house",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/2330-Gunther-Ave-Bronx-NY-10469/20K8C8_pid/",
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "img": "img/usc-nyc/2026-12-12-nyc-cp-20k8c8-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-12-nyc-cp-20k8c8-1.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-20k8c8-2.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-20k8c8-3.jpg"
+      ],
+      "facts": [
+        "5 bed"
+      ],
+      "ber": "",
+      "el": "",
+      "blurb": "heated bathroom floors",
+      "tr": "The bathroom floor is heated. The slippers can finally take a day off.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-207i93",
+      "area": "Ridgewood, Queens, NY",
+      "neighborhood": "Ridgewood",
+      "ask": 2300000,
+      "title": "Two-family brick rowhouse",
+      "propertyType": "multi-family",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/59-17-Palmetto-St-Queens-NY-11385/207I93_pid/",
+      "mat": "sidingBlue",
+      "door": "#85392B",
+      "img": "img/usc-nyc/2026-12-12-nyc-cp-207i93-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-12-nyc-cp-207i93-1.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-207i93-2.jpg",
+        "img/usc-nyc/2026-12-12-nyc-cp-207i93-3.jpg"
+      ],
+      "facts": [
+        "3,300 sq ft",
+        "6 beds total",
+        "4.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "blurb": "A dramatic center island spanning more than ten feet",
+      "tr": "A kitchen island more than ten feet long. You can host dinner and still be out of earshot at the other end.",
+      "copyStyle": "bespoke-v1"
+    }
+  ],
+  "editorialRelease": "reviewed-us-city-v1"
+}
