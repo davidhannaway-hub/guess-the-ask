@@ -1,6 +1,6 @@
 // Extraordinary: keeps a bank of luxury houses (data/extraordinary-bank.json), tops it up from
 // Apify (parseforge/luxuryestate-scraper) when fewer than 49 are unused, and always keeps at least
-// 7 days of 7 houses scheduled ahead in site/xtra/days.json. Quips come from data/extraordinary-quips.json.
+// 7 days of 7 houses scheduled ahead in site/xtra/days.json. Property-specific quips are added to the dated rounds after review.
 // Usage: APIFY_TOKEN=... node scripts/extraordinary.mjs [--no-refill]
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -93,7 +93,6 @@ async function refill(bank, need) {
 }
 
 const bank = (await J('data/extraordinary-bank.json', { houses: [] })).houses;
-const Q = (await J('data/extraordinary-quips.json', { quips: [] })).quips;
 const doc = await J('site/xtra/days.json', { days: {} });
 const days = doc.days;
 const today = dublinToday();
@@ -110,8 +109,7 @@ while (new Date(last()) < new Date(addDays(today, AHEAD))) {
   if (pool.length < PER_DAY) { log(`bank short: ${pool.length} unused, cannot fill ${d}`); break; }
   // varied day: spread asks, then shuffle order by hash
   const today7 = pool.slice(0, PER_DAY).map(h => ({ ...h }));
-  const qs = [...Q].sort((a, b) => hash(a + d) - hash(b + d));
-  today7.forEach((h, i) => { h.quip = h.quip || qs[i % qs.length]; h.tease = h.tease || `A ${h.facts.split(' · ')[0]} home in ${h.place}. Discretion not included.`; });
+  today7.forEach(h => { h.quip = h.copyStyle === 'bespoke-v1' ? h.quip : ''; h.tease = h.tease || `A ${h.facts.split(' · ')[0]} home in ${h.place}. Discretion not included.`; });
   days[d] = today7;
   log(`scheduled ${d}`);
 }

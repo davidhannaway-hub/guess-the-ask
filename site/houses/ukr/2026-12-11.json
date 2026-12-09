@@ -1,177 +1,184 @@
 {
- "country": "ukr",
- "date": "2026-12-11",
- "day": 27,
- "v": 3,
- "houses": [
-  {
-   "id": "96139011",
-   "img": "img/ukr/2026-12-11-96139011.jpg",
-   "imgs": [
-    "img/ukr/2026-12-11-96139011.jpg",
-    "img/ukr/2026-12-11-96139011-2.jpg",
-    "img/ukr/2026-12-11-96139011-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Ordsall, Manchester",
-   "facts": [
-    "716 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 1595,
-   "mat": "red",
-   "door": "#EFEDE6",
-   "blurb": "For non-Housing Act agreements, including company lets, notice provisions will be as set out in the relevant tenancy agreement. • Flexible space…",
-   "tr": "There's a gym. It's one treadmill.",
-   "src": "Allsop, Cenza",
-   "url": "https://www.rightmove.co.uk/properties/96139011"
-  },
-  {
-   "id": "95353347",
-   "img": "img/ukr/2026-12-11-95353347.jpg",
-   "imgs": [
-    "img/ukr/2026-12-11-95353347.jpg",
-    "img/ukr/2026-12-11-95353347-2.jpg",
-    "img/ukr/2026-12-11-95353347-3.jpg"
-   ],
-   "title": "3 bed terraced house",
-   "area": "Kensington W8",
-   "facts": [
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 6959,
-   "mat": "newred",
-   "door": "#D4A017",
-   "blurb": "The house is set over three floors with a modern open plan kitchen and modern bathrooms.",
-   "tr": "Superb location. The house is just there.",
-   "src": "Chase Apartments, London",
-   "url": "https://www.rightmove.co.uk/properties/95353347"
-  },
-  {
-   "id": "96270537",
-   "img": "img/ukr/2026-12-11-96270537.jpg",
-   "imgs": [
-    "img/ukr/2026-12-11-96270537.jpg",
-    "img/ukr/2026-12-11-96270537-2.jpg",
-    "img/ukr/2026-12-11-96270537-3.jpg"
-   ],
-   "title": "7 bed apartment",
-   "area": "Spike Island, Bristol",
-   "facts": [
-    "7 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 5775,
-   "mat": "mixed",
-   "door": "#1B3A5C",
-   "blurb": "It features seven fully furnished bedrooms, two bathrooms, and comes equipped with white goods for easy living.",
-   "tr": "The garage has never seen a car.",
-   "src": "Hopewell, Bristol",
-   "url": "https://www.rightmove.co.uk/properties/96270537"
-  },
-  {
-   "id": "95954580",
-   "img": "img/ukr/2026-12-11-95954580.jpg",
-   "imgs": [
-    "img/ukr/2026-12-11-95954580.jpg",
-    "img/ukr/2026-12-11-95954580-2.jpg",
-    "img/ukr/2026-12-11-95954580-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Colindale, London",
-   "facts": [
-    "775 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 2605,
-   "mat": "red",
-   "door": "#5B3A2E",
-   "blurb": "The design-led amenities complimentary to residents are now open at The Draper, including a gym, co-working lounge, and on-site café.",
-   "tr": "Residents' lounge: a beanbag and a TV nobody can switch on.",
-   "src": "Way of Life - The Draper, The Draper",
-   "url": "https://www.rightmove.co.uk/properties/95954580"
-  },
-  {
-   "id": "96097554",
-   "img": "img/ukr/2026-12-11-96097554.jpg",
-   "imgs": [
-    "img/ukr/2026-12-11-96097554.jpg",
-    "img/ukr/2026-12-11-96097554-2.jpg",
-    "img/ukr/2026-12-11-96097554-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Erdington, Birmingham",
-   "facts": [
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 895,
-   "mat": "cream",
-   "door": "#EFEDE6",
-   "blurb": "To let – a two bedroom semi-detached flat in Birmingham's B23 area, offering practical accommodation above local shops with everyday amenities on…",
-   "tr": "The bathroom has been \"recently upgraded\". With a new shower curtain.",
-   "src": "Oakton Estates, Birmingham",
-   "url": "https://www.rightmove.co.uk/properties/96097554"
-  },
-  {
-   "id": "95916051",
-   "img": "img/ukr/2026-12-11-95916051.jpg",
-   "imgs": [
-    "img/ukr/2026-12-11-95916051.jpg",
-    "img/ukr/2026-12-11-95916051-2.jpg",
-    "img/ukr/2026-12-11-95916051-3.jpg"
-   ],
-   "title": "1 bed apartment",
-   "area": "Lovell Park, Leeds",
-   "facts": [
-    "1 bed"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 895,
-   "mat": "white",
-   "door": "#2E6B4E",
-   "blurb": "Open Plan Living: The contemporary design includes a built-in kitchen seamlessly integrated into the living area, creating a perfect space for…",
-   "tr": "Floor-to-ceiling windows. Floor-to-ceiling heating bills.",
-   "src": "William H. Brown Lettings, Headingley",
-   "url": "https://www.rightmove.co.uk/properties/95916051"
-  },
-  {
-   "id": "95859057",
-   "img": "img/ukr/2026-12-11-95859057.jpg",
-   "imgs": [
-    "img/ukr/2026-12-11-95859057.jpg",
-    "img/ukr/2026-12-11-95859057-2.jpg",
-    "img/ukr/2026-12-11-95859057-3.jpg"
-   ],
-   "title": "4 bed apartment",
-   "area": "Tollcross, Edinburgh",
-   "facts": [
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 3285,
-   "mat": "newred",
-   "door": "#2E6B4E",
-   "blurb": "A four-bedroom furnished HMO flat set over two floors and offering well-proportioned accommodation throughout.",
-   "tr": "Plenty of parking on the street. Everybody else thinks so too.",
-   "src": "DJ Alexander, Edinburgh",
-   "url": "https://www.rightmove.co.uk/properties/95859057"
-  }
- ]
+  "country": "ukr",
+  "date": "2026-12-11",
+  "day": 27,
+  "v": 3,
+  "houses": [
+    {
+      "id": "96139011",
+      "img": "img/ukr/2026-12-11-96139011.jpg",
+      "imgs": [
+        "img/ukr/2026-12-11-96139011.jpg",
+        "img/ukr/2026-12-11-96139011-2.jpg",
+        "img/ukr/2026-12-11-96139011-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Ordsall, Manchester",
+      "facts": [
+        "716 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 1595,
+      "mat": "red",
+      "door": "#EFEDE6",
+      "blurb": "dual views of the city skyline and surrounding areas",
+      "tr": "Two Manchester views. Switch windows when you’ve run out of opinions about the first one.",
+      "src": "Allsop, Cenza",
+      "url": "https://www.rightmove.co.uk/properties/96139011",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "95353347",
+      "img": "img/ukr/2026-12-11-95353347.jpg",
+      "imgs": [
+        "img/ukr/2026-12-11-95353347.jpg",
+        "img/ukr/2026-12-11-95353347-2.jpg",
+        "img/ukr/2026-12-11-95353347-3.jpg"
+      ],
+      "title": "3 bed terraced house",
+      "area": "Kensington W8",
+      "facts": [
+        "3 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 6959,
+      "mat": "newred",
+      "door": "#D4A017",
+      "blurb": "set over three floors",
+      "tr": "The Kensington kitchen’s open-plan, but the rest takes three floors. Shouting ‘dinner’ might need a relay.",
+      "src": "Chase Apartments, London",
+      "url": "https://www.rightmove.co.uk/properties/95353347",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96270537",
+      "img": "img/ukr/2026-12-11-96270537.jpg",
+      "imgs": [
+        "img/ukr/2026-12-11-96270537.jpg",
+        "img/ukr/2026-12-11-96270537-2.jpg",
+        "img/ukr/2026-12-11-96270537-3.jpg"
+      ],
+      "title": "7 bed apartment",
+      "area": "Spike Island, Bristol",
+      "facts": [
+        "7 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 5775,
+      "mat": "mixed",
+      "door": "#1B3A5C",
+      "blurb": "seven fully furnished bedrooms, two bathrooms",
+      "tr": "Seven furnished bedrooms, two bathrooms. In this Bristol flat, the person who invents a shower rota becomes head of state.",
+      "src": "Hopewell, Bristol",
+      "url": "https://www.rightmove.co.uk/properties/96270537",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "95954580",
+      "img": "img/ukr/2026-12-11-95954580.jpg",
+      "imgs": [
+        "img/ukr/2026-12-11-95954580.jpg",
+        "img/ukr/2026-12-11-95954580-2.jpg",
+        "img/ukr/2026-12-11-95954580-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Colindale, London",
+      "facts": [
+        "775 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 2605,
+      "mat": "red",
+      "door": "#5B3A2E",
+      "blurb": "a gym, co-working lounge, and on-site café",
+      "tr": "Colindale’s gym, office and café are all in the building. Leaving for work is mostly a change of shoes.",
+      "src": "Way of Life - The Draper, The Draper",
+      "url": "https://www.rightmove.co.uk/properties/95954580",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96097554",
+      "img": "img/ukr/2026-12-11-96097554.jpg",
+      "imgs": [
+        "img/ukr/2026-12-11-96097554.jpg",
+        "img/ukr/2026-12-11-96097554-2.jpg",
+        "img/ukr/2026-12-11-96097554-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Erdington, Birmingham",
+      "facts": [
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 895,
+      "mat": "cream",
+      "door": "#EFEDE6",
+      "blurb": "practical accommodation above local shops",
+      "tr": "Living above the shops in Erdington: going out for milk counts as taking the stairs.",
+      "src": "Oakton Estates, Birmingham",
+      "url": "https://www.rightmove.co.uk/properties/96097554",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "95916051",
+      "img": "img/ukr/2026-12-11-95916051.jpg",
+      "imgs": [
+        "img/ukr/2026-12-11-95916051.jpg",
+        "img/ukr/2026-12-11-95916051-2.jpg",
+        "img/ukr/2026-12-11-95916051-3.jpg"
+      ],
+      "title": "1 bed apartment",
+      "area": "Lovell Park, Leeds",
+      "facts": [
+        "1 bed"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 895,
+      "mat": "white",
+      "door": "#2E6B4E",
+      "blurb": "a built-in kitchen seamlessly integrated into the living area",
+      "tr": "The Leeds kitchen is part of the living room. Guests can now watch you discover the recipe needs another pan.",
+      "src": "William H. Brown Lettings, Headingley",
+      "url": "https://www.rightmove.co.uk/properties/95916051",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "95859057",
+      "img": "img/ukr/2026-12-11-95859057.jpg",
+      "imgs": [
+        "img/ukr/2026-12-11-95859057.jpg",
+        "img/ukr/2026-12-11-95859057-2.jpg",
+        "img/ukr/2026-12-11-95859057-3.jpg"
+      ],
+      "title": "4 bed apartment",
+      "area": "Tollcross, Edinburgh",
+      "facts": [
+        "4 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 3285,
+      "mat": "newred",
+      "door": "#2E6B4E",
+      "blurb": "A four-bedroom furnished HMO flat set over two floors",
+      "tr": "Four furnished bedrooms over two floors in Edinburgh. Enough space to ask whose washing up it is from another level.",
+      "src": "DJ Alexander, Edinburgh",
+      "url": "https://www.rightmove.co.uk/properties/95859057",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

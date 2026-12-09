@@ -1,176 +1,183 @@
 {
- "country": "ukr",
- "date": "2026-12-09",
- "day": 25,
- "v": 3,
- "houses": [
-  {
-   "id": "96096168",
-   "img": "img/ukr/2026-12-09-96096168.jpg",
-   "imgs": [
-    "img/ukr/2026-12-09-96096168.jpg",
-    "img/ukr/2026-12-09-96096168-2.jpg",
-    "img/ukr/2026-12-09-96096168-3.jpg"
-   ],
-   "title": "House",
-   "area": "Potternewton, Leeds",
-   "facts": [
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 680,
-   "mat": "red",
-   "door": "#EFEDE6",
-   "blurb": "Located on a quiet residential street close to Chapel Allerton.",
-   "tr": "Free parking. On the road. If you're lucky.",
-   "src": "Linley & Simpson, Roundhay",
-   "url": "https://www.rightmove.co.uk/properties/96096168"
-  },
-  {
-   "id": "96096129",
-   "img": "img/ukr/2026-12-09-96096129.jpg",
-   "imgs": [
-    "img/ukr/2026-12-09-96096129.jpg",
-    "img/ukr/2026-12-09-96096129-2.jpg",
-    "img/ukr/2026-12-09-96096129-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Digbeth, Birmingham",
-   "facts": [
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 1395,
-   "mat": "newred",
-   "door": "#1B3A5C",
-   "blurb": "Sherlock Quarter sets a new standard for rental living in Birmingham.",
-   "tr": "The 'utility room' is a cupboard.",
-   "src": "Home Made, London",
-   "url": "https://www.rightmove.co.uk/properties/96096129"
-  },
-  {
-   "id": "96178290",
-   "img": "img/ukr/2026-12-09-96178290.jpg",
-   "imgs": [
-    "img/ukr/2026-12-09-96178290.jpg",
-    "img/ukr/2026-12-09-96178290-2.jpg",
-    "img/ukr/2026-12-09-96178290-3.jpg"
-   ],
-   "title": "3 bed terraced house",
-   "area": "East Twerton, Bath",
-   "facts": [
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 3000,
-   "mat": "mixed",
-   "door": "#1B3A5C",
-   "blurb": "It has open plan living with a snug, underfloor heating on the ground floor, a main shower room and a downstairs WC, a large private garden, off…",
-   "tr": "Natural light, between 1 and 1.15pm.",
-   "src": "OpenRent, London",
-   "url": "https://www.rightmove.co.uk/properties/96178290"
-  },
-  {
-   "id": "94672278",
-   "img": "img/ukr/2026-12-09-94672278.jpg",
-   "imgs": [
-    "img/ukr/2026-12-09-94672278.jpg",
-    "img/ukr/2026-12-09-94672278-2.jpg",
-    "img/ukr/2026-12-09-94672278-3.jpg"
-   ],
-   "title": "6 bed semi-detached house",
-   "area": "Donnington, Oxford",
-   "facts": [
-    "6 bed",
-    "6 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 4300,
-   "mat": "red",
-   "door": "#2E6B4E",
-   "blurb": "The property comprises of 6 double bedrooms with 6 en-suite bathrooms, separate living room, fitted kitchen, large rear garden and off street parking.",
-   "tr": "Rent goes up when the lease does.",
-   "src": "ELR Homes, Oxford",
-   "url": "https://www.rightmove.co.uk/properties/94672278"
-  },
-  {
-   "id": "96171459",
-   "img": "img/ukr/2026-12-09-96171459.jpg",
-   "imgs": [
-    "img/ukr/2026-12-09-96171459.jpg",
-    "img/ukr/2026-12-09-96171459-2.jpg",
-    "img/ukr/2026-12-09-96171459-3.jpg"
-   ],
-   "title": "3 bed detached house",
-   "area": "Kensington, London",
-   "facts": [
-    "3 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 9997,
-   "mat": "cream",
-   "door": "#8C1C13",
-   "blurb": "Somerset Square sits back from Addison Road on the western side of Holland Park.",
-   "tr": "Bring two forms of ID and your dignity.",
-   "src": "OpenRent, London",
-   "url": "https://www.rightmove.co.uk/properties/96171459"
-  },
-  {
-   "id": "96187005",
-   "img": "img/ukr/2026-12-09-96187005.jpg",
-   "imgs": [
-    "img/ukr/2026-12-09-96187005.jpg",
-    "img/ukr/2026-12-09-96187005-2.jpg",
-    "img/ukr/2026-12-09-96187005-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Chiswick, London",
-   "facts": [
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 3400,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "NEW INSTRUCTION Managed by Winkworth Chiswick.",
-   "tr": "The shower has two settings: Arctic and lava.",
-   "src": "Winkworth, Chiswick",
-   "url": "https://www.rightmove.co.uk/properties/96187005"
-  },
-  {
-   "id": "96131181",
-   "img": "img/ukr/2026-12-09-96131181.jpg",
-   "imgs": [
-    "img/ukr/2026-12-09-96131181.jpg",
-    "img/ukr/2026-12-09-96131181-2.jpg",
-    "img/ukr/2026-12-09-96131181-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "East Kilbride, Glasgow",
-   "facts": [
-    "667 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 775,
-   "mat": "newred",
-   "door": "#D4A017",
-   "blurb": "Thank you for your interest in our property.",
-   "tr": "Lovely. You'll never get it.",
-   "src": "MWD RESIDENTIAL LETTINGS LIMITED, East Kilbride",
-   "url": "https://www.rightmove.co.uk/properties/96131181"
-  }
- ]
+  "country": "ukr",
+  "date": "2026-12-09",
+  "day": 25,
+  "v": 3,
+  "houses": [
+    {
+      "id": "96096168",
+      "img": "img/ukr/2026-12-09-96096168.jpg",
+      "imgs": [
+        "img/ukr/2026-12-09-96096168.jpg",
+        "img/ukr/2026-12-09-96096168-2.jpg",
+        "img/ukr/2026-12-09-96096168-3.jpg"
+      ],
+      "title": "House",
+      "area": "Potternewton, Leeds",
+      "facts": [
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 680,
+      "mat": "red",
+      "door": "#EFEDE6",
+      "blurb": "quiet residential street close to Chapel Allerton",
+      "tr": "Close enough for Chapel Allerton plans, far enough away to pretend you didn’t hear them being made.",
+      "src": "Linley & Simpson, Roundhay",
+      "url": "https://www.rightmove.co.uk/properties/96096168",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96096129",
+      "img": "img/ukr/2026-12-09-96096129.jpg",
+      "imgs": [
+        "img/ukr/2026-12-09-96096129.jpg",
+        "img/ukr/2026-12-09-96096129-2.jpg",
+        "img/ukr/2026-12-09-96096129-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Digbeth, Birmingham",
+      "facts": [
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 1395,
+      "mat": "newred",
+      "door": "#1B3A5C",
+      "blurb": "Sherlock Quarter sets a new standard",
+      "tr": "Your new Birmingham address is Sherlock Quarter. Finding where you left the keys will finally feel on-brand.",
+      "src": "Home Made, London",
+      "url": "https://www.rightmove.co.uk/properties/96096129",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96178290",
+      "img": "img/ukr/2026-12-09-96178290.jpg",
+      "imgs": [
+        "img/ukr/2026-12-09-96178290.jpg",
+        "img/ukr/2026-12-09-96178290-2.jpg",
+        "img/ukr/2026-12-09-96178290-3.jpg"
+      ],
+      "title": "3 bed terraced house",
+      "area": "East Twerton, Bath",
+      "facts": [
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 3000,
+      "mat": "mixed",
+      "door": "#1B3A5C",
+      "blurb": "a snug, underfloor heating on the ground floor",
+      "tr": "The snug comes with warm feet. All negotiations over slippers are hereby suspended.",
+      "src": "OpenRent, London",
+      "url": "https://www.rightmove.co.uk/properties/96178290",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "94672278",
+      "img": "img/ukr/2026-12-09-94672278.jpg",
+      "imgs": [
+        "img/ukr/2026-12-09-94672278.jpg",
+        "img/ukr/2026-12-09-94672278-2.jpg",
+        "img/ukr/2026-12-09-94672278-3.jpg"
+      ],
+      "title": "6 bed semi-detached house",
+      "area": "Donnington, Oxford",
+      "facts": [
+        "6 bed",
+        "6 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 4300,
+      "mat": "red",
+      "door": "#2E6B4E",
+      "blurb": "6 double bedrooms with 6 en-suite bathrooms",
+      "tr": "Six Oxford housemates, six en suites. The only queue left is for the kettle.",
+      "src": "ELR Homes, Oxford",
+      "url": "https://www.rightmove.co.uk/properties/94672278",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96171459",
+      "img": "img/ukr/2026-12-09-96171459.jpg",
+      "imgs": [
+        "img/ukr/2026-12-09-96171459.jpg",
+        "img/ukr/2026-12-09-96171459-2.jpg",
+        "img/ukr/2026-12-09-96171459-3.jpg"
+      ],
+      "title": "3 bed detached house",
+      "area": "Kensington, London",
+      "facts": [
+        "3 bed",
+        "4 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 9997,
+      "mat": "cream",
+      "door": "#8C1C13",
+      "blurb": "a guest WC, underfloor heating",
+      "tr": "Guests get their own loo in Holland Park. They can’t even make the excuse that their feet are cold.",
+      "src": "OpenRent, London",
+      "url": "https://www.rightmove.co.uk/properties/96171459",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96187005",
+      "img": "img/ukr/2026-12-09-96187005.jpg",
+      "imgs": [
+        "img/ukr/2026-12-09-96187005.jpg",
+        "img/ukr/2026-12-09-96187005-2.jpg",
+        "img/ukr/2026-12-09-96187005-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Chiswick, London",
+      "facts": [
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 3400,
+      "mat": "white",
+      "door": "#0B2A4A",
+      "blurb": "a south-facing balcony",
+      "tr": "The Chiswick balcony faces south. The houseplants have already called dibs on the seat by the door.",
+      "src": "Winkworth, Chiswick",
+      "url": "https://www.rightmove.co.uk/properties/96187005",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96131181",
+      "img": "img/ukr/2026-12-09-96131181.jpg",
+      "imgs": [
+        "img/ukr/2026-12-09-96131181.jpg",
+        "img/ukr/2026-12-09-96131181-2.jpg",
+        "img/ukr/2026-12-09-96131181-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "East Kilbride, Glasgow",
+      "facts": [
+        "667 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 775,
+      "mat": "newred",
+      "door": "#D4A017",
+      "blurb": "recently decorated two-bedroom top floor apartment with balcony",
+      "tr": "Upstairs in East Kilbride there’s a balcony. You can step out to check the weather before deciding whether Scotland gets another chance.",
+      "src": "MWD RESIDENTIAL LETTINGS LIMITED, East Kilbride",
+      "url": "https://www.rightmove.co.uk/properties/96131181",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

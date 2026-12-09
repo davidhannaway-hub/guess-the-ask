@@ -419,7 +419,10 @@ function rentTitleOf(h) {
 function toGame(h, img, i, avoid, date) {
   if (date) avoid.date = date;
   if (h.rental) return toRentGame(h, img, i, avoid);
-  const { blurb, tr } = banter({ id: h.id, text: h.text, rating: h.rating, price: h.price, beds: h.beds, country: h.country, avoid });
+  const { blurb, tr: stockTr } = banter({ id: h.id, text: h.text, rating: h.rating, price: h.price, beds: h.beds, country: h.country, avoid });
+  // UK sales get a separately reviewed, property-specific translation in the dated deck.
+  // Leave the line empty until reviewed rather than showing a stock joke.
+  const tr = h.country === 'uk' ? '' : stockTr;
   avoid.note(tr);
   const facts = [];
   if (h.country === 'ie' && h.sqm) facts.push(`${Math.round(h.sqm)} m²`);
@@ -438,7 +441,9 @@ function toGame(h, img, i, avoid, date) {
 function toRentGame(h, imgs, i, avoid) {
   imgs = [].concat(imgs || []);   // swaps can hand in a single path: a rental always carries a list
   const base = h.country || 'ie';
-  const { blurb, tr } = banter({ id: h.id, text: h.text, rating: h.rating, price: h.price, beds: h.beds, country: base, avoid, rent: true });
+  const { blurb, tr: stockTr } = banter({ id: h.id, text: h.text, rating: h.rating, price: h.price, beds: h.beds, country: base, avoid, rent: true });
+  // Ireland and UK rentals use the same editorial check. Leave other markets untouched.
+  const tr = base === 'ie' || base === 'uk' ? '' : stockTr;
   avoid.note(tr);
   const facts = [];
   if ((base === 'uk' || base === 'us') && (h.sqft || h.sqm)) facts.push(`${Math.round(h.sqft || h.sqm * 10.764).toLocaleString('en-GB')} sq ft`);

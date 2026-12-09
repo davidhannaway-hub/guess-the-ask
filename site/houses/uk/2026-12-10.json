@@ -1,148 +1,155 @@
 {
- "country": "uk",
- "date": "2026-12-10",
- "day": 32,
- "v": 3,
- "houses": [
-  {
-   "id": "92764851",
-   "img": "img/uk/2026-12-10-92764851.jpg",
-   "title": "4 bed terraced house",
-   "area": "Upper Norwood, London",
-   "facts": [
-    "1,423 sq ft",
-    "4 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 600000,
-   "mat": "red",
-   "door": "#EFEDE6",
-   "blurb": "VAT per person to cover the cost of the identity verification and anti-money laundering checks we are legally required to carry out.",
-   "tr": "The listing says \"unique\". So will the survey.",
-   "src": "Winkworth, Crystal Palace",
-   "url": "https://www.rightmove.co.uk/properties/92764851"
-  },
-  {
-   "id": "96184827",
-   "img": "img/uk/2026-12-10-96184827.jpg",
-   "title": "2 bed terraced house",
-   "area": "Gilmerton, Edinburgh",
-   "facts": [
-    "710 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 230000,
-   "mat": "newred",
-   "door": "#8C1C13",
-   "blurb": "Set within a modern residential development in Gilmerton, this contemporary two-bedroom mid terraced house offers bright, well-kept accommodation…",
-   "tr": "It has a story. Ask the neighbours, they'll tell you.",
-   "src": "Gilson Gray LLP, Edinburgh",
-   "url": "https://www.rightmove.co.uk/properties/96184827"
-  },
-  {
-   "id": "96184998",
-   "img": "img/uk/2026-12-10-96184998.jpg",
-   "title": "3 bed detached house",
-   "area": "Norwich, Norfolk",
-   "facts": [
-    "1,013 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 325000,
-   "mat": "mixed",
-   "door": "#4A2C5A",
-   "blurb": "The Property A beautifully presented three-bedroom home offering spacious and well-planned accommodation, with a fantastic open-plan…",
-   "tr": "You'll want it. That's how they get you.",
-   "src": "Purplebricks, covering Norwich",
-   "url": "https://www.rightmove.co.uk/properties/96184998"
-  },
-  {
-   "id": "96179277",
-   "img": "img/uk/2026-12-10-96179277.jpg",
-   "title": "2 bed terraced house",
-   "area": "South Molton, Devon",
-   "facts": [
-    "861 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 229500,
-   "mat": "red",
-   "door": "#0B2A4A",
-   "blurb": "A nearly brand-new two-bedroom home with an enclosed rear garden and two parking spaces, situated on the popular Molbrook development on the edge…",
-   "tr": "Priced to start a fight.",
-   "src": "Stags, South Molton",
-   "url": "https://www.rightmove.co.uk/properties/96179277"
-  },
-  {
-   "id": "94168620",
-   "img": "img/uk/2026-12-10-94168620.jpg",
-   "title": "3 bed semi-detached house",
-   "area": "Tremorfa, Cardiff",
-   "facts": [
-    "947 sq ft",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 220000,
-   "mat": "cream",
-   "door": "#EFEDE6",
-   "blurb": "The property has been tastefully modernised, making it an ideal purchase for first-time buyers, families or those looking for a home ready to move…",
-   "tr": "Lots of character. Character is expensive.",
-   "src": "Darlows, Albany Road",
-   "url": "https://www.rightmove.co.uk/properties/94168620"
-  },
-  {
-   "id": "89354454",
-   "img": "img/uk/2026-12-10-89354454.jpg",
-   "title": "3 bed house",
-   "area": "Hampstead, London",
-   "facts": [
-    "1,776 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 1595000,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "A stunning three bedroom penthouse apartment for sale in Hampstead, NW3.",
-   "tr": "The garden has a name.",
-   "src": "Park Lord, London",
-   "url": "https://www.rightmove.co.uk/properties/89354454"
-  },
-  {
-   "id": "96165999",
-   "img": "img/uk/2026-12-10-96165999.jpg",
-   "title": "3 bed end-of-terrace house",
-   "area": "Margate, Kent",
-   "facts": [
-    "956 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 260000,
-   "mat": "newred",
-   "door": "#EFEDE6",
-   "blurb": "of well-presented accommodation arranged over three floors.",
-   "tr": "A house so tidy nobody can live in it.",
-   "src": "Miles & Barr, Margate",
-   "url": "https://www.rightmove.co.uk/properties/96165999"
-  }
- ]
+  "country": "uk",
+  "date": "2026-12-10",
+  "day": 32,
+  "v": 3,
+  "houses": [
+    {
+      "id": "92764851",
+      "img": "img/uk/2026-12-10-92764851.jpg",
+      "title": "4 bed terraced house",
+      "area": "Upper Norwood, London",
+      "facts": [
+        "1,423 sq ft",
+        "4 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 600000,
+      "mat": "red",
+      "door": "#EFEDE6",
+      "blurb": "70ft rear garden",
+      "tr": "In Upper Norwood the garden’s 70 feet long. By the time the kids come in for dinner, they’ll have worked up an appetite twice.",
+      "src": "Winkworth, Crystal Palace",
+      "url": "https://www.rightmove.co.uk/properties/92764851",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96184827",
+      "img": "img/uk/2026-12-10-96184827.jpg",
+      "title": "2 bed terraced house",
+      "area": "Gilmerton, Edinburgh",
+      "facts": [
+        "710 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 230000,
+      "mat": "newred",
+      "door": "#8C1C13",
+      "blurb": "a private sun-facing rear garden with seating space",
+      "tr": "The garden seats face the sun. The neighbours will know the exact minute you take annual leave.",
+      "src": "Gilson Gray LLP, Edinburgh",
+      "url": "https://www.rightmove.co.uk/properties/96184827",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96184998",
+      "img": "img/uk/2026-12-10-96184998.jpg",
+      "title": "3 bed detached house",
+      "area": "Norwich, Norfolk",
+      "facts": [
+        "1,013 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 325000,
+      "mat": "mixed",
+      "door": "#4A2C5A",
+      "blurb": "separate lounge, useful utility room",
+      "tr": "The useful utility room is where the laundry goes to be someone else’s problem while you sit in the lounge.",
+      "src": "Purplebricks, covering Norwich",
+      "url": "https://www.rightmove.co.uk/properties/96184998",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96179277",
+      "img": "img/uk/2026-12-10-96179277.jpg",
+      "title": "2 bed terraced house",
+      "area": "South Molton, Devon",
+      "facts": [
+        "861 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 229500,
+      "mat": "red",
+      "door": "#0B2A4A",
+      "blurb": "an enclosed rear garden and two parking spaces",
+      "tr": "Two parking spaces in South Molton. The weekend can start without moving one car to get the other one out.",
+      "src": "Stags, South Molton",
+      "url": "https://www.rightmove.co.uk/properties/96179277",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "94168620",
+      "img": "img/uk/2026-12-10-94168620.jpg",
+      "title": "3 bed semi-detached house",
+      "area": "Tremorfa, Cardiff",
+      "facts": [
+        "947 sq ft",
+        "3 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 220000,
+      "mat": "cream",
+      "door": "#EFEDE6",
+      "blurb": "convenient side access and a generous rear garden",
+      "tr": "The garden has a side entrance. Guests can come round for a barbecue without seeing what happened to the hallway.",
+      "src": "Darlows, Albany Road",
+      "url": "https://www.rightmove.co.uk/properties/94168620",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "89354454",
+      "img": "img/uk/2026-12-10-89354454.jpg",
+      "title": "3 bed house",
+      "area": "Hampstead, London",
+      "facts": [
+        "1,776 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 1595000,
+      "mat": "white",
+      "door": "#0B2A4A",
+      "blurb": "with a private garage and communal gardens",
+      "tr": "In Hampstead the car gets its own garage, while the neighbours have to share the garden.",
+      "src": "Park Lord, London",
+      "url": "https://www.rightmove.co.uk/properties/89354454",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96165999",
+      "img": "img/uk/2026-12-10-96165999.jpg",
+      "title": "3 bed end-of-terrace house",
+      "area": "Margate, Kent",
+      "facts": [
+        "956 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 260000,
+      "mat": "newred",
+      "door": "#EFEDE6",
+      "blurb": "accommodation arranged over three floors",
+      "tr": "Over three floors in Margate. Every forgotten phone doubles as a stair workout.",
+      "src": "Miles & Barr, Margate",
+      "url": "https://www.rightmove.co.uk/properties/96165999",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
