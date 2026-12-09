@@ -8,6 +8,7 @@ import sharp from 'sharp';
 import { banter, LineLog } from './banter.mjs';
 import { outsideScore, THRESHOLD, roomScore, ROOM_THRESHOLD } from './exterior.mjs';
 import { sizeFromText } from './size.mjs';
+import { cityMixEnabled, classifyCityHome, cityTypeLabels, unitType, cityArea, chooseCityCandidates, reviewedUnitGallery, distinctNormalized } from './city-mix.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'scripts/config.json'), 'utf8'));
@@ -153,6 +154,13 @@ function usable(h, c) {
   if (RENTAL(c)) return usableRent(h, c);
   const cfg = CFG[c] || {};
   if (BASE(c) === 'us' && h.status && h.status !== 'for_sale') return false;   // no pending, contingent or auction listings
+  if (cityMixEnabled(c)) {
+    const kind = classifyCityHome(h);
+    if (!kind || /\b(?:auction|bank[- ]owned|foreclosure|mobile home|manufactured home|trailer)\b/i.test(`${h.type} ${h.titleRaw} ${h.text}`)) return false;
+    return h.url && h.price >= cfg.minPrice && h.price <= cfg.maxPrice && h.images?.length
+      && (!unitType(kind) || h.images.length >= 3)
+      && !BAD_TEXT.test(h.address) && !BAD_TEXT.test(h.titleRaw || '') && !!(h.locality || h.address);
+  }
   return h.url && h.price && h.price >= (cfg.minPrice || 120000) && h.price <= (cfg.maxPrice || 3500000) && h.images.length && !BAD_TYPE.test(h.type) && !BAD_TYPE.test(h.titleRaw || '') && !BAD_TEXT.test(h.address) && !BAD_TEXT.test(h.titleRaw || '') && (h.county || h.locality || h.address);
 }
 
@@ -226,7 +234,7 @@ async function refill(c, pool, used, sweep = false, mixOnly = false) {
 function rng(seed) { let s = 0; for (const ch of seed) s = (s * 31 + ch.charCodeAt(0)) >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 2 ** 32; }; }
 
 // A game's big city can cover several searched places (UK rentals: London, Kensington, Chelsea all count as London).
-const groupOf = (c, h) => { const cfg = CFG[c] || {}; if (cfg.city) return String(h.hood || h.locality || placeOf(h)).toLowerCase(); const p = placeOf(h), big = String(cfg.bigCity || '').toLowerCase(); return (p.includes(big) || (cfg.bigPlaces || []).map(x => x.toLowerCase()).includes(p)) ? big : p; };
+const groupOf = (c, h) => { if (cityMixEnabled(c)) return cityArea(c, h).area.toLowerCase(); const cfg = CFG[c] || {}; if (cfg.city) return String(h.hood || h.locality || placeOf(h)).toLowerCase(); const p = placeOf(h), big = String(cfg.bigCity || '').toLowerCase(); return (p.includes(big) || (cfg.bigPlaces || []).map(x => x.toLowerCase()).includes(p)) ? big : p; };
 const capOf = (c, g) => g === String((CFG[c] || {}).bigCity || '').toLowerCase() ? ((CFG[c] || {}).bigCount || 2) : ((CFG[c] || {}).perPlaceCap || 1);
 
 function chooseSeven(c, pool, date) {
@@ -407,6 +415,36 @@ async function saveRentImages(h, c, date, limit = 12) {
   return out;
 }
 
+// Optional editorial manifest (no new HTTP image requests):
+// { "usc-nyc": { "listing-id": { "sourceUrl": "...", "photos": [
+//   {"path":"img/usc-nyc/reviewed/listing-living-room.jpg","kind":"living-room"}, ...] } } }
+// Entries must be licensed/authorized for the game and visually checked as the
+// exact listed unit. Keep prepared files under each city's reviewed/ directory.
+// The normal sales-photo
+// path still handles non-unit buildings.
+const approvedCityGalleries = await readJSON('data/verified-city-galleries.json', {});
+async function citySaleImages(h, c, date, limit) {
+  if (!cityMixEnabled(c) || !unitType(classifyCityHome(h))) return saveImage(h, c, date, limit);
+  const photos = reviewedUnitGallery(c, h, approvedCityGalleries[c]);
+  if (!photos) { log(`${c}: no verified three-photo indoor-led unit gallery for ${h.id}, skipped`); return null; }
+  try {
+    const imgRoot = await fs.realpath(path.join(ROOT, 'site', 'img', c));
+    const pixels = await Promise.all(photos.map(async rel => {
+      const file = path.join(ROOT, 'site', rel);
+      const real = await fs.realpath(file);
+      if (!real.startsWith(imgRoot + path.sep) || !(await fs.lstat(file)).isFile()) throw new Error('gallery path is not a local photo');
+      const buf = await fs.readFile(file);
+      const meta = await sharp(buf, { limitInputPixels: 40_000_000 }).metadata();
+      if (meta.width < 450 || meta.height < 320 || (meta.pages || 1) !== 1) throw new Error('gallery image is undersized or animated');
+      return sharp(buf, { limitInputPixels: 40_000_000 }).rotate().resize(16, 16, { fit: 'cover' }).greyscale().removeAlpha().raw().toBuffer();
+    }));
+    if (!distinctNormalized(pixels)) throw new Error('gallery photos are too similar');
+    // Keep originals under reviewed/ so the cache cleanup only removes generated dates.
+    return photos;
+  } catch (e) { log(`${c}: rejecting unit gallery for ${h.id}: ${e.message}`); return null; }
+}
+const saleOrRentImages = (h, c, date, limit) => RENTAL(c) ? saveRentImages(h, c, date, limit) : citySaleImages(h, c, date, limit);
+
 const RENT_KINDS = [[/studio/, 'studio apartment'], [/penthouse/, 'penthouse'], [/duplex/, 'duplex'], [/apartment|flat|condo|co-?op/, 'apartment'], [/townhome|townhouse/, 'townhouse'], [/multi[ _-]?family/, 'duplex']];
 function rentTitleOf(h) {
   const k = RENT_KINDS.find(([re]) => re.test(h.type) || re.test(h.titleRaw || ''));
@@ -416,13 +454,13 @@ function rentTitleOf(h) {
 }
 
 // date = the day this game is for: no real-meaning line is used twice on one day, in this game or any other
-function toGame(h, img, i, avoid, date) {
+function toGame(h, img, i, avoid, date, c) {
   if (date) avoid.date = date;
   if (h.rental) return toRentGame(h, img, i, avoid);
   const { blurb, tr: stockTr } = banter({ id: h.id, text: h.text, rating: h.rating, price: h.price, beds: h.beds, country: h.country, avoid });
   // UK sales get a separately reviewed, property-specific translation in the dated deck.
   // Leave the line empty until reviewed rather than showing a stock joke.
-  const tr = h.country === 'uk' ? '' : stockTr;
+  const tr = h.country === 'uk' || cityMixEnabled(c) ? '' : stockTr;
   avoid.note(tr);
   const facts = [];
   if (h.country === 'ie' && h.sqm) facts.push(`${Math.round(h.sqm)} m²`);
@@ -430,8 +468,15 @@ function toGame(h, img, i, avoid, date) {
   // facts never show a size under 25 m² / 270 sq ft (bad data)
   if (h.beds) facts.push(`${h.beds} bed`); if (h.baths) facts.push(`${h.baths} bath`);
   const R = rng(h.id);
+  const propertyType = cityMixEnabled(c) ? classifyCityHome(h) : null;
+  const labels = cityMixEnabled(c) ? cityArea(c, h) : null;
+  const photoPaths = Array.isArray(img) ? { img: img[0], imgs: img } : { img };
   return {
-    id: h.id, img, title: titleOf(h), area: areaOf(h), facts,
+    id: h.id, ...photoPaths,
+    ...(propertyType ? { propertyType } : {}),
+    ...(labels?.neighborhood ? { neighborhood: labels.neighborhood } : {}),
+    title: propertyType ? `${h.beds ? h.beds + ' bed ' : ''}${cityTypeLabels[propertyType]}`.replace(/^./, m => m.toUpperCase()) : titleOf(h),
+    area: labels ? labels.area : areaOf(h), facts,
     ber: h.country !== 'us' && /^[A-G]([0-9]|\+{1,5})?$/i.test(h.rating) ? h.rating.toUpperCase() : '', el: h.country === 'uk' ? 'EPC' : h.country === 'us' ? '' : 'BER',
     ask: Math.round(h.price), mat: MATS[h.country][i % 7], door: DOORS[Math.floor(R() * DOORS.length)],
     blurb, tr, src: h.agent || ({ ie: 'daft.ie', uk: 'rightmove.co.uk', us: 'realtor.com' })[h.country], url: h.url,
@@ -481,18 +526,49 @@ async function doCountry(c, used, avoid, date = TODAY, ahead = false) {
   const places = placesIn(pool);
   if (legacy.length && (pool.length < CFG.refillWhenBelow || places < CFG.rounds)) { log(`${c}: thin pool (${pool.length} houses, ${places} places), older listings added back`); pool = pool.concat(legacy); legacy = []; }
   const seven = [], took = [];
-  const picks = chooseSeven(c, pool, date);
-  const big = CFG[c].bigCity.toLowerCase();
-  const fits = h => took.filter(t => groupOf(c, t) === groupOf(c, h)).length < capOf(c, groupOf(c, h));
-  // the chosen seven first; if some have no outside photo, big-city backups (when the big city is short), then backups from new places, then any backup
-  const bigBackups = CFG[c].bigFirst ? picks.backups.filter(h => groupOf(c, h) === big) : [];
-  for (const [list, strict] of [[picks, false], [bigBackups, true], [picks.backups, true], [picks.backups, false]]) {
-    for (const h of list) {
-      if (seven.length >= CFG.rounds) break;
-      if (used.has(h.id) || (strict && !fits(h))) continue;
-      const img = RENTAL(c) ? await saveRentImages(h, c, date) : await saveImage(h, c, date);
-      used.add(h.id);
-      if (img) { await ukDistrict(h); seven.push(toGame(h, img, seven.length, avoid, date)); took.push(h); }
+  if (cityMixEnabled(c)) {
+    const cfg = CFG[c], random = rng(date + c);
+    const candidates = chooseCityCandidates(c, pool.filter(h => usable(h, c)), {
+      random, rounds: CFG.rounds, lowBand: cfg.lowBand, highBand: cfg.highBand,
+    });
+    const attempted = new Set(used), selected = [];
+    // In a city without a reviewed gallery there is no reason to classify or
+    // fetch a unit's exterior. Prefer sound houses over broken unit rounds.
+    for (const x of candidates.items) {
+      if (unitType(x.propertyType) && !reviewedUnitGallery(c, x.h, approvedCityGalleries[c])) attempted.add(x.h.id);
+    }
+    while (selected.length < CFG.rounds) {
+      const x = candidates.rank(selected, attempted)[0];
+      if (!x) break;
+      attempted.add(x.h.id);
+      const img = await citySaleImages(x.h, c, date);
+      if (img) selected.push({ ...x, img });
+    }
+    const units = selected.filter(x => unitType(x.propertyType)).length;
+    const hoods = new Set(selected.map(x => x.neighborhood).filter(Boolean)).size;
+    const types = new Set(selected.map(x => x.propertyType)).size;
+    if (units < 2 || hoods < 4 || types < 3) log(`::warning::${c} ${date}: verified mix short (${units} unit galleries, ${hoods} named neighborhoods, ${types} property types); use only validated listings`);
+    // Don't always run condo rounds first in the actual game.
+    const order = selected.map(x => ({ ...x, seq: random() })).sort((x,y) => x.seq - y.seq);
+    if (order.length === CFG.rounds) for (const x of order) {
+      used.add(x.h.id);
+      seven.push(toGame(x.h, x.img, seven.length, avoid, date, c));
+    }
+    else throw new Error(`${c}: only ${order.length} houses with approved photos today`);
+  } else {
+    const picks = chooseSeven(c, pool, date);
+    const big = CFG[c].bigCity.toLowerCase();
+    const fits = h => took.filter(t => groupOf(c, t) === groupOf(c, h)).length < capOf(c, groupOf(c, h));
+    // the chosen seven first; if some have no outside photo, big-city backups (when the big city is short), then backups from new places, then any backup
+    const bigBackups = CFG[c].bigFirst ? picks.backups.filter(h => groupOf(c, h) === big) : [];
+    for (const [list, strict] of [[picks, false], [bigBackups, true], [picks.backups, true], [picks.backups, false]]) {
+      for (const h of list) {
+        if (seven.length >= CFG.rounds) break;
+        if (used.has(h.id) || (strict && !fits(h))) continue;
+        const img = await saleOrRentImages(h, c, date);
+        used.add(h.id);
+        if (img) { await ukDistrict(h); seven.push(toGame(h, img, seven.length, avoid, date, c)); took.push(h); }
+      }
     }
   }
   if (seven.length < CFG.rounds) throw new Error(`${c}: only ${seven.length} houses with photos today`);
@@ -547,6 +623,9 @@ async function fixPhotos(c) {
     let dirty = false;
     for (let i = 0; i < game.houses.length; i++) {
       const g = game.houses[i];
+      // A reviewed unit intentionally starts inside. Never replace its hero
+      // image with a building exterior or leave the gallery out of sync.
+      if (cityMixEnabled(c) && (unitType(g.propertyType) || Array.isArray(g.imgs))) continue;
       let score = 0;
       try { score = await outsideScore(await fs.readFile(path.join(ROOT, 'site', g.img))); } catch (e) { log(`${c} ${d}: can't read ${g.img}: ${e.message}`); }
       // data/bad-photos.json: photo files a person has looked at and rejected, whatever the check says
@@ -563,11 +642,11 @@ async function fixPhotos(c) {
         .sort((a, b) => places.has(areaOf(a).split(',').slice(-2).join(',').trim().toLowerCase()) - places.has(areaOf(b).split(',').slice(-2).join(',').trim().toLowerCase()));
       let done = false;
       for (const h of cands.slice(0, 40)) {
-        const img = await (RENTAL(c) ? saveRentImages(h, c, d) : saveImage(h, c, d));
+        const img = await saleOrRentImages(h, c, d);
         used.add(h.id);
         if (!img) continue;
         await ukDistrict(h);
-        const ng = toGame(h, img, i, avoid, d);
+        const ng = toGame(h, img, i, avoid, d, c);
         ng.mat = g.mat;
         game.houses[i] = ng; dirty = true; changed++; done = true;
         log(`  replaced with ${ng.area} · ${ng.title} · ${ng.ask} · ${ng.tr}`);
@@ -600,7 +679,7 @@ async function varyCity(c) {
   for (const d of [TODAY, TOMORROW, nextDay(TOMORROW)]) {
     const game = await readJSON(`site/houses/${c}/${d}.json`, null);
     if (!game || !game.houses) continue;
-    const areaKey = g => String(g.area || '').split(',')[0].trim().toLowerCase();
+    const areaKey = g => String(cityMixEnabled(c) && g.neighborhood || g.area || '').split(',')[0].trim().toLowerCase();
     const seen = {}; const slots = [];
     game.houses.forEach((g, i) => { const k = areaKey(g); if (seen[k] !== undefined) slots.push(i); else seen[k] = i; });   // repeat neighbourhoods
     const isSingleG = g => /house|single/i.test(g.title || '') && !/condo|townhouse|townhome|apartment/i.test(g.title || '');
@@ -610,15 +689,15 @@ async function varyCity(c) {
     for (const i of slots) {
       if (did >= 2) break;
       const keep = new Set(game.houses.filter((_, j) => j !== i).map(areaKey));
-      const cands = pool.filter(h => !usedFor(c).has(h.id) && !keep.has(String(areaOf(h)).split(',')[0].trim().toLowerCase()))
+      const cands = pool.filter(h => !usedFor(c).has(h.id) && !keep.has(String(cityMixEnabled(c) ? cityArea(c, h).area : areaOf(h)).split(',')[0].trim().toLowerCase()))
         .sort((a, b) => (single(a) - single(b)) || (R_(a.id) - R_(b.id)));
       let done = false;
       for (const h of cands.slice(0, 25)) {
-        const img = await (RENTAL(c) ? saveRentImages(h, c, d) : saveImage(h, c, d));
+        const img = await saleOrRentImages(h, c, d);
         usedFor(c).add(h.id);
         if (!img) continue;
         await ukDistrict(h);
-        const ng = toGame(h, img, i, avoid, d); ng.mat = game.houses[i].mat;
+        const ng = toGame(h, img, i, avoid, d, c); ng.mat = game.houses[i].mat;
         log(`${c} ${d} #${i}: ${game.houses[i].area} · ${game.houses[i].title}  ->  ${ng.area} · ${ng.title}`);
         game.houses[i] = ng; changed++; did++; done = true; break;
       }
@@ -670,15 +749,15 @@ if (SWAP) {
     for (const w of sp.swaps || []) {
       const keep = new Set(game.houses.filter((_, j) => j !== w.slot).map(areaKey));
       const re = new RegExp(w.where || '.', 'i');
-      const cands = pool.filter(h => usable(h, c) && !used.has(h.id) && re.test(`${h.hood || ''} ${h.locality || ''}`) && h.price >= (w.minPrice || 0) && h.price <= (w.maxPrice || 1e9) && !keep.has(areaKey({ area: areaOf(h) })) && (!w.sized || h.sqft || h.sqm))   // w.sized: only houses with a floor area
+      const cands = pool.filter(h => usable(h, c) && !used.has(h.id) && re.test(`${h.hood || ''} ${h.locality || ''}`) && h.price >= (w.minPrice || 0) && h.price <= (w.maxPrice || 1e9) && !keep.has(areaKey({ area: cityMixEnabled(c) ? cityArea(c, h).area : areaOf(h) })) && (!w.sized || h.sqft || h.sqm))   // w.sized: only houses with a floor area
         .sort((a, b) => R_(a.id) - R_(b.id));
       let done = false;
       for (const h of cands.slice(0, 15)) {
-        const img = await (RENTAL(c) ? saveRentImages(h, c, TODAY) : saveImage(h, c, TODAY));
+        const img = await saleOrRentImages(h, c, TODAY);
         used.add(h.id);
         if (!img) continue;
         await ukDistrict(h);
-        const ng = toGame(h, img, w.slot, avoid, TODAY); ng.mat = game.houses[w.slot].mat;
+        const ng = toGame(h, img, w.slot, avoid, TODAY, c); ng.mat = game.houses[w.slot].mat;
         log(`${c} ${TODAY} #${w.slot}: ${game.houses[w.slot].area} · ${game.houses[w.slot].title} · $${game.houses[w.slot].ask}  ->  ${ng.area} · ${ng.title} · $${ng.ask}`);
         game.houses[w.slot] = ng; changed++; done = true; break;
       }
@@ -706,7 +785,7 @@ async function buildDay(c, date, ahead) {
   for (let step = 0; ; step++) {
     try { return await doCountry(c, usedFor(c), avoid, date, ahead); }
     catch (e) {
-      if (!(cfg.city || c === 'uk') || !/only \d+ houses/.test(e.message) || !TOKEN || (cfg.input.maxItems || 0) >= 100 || step >= 6) throw e;
+      if (cityMixEnabled(c) || !(cfg.city || c === 'uk') || !/only \d+ houses/.test(e.message) || !TOKEN || (cfg.input.maxItems || 0) >= 100 || step >= 6) throw e;
       cfg.input.maxItems = (cfg.input.maxItems || 30) + 10;
       forced.add(c); refilled.delete(c);
       log(`${c}: short of houses for ${date}, pulling ${cfg.input.maxItems} listings and trying again`);
