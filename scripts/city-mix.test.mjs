@@ -1,10 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { cityMixEnabled, bostonCityListing, classifyCityHome, cityArea, chooseCityCandidates, reviewedUnitGallery, distinctNormalized } from './city-mix.mjs';
+import { cityMixEnabled, cityMixLocality, bostonCityListing, classifyCityHome, cityArea, chooseCityCandidates, reviewedUnitGallery, distinctNormalized } from './city-mix.mjs';
 
-test('NYC/SF/Boston are the only enrolled games', () => {
-  for (const value of ['usc-nyc','usc-sf','usc-boston']) assert.equal(cityMixEnabled(value), true);
-  for (const value of ['ie','ier','uk','ukr','us','usc-chicago','usc-seattle',undefined]) assert.equal(cityMixEnabled(value), false);
+test('only the five US cities are enrolled', () => {
+  for (const value of ['usc-nyc','usc-sf','usc-boston','usc-chicago','usc-seattle']) assert.equal(cityMixEnabled(value), true);
+  for (const value of ['ie','ier','uk','ukr','us','usc-other',undefined]) assert.equal(cityMixEnabled(value), false);
 });
 
 test('listing type, confident override and no guessing', () => {
@@ -66,7 +66,7 @@ test('unit gallery requires same listing, reviewed local paths, and distinct use
   assert.equal(reviewedUnitGallery(c,h,data([photos[0],photos[2],photos[1]])),null);
   assert.equal(reviewedUnitGallery(c,h,data([photos[0],photos[1],{...photos[2],path:'img/usc-nyc/../private.jpg'}])),null);
   assert.equal(reviewedUnitGallery(c,h,data([photos[0],photos[1],{...photos[2],path:'https://example.com/p.jpg'}])),null);
-  assert.equal(reviewedUnitGallery('usc-chicago',h,data(photos)),null);
+  assert.equal(reviewedUnitGallery('usc-other',h,data(photos)),null);
 });
 
 test('perceptually near-identical or invalid decoded data fails', () => {
@@ -107,5 +107,70 @@ test('Boston mix and indoor-led galleries require Boston itself', () => {
   const entry = { sourceUrl:base.url,photos };
   assert.deepEqual(reviewedUnitGallery(b,yes,{correct:entry}),photos.map(x=>x.path));
   assert.equal(reviewedUnitGallery(b,no,{outside:entry}),null);
-  for(const city of ['usc-chicago','usc-seattle'])assert.equal(reviewedUnitGallery(city,yes,{correct:entry}),null);
+  assert.equal(reviewedUnitGallery('usc-other',yes,{correct:entry}),null);
+});
+
+test('Chicago uses Chicago municipality, verified neighborhood names and no search-label leakage', () => {
+  const c='usc-chicago';
+  const base={locality:'Chicago',county:'IL',search:'Beverly, Chicago, IL'};
+  for (const locality of ['Greater Chicago','Chicago Heights','Oak Park','Evanston','Cicero','Skokie','Elmwood Park','Park Ridge','Norridge','Berwyn','Lincolnwood','Lincoln Park']){
+    const h={...base,locality,hood:'Lincoln Park',text:'Located in the heart of Lincoln Park.'};
+    assert.equal(cityMixLocality(c,h),false,locality);
+    assert.deepEqual(cityArea(c,h),{neighborhood:'',area:''},locality);
+  }
+  assert.equal(cityMixLocality(c,{locality:'Chicago, IL'}),true);
+  assert.equal(cityMixLocality(c,{locality:'Chicago',county:'CA'}),false);
+  assert.equal(cityMixLocality(c,{locality:'Chicago'}),false);
+  assert.deepEqual(cityArea(c,{...base,hood:'Far Southwest Side',text:'Near Beverly.'}),{neighborhood:'',area:'Chicago, IL'});
+  assert.deepEqual(cityArea(c,{...base,hood:'Far Southwest Side',text:'Situated in the historic Beverly neighborhood.'}),{neighborhood:'Beverly',area:'Beverly, Chicago, IL'});
+  assert.deepEqual(cityArea(c,{...base,hood:'Lakeview'}),{neighborhood:'Lake View',area:'Lake View, Chicago, IL'});
+  assert.deepEqual(cityArea(c,{...base,hood:'Ukrainian Village'}),{neighborhood:'Ukrainian Village',area:'Ukrainian Village, Chicago, IL'});
+});
+
+test('Chicago mixer and gallery reject nearby municipalities', () => {
+  const c='usc-chicago',base={type:'condos',url:'https://example.test/1',price:450000,county:'IL',hood:'Uptown'};
+  const yes={...base,id:'correct',locality:'Chicago'},no={...base,id:'outside',locality:'Evanston'};
+  const pick=chooseCityCandidates(c,[yes,no],{random:()=>.5,rounds:2,lowBand:350000,highBand:900000});
+  assert.deepEqual(pick.items.map(x=>x.h.id),['correct']);
+  const photos=[
+    {path:'img/usc-chicago/reviewed/1-living.jpg',kind:'living-room'},
+    {path:'img/usc-chicago/reviewed/1-bedroom.jpg',kind:'bedroom'},
+    {path:'img/usc-chicago/reviewed/1-balcony.jpg',kind:'private-outdoor'},
+  ];
+  const entry={sourceUrl:base.url,photos};
+  assert.deepEqual(reviewedUnitGallery(c,yes,{correct:entry}),photos.map(x=>x.path));
+  assert.equal(reviewedUnitGallery(c,no,{outside:entry}),null);
+  assert.equal(reviewedUnitGallery('usc-other',yes,{correct:entry}),null);
+});
+
+test('Seattle city/state and named neighborhood match exclude suburbs and generic feed regions', () => {
+  const c='usc-seattle';
+  const base={locality:'Seattle',county:'WA',search:'Queen Anne, Seattle, WA'};
+  for (const locality of ['Greater Seattle','Bellevue','Shoreline','Burien','SeaTac','Mountlake Terrace','Bainbridge Island','Mercer Island','Kirkland','Renton','Des Moines','White Center','Lake Forest Park']){
+    const h={...base,locality,hood:'Capitol Hill',text:'Located in the heart of Capitol Hill.'};
+    assert.equal(cityMixLocality(c,h),false,locality);
+    assert.deepEqual(cityArea(c,h),{neighborhood:'',area:''},locality);
+  }
+  assert.equal(cityMixLocality(c,{locality:'Seattle, WA'}),true);
+  assert.equal(cityMixLocality(c,{locality:'Seattle',county:'OR'}),false);
+  assert.equal(cityMixLocality(c,{locality:'Seattle'}),false);
+  assert.deepEqual(cityArea(c,{...base,hood:'North Central',text:'Steps from Fremont.'}),{neighborhood:'',area:'Seattle, WA'});
+  assert.deepEqual(cityArea(c,{...base,hood:'North Central',text:'Located in the heart of Fremont.'}),{neighborhood:'Fremont',area:'Fremont, Seattle, WA'});
+  assert.deepEqual(cityArea(c,{...base,hood:'New Holly'}),{neighborhood:'NewHolly',area:'NewHolly, Seattle, WA'});
+  assert.deepEqual(cityArea(c,{...base,hood:'South Beacon Hill'}),{neighborhood:'South Beacon Hill',area:'South Beacon Hill, Seattle, WA'});
+});
+
+test('Seattle candidate and gallery gates reject surrounding towns', () => {
+  const c='usc-seattle',base={type:'condos',url:'https://example.test/1',price:450000,county:'WA',hood:'Ballard'};
+  const yes={...base,id:'correct',locality:'Seattle'},no={...base,id:'outside',locality:'Shoreline'};
+  const pick=chooseCityCandidates(c,[yes,no],{random:()=>.5,rounds:2,lowBand:350000,highBand:900000});
+  assert.deepEqual(pick.items.map(x=>x.h.id),['correct']);
+  const photos=[
+    {path:'img/usc-seattle/reviewed/1-living.jpg',kind:'living-room'},
+    {path:'img/usc-seattle/reviewed/1-bedroom.jpg',kind:'bedroom'},
+    {path:'img/usc-seattle/reviewed/1-balcony.jpg',kind:'private-outdoor'},
+  ];
+  const entry={sourceUrl:base.url,photos};
+  assert.deepEqual(reviewedUnitGallery(c,yes,{correct:entry}),photos.map(x=>x.path));
+  assert.equal(reviewedUnitGallery(c,no,{outside:entry}),null);
 });

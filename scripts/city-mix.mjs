@@ -1,7 +1,7 @@
-// NYC, San Francisco and Boston only. Metadata is about the listed property, not the
+// NYC, San Francisco, Boston, Chicago and Seattle only. Metadata is about the listed property, not the
 // listing's scraped search bucket. A neighborhood is either corroborated by the
 // description or an exact named neighborhood from the listing feed.
-const MIX_CITIES = ['usc-nyc', 'usc-sf', 'usc-boston'];
+const MIX_CITIES = ['usc-nyc', 'usc-sf', 'usc-boston', 'usc-chicago', 'usc-seattle'];
 export const cityMixEnabled = c => MIX_CITIES.includes(c);
 
 export const cityTypeLabels = Object.freeze({
@@ -72,6 +72,66 @@ const boston = [
   'Longwood Medical Area','Mattapan','Mission Hill','North End','Roslindale','Roxbury','South Boston',
   'South Boston Waterfront','South End','West End','West Roxbury',
 ];
+// Chicago's 77 official community areas, plus named neighborhoods documented by
+// the City's 14th District Council and Planning & Development. Generic feed
+// labels such as “Northwest Side” and “Greater Chicago” are intentionally out.
+// https://api.chicago.gov/filenet5/servlets/getDocumentContent?applicationId=CompleteStreets&documentId=%7BC0455FA1-0000-C51B-86C9-7AF4CA75D2F9%7D#page=25
+// https://ccpsa.chicago.gov/district-council/14th-district-council/
+const chicago = [
+  'Albany Park','Archer Heights','Armour Square','Ashburn','Auburn Gresham','Austin','Avalon Park','Avondale',
+  'Belmont Cragin','Beverly','Bridgeport','Brighton Park','Burnside','Calumet Heights','Chatham','Chicago Lawn',
+  'Clearing','Douglas','Dunning','East Garfield Park','East Side','Edgewater','Edison Park','Englewood',
+  'Forest Glen','Fuller Park','Gage Park','Garfield Ridge','Grand Boulevard','Greater Grand Crossing',
+  'Hegewisch','Hermosa','Humboldt Park','Hyde Park','Irving Park','Jefferson Park','Kenwood','Lake View',
+  'Lincoln Park','Lincoln Square','Logan Square','Loop','Lower West Side','McKinley Park','Montclare',
+  'Morgan Park','Mount Greenwood','Near North Side','Near South Side','Near West Side','New City',
+  'North Center','North Lawndale','North Park','Norwood Park','O’Hare','Oakland','Portage Park','Pullman',
+  'Riverdale','Rogers Park','Roseland','South Chicago','South Deering','South Lawndale','South Shore',
+  'Uptown','Washington Heights','Washington Park','West Elsdon','West Englewood','West Garfield Park',
+  'West Lawn','West Pullman','West Ridge','West Town','Woodlawn',
+  'Bucktown','East Village','River North','Ukrainian Village','Wicker Park',
+];
+const aliasesChicago = new Map([['lakeview','Lake View'],['the loop','Loop'],['ohare','O’Hare'],['ukranian village','Ukrainian Village']]);
+function chicagoCityListing(h) {
+  const split = fold(h.locality).split(',').map(p => p.trim());
+  const state = fold(h.state || h.county);
+  const localState = split.length > 1 ? split.at(-1) : '';
+  const illinois = s => /^(?:il|illinois)$/.test(s);
+  return split[0] === 'chicago' && (!state || illinois(state))
+    && (!localState || illinois(localState)) && (illinois(state) || illinois(localState));
+}
+// Seattle SDOT Pedestrian Wayfinding Strategy, pp. 37–38, and OPCD
+// Community Reporting Area snapshots for Beacon Hill / NewHolly. These are
+// familiar named places, not a claim that informal neighborhood borders
+// are official. Broad feed regions such as “North Central” are not labels.
+// https://www.seattle.gov/documents/Departments/SDOT/UrbanDesignProgram/PedestrianWayfindingProgram/Wayfinding%20Strategy_July2019_SDOT%20Edit.pdf#page=37
+// https://www.seattle.gov/documents/Departments/OPCD/Demographics/Snapshots/CRA/SouthBeaconHillNewHollySnapshotAccessibleVersion.pdf
+const seattle = [
+  'Admiral','Alki','Alki Point','Arbor Heights','Atlantic','Ballard','Beacon Hill','Belltown','Bitter Lake',
+  'Blue Ridge','Broadview','Bryant','Capitol Hill','Cascade','Cedar Park','Central District','Chinatown',
+  'Columbia City','Crown Hill','Delridge','Downtown','Dunlap','Eastlake','Fairmount Park','Fauntleroy',
+  'First Hill','Fremont','Genesee','Georgetown','Green Lake','Greenwood','High Point','Highland Park','Holly Park',
+  'Interbay','International District','Japantown','Junction','Lake City','Laurelhurst','Leschi','Lower Queen Anne',
+  'Loyal Heights','Madison Park','Magnolia','Magnolia Bluff','Maple Leaf','Matthews Beach','Meadowbrook',
+  'Montlake','Mount Baker','NewHolly','North Admiral','North Beacon Hill','North Beach','North Delridge',
+  'Northgate','Olympic Hills','Othello','Phinney Ridge','Pinehurst','Pioneer Square','Queen Anne','Rainier Beach',
+  'Rainier Valley','Rainier View','Rainier Vista','Ravenna','Roosevelt','Roxhill','Sand Point','Seward Park','SODO',
+  'South Beacon Hill','South Delridge','South Lake Union','South Park','Sunset Hill','University District',
+  'Uptown','Victory Heights','View Ridge','Wallingford','Wedgwood','West Seattle','Whittier Heights','Windermere',
+];
+const aliasesSeattle = new Map([
+  ['greenlake','Green Lake'],['new holly','NewHolly'],['u district','University District'],
+  ['university of washington district','University District'],['central area','Central District'],
+  ['chinatown international district','International District'],
+]);
+function seattleCityListing(h) {
+  const split = fold(h.locality).split(',').map(p => p.trim());
+  const state = fold(h.state || h.county);
+  const localState = split.length > 1 ? split.at(-1) : '';
+  const washington = s => /^(?:wa|washington)$/.test(s);
+  return split[0] === 'seattle' && (!state || washington(state))
+    && (!localState || washington(localState)) && (washington(state) || washington(localState));
+}
 const aliasesBoston = new Map([
   ['fenway-kenmore','Fenway'],['fenway - kenmore','Fenway'],['fenway kenmore','Fenway'],
   ['southern mattapan','Mattapan'],
@@ -94,6 +154,13 @@ export function bostonCityListing(h) {
     && (!localState || mass(localState) || (localState === 'boston' && mass(state)))
     && (mass(state) || mass(localState));
 }
+// The other two city rollouts use their existing source/eligibility rules.
+export function cityMixLocality(c, h) {
+  if (c === 'usc-boston') return bostonCityListing(h);
+  if (c === 'usc-chicago') return chicagoCityListing(h);
+  if (c === 'usc-seattle') return seattleCityListing(h);
+  return true;
+}
 const aliasesNY = new Map([
   ['st albans','Saint Albans'], ['stuyvesant heights','Stuyvesant Heights'], ['south corona','Corona'],
   ['hells kitchen','Hell’s Kitchen'], ['princes bay','Prince’s Bay'], ['bed stuy','Bedford-Stuyvesant'],
@@ -106,7 +173,7 @@ const aliasesSF = new Map([
 ]);
 
 function cityNeighborhoodDict(c) {
-  const [names, aliases] = c === 'usc-boston' ? [boston, aliasesBoston] : c === 'usc-sf' ? [sf, aliasesSF] : [nyc, aliasesNY];
+  const [names, aliases] = c === 'usc-seattle' ? [seattle, aliasesSeattle] : c === 'usc-chicago' ? [chicago, aliasesChicago] : c === 'usc-boston' ? [boston, aliasesBoston] : c === 'usc-sf' ? [sf, aliasesSF] : [nyc, aliasesNY];
   return new Map([...names.map(x => [fold(x), x]), ...aliases]);
 }
 const maps = new Map(MIX_CITIES.map(c => [c,cityNeighborhoodDict(c)]));
@@ -115,7 +182,7 @@ const localityKeys = new Set(['manhattan','new york','bronx','brooklyn','queens'
 const boros = new Map([['new york','Manhattan'],['manhattan','Manhattan'],['bronx','Bronx'],['brooklyn','Brooklyn'],['queens','Queens'],['staten island','Staten Island']]);
 export function namedCityNeighborhood(c, h) {
   const dict = maps.get(c);
-  if (!dict || (c === 'usc-boston' && !bostonCityListing(h))) return '';
+  if (!dict || !cityMixLocality(c,h)) return '';
   const src = fold(strip(h.text).slice(0, 550));
   // An explicit location outranks the scraped feed label. Mere proximity
   // ("minutes from", "near", "overlooking") does not assert a neighborhood.
@@ -137,7 +204,9 @@ export function namedCityNeighborhood(c, h) {
 
 export function cityArea(c, h) {
   const neighborhood = namedCityNeighborhood(c, h);
-  if (c === 'usc-boston') return { neighborhood, area: bostonCityListing(h) ? (neighborhood ? `${neighborhood}, Boston, MA` : 'Boston, MA') : '' };
+  if (c === 'usc-seattle') return { neighborhood, area: cityMixLocality(c,h) ? (neighborhood ? `${neighborhood}, Seattle, WA` : 'Seattle, WA') : '' };
+  if (c === 'usc-chicago') return { neighborhood, area: cityMixLocality(c,h) ? (neighborhood ? `${neighborhood}, Chicago, IL` : 'Chicago, IL') : '' };
+  if (c === 'usc-boston') return { neighborhood, area: cityMixLocality(c,h) ? (neighborhood ? `${neighborhood}, Boston, MA` : 'Boston, MA') : '' };
   const boro = boros.get(fold(h.locality)) || boros.get(fold(String(h.search || '').split(',')[0]));
   const city = c === 'usc-sf' ? 'San Francisco, CA' : (boro ? `${boro}, NY` : 'New York, NY');
   return { neighborhood, area: neighborhood ? `${neighborhood}, ${city}` : city };
@@ -146,10 +215,10 @@ export function cityArea(c, h) {
 export function chooseCityCandidates(c, pool, { random, rounds, lowBand, highBand }) {
   // Resolve once per candidate. Candidate failures shouldn't silently count
   // towards diversity; priority is recalculated from successfully picked homes.
-  const items = pool.filter(h => c !== 'usc-boston' || bostonCityListing(h)).map(h => {
+  const items = pool.filter(h => cityMixLocality(c,h)).map(h => {
     const propertyType = classifyCityHome(h);
     const { neighborhood, area } = cityArea(c, h);
-    const region = c === 'usc-nyc' ? area.split(',').slice(-2).join(',').trim() : c === 'usc-boston' ? 'Boston' : 'San Francisco';
+    const region = c === 'usc-nyc' ? area.split(',').slice(-2).join(',').trim() : ({'usc-boston':'Boston','usc-chicago':'Chicago','usc-seattle':'Seattle'}[c] || 'San Francisco');
     return { h, propertyType, neighborhood, area, region, nonce: random() };
   }).filter(x => x.propertyType);
   return {
@@ -185,7 +254,7 @@ export const reviewPath = (c, p) => cityMixEnabled(c) && typeof p === 'string'
 const interior = new Set(['living-room','kitchen','dining-room','bedroom']);
 const support = new Set(['living-room','kitchen','dining-room','bedroom','exterior','private-outdoor']);
 export function reviewedUnitGallery(c, h, manifest) {
-  if (!cityMixEnabled(c) || (c === 'usc-boston' && !bostonCityListing(h)) || !unitType(classifyCityHome(h)) || !Object.hasOwn(manifest || {}, String(h.id))) return null;
+  if (!cityMixEnabled(c) || !cityMixLocality(c,h) || !unitType(classifyCityHome(h)) || !Object.hasOwn(manifest || {}, String(h.id))) return null;
   const entry = manifest[h.id];
   if (!entry || entry.sourceUrl !== h.url || !Array.isArray(entry.photos) || entry.photos.length !== 3) return null;
   const [lead, second] = entry.photos;
