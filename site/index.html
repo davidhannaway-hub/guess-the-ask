@@ -179,6 +179,14 @@ button:focus-visible,#tape:focus-visible{outline:3px solid var(--ask);outline-of
 .marks{position:relative;height:16px;font-size:12px;font-weight:600;color:var(--mute);font-variant-numeric:tabular-nums}
 .marks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
 .marks span:first-child{transform:none}.marks span:last-child{transform:translateX(-100%)}
+/* Native range thumb is 34px wide; marks follow its center, not the full track edge. */
+.marks.city-marks{--thumb-inset:17px;margin-inline:var(--thumb-inset);height:22px;font-size:clamp(10px,2.7vw,12px);color:var(--ink)}
+.city-marks .price-mark{position:absolute;top:0;width:0;height:100%}
+.city-marks .price-mark::before{content:"";position:absolute;top:0;left:-.5px;width:1px;height:5px;background:currentColor;opacity:.55}
+.city-marks .price-mark span{top:7px;line-height:1.15;transform:translateX(-50%)}
+.city-marks .price-mark:first-child span{left:calc(-1 * var(--thumb-inset));transform:none}
+.city-marks .price-mark:last-child span{left:var(--thumb-inset);transform:translateX(-100%)}
+.city-marks .price-mark:first-child span,.city-marks .price-mark:last-child span{font-weight:750}
 .go{height:56px;border:0;border-radius:14px;background:var(--ink);color:#fff;font-size:18px;font-weight:800;letter-spacing:-.01em}
 .more p{margin:0 0 8px;text-align:center;font-size:16px;font-weight:800}
 .more .mc{display:flex;flex-wrap:wrap;gap:8px}   /* wraps on phones so long names never spill out */
@@ -697,6 +705,7 @@ const TIERS=[
  {k:'off',name:'Way off',max:9,col:'#ED1C24',emo:'🟥',q:{o:['Please do not tell the agent.','You are making things worse.','Have a bit of sense.','That is outrageous.','You must have money to burn.','What are you seeing that we are not?','The owner would bite your hand off.','You are buying it twice at that price.','That is not remotely close.','Someone needs to have a word.','The asking price was not high enough for you?','You have lost the run of yourself.','You cannot be serious.','That is a wild overestimate.','I hope you are not making the offers.','Nobody asked you to raise the market.'],u:['Do you actually follow the property market?','You cannot be serious.','Not a hope.','In your dreams.','Where are you finding these bargains?','Good luck with that.','That is not happening.','You are miles off.','You are having a laugh.','Have you looked at prices recently?','You would be laughed out of the viewing.','You have not a clue, have you?','That is wildly optimistic.','You are not even close.','I would love to know where you are shopping.','You might want to sit down.']}}
 ];
 const RENT=window.GTA_MODE==='rent';if(RENT)document.documentElement.classList.add('rent');
+const GTA_US_PROPERTY=GTA_CITY==='us-nyc'||GTA_CITY==='us-sf';
 const DK=()=>RENT?RENT_KEY[ctry()]:GTA_CITY?CITY[GTA_CITY].k:ctry();   // data key: which game's files, scores, leagues and reminders
 const ROUNDS=7,TIME=30,VMIN=RENT?500:150000,VMAX=RENT?25000:GTA_CITY?10000000:3000000,K=520;
 const $=id=>document.getElementById(id);
@@ -988,17 +997,28 @@ function paint(){rng.style.setProperty('--p',(rng.value/10)+'%')}
 function setVal(v){val=snap(Math.min(VMAX,Math.max(VMIN,v)));rng.value=toPos(val);$('num').textContent=euro(val);rng.setAttribute('aria-valuetext',euro(val));paint()}
 let lastSnd=0,moved=false;
 // each house starts at zero: no guess, no points
-function zeroVal(){moved=false;val=0;rng.value=0;$('num').textContent=CUR()+'0';rng.setAttribute('aria-valuetext','No guess yet');paint()}
+function zeroVal(){moved=false;val=0;rng.value=0;$('num').textContent=GTA_US_PROPERTY?'—':CUR()+'0';rng.setAttribute('aria-valuetext','No guess yet');paint()}
 rng.addEventListener('input',()=>{moved=true;const before=val;val=snap(fromPos(+rng.value));$('num').textContent=euro(val);rng.setAttribute('aria-valuetext',euro(val));paint();const now=performance.now();if(val!==before&&now-lastSnd>45){tick();lastSnd=now}});
 rng.addEventListener('pointerdown',()=>audio());
 $('plus').addEventListener('click',()=>{if(!moved){moved=true;setVal(VMIN)}else setVal(val+stepOf(val));tick()});
 $('minus').addEventListener('click',()=>{if(!moved){moved=true;setVal(VMIN)}else setVal(val-stepOf(val-1));tick()});
-(function(){const mk=$('marks');(RENT?[[500,'500'],[1000,'1k'],[2000,'2k'],[5000,'5k'],[10000,'10k'],[25000,'25k']]:([[150000,'150k'],[300000,'300k'],[600000,'600k'],[1200000,'1.2m'],[3000000,'3m']])).forEach(([v,t])=>{const s=document.createElement('span');s.textContent=CUR()+t;s.style.left=(toPos(v)/10)+'%';mk.appendChild(s)})})();
+(function(){const mk=$('marks');
+ if(GTA_US_PROPERTY){
+  mk.classList.add('city-marks');mk.setAttribute('aria-hidden','true');
+  rng.setAttribute('aria-label','Your guess, from '+euro(VMIN)+' to '+euro(VMAX));
+  const compact=v=>v>=1e6?(v/1e6)+'m':(v/1e3)+'k';
+  [VMIN,350000,800000,2000000,4500000,VMAX].forEach(v=>{
+   const mark=document.createElement('div'),label=document.createElement('span');
+   mark.className='price-mark';mark.style.left=(toPos(v)/10)+'%';
+   label.textContent=CUR()+compact(v);mark.appendChild(label);mk.appendChild(mark);
+  });
+  return;
+ }
+ (RENT?[[500,'500'],[1000,'1k'],[2000,'2k'],[5000,'5k'],[10000,'10k'],[25000,'25k']]:([[150000,'150k'],[300000,'300k'],[600000,'600k'],[1200000,'1.2m'],[3000000,'3m']])).forEach(([v,t])=>{const s=document.createElement('span');s.textContent=CUR()+t;s.style.left=(toPos(v)/10)+'%';mk.appendChild(s)})})();
 function drawTape(){}
 window.addEventListener('resize',()=>{if(phase==='start'&&deck&&deck.length)drawStart()});
 
 /* ---------- rounds ---------- */
-const GTA_US_PROPERTY=GTA_CITY==='us-nyc'||GTA_CITY==='us-sf';
 const PROPERTY_TYPES=new Map([
  ['house',['House','House Hunter','M3 10l9-7 9 7M5 9v12h14V9M10 21v-7h4v7']],
  ['condo',['Condo','Condo Royalty','M5 21V5h14v16M3 21h18M9 9h1m4 0h1m-6 4h1m4 0h1m-4 8v-4h2v4']],
