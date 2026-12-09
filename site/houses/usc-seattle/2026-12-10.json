@@ -5,156 +5,200 @@
   "v": 3,
   "houses": [
     {
-      "id": "9074867037",
-      "img": "img/usc-seattle/2026-12-10-9074867037.jpg",
-      "title": "3 bed house",
-      "area": "North Central, Seattle, WA",
+      "id": "sea-cp-1rou7e",
+      "img": "img/usc-seattle/2026-12-10-sea-cp-1rou7e-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-10-sea-cp-1rou7e-1.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1rou7e-2.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1rou7e-3.jpg"
+      ],
+      "title": "3 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Capitol Hill",
+      "area": "Capitol Hill, Seattle, WA",
       "facts": [
-        "1,838 sq ft",
+        "886 sq ft",
+        "3 bed",
+        "1.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 464000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "brand-new wool carpeting underfoot",
+      "tr": "The new carpet is wool. That's one Seattle winter upgrade you don’t have to remember to put on.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/632-13th-Ave-E-Unit-19-Seattle-WA-98102/1ROU7E_pid/"
+    },
+    {
+      "id": "sea-cp-1sa3n5",
+      "img": "img/usc-seattle/2026-12-10-sea-cp-1sa3n5-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-10-sea-cp-1sa3n5-1.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1sa3n5-2.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1sa3n5-3.jpg"
+      ],
+      "title": "3 bed townhouse",
+      "propertyType": "townhouse",
+      "neighborhood": "Columbia City",
+      "area": "Columbia City, Seattle, WA",
+      "facts": [
+        "1,811 sq ft",
         "3 bed",
         "3 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 1275000,
-      "mat": "sidingWhite",
-      "door": "#8C1C13",
-      "blurb": "Nestled in the most desirable area of Wallingford, you'll find Iron & Lake, a collection of four uniquely designed homes.",
-      "tr": "One of four individually designed homes. The neighbors can borrow a cup of sugar without accidentally walking into their own floor plan.",
-      "src": "Array Real Estate",
-      "url": "https://www.realtor.com/realestateandhomes-detail/3500-Meridian-Ave-N_Seattle_WA_98103_M90748-67037",
-      "copyStyle": "bespoke-v1"
+      "ask": 693000,
+      "mat": "sidingBlue",
+      "door": "#6E3434",
+      "blurb": "fitness studio, or guests",
+      "tr": "The lower level can be a guest room or a gym. Either way, someone’s spending the night on a mat.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/4347-Jill-Pl-S-Seattle-WA-98108/1SA3N5_pid/"
     },
     {
-      "id": "2394659867",
-      "img": "img/usc-seattle/2026-12-10-2394659867.jpg",
-      "title": "3 bed house",
-      "area": "Beacon Hill, Seattle, WA",
+      "id": "sea-cp-1ruhbi",
+      "img": "img/usc-seattle/2026-12-10-sea-cp-1ruhbi-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-10-sea-cp-1ruhbi-1.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1ruhbi-2.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1ruhbi-3.jpg"
+      ],
+      "title": "4 bed house",
+      "propertyType": "house",
+      "neighborhood": "Arbor Heights",
+      "area": "Arbor Heights, Seattle, WA",
       "facts": [
-        "730 sq ft",
-        "3 bed",
+        "2,810 sq ft",
+        "4 bed",
+        "1.75 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1100000,
+      "mat": "sidingSage",
+      "door": "#34576A",
+      "blurb": "a spacious kitchen and bathroom with original vintage details",
+      "tr": "The kitchen and bathroom kept their vintage details. Call it a remodel you don’t have to undo to get the retro look.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/10856-Marine-View-Dr-SW-Seattle-WA-98146/1RUHBI_pid/"
+    },
+    {
+      "id": "sea-cp-1salut",
+      "img": "img/usc-seattle/2026-12-10-sea-cp-1salut-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-10-sea-cp-1salut-1.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1salut-2.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1salut-3.jpg"
+      ],
+      "title": "1 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Ballard",
+      "area": "Ballard, Seattle, WA",
+      "facts": [
+        "698 sq ft",
+        "1 bed",
         "1 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 585000,
-      "mat": "sidingBlue",
-      "door": "#D4A017",
-      "blurb": "Welcome home to this beautifully renovated 3-bedroom, 1-bath rambler in the heart of highly desirable Beacon Hill!",
-      "tr": "Three bedrooms in 730 square feet. Nobody gets to say their room is too far away to hear the alarm.",
-      "src": "Summit Properties NW",
-      "url": "https://www.realtor.com/realestateandhomes-detail/9005-38th-Ave-S_Seattle_WA_98118_M23946-59867",
-      "copyStyle": "bespoke-v1",
-      "propertyType": "house"
-    },
-    {
-      "id": "1001730655",
-      "img": "img/usc-seattle/2026-12-10-1001730655.jpg",
-      "title": "4 bed house",
-      "area": "Queen Anne, Seattle, WA",
-      "facts": [
-        "2,870 sq ft",
-        "4 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 1899000,
-      "mat": "sidingSage",
-      "door": "#5B3A2E",
-      "blurb": "This 1915, classic Colonial home sits on a peaceful, picturesque corner lot at Nob Hill Ave North & McGraw Street.",
-      "tr": "This Colonial has had the corner since 1915. Your new front-door wreath is a very recent development.",
-      "src": "Windermere Real Estate Midtown",
-      "url": "https://www.realtor.com/realestateandhomes-detail/2320-Nob-Hill-Ave-N_Seattle_WA_98109_M10017-30655",
-      "copyStyle": "bespoke-v1",
-      "propertyType": "house"
-    },
-    {
-      "id": "1473950341",
-      "img": "img/usc-seattle/2026-12-10-1473950341.jpg",
-      "title": "4 bed condo",
-      "area": "Beacon Hill, Seattle, WA",
-      "facts": [
-        "2,435 sq ft",
-        "4 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 849000,
+      "ask": 355000,
       "mat": "sidingYellow",
-      "door": "#D4A017",
-      "blurb": "Beautifully restored 4-bedroom 3-bathroom in Beacon Hill.",
-      "tr": "Four bedrooms and three baths. The last person up still has better odds than the line at a coffee shop.",
-      "src": "The Preview Group",
-      "url": "https://www.realtor.com/realestateandhomes-detail/5402-20th-Ave-S_Seattle_WA_98108_M14739-50341",
+      "door": "#335746",
+      "blurb": "dog run, and pet wash station",
+      "tr": "The dog can get muddy on purpose. The building has a wash station; your bathtub is off the hook.",
       "copyStyle": "bespoke-v1",
-      "propertyType": "condo"
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/1760-NW-56th-St-Unit-309-Seattle-WA-98107/1SALUT_pid/"
     },
     {
-      "id": "1942869958",
-      "img": "img/usc-seattle/2026-12-10-1942869958.jpg",
-      "title": "2 bed house",
-      "area": "Queen Anne, Seattle, WA",
+      "id": "sea-cp-2ge46d",
+      "img": "img/usc-seattle/2026-12-10-sea-cp-2ge46d-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-10-sea-cp-2ge46d-1.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-2ge46d-2.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-2ge46d-3.jpg"
+      ],
+      "title": "3 bed house",
+      "propertyType": "house",
+      "neighborhood": "North College Park",
+      "area": "North College Park, Seattle, WA",
       "facts": [
-        "1,656 sq ft",
-        "2 bed",
-        "3 bath"
+        "1,553 sq ft",
+        "3 bed",
+        "2.25 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 1250000,
+      "ask": 899000,
       "mat": "sidingGray",
-      "door": "#2E6B4E",
-      "blurb": "This exceptionally constructed single-family detached home offers the privacy of no shared walls, a rare and highly desirable feature in the heart…",
-      "tr": "No shared walls. You can finally find out how loud the blender gets without involving the neighbors.",
-      "src": "Windermere Real Estate Midtown",
-      "url": "https://www.realtor.com/realestateandhomes-detail/518-Prospect-St_Seattle_WA_98109_M19428-69958",
+      "door": "#2F4F4F",
+      "blurb": "while the third floor is reserved for the primary suite",
+      "tr": "The primary suite gets the entire third floor. If you forget your phone downstairs, there’s your morning workout.",
       "copyStyle": "bespoke-v1",
-      "propertyType": "house"
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/8544-Interlake-Ave-N-Seattle-WA-98103/2GE46D_pid/"
     },
     {
-      "id": "2775964103",
-      "img": "img/usc-seattle/2026-12-10-2775964103.jpg",
-      "title": "6 bed house",
-      "area": "Beacon Hill, Seattle, WA",
+      "id": "sea-cp-1oxgbc",
+      "img": "img/usc-seattle/2026-12-10-sea-cp-1oxgbc-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-10-sea-cp-1oxgbc-1.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1oxgbc-2.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1oxgbc-3.jpg"
+      ],
+      "title": "4 bed house",
+      "propertyType": "house",
+      "neighborhood": "Delridge",
+      "area": "Delridge, Seattle, WA",
       "facts": [
-        "2,483 sq ft",
-        "6 bed",
-        "4 bath"
+        "1,970 sq ft",
+        "4 bed",
+        "1.75 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 899950,
+      "ask": 799999,
       "mat": "sidingWhite",
-      "door": "#0B2A4A",
-      "blurb": "This newly remodeled 6-bedroom, 3.5-bath residence delivers the crisp, clean feel of new construction.",
-      "tr": "Six bedrooms after a full remodel. If your family says they’re just popping by, remind them that doors can still lock.",
-      "src": "TEC Real Estate Inc.",
-      "url": "https://www.realtor.com/realestateandhomes-detail/6431-24th-Ave-S_Seattle_WA_98108_M27759-64103",
-      "copyStyle": "bespoke-v1"
+      "door": "#1F2A2E",
+      "blurb": "another entrance offering exciting potential",
+      "tr": "The downstairs has its own entrance. The best guest amenity is not having to do the awkward hallway shuffle in pajamas.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/5040-35th-Ave-SW-Seattle-WA-98126/1OXGBC_pid/"
     },
     {
-      "id": "9282451974",
-      "img": "img/usc-seattle/2026-12-10-9282451974.jpg",
-      "title": "2 bed townhouse",
-      "area": "North Central, Seattle, WA",
+      "id": "sea-cp-1ros0n",
+      "img": "img/usc-seattle/2026-12-10-sea-cp-1ros0n-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-10-sea-cp-1ros0n-1.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1ros0n-2.jpg",
+        "img/usc-seattle/2026-12-10-sea-cp-1ros0n-3.jpg"
+      ],
+      "title": "3 bed house",
+      "propertyType": "house",
+      "neighborhood": "High Point",
+      "area": "High Point, Seattle, WA",
       "facts": [
-        "1,033 sq ft",
-        "2 bed",
-        "2 bath"
+        "2,150 sq ft",
+        "3 bed",
+        "2.5 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 675000,
+      "ask": 850000,
       "mat": "sidingBlue",
-      "door": "#D4A017",
-      "blurb": "Space Needle and sweeping territorial views from your private rooftop deck.",
-      "tr": "A private rooftop deck with a Space Needle view. The city put the landmark up there; you just have to carry a chair.",
-      "src": "Real Property Associates",
-      "url": "https://www.realtor.com/realestateandhomes-detail/4701-Wallingford-Ave-N_Seattle_WA_98103_M92824-51974",
+      "door": "#85392B",
+      "blurb": "remote-operated blinds",
+      "tr": "Want to see whether it’s still raining? The blinds come with a remote, so at least you don’t have to get up.",
       "copyStyle": "bespoke-v1",
-      "propertyType": "townhouse"
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/5925-31st-Ave-SW-Seattle-WA-98126/1ROS0N_pid/"
     }
   ]
 }
