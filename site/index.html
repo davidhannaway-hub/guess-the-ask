@@ -705,7 +705,7 @@ const TIERS=[
  {k:'off',name:'Way off',max:9,col:'#ED1C24',emo:'🟥',q:{o:['Please do not tell the agent.','You are making things worse.','Have a bit of sense.','That is outrageous.','You must have money to burn.','What are you seeing that we are not?','The owner would bite your hand off.','You are buying it twice at that price.','That is not remotely close.','Someone needs to have a word.','The asking price was not high enough for you?','You have lost the run of yourself.','You cannot be serious.','That is a wild overestimate.','I hope you are not making the offers.','Nobody asked you to raise the market.'],u:['Do you actually follow the property market?','You cannot be serious.','Not a hope.','In your dreams.','Where are you finding these bargains?','Good luck with that.','That is not happening.','You are miles off.','You are having a laugh.','Have you looked at prices recently?','You would be laughed out of the viewing.','You have not a clue, have you?','That is wildly optimistic.','You are not even close.','I would love to know where you are shopping.','You might want to sit down.']}}
 ];
 const RENT=window.GTA_MODE==='rent';if(RENT)document.documentElement.classList.add('rent');
-const GTA_US_PROPERTY=GTA_CITY==='us-nyc'||GTA_CITY==='us-sf';
+const GTA_US_PROPERTY=['us-nyc','us-sf','us-boston'].includes(GTA_CITY);
 const DK=()=>RENT?RENT_KEY[ctry()]:GTA_CITY?CITY[GTA_CITY].k:ctry();   // data key: which game's files, scores, leagues and reminders
 const ROUNDS=7,TIME=30,VMIN=RENT?500:150000,VMAX=RENT?25000:GTA_CITY?10000000:3000000,K=520;
 const $=id=>document.getElementById(id);
@@ -1094,7 +1094,7 @@ function lockIn(){
  $('ys').textContent=euro(g);
  const d=g-h.ask;$('diff').textContent=d===0?'Exactly right':`${euro(Math.abs(d))} ${d>0?'over':'under'} · ${(ae*100).toFixed(1)}%`;
  $('quip').textContent='';$('ptsline').innerHTML='';$('next').textContent=round===ROUNDS-1?'See my score':(RENT?'Next place':'Next house');$('next').style.visibility='hidden';
- const st=$('stamp');st.style.color=tier.col;$('sn').textContent=tier.name;$('sp').textContent=pts+' / 100 points';
+ const st=$('stamp');st.style.color=tier.col;$('sn').textContent=GTA_CITY==='us-boston'&&tier.k==='bang'?'Nailed it':tier.name;$('sp').textContent=pts+' / 100 points';
  const dur=reduce?0:1100,t0=performance.now();let lastTick=0;
  const from=g,to=h.ask;
  (function run(now){const p=dur?clamp((now-t0)/dur):1,v=from+(to-from)*eOut(p);$('askn').textContent=euro(snap(v));

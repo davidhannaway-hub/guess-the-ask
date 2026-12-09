@@ -8,7 +8,7 @@ import sharp from 'sharp';
 import { banter, LineLog } from './banter.mjs';
 import { outsideScore, THRESHOLD, roomScore, ROOM_THRESHOLD } from './exterior.mjs';
 import { sizeFromText } from './size.mjs';
-import { cityMixEnabled, classifyCityHome, cityTypeLabels, unitType, cityArea, chooseCityCandidates, reviewedUnitGallery, distinctNormalized } from './city-mix.mjs';
+import { cityMixEnabled, bostonCityListing, classifyCityHome, cityTypeLabels, unitType, cityArea, chooseCityCandidates, reviewedUnitGallery, distinctNormalized } from './city-mix.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'scripts/config.json'), 'utf8'));
@@ -155,6 +155,7 @@ function usable(h, c) {
   const cfg = CFG[c] || {};
   if (BASE(c) === 'us' && h.status && h.status !== 'for_sale') return false;   // no pending, contingent or auction listings
   if (cityMixEnabled(c)) {
+    if (c === 'usc-boston' && !bostonCityListing(h)) return false;
     const kind = classifyCityHome(h);
     if (!kind || /\b(?:auction|bank[- ]owned|foreclosure|mobile home|manufactured home|trailer)\b/i.test(`${h.type} ${h.titleRaw} ${h.text}`)) return false;
     return h.url && h.price >= cfg.minPrice && h.price <= cfg.maxPrice && h.images?.length
@@ -424,6 +425,7 @@ async function saveRentImages(h, c, date, limit = 12) {
 // path still handles non-unit buildings.
 const approvedCityGalleries = await readJSON('data/verified-city-galleries.json', {});
 async function citySaleImages(h, c, date, limit) {
+  if (c === 'usc-boston' && !bostonCityListing(h)) return null;
   if (!cityMixEnabled(c) || !unitType(classifyCityHome(h))) return saveImage(h, c, date, limit);
   const photos = reviewedUnitGallery(c, h, approvedCityGalleries[c]);
   if (!photos) { log(`${c}: no verified three-photo indoor-led unit gallery for ${h.id}, skipped`); return null; }
