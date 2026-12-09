@@ -159,6 +159,8 @@ button:focus-visible,#tape:focus-visible{outline:3px solid var(--ask);outline-of
 .facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .facts span{font-size:13px;font-weight:600;padding:4px 8px;border-radius:6px;background:#f2f1ee}
 .facts .ber{color:#111}
+.facts .property-type{display:inline-flex;align-items:center;gap:5px;color:#213949;background:#e8eff3}
+.property-type svg{width:15px;height:15px;flex:none}
 .blurb{font-size:14px;line-height:1.4;color:var(--mute);border-left:0;margin:0}
 .blurb q{font-style:italic}
 .blurb button{border:0;background:none;padding:0;margin-left:4px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
@@ -996,13 +998,45 @@ function drawTape(){}
 window.addEventListener('resize',()=>{if(phase==='start'&&deck&&deck.length)drawStart()});
 
 /* ---------- rounds ---------- */
+const GTA_US_PROPERTY=GTA_CITY==='us-nyc'||GTA_CITY==='us-sf';
+const PROPERTY_TYPES=new Map([
+ ['house',['House','House Hunter','M3 10l9-7 9 7M5 9v12h14V9M10 21v-7h4v7']],
+ ['condo',['Condo','Condo Royalty','M5 21V5h14v16M3 21h18M9 9h1m4 0h1m-6 4h1m4 0h1m-4 8v-4h2v4']],
+ ['co-op',['Co-op','Co-op Champ','M5 21V5h14v16M3 21h18M8 9h8m-8 4h8m-8 4h8']],
+ ['townhouse',['Townhouse','Townhouse Ace','M2 12l5-4 5 4 5-4 5 4M4 11v9h16v-9M12 12v8M7 16h2m6 0h2']],
+ ['tic',['TIC','TIC Whiz','M3 20h18M5 20V4h14v16M5 12h14M9 8h1m4 0h1m-6 8h1m4 0h1']],
+ ['multi-family',['Multi-family','Multi-family MVP','M3 11l9-7 9 7M5 10v10h14V10M8 20v-6h3v6m2 0v-6h3v6']],
+ ['apartment',['Apartment','Apartment Ace','M4 21V6h16v15M2 21h20M8 10h2m4 0h2m-8 4h2m4 0h2m-4 7v-4']],
+]);
+function propertyType(h){
+ if(!GTA_US_PROPERTY)return null;
+ if(h.propertyType!=null)return PROPERTY_TYPES.get(h.propertyType)||null;
+ // Old city decks call nearly everything a "house"; only trust unambiguous labels.
+ const t=String(h.title||'').trim().toLowerCase();
+ const oldTitle=/^(?:\d+\s*(?:-| )?bed(?:room)?s?\s+)?(condo(?:minium)?|co[- ]?op(?:erative)?|town\s?house|tic|multi[- ]family(?: home)?|apartment|detached (?:home|house)|single[- ]family (?:home|house))$/i.exec(t);
+ if(!oldTitle)return null;
+ const name=oldTitle[1];
+ const key=/^(detached|single)/.test(name)?'house':name.startsWith('condo')?'condo':/^co[- ]?op/.test(name)?'co-op':name.startsWith('multi')?'multi-family':name.replace(/ /g,'');
+ return PROPERTY_TYPES.get(key)||null;
+}
+function addPropertyType(f,h){
+ const type=propertyType(h);if(!type)return;
+ const [label,,path]=type,s=document.createElement('span');s.className='property-type';
+ const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),shape=document.createElementNS(ns,'path');
+ for(const [k,v] of Object.entries({viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':'1.8','stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true',focusable:'false'}))svg.setAttribute(k,v);
+ shape.setAttribute('d',path);svg.appendChild(shape);s.append(svg,label);f.appendChild(s);
+}
+function propertyPraise(h,g,err,timedOut){
+ const type=propertyType(h);
+ return type&&g>0&&!timedOut&&Math.abs(err)<=.05?type[1]+'! '+(err===0?'Right on the asking price.':'That was close.'):'';
+}
 function bricksHud(){const b=$('bricks');b.innerHTML='';for(let i=0;i<ROUNDS;i++){const e=document.createElement('i');if(results[i])e.style.background=results[i].tier.col;else if(i===round)e.className='now';b.appendChild(e)}}
 function showHouse(){
  const h=deck[round];phase='guess';
  $('play').hidden=false;$('end').hidden=true;
- $('pic').src=h.img;$('pic').alt='Front of the '+h.title.toLowerCase()+' in '+h.area;$('photo').classList.remove('full');$('peek').textContent='See whole photo';
+ $('pic').src=h.img;$('pic').alt=(GTA_US_PROPERTY?'Listing photo of the ':'Front of the ')+h.title.toLowerCase()+' in '+h.area;$('photo').classList.remove('full');$('peek').textContent='See whole photo';
  gallery(h);$('ttl').textContent=h.title;$('where').textContent=h.area;
- const f=$('facts');f.innerHTML='';h.facts.forEach(t=>{const s=document.createElement('span');s.textContent=t;f.appendChild(s)});
+ const f=$('facts');f.innerHTML='';addPropertyType(f,h);h.facts.forEach(t=>{const s=document.createElement('span');s.textContent=t;f.appendChild(s)});
  if(h.ber){const b=document.createElement('span');b.className='ber';b.textContent=(h.el||('BER'))+' '+h.ber;b.style.background=BERC[h.ber[0].toUpperCase()]||'#eee';f.appendChild(b);}
  $('blurb').textContent=h.blurb||'';$('blurb').parentNode.hidden=!h.blurb&&!h.tr;$('tr').textContent=h.tr?'Real meaning: '+h.tr:'';$('tr').hidden=!h.tr;$('trbtn').hidden=true;
  $('guessUI').hidden=false;$('guessUI').style.display='flex';$('revealUI').hidden=true;
@@ -1013,7 +1047,7 @@ function showHouse(){
 $('trbtn').addEventListener('click',()=>{$('tr').hidden=false;$('trbtn').hidden=true});
 $('peek').addEventListener('click',()=>{const p=$('photo');p.classList.toggle('full');$('peek').textContent=p.classList.contains('full')?'Back to close-up':'See whole photo'});
 let GI=0,GL=[];
-function gshow(){$('pic').src=GL[GI];$('picbg').src=GL[GI];$('pcount').textContent=(GI+1)+' / '+GL.length+(GSW?'':'  ·  Swipe ⇆');[...$('pdots').children].forEach((d,i)=>d.className=i===GI?'on':'')}
+function gshow(){$('pic').src=GL[GI];if(GTA_US_PROPERTY){const h=deck[round];$('pic').alt='Listing photo '+(GI+1)+' of '+GL.length+' for the '+h.title.toLowerCase()+' in '+h.area;}$('picbg').src=GL[GI];$('pcount').textContent=(GI+1)+' / '+GL.length+(GSW?'':'  ·  Swipe ⇆');[...$('pdots').children].forEach((d,i)=>d.className=i===GI?'on':'')}
 function gallery(h){GL=(h.imgs&&h.imgs.length?h.imgs:[h.img]);GI=0;const many=GL.length>1;['pprev','pnext','pdots','pcount'].forEach(id=>$(id).hidden=!many);const pc=$('pic');pc.style.transition='none';pc.style.translate='0px 0';
  $('pdots').innerHTML=GL.map(()=>'<i></i>').join('');GL.slice(1).forEach(u=>{const im=new Image();im.src=u});gshow()}
 function gstep(d){if(GL.length<2)return;GI=(GI+d+GL.length)%GL.length;gshow();try{tick()}catch(e){}}
@@ -1048,7 +1082,7 @@ function lockIn(){
   if(p<1)requestAnimationFrame(run);else{$('askn').textContent=euro(to);
    st.className='stamp show';thud(tier.k==='bang');buzz(tier.k==='bang'?[30,40,60]:40);
    $('photo').classList.add('shake');setTimeout(()=>$('photo').classList.remove('shake'),320);
-   $('quip').textContent=timedOut?(g?"Time's up. You didn't lock in, so we took your guess as it stood.":"Time's up. No guess, no points."):!g?'No guess. No points.':pickGuessLine(err>0?tier.q.o:tier.q.u);const run=results.reduce((a,r)=>a+r.pts,0);$('ptsline').innerHTML=`<span class="pts" style="background:${tier.col}">+${pts} points</span><span>out of 100 for this house</span><span>Total <b>${run}</b> of ${ROUNDS*100}</span>`;$('next').style.visibility='visible';chRound();bricksHud()}})(t0);
+   $('quip').textContent=timedOut?(g?"Time's up. You didn't lock in, so we took your guess as it stood.":"Time's up. No guess, no points."):!g?'No guess. No points.':propertyPraise(h,g,err,timedOut)||pickGuessLine(err>0?tier.q.o:tier.q.u);const run=results.reduce((a,r)=>a+r.pts,0);$('ptsline').innerHTML=`<span class="pts" style="background:${tier.col}">+${pts} points</span><span>out of 100 for this house</span><span>Total <b>${run}</b> of ${ROUNDS*100}</span>`;$('next').style.visibility='visible';chRound();bricksHud()}})(t0);
 }
 $('lock').addEventListener('click',lockIn);
 $('next').addEventListener('click',()=>{
