@@ -584,12 +584,6 @@ Closest wins.</p>
       </div>
       <div class="copied" id="copied" aria-live="polite"></div>
 
-      <a class="extp" id="extp" href="https://www.playextinction.com/?ref=gta" target="_blank" rel="noopener" hidden>
-        <span class="nb">NEW</span>
-        <img class="e" src="/img/extinction-earth.png" alt="" width="58" height="58">
-        <span><b>New daily game from the same maker</b><span class="s"><strong class="en">Extinction</strong>: every answer buys or burns the world's time. You decide how long it lasts.</span><span class="go2">Play Extinction &rarr;</span></span>
-        <button class="x" id="extx" type="button" aria-label="Dismiss">&times;</button>
-      </a>
 
       <div class="tmr" id="tmr" hidden>
         <div class="hd"><b>Sneak peek</b><span class="hr"><span class="cd" id="tmrcd"></span><button class="bell" id="bell" type="button" aria-label="Remind me tomorrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1z"/></svg><svg class="tk" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></span></div>
@@ -1573,15 +1567,6 @@ getJSON(GHK+'houses/'+DKEY+'/'+TODAY_+'.json').then(d=>d&&d.date===TODAY_&&d.hou
  if(!c&&GTA_MODE!=='rent')MD.hidden=true;   // the country picker screen has no door
 })();
 
-(function(){var k='gta-ext-promo',a=document.getElementById('extp'),x=document.getElementById('extx'),end=document.getElementById('end');if(!a||!end)return;
- // Launch week: show on every results screen until 10 Dec, then drop back to once a day.
- var LAUNCH_UNTIL='2026-12-10';
- function show(){if(end.hidden)return;var d=new Date().toISOString().slice(0,10);
-  if(d>LAUNCH_UNTIL){var seen=null;try{seen=localStorage.getItem(k)}catch(e){}if(seen===d)return;try{localStorage.setItem(k,d)}catch(e){}}
-  a.hidden=false;try{track('extinction_promo_shown')}catch(e){}}
- new MutationObserver(show).observe(end,{attributes:true,attributeFilter:['hidden']});show();
- a.addEventListener('click',function(e){if(e.target===x){e.preventDefault();a.hidden=true;try{track('extinction_promo_dismissed')}catch(z){}return}try{track('extinction_promo_clicked')}catch(z){}});
-})();
 </script>
 
 <script src="/shell.js"></script>
