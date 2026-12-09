@@ -1,0 +1,197 @@
+{
+  "country": "uk",
+  "date": "2026-12-12",
+  "day": 34,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-d8b791641069abcf",
+      "img": "img/uk/2026-12-12-direct-d8b791641069abcf-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-12-direct-d8b791641069abcf-gallery-1.jpg",
+        "img/uk/2026-12-12-direct-d8b791641069abcf-gallery-2.jpg",
+        "img/uk/2026-12-12-direct-d8b791641069abcf-gallery-3.jpg"
+      ],
+      "title": "2 bed maisonette",
+      "area": "Chiswick, London",
+      "propertyType": "maisonette",
+      "facts": [
+        "2 bed",
+        "2 bathrooms",
+        "Roof terrace"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 600000,
+      "mat": "red",
+      "door": "#5B3A2E",
+      "blurb": "roof terrace which enjoys an Easterly aspect",
+      "tr": "The roof terrace faces east. Excellent for your first cuppa, less useful if you only emerge at lunchtime.",
+      "src": "Winkworth, Chiswick",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/carlton-road-london-w4/CHI260071",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-ca55a3e09824b002",
+      "img": "img/uk/2026-12-12-direct-ca55a3e09824b002-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-12-direct-ca55a3e09824b002-gallery-1.jpg",
+        "img/uk/2026-12-12-direct-ca55a3e09824b002-gallery-2.jpg",
+        "img/uk/2026-12-12-direct-ca55a3e09824b002-gallery-3.jpg"
+      ],
+      "title": "4 bed cottage",
+      "area": "Innerwick, East Lothian",
+      "propertyType": "house",
+      "facts": [
+        "4 bed",
+        "1 bath",
+        "Wood-burning stove"
+      ],
+      "ber": "D",
+      "el": "EPC",
+      "ask": 300000,
+      "mat": "newred",
+      "door": "#0B2A4A",
+      "blurb": "Range cooker available by separate negotiation",
+      "tr": "The cottage comes with the kitchen. The range cooker apparently needs its own round of talks.",
+      "src": "Ralph Sayer",
+      "url": "https://ralphsayer.com/property/2-crowhill-cottages-crowhill-innerwick-east-lothian-eh42-1qt-300184",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-d268c38f462fe5ac",
+      "img": "img/uk/2026-12-12-direct-d268c38f462fe5ac-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-12-direct-d268c38f462fe5ac-gallery-1.jpg",
+        "img/uk/2026-12-12-direct-d268c38f462fe5ac-gallery-2.jpg",
+        "img/uk/2026-12-12-direct-d268c38f462fe5ac-gallery-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Pentrebane, Cardiff",
+      "propertyType": "house",
+      "facts": [
+        "3 bed",
+        "2 receptions",
+        "Conservatory"
+      ],
+      "ber": "C",
+      "el": "EPC",
+      "ask": 290000,
+      "mat": "mixed",
+      "door": "#1B3A5C",
+      "blurb": "potential for a utility room, home office or hobby room",
+      "tr": "One spare room for the washing, another for your hobby. Or two rooms for washing, depending on how the week goes.",
+      "src": "Hern & Crabtree",
+      "url": "https://www.hern-crabtree.co.uk/property/elderberry-road-pentrebane-cf5/herna-006493/1",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-90fb6616cc47993a",
+      "img": "img/uk/2026-12-12-direct-90fb6616cc47993a-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-12-direct-90fb6616cc47993a-gallery-1.jpg",
+        "img/uk/2026-12-12-direct-90fb6616cc47993a-gallery-2.jpg",
+        "img/uk/2026-12-12-direct-90fb6616cc47993a-gallery-3.jpg"
+      ],
+      "title": "3 bed detached house",
+      "area": "Coombe, Gloucestershire",
+      "propertyType": "house",
+      "facts": [
+        "3 bed",
+        "Downstairs shower",
+        "Workshop"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 579995,
+      "mat": "red",
+      "door": "#D4A017",
+      "blurb": "Workshop providing useful storage or hobby space",
+      "tr": "The workshop is where your unfinished projects can live without taking up a single inch of the dining table.",
+      "src": "Milburys",
+      "url": "https://www.milburys.co.uk/property-details/30267418/gloucestershire/wottonunderedge/coombe",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-56fef62fdb1bbaef",
+      "img": "img/uk/2026-12-12-direct-56fef62fdb1bbaef-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-12-direct-56fef62fdb1bbaef-gallery-1.jpg",
+        "img/uk/2026-12-12-direct-56fef62fdb1bbaef-gallery-2.jpg",
+        "img/uk/2026-12-12-direct-56fef62fdb1bbaef-gallery-3.jpg"
+      ],
+      "title": "2 bed flat",
+      "area": "Anerley, London",
+      "propertyType": "flat",
+      "facts": [
+        "2 bed",
+        "1 bath",
+        "Skyline views"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 400000,
+      "mat": "cream",
+      "door": "#4A2C5A",
+      "blurb": "impressive views stretching across the South London skyline",
+      "tr": "A proper skyline view from the sofa. Finally, a reason to look out the window instead of at your phone.",
+      "src": "Winkworth, Crystal Palace",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/apple-yard-london-se20/CRY260280",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-fa9ba2e03c3fbfb1",
+      "img": "img/uk/2026-12-12-direct-fa9ba2e03c3fbfb1-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-12-direct-fa9ba2e03c3fbfb1-gallery-1.jpg",
+        "img/uk/2026-12-12-direct-fa9ba2e03c3fbfb1-gallery-2.jpg",
+        "img/uk/2026-12-12-direct-fa9ba2e03c3fbfb1-gallery-3.jpg"
+      ],
+      "title": "4 bed Victorian end-terrace",
+      "area": "Bangor, County Down",
+      "propertyType": "house",
+      "facts": [
+        "4 bed",
+        "2 receptions",
+        "South-facing garden"
+      ],
+      "ber": "D",
+      "el": "EPC",
+      "ask": 499950,
+      "mat": "white",
+      "door": "#EFEDE6",
+      "blurb": "floor-to-ceiling glazing and doors to the south-facing rear garden",
+      "tr": "The garden gets the sunshine, and the floor-to-ceiling glass makes sure the kitchen doesn’t miss out.",
+      "src": "Templeton Robinson",
+      "url": "https://www.templetonrobinson.com/property/bangor/trhtrb48412/1-princetown-road/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-d8e6a49e51e83c73",
+      "img": "img/uk/2026-12-12-direct-d8e6a49e51e83c73-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-12-direct-d8e6a49e51e83c73-gallery-1.jpg",
+        "img/uk/2026-12-12-direct-d8e6a49e51e83c73-gallery-2.jpg",
+        "img/uk/2026-12-12-direct-d8e6a49e51e83c73-gallery-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Thornbury, South Gloucestershire",
+      "propertyType": "house",
+      "facts": [
+        "3 bed",
+        "Garage",
+        "Garden"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 325000,
+      "mat": "newred",
+      "door": "#B03A2E",
+      "blurb": "Full Re-Wire, Consumer Unit And Plug Sockets",
+      "tr": "The house has been rewired. Plug the kettle in wherever you like instead of mapping out the one socket that works.",
+      "src": "Milburys",
+      "url": "https://www.milburys.co.uk/property-details/30275551/south-gloucestershire/south-gloucestershire/thornbury-15",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
+}
