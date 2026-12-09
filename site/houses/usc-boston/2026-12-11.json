@@ -1,0 +1,205 @@
+{
+  "country": "usc-boston",
+  "date": "2026-12-11",
+  "day": 26,
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "bos-cp-1yv1uf",
+      "img": "img/usc-boston/2026-12-11-bos-cp-1yv1uf-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-11-bos-cp-1yv1uf-1.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-1yv1uf-2.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-1yv1uf-3.jpg"
+      ],
+      "title": "2 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "East Boston",
+      "area": "East Boston, Boston, MA",
+      "facts": [
+        "739 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 569000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "a private roof deck with city views",
+      "tr": "The roof deck is private. The skyline doesn’t need a reservation.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/23-Bennington-St-Unit-3-Boston-MA-02128/1YV1UF_pid/"
+    },
+    {
+      "id": "bos-mls-73598880",
+      "img": "img/usc-boston/2026-12-11-bos-mls-73598880-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-11-bos-mls-73598880-1.jpg",
+        "img/usc-boston/2026-12-11-bos-mls-73598880-2.jpg",
+        "img/usc-boston/2026-12-11-bos-mls-73598880-3.jpg"
+      ],
+      "title": "3 bed detached house",
+      "propertyType": "house",
+      "neighborhood": "West Roxbury",
+      "area": "West Roxbury, Boston, MA",
+      "facts": [
+        "1,204 sq ft",
+        "3 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 709000,
+      "mat": "sidingBlue",
+      "door": "#6E3434",
+      "blurb": "an expansive, level backyard",
+      "tr": "For once, you can put out a lawn chair without doing trigonometry.",
+      "copyStyle": "bespoke-v1",
+      "src": "Roberta Orlandino, Coldwell Banker Realty",
+      "url": "https://robertaorlandino.com/properties/78-baker-street-boston-ma-us-02132-73598880"
+    },
+    {
+      "id": "bos-cp-2ge2en",
+      "img": "img/usc-boston/2026-12-11-bos-cp-2ge2en-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-11-bos-cp-2ge2en-1.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-2ge2en-2.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-2ge2en-3.jpg"
+      ],
+      "title": "3 bed townhouse",
+      "propertyType": "townhouse",
+      "neighborhood": "Dorchester",
+      "area": "Dorchester, Boston, MA",
+      "facts": [
+        "1,702 sq ft",
+        "3 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 849000,
+      "mat": "sidingSage",
+      "door": "#34576A",
+      "blurb": "The entire third level is dedicated to the primary suite",
+      "tr": "The whole third floor is yours. If you forget your phone downstairs, decide how much you really need it.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/123-125-Centre-St-Unit-6-Boston-MA-02124/2GE2EN_pid/"
+    },
+    {
+      "id": "bos-cp-1yjf0j",
+      "img": "img/usc-boston/2026-12-11-bos-cp-1yjf0j-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-11-bos-cp-1yjf0j-1.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-1yjf0j-2.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-1yjf0j-3.jpg"
+      ],
+      "title": "1 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Brighton",
+      "area": "Brighton, Boston, MA",
+      "facts": [
+        "690 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 449000,
+      "mat": "sidingYellow",
+      "door": "#335746",
+      "blurb": "a private balcony overlooking the beautifully landscaped courtyard and pool",
+      "tr": "You can call dibs on the good pool chair from your balcony. Whether anybody listens is another story.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/26-Commonwealth-Ter-Unit-7-Boston-MA-02135/1YJF0J_pid/"
+    },
+    {
+      "id": "bos-cp-1z954n",
+      "img": "img/usc-boston/2026-12-11-bos-cp-1z954n-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-11-bos-cp-1z954n-1.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-1z954n-2.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-1z954n-3.jpg"
+      ],
+      "title": "4 bed two-family home",
+      "propertyType": "multi-family",
+      "neighborhood": "Charlestown",
+      "area": "Charlestown, Boston, MA",
+      "facts": [
+        "2,224 sq ft",
+        "4 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1800000,
+      "mat": "sidingGray",
+      "door": "#2F4F4F",
+      "blurb": "a modern one-bedroom retreat with a private deck",
+      "tr": "The upstairs duplex gets three bedrooms. The downstairs apartment gets its own deck. The argument over who got the better deal comes free.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/19-Walker-St-Boston-MA-02129/1Z954N_pid/"
+    },
+    {
+      "id": "bos-cp-1z6ul2",
+      "img": "img/usc-boston/2026-12-11-bos-cp-1z6ul2-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-11-bos-cp-1z6ul2-1.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-1z6ul2-2.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-1z6ul2-3.jpg"
+      ],
+      "title": "3 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Jamaica Plain",
+      "area": "Jamaica Plain, Boston, MA",
+      "facts": [
+        "950 sq ft",
+        "3 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 649000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "the 2nd floor in an 1890 triple decker",
+      "tr": "An 1890 triple-decker with in-unit laundry: the floorboards have stories, but at least your socks don’t have to travel.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/60-Weld-Hill-St-Unit-2-Boston-MA-02130/1Z6UL2_pid/"
+    },
+    {
+      "id": "bos-cp-1yrsu6",
+      "img": "img/usc-boston/2026-12-11-bos-cp-1yrsu6-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-11-bos-cp-1yrsu6-1.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-1yrsu6-2.jpg",
+        "img/usc-boston/2026-12-11-bos-cp-1yrsu6-3.jpg"
+      ],
+      "title": "9 bed three-family home",
+      "propertyType": "multi-family",
+      "neighborhood": "South Boston",
+      "area": "South Boston, Boston, MA",
+      "facts": [
+        "4,931 sq ft",
+        "9 bed",
+        "5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 2700000,
+      "mat": "sidingBlue",
+      "door": "#85392B",
+      "blurb": "Held by the same family for nearly 100 years",
+      "tr": "Same family for nearly a century. The first Thanksgiving you host there is just a trial run.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/57-Farragut-Rd-Boston-MA-02127/1YRSU6_pid/"
+    }
+  ]
+}
