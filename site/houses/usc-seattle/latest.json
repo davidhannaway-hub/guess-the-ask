@@ -1,148 +1,161 @@
 {
  "country": "usc-seattle",
- "date": "2026-12-08",
- "day": 23,
+ "date": "2026-12-09",
+ "day": 24,
  "v": 3,
  "houses": [
   {
-   "id": "1403120196",
-   "img": "img/usc-seattle/2026-12-08-1403120196.jpg",
+   "id": "9250476185",
+   "img": "img/usc-seattle/2026-12-09-9250476185.jpg",
    "title": "2 bed house",
+   "area": "North Queen Anne, Seattle, WA",
+   "facts": [
+    "1,100 sq ft",
+    "2 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 799900,
+   "mat": "sidingWhite",
+   "door": "#D4A017",
+   "blurb": "Welcome to a stunning stand-alone residence by Gerry Homes, a Seattle-based luxury builder known for exceptional craftsmanship and timeless modern…",
+   "tr": "A stand-alone home with three baths. Your guests can stay over without forming an alliance over the shower.",
+   "src": "JOHN L. SCOTT REAL ESTATE - University Village",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3444-13th-Ave-W-C_Seattle_WA_98119_M92504-76185",
+   "copyStyle": "bespoke-v1",
+   "propertyType": "house"
+  },
+  {
+   "id": "1538763152",
+   "img": "img/usc-seattle/2026-12-09-1538763152.jpg",
+   "title": "4 bed house",
    "area": "Queen Anne, Seattle, WA",
    "facts": [
-    "1,326 sq ft",
+    "3,330 sq ft",
+    "4 bed",
+    "4 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1850000,
+   "mat": "sidingBlue",
+   "door": "#B03A2E",
+   "blurb": "Perched at the top of Queen Anne, this stately, light filled Craftsman greets you with undeniable charm.",
+   "tr": "A light-filled Craftsman at the top of a hill. Finish climbing and you can pretend the daylight was the whole reason for the walk.",
+   "src": "Horizon Real Estate",
+   "url": "https://www.realtor.com/realestateandhomes-detail/419-Wheeler-St_Seattle_WA_98109_M15387-63152",
+   "copyStyle": "bespoke-v1",
+   "propertyType": "house"
+  },
+  {
+   "id": "1093494507",
+   "img": "img/usc-seattle/2026-12-09-1093494507.jpg",
+   "title": "1 bed condo",
+   "area": "North Central, Seattle, WA",
+   "facts": [
+    "518 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 396000,
+   "mat": "sidingSage",
+   "door": "#0B2A4A",
+   "blurb": "Wallingford living with Lake Union at your doorstep.",
+   "tr": "Five hundred and eighteen square feet with the lake at your doorstep. At least the weekend plans don’t have to fit in the condo.",
+   "src": "eXp Realty",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3420-Burke-Ave-N-Apt-103_Seattle_WA_98103_M10934-94507",
+   "copyStyle": "bespoke-v1",
+   "propertyType": "condo"
+  },
+  {
+   "id": "1282822584",
+   "img": "img/usc-seattle/2026-12-09-1282822584.jpg",
+   "title": "4 bed house",
+   "area": "Queen Anne, Seattle, WA",
+   "facts": [
+    "2,020 sq ft",
+    "4 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1425000,
+   "mat": "sidingYellow",
+   "door": "#1B3A5C",
+   "blurb": "Nestled in the heart of Queen Anne, this charming 4-bedroom, 2-bath Craftsman blends timeless character with modern updates.",
+   "tr": "The Craftsman kept its character and got an update. One way to get the old-house look without spending every Saturday at the hardware store.",
+   "src": "Keller Williams Greater Seattle",
+   "url": "https://www.realtor.com/realestateandhomes-detail/2716-Warren-Ave-N_Seattle_WA_98109_M12828-22584",
+   "copyStyle": "bespoke-v1",
+   "propertyType": "house"
+  },
+  {
+   "id": "1931084473",
+   "img": "img/usc-seattle/2026-12-09-1931084473.jpg",
+   "title": "5 bed house",
+   "area": "North Central, Seattle, WA",
+   "facts": [
+    "2,750 sq ft",
+    "5 bed",
+    "4 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1799000,
+   "mat": "sidingGray",
+   "door": "#EFEDE6",
+   "blurb": "A block from the south shore of Green Lake, this Craftsman has been lived in, invested in, and quietly perfected.",
+   "tr": "A block from the lake. You can suggest a quick walk and be back before anybody notices you left the coffee on.",
+   "src": "Windermere R.E. Shoreline",
+   "url": "https://www.realtor.com/realestateandhomes-detail/5728-Woodlawn-Ave-N_Seattle_WA_98103_M19310-84473",
+   "copyStyle": "bespoke-v1",
+   "propertyType": "house"
+  },
+  {
+   "id": "9731547839",
+   "img": "img/usc-seattle/2026-12-09-9731547839.jpg",
+   "title": "2 bed townhouse",
+   "area": "North Central, Seattle, WA",
+   "facts": [
+    "1,033 sq ft",
     "2 bed",
     "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 699900,
+   "ask": 679950,
    "mat": "sidingWhite",
-   "door": "#2E6B4E",
-   "blurb": "Designed and built by Gerry Homes, this new North Queen Anne residence pairs elevated design with exceptional flexibility and panoramic views of…",
-   "tr": "Plenty of kerb appeal. The kerb is the best bit.",
-   "src": "JOHN L. SCOTT REAL ESTATE - University Village",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3446-13th-Ave-W_Seattle_WA_98119_M14031-20196"
+   "door": "#0B2A4A",
+   "blurb": "EV-ready parking included, no HOA dues & a 1% credit available through the preferred lender.bSet on a quiet residential street in the heart of…",
+   "tr": "EV-ready parking means the car already has a spot on the electrical plan.",
+   "src": "Real Property Associates",
+   "url": "https://www.realtor.com/realestateandhomes-detail/4701D-Wallingford-Ave-N_Seattle_WA_98103_M97315-47839",
+   "copyStyle": "bespoke-v1",
+   "propertyType": "townhouse"
   },
   {
-   "id": "2454383170",
-   "img": "img/usc-seattle/2026-12-08-2454383170.jpg",
-   "title": "5 bed house",
+   "id": "2321155837",
+   "img": "img/usc-seattle/2026-12-09-2321155837.jpg",
+   "title": "2 bed house",
    "area": "North Central, Seattle, WA",
    "facts": [
-    "3,442 sq ft",
-    "5 bed",
-    "5 bath"
+    "1,980 sq ft",
+    "2 bed",
+    "1 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1895000,
+   "ask": 850000,
    "mat": "sidingBlue",
-   "door": "#5B3A2E",
-   "blurb": "Some homes capture a view.",
-   "tr": "One of those houses that looks better at dusk.",
-   "src": "Vis A Vis Real Estate LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3825-Sunnyside-Ave-N_Seattle_WA_98103_M24543-83170"
-  },
-  {
-   "id": "1900009936",
-   "img": "img/usc-seattle/2026-12-08-1900009936.jpg",
-   "title": "4 bed house",
-   "area": "Queen Anne, Seattle, WA",
-   "facts": [
-    "1,970 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 925000,
-   "mat": "sidingSage",
-   "door": "#1B3A5C",
-   "blurb": "Known locally as the Blue House, this distinctive Queen Anne property offers exceptional visibility and a flexible future at the corner of Warren…",
-   "tr": "Feature wall. There's always a feature wall.",
-   "src": "Quorum Real Estate Prop. Mgmt.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/700-Warren-Ave-N_Seattle_WA_98109_M19000-09936"
-  },
-  {
-   "id": "1276873516",
-   "img": "img/usc-seattle/2026-12-08-1276873516.jpg",
-   "title": "3 bed house",
-   "area": "Capitol Hill, Seattle, WA",
-   "facts": [
-    "1,720 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 849500,
-   "mat": "sidingYellow",
-   "door": "#4A2C5A",
-   "blurb": "Ideally-located view property in the quiet, leafy Arboretum neighborhood of East Capitol Hill.",
-   "tr": "The photographer deserves a raise.",
-   "src": "Windermere Real Estate Mount Baker ",
-   "url": "https://www.realtor.com/realestateandhomes-detail/440-26th-Ave-E_Seattle_WA_98112_M12768-73516"
-  },
-  {
-   "id": "1481098737",
-   "img": "img/usc-seattle/2026-12-08-1481098737.jpg",
-   "title": "4 bed house",
-   "area": "North Central, Seattle, WA",
-   "facts": [
-    "2,140 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1140000,
-   "mat": "sidingGray",
-   "door": "#1B3A5C",
-   "blurb": "Perched in coveted Tangletown, the true prize is the land itself-a rare, irreplaceable parcel in one of Seattle's most accessible enclaves, steps…",
-   "tr": "The sellers left in a hurry. Ask why.",
-   "src": "Compass - Seattle WA",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5563-Kenwood-Pl-N_Seattle_WA_98103_M14810-98737"
-  },
-  {
-   "id": "1915921606",
-   "img": "img/usc-seattle/2026-12-08-1915921606.jpg",
-   "title": "4 bed house",
-   "area": "Capitol Hill, Seattle, WA",
-   "facts": [
-    "2,930 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1399999,
-   "mat": "sidingWhite",
-   "door": "#4A2C5A",
-   "blurb": "Welcome Home to Harvard Avenue and this 4 Bedroom 2.25 Bath oasis on one of Seattle's most distinguished streets and sought after neighborhoods.",
-   "tr": "A nice house in a sea of nice houses.",
-   "src": "Windermere R.E. Wall St. Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/916-Harvard-Ave-E_Seattle_WA_98102_M19159-21606"
-  },
-  {
-   "id": "1982538071",
-   "img": "img/usc-seattle/2026-12-08-1982538071.jpg",
-   "title": "3 bed house",
-   "area": "Montlake, Seattle, WA",
-   "facts": [
-    "3,760 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 3500000,
-   "mat": "sidingBlue",
-   "door": "#2E6B4E",
-   "blurb": "Stunning fully updated waterfront Montlake charmer and a rare opportunity to own one of Seattle's most coveted waterfront homes!",
-   "tr": "The listing has twelve exclamation marks. The house has none.",
-   "src": "Windermere R.E. Northeast, Inc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1852-E-Shelby-St_Seattle_WA_98112_M19825-38071"
+   "door": "#D4A017",
+   "blurb": "A rare opportunity in a fantastic Seattle location!",
+   "tr": "Two bedrooms across nearly two thousand square feet. Plenty of space for the hobby that keeps migrating out of the spare room.",
+   "src": "Redfin",
+   "url": "https://www.realtor.com/realestateandhomes-detail/2405-N-40th-St_Seattle_WA_98103_M23211-55837",
+   "copyStyle": "bespoke-v1"
   }
  ]
 }
