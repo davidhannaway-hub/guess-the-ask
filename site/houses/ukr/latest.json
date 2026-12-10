@@ -1,183 +1,184 @@
 {
-  "country": "ukr",
-  "date": "2026-12-09",
-  "day": 25,
-  "v": 3,
-  "houses": [
-    {
-      "id": "96096168",
-      "img": "img/ukr/2026-12-09-96096168.jpg",
-      "imgs": [
-        "img/ukr/2026-12-09-96096168.jpg",
-        "img/ukr/2026-12-09-96096168-2.jpg",
-        "img/ukr/2026-12-09-96096168-3.jpg"
-      ],
-      "title": "House",
-      "area": "Potternewton, Leeds",
-      "facts": [
-        "1 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 680,
-      "mat": "red",
-      "door": "#EFEDE6",
-      "blurb": "quiet residential street close to Chapel Allerton",
-      "tr": "Close enough for Chapel Allerton plans, far enough away to pretend you didn’t hear them being made.",
-      "src": "Linley & Simpson, Roundhay",
-      "url": "https://www.rightmove.co.uk/properties/96096168",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "96096129",
-      "img": "img/ukr/2026-12-09-96096129.jpg",
-      "imgs": [
-        "img/ukr/2026-12-09-96096129.jpg",
-        "img/ukr/2026-12-09-96096129-2.jpg",
-        "img/ukr/2026-12-09-96096129-3.jpg"
-      ],
-      "title": "2 bed apartment",
-      "area": "Digbeth, Birmingham",
-      "facts": [
-        "2 bed",
-        "1 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 1395,
-      "mat": "newred",
-      "door": "#1B3A5C",
-      "blurb": "Sherlock Quarter sets a new standard",
-      "tr": "Your new address is Sherlock Quarter. Finding where you left the keys will finally feel on-brand.",
-      "src": "Home Made, London",
-      "url": "https://www.rightmove.co.uk/properties/96096129",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "96178290",
-      "img": "img/ukr/2026-12-09-96178290.jpg",
-      "imgs": [
-        "img/ukr/2026-12-09-96178290.jpg",
-        "img/ukr/2026-12-09-96178290-2.jpg",
-        "img/ukr/2026-12-09-96178290-3.jpg"
-      ],
-      "title": "3 bed terraced house",
-      "area": "East Twerton, Bath",
-      "facts": [
-        "3 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 3000,
-      "mat": "mixed",
-      "door": "#1B3A5C",
-      "blurb": "a snug, underfloor heating on the ground floor",
-      "tr": "The snug comes with warm feet. All negotiations over slippers are hereby suspended.",
-      "src": "OpenRent, London",
-      "url": "https://www.rightmove.co.uk/properties/96178290",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "94672278",
-      "img": "img/ukr/2026-12-09-94672278.jpg",
-      "imgs": [
-        "img/ukr/2026-12-09-94672278.jpg",
-        "img/ukr/2026-12-09-94672278-2.jpg",
-        "img/ukr/2026-12-09-94672278-3.jpg"
-      ],
-      "title": "6 bed semi-detached house",
-      "area": "Donnington, Oxford",
-      "facts": [
-        "6 bed",
-        "6 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 4300,
-      "mat": "red",
-      "door": "#2E6B4E",
-      "blurb": "6 double bedrooms with 6 en-suite bathrooms",
-      "tr": "Six housemates, six en suites. The only queue left is for the kettle.",
-      "src": "ELR Homes, Oxford",
-      "url": "https://www.rightmove.co.uk/properties/94672278",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "96171459",
-      "img": "img/ukr/2026-12-09-96171459.jpg",
-      "imgs": [
-        "img/ukr/2026-12-09-96171459.jpg",
-        "img/ukr/2026-12-09-96171459-2.jpg",
-        "img/ukr/2026-12-09-96171459-3.jpg"
-      ],
-      "title": "3 bed detached house",
-      "area": "Kensington, London",
-      "facts": [
-        "3 bed",
-        "4 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 9997,
-      "mat": "cream",
-      "door": "#8C1C13",
-      "blurb": "a guest WC, underfloor heating",
-      "tr": "Guests get their own loo. With underfloor heating, they can’t even make the excuse that their feet are cold.",
-      "src": "OpenRent, London",
-      "url": "https://www.rightmove.co.uk/properties/96171459",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "96187005",
-      "img": "img/ukr/2026-12-09-96187005.jpg",
-      "imgs": [
-        "img/ukr/2026-12-09-96187005.jpg",
-        "img/ukr/2026-12-09-96187005-2.jpg",
-        "img/ukr/2026-12-09-96187005-3.jpg"
-      ],
-      "title": "2 bed apartment",
-      "area": "Chiswick, London",
-      "facts": [
-        "2 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 3400,
-      "mat": "white",
-      "door": "#0B2A4A",
-      "blurb": "a south-facing balcony",
-      "tr": "The balcony faces south. The houseplants have already called dibs on the seat by the door.",
-      "src": "Winkworth, Chiswick",
-      "url": "https://www.rightmove.co.uk/properties/96187005",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "96131181",
-      "img": "img/ukr/2026-12-09-96131181.jpg",
-      "imgs": [
-        "img/ukr/2026-12-09-96131181.jpg",
-        "img/ukr/2026-12-09-96131181-2.jpg",
-        "img/ukr/2026-12-09-96131181-3.jpg"
-      ],
-      "title": "2 bed apartment",
-      "area": "East Kilbride, Glasgow",
-      "facts": [
-        "667 sq ft",
-        "2 bed",
-        "1 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 775,
-      "mat": "newred",
-      "door": "#D4A017",
-      "blurb": "recently decorated two-bedroom top floor apartment with balcony",
-      "tr": "The top-floor balcony lets you check the weather without committing to the stairs.",
-      "src": "MWD RESIDENTIAL LETTINGS LIMITED, East Kilbride",
-      "url": "https://www.rightmove.co.uk/properties/96131181",
-      "copyStyle": "bespoke-v1"
-    }
-  ]
+ "country": "ukr",
+ "date": "2026-12-10",
+ "day": 26,
+ "v": 3,
+ "houses": [
+  {
+   "id": "96128634",
+   "img": "img/ukr/2026-12-10-96128634.jpg",
+   "imgs": [
+    "img/ukr/2026-12-10-96128634.jpg",
+    "img/ukr/2026-12-10-96128634-2.jpg",
+    "img/ukr/2026-12-10-96128634-3.jpg"
+   ],
+   "title": "Studio apartment",
+   "area": "Brunswick, Brighton",
+   "facts": [
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 932,
+   "mat": "red",
+   "door": "#8C1C13",
+   "blurb": "including fridge & microwave",
+   "tr": "The studio comes with a fridge and a microwave. It’s ready for your full range of reheating techniques.",
+   "src": "Property Moves, Hove",
+   "url": "https://www.rightmove.co.uk/properties/96128634",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "96174801",
+   "img": "img/ukr/2026-12-10-96174801.jpg",
+   "imgs": [
+    "img/ukr/2026-12-10-96174801.jpg",
+    "img/ukr/2026-12-10-96174801-2.jpg",
+    "img/ukr/2026-12-10-96174801-3.jpg"
+   ],
+   "title": "1 bed apartment",
+   "area": "Kensington SW7",
+   "facts": [
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 3600,
+   "mat": "newred",
+   "door": "#1B3A5C",
+   "blurb": "private decked roof terrace",
+   "tr": "The roof terrace gives you somewhere to take the dinner party when it outgrows the flat.",
+   "src": "Home Made, London",
+   "url": "https://www.rightmove.co.uk/properties/96174801",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "95441199",
+   "img": "img/ukr/2026-12-10-95441199.jpg",
+   "imgs": [
+    "img/ukr/2026-12-10-95441199.jpg",
+    "img/ukr/2026-12-10-95441199-2.jpg",
+    "img/ukr/2026-12-10-95441199-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "Piccadilly, Manchester",
+   "facts": [
+    "710 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 1700,
+   "mat": "mixed",
+   "door": "#2E6B4E",
+   "blurb": "unfurnished basis",
+   "tr": "It comes unfurnished. The first moving-in photo might feature you eating dinner on a box.",
+   "src": "NEXIS Property, Manchester",
+   "url": "https://www.rightmove.co.uk/properties/95441199",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "96097413",
+   "img": "img/ukr/2026-12-10-96097413.jpg",
+   "imgs": [
+    "img/ukr/2026-12-10-96097413.jpg",
+    "img/ukr/2026-12-10-96097413-2.jpg",
+    "img/ukr/2026-12-10-96097413-3.jpg"
+   ],
+   "title": "1 bed apartment",
+   "area": "Park Central, Birmingham",
+   "facts": [
+    "538 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 1150,
+   "mat": "red",
+   "door": "#1F2A2E",
+   "blurb": "modern city living at Sherborne Place",
+   "tr": "Modern city living at Sherborne Place means the whole flat is 538 square feet. You’ll know exactly where you left your phone.",
+   "src": "Property Sense (GPM PRINCIPAL BRANCH), Covering Nationwide",
+   "url": "https://www.rightmove.co.uk/properties/96097413",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "96186951",
+   "img": "img/ukr/2026-12-10-96186951.jpg",
+   "imgs": [
+    "img/ukr/2026-12-10-96186951.jpg",
+    "img/ukr/2026-12-10-96186951-2.jpg",
+    "img/ukr/2026-12-10-96186951-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "West Hampstead, London",
+   "facts": [
+    "2 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 2700,
+   "mat": "cream",
+   "door": "#4A2C5A",
+   "blurb": "the top floor of a charming period conversion",
+   "tr": "Top floor in a period conversion. One flight farther from whoever’s knocking to ask if your parcel is theirs.",
+   "src": "Purplebricks, covering North West London",
+   "url": "https://www.rightmove.co.uk/properties/96186951",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "95952114",
+   "img": "img/ukr/2026-12-10-95952114.jpg",
+   "imgs": [
+    "img/ukr/2026-12-10-95952114.jpg",
+    "img/ukr/2026-12-10-95952114-2.jpg",
+    "img/ukr/2026-12-10-95952114-3.jpg"
+   ],
+   "title": "1 bed apartment",
+   "area": "Roundhay, Leeds",
+   "facts": [
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 800,
+   "mat": "white",
+   "door": "#B03A2E",
+   "blurb": "a electric reclining sofa",
+   "tr": "The electric reclining sofa has made sitting up a task you can delegate.",
+   "src": "OpenRent, London",
+   "url": "https://www.rightmove.co.uk/properties/95952114",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "94627455",
+   "img": "img/ukr/2026-12-10-94627455.jpg",
+   "imgs": [
+    "img/ukr/2026-12-10-94627455.jpg",
+    "img/ukr/2026-12-10-94627455-2.jpg",
+    "img/ukr/2026-12-10-94627455-3.jpg"
+   ],
+   "title": "7 bed terraced house",
+   "area": "New Hinksey, Oxford",
+   "facts": [
+    "7 bed",
+    "5 bath"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 4400,
+   "mat": "newred",
+   "door": "#1F2A2E",
+   "blurb": "7 large double bedrooms 5 bathrooms",
+   "tr": "Seven bedrooms, five bathrooms. The other two can argue their case through the door.",
+   "src": "ELR Homes, Oxford",
+   "url": "https://www.rightmove.co.uk/properties/94627455",
+   "copyStyle": "bespoke-v1"
+  }
+ ]
 }
