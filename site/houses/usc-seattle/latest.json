@@ -1,161 +1,204 @@
 {
  "country": "usc-seattle",
- "date": "2026-12-09",
- "day": 24,
+ "date": "2026-12-10",
+ "day": 25,
  "v": 3,
  "houses": [
   {
-   "id": "9250476185",
-   "img": "img/usc-seattle/2026-12-09-9250476185.jpg",
-   "title": "2 bed house",
-   "area": "North Queen Anne, Seattle, WA",
+   "id": "sea-cp-1rou7e",
+   "img": "img/usc-seattle/2026-12-10-sea-cp-1rou7e-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-10-sea-cp-1rou7e-1.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1rou7e-2.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1rou7e-3.jpg"
+   ],
+   "title": "3 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Capitol Hill",
+   "area": "Capitol Hill, Seattle, WA",
    "facts": [
-    "1,100 sq ft",
-    "2 bed",
+    "886 sq ft",
+    "3 bed",
+    "1.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 464000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "brand-new wool carpeting underfoot",
+   "tr": "The new carpet is wool. That's one Seattle winter upgrade you don’t have to remember to put on.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/632-13th-Ave-E-Unit-19-Seattle-WA-98102/1ROU7E_pid/"
+  },
+  {
+   "id": "sea-cp-1sa3n5",
+   "img": "img/usc-seattle/2026-12-10-sea-cp-1sa3n5-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-10-sea-cp-1sa3n5-1.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1sa3n5-2.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1sa3n5-3.jpg"
+   ],
+   "title": "3 bed townhouse",
+   "propertyType": "townhouse",
+   "neighborhood": "Columbia City",
+   "area": "Columbia City, Seattle, WA",
+   "facts": [
+    "1,811 sq ft",
+    "3 bed",
     "3 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 799900,
-   "mat": "sidingWhite",
-   "door": "#D4A017",
-   "blurb": "Welcome to a stunning stand-alone residence by Gerry Homes, a Seattle-based luxury builder known for exceptional craftsmanship and timeless modern…",
-   "tr": "A stand-alone home with three baths. Your guests can stay over without forming an alliance over the shower.",
-   "src": "JOHN L. SCOTT REAL ESTATE - University Village",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3444-13th-Ave-W-C_Seattle_WA_98119_M92504-76185",
+   "ask": 693000,
+   "mat": "sidingBlue",
+   "door": "#6E3434",
+   "blurb": "fitness studio, or guests",
+   "tr": "The lower level can be a guest room or a gym. Either way, someone’s spending the night on a mat.",
    "copyStyle": "bespoke-v1",
-   "propertyType": "house"
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/4347-Jill-Pl-S-Seattle-WA-98108/1SA3N5_pid/"
   },
   {
-   "id": "1538763152",
-   "img": "img/usc-seattle/2026-12-09-1538763152.jpg",
+   "id": "sea-cp-1ruhbi",
+   "img": "img/usc-seattle/2026-12-10-sea-cp-1ruhbi-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-10-sea-cp-1ruhbi-1.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1ruhbi-2.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1ruhbi-3.jpg"
+   ],
    "title": "4 bed house",
-   "area": "Queen Anne, Seattle, WA",
+   "propertyType": "house",
+   "neighborhood": "Arbor Heights",
+   "area": "Arbor Heights, Seattle, WA",
    "facts": [
-    "3,330 sq ft",
+    "2,810 sq ft",
     "4 bed",
-    "4 bath"
+    "1.75 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1850000,
-   "mat": "sidingBlue",
-   "door": "#B03A2E",
-   "blurb": "Perched at the top of Queen Anne, this stately, light filled Craftsman greets you with undeniable charm.",
-   "tr": "A light-filled Craftsman at the top of a hill. Finish climbing and you can pretend the daylight was the whole reason for the walk.",
-   "src": "Horizon Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/419-Wheeler-St_Seattle_WA_98109_M15387-63152",
+   "ask": 1100000,
+   "mat": "sidingSage",
+   "door": "#34576A",
+   "blurb": "a spacious kitchen and bathroom with original vintage details",
+   "tr": "The kitchen and bathroom kept their vintage details. Call it a remodel you don’t have to undo to get the retro look.",
    "copyStyle": "bespoke-v1",
-   "propertyType": "house"
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/10856-Marine-View-Dr-SW-Seattle-WA-98146/1RUHBI_pid/"
   },
   {
-   "id": "1093494507",
-   "img": "img/usc-seattle/2026-12-09-1093494507.jpg",
+   "id": "sea-cp-1salut",
+   "img": "img/usc-seattle/2026-12-10-sea-cp-1salut-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-10-sea-cp-1salut-1.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1salut-2.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1salut-3.jpg"
+   ],
    "title": "1 bed condo",
-   "area": "North Central, Seattle, WA",
+   "propertyType": "condo",
+   "neighborhood": "Ballard",
+   "area": "Ballard, Seattle, WA",
    "facts": [
-    "518 sq ft",
+    "698 sq ft",
     "1 bed",
     "1 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 396000,
-   "mat": "sidingSage",
-   "door": "#0B2A4A",
-   "blurb": "Wallingford living with Lake Union at your doorstep.",
-   "tr": "Five hundred and eighteen square feet with the lake at your doorstep. At least the weekend plans don’t have to fit in the condo.",
-   "src": "eXp Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3420-Burke-Ave-N-Apt-103_Seattle_WA_98103_M10934-94507",
-   "copyStyle": "bespoke-v1",
-   "propertyType": "condo"
-  },
-  {
-   "id": "1282822584",
-   "img": "img/usc-seattle/2026-12-09-1282822584.jpg",
-   "title": "4 bed house",
-   "area": "Queen Anne, Seattle, WA",
-   "facts": [
-    "2,020 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1425000,
+   "ask": 355000,
    "mat": "sidingYellow",
-   "door": "#1B3A5C",
-   "blurb": "Nestled in the heart of Queen Anne, this charming 4-bedroom, 2-bath Craftsman blends timeless character with modern updates.",
-   "tr": "The Craftsman kept its character and got an update. One way to get the old-house look without spending every Saturday at the hardware store.",
-   "src": "Keller Williams Greater Seattle",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2716-Warren-Ave-N_Seattle_WA_98109_M12828-22584",
+   "door": "#335746",
+   "blurb": "dog run, and pet wash station",
+   "tr": "The dog can get muddy on purpose. The building has a wash station; your bathtub is off the hook.",
    "copyStyle": "bespoke-v1",
-   "propertyType": "house"
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/1760-NW-56th-St-Unit-309-Seattle-WA-98107/1SALUT_pid/"
   },
   {
-   "id": "1931084473",
-   "img": "img/usc-seattle/2026-12-09-1931084473.jpg",
-   "title": "5 bed house",
-   "area": "North Central, Seattle, WA",
+   "id": "sea-cp-2ge46d",
+   "img": "img/usc-seattle/2026-12-10-sea-cp-2ge46d-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-10-sea-cp-2ge46d-1.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-2ge46d-2.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-2ge46d-3.jpg"
+   ],
+   "title": "3 bed house",
+   "propertyType": "house",
+   "neighborhood": "North College Park",
+   "area": "North College Park, Seattle, WA",
    "facts": [
-    "2,750 sq ft",
-    "5 bed",
-    "4 bath"
+    "1,553 sq ft",
+    "3 bed",
+    "2.25 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1799000,
+   "ask": 899000,
    "mat": "sidingGray",
-   "door": "#EFEDE6",
-   "blurb": "A block from the south shore of Green Lake, this Craftsman has been lived in, invested in, and quietly perfected.",
-   "tr": "A block from the lake. You can suggest a quick walk and be back before anybody notices you left the coffee on.",
-   "src": "Windermere R.E. Shoreline",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5728-Woodlawn-Ave-N_Seattle_WA_98103_M19310-84473",
+   "door": "#2F4F4F",
+   "blurb": "while the third floor is reserved for the primary suite",
+   "tr": "The primary suite gets the entire third floor. If you forget your phone downstairs, there’s your morning workout.",
    "copyStyle": "bespoke-v1",
-   "propertyType": "house"
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/8544-Interlake-Ave-N-Seattle-WA-98103/2GE46D_pid/"
   },
   {
-   "id": "9731547839",
-   "img": "img/usc-seattle/2026-12-09-9731547839.jpg",
-   "title": "2 bed townhouse",
-   "area": "North Central, Seattle, WA",
+   "id": "sea-cp-1oxgbc",
+   "img": "img/usc-seattle/2026-12-10-sea-cp-1oxgbc-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-10-sea-cp-1oxgbc-1.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1oxgbc-2.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1oxgbc-3.jpg"
+   ],
+   "title": "4 bed house",
+   "propertyType": "house",
+   "neighborhood": "Delridge",
+   "area": "Delridge, Seattle, WA",
    "facts": [
-    "1,033 sq ft",
-    "2 bed",
-    "2 bath"
+    "1,970 sq ft",
+    "4 bed",
+    "1.75 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 679950,
+   "ask": 799999,
    "mat": "sidingWhite",
-   "door": "#0B2A4A",
-   "blurb": "EV-ready parking included, no HOA dues & a 1% credit available through the preferred lender.bSet on a quiet residential street in the heart of…",
-   "tr": "EV-ready parking means the car already has a spot on the electrical plan.",
-   "src": "Real Property Associates",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4701D-Wallingford-Ave-N_Seattle_WA_98103_M97315-47839",
+   "door": "#1F2A2E",
+   "blurb": "another entrance offering exciting potential",
+   "tr": "The downstairs has its own entrance. The best guest amenity is not having to do the awkward hallway shuffle in pajamas.",
    "copyStyle": "bespoke-v1",
-   "propertyType": "townhouse"
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/5040-35th-Ave-SW-Seattle-WA-98126/1OXGBC_pid/"
   },
   {
-   "id": "2321155837",
-   "img": "img/usc-seattle/2026-12-09-2321155837.jpg",
-   "title": "2 bed house",
-   "area": "North Central, Seattle, WA",
+   "id": "sea-cp-1ros0n",
+   "img": "img/usc-seattle/2026-12-10-sea-cp-1ros0n-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-10-sea-cp-1ros0n-1.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1ros0n-2.jpg",
+    "img/usc-seattle/2026-12-10-sea-cp-1ros0n-3.jpg"
+   ],
+   "title": "3 bed house",
+   "propertyType": "house",
+   "neighborhood": "High Point",
+   "area": "High Point, Seattle, WA",
    "facts": [
-    "1,980 sq ft",
-    "2 bed",
-    "1 bath"
+    "2,150 sq ft",
+    "3 bed",
+    "2.5 bath"
    ],
    "ber": "",
    "el": "",
    "ask": 850000,
    "mat": "sidingBlue",
-   "door": "#D4A017",
-   "blurb": "A rare opportunity in a fantastic Seattle location!",
-   "tr": "Two bedrooms across nearly two thousand square feet. Plenty of space for the hobby that keeps migrating out of the spare room.",
-   "src": "Redfin",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2405-N-40th-St_Seattle_WA_98103_M23211-55837",
-   "copyStyle": "bespoke-v1"
+   "door": "#85392B",
+   "blurb": "remote-operated blinds",
+   "tr": "Want to see whether it’s still raining? The blinds come with a remote, so at least you don’t have to get up.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/5925-31st-Ave-SW-Seattle-WA-98126/1ROS0N_pid/"
   }
  ]
 }

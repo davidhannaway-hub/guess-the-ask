@@ -1,162 +1,205 @@
 {
  "country": "usc-boston",
- "date": "2026-12-09",
- "day": 24,
+ "date": "2026-12-10",
+ "day": 25,
  "v": 3,
+ "editorialRelease": "reviewed-us-city-v1",
  "houses": [
   {
-   "id": "4368228073",
-   "img": "img/usc-boston/2026-12-09-4368228073.jpg",
-   "title": "4-bed house",
-   "area": "South End, Boston",
-   "facts": [
-    "3,132 sq ft",
-    "4 bed",
-    "4 bath"
+   "id": "bos-cp-2kvkt9",
+   "img": "img/usc-boston/2026-12-10-bos-cp-2kvkt9-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-10-bos-cp-2kvkt9-1.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-2kvkt9-2.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-2kvkt9-3.jpg"
    ],
-   "ber": "",
-   "el": "",
-   "ask": 3495000,
-   "mat": "sidingWhite",
-   "door": "#2E6B4E",
-   "blurb": "There is room for the whole family in this remarkably renovated home, a beautiful blend of modernism and original detail that is timeless.",
-   "tr": "They kept the original details and made room for the family. Now the antique trim gets to hear everyone argue over the remote.",
-   "src": "Sprogis & Neale Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/103-W-Springfield-St_Boston_MA_02118_M43682-28073",
-   "propertyType": "house",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "9662418662",
-   "img": "img/usc-boston/2026-12-09-9662418662.jpg",
-   "title": "5-bed townhouse",
-   "area": "Back Bay, Boston",
-   "facts": [
-    "5,061 sq ft",
-    "5 bed",
-    "6 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 5200000,
-   "mat": "sidingBlue",
-   "door": "#1B3A5C",
-   "blurb": "Introducing a magnificent townhome ideally situated at the corner of Exeter and Beacon Streets in Boston's prestigious Back Bay.",
-   "tr": "A townhome on a corner. If you’re expecting guests, you can just tell them to look up at the intersection.",
-   "src": "Campion & Company Fine Homes Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/299-Beacon-St_Boston_MA_02116_M96624-18662",
-   "propertyType": "townhouse",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "3557749462",
-   "img": "img/usc-boston/2026-12-09-3557749462.jpg",
-   "title": "2-bed condo",
-   "area": "South End, Boston",
-   "facts": [
-    "1,632 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1250000,
-   "mat": "sidingSage",
-   "door": "#EFEDE6",
-   "blurb": "Unique opportunity for the visionary buyer who prizes sweeping space, elegant style and value - someone who needs stunning rooms more than cramped…",
-   "tr": "If you’ve ever had to measure a sofa before inviting friends over, the listing would like a word.",
-   "src": "Keller Williams Realty Signature Properties",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1666-Washington-St-Apt-2_Boston_MA_02118_M35577-49462",
+   "title": "1 bed condo",
    "propertyType": "condo",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "4963216110",
-   "img": "img/usc-boston/2026-12-09-4963216110.jpg",
-   "title": "3-bed townhouse",
-   "area": "South End, Boston",
+   "neighborhood": "East Boston",
+   "area": "East Boston, Boston, MA",
    "facts": [
-    "2,708 sq ft",
-    "3 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 3395000,
-   "mat": "sidingYellow",
-   "door": "#8C1C13",
-   "blurb": "Thoughtfully renovated in 2020, the home pairs beautifully preserved historic architecture with extensive modern upgrades throughout.",
-   "tr": "The historic bits survived the 2020 remodel. That doesn’t mean you need to bring back your 2020 haircut.",
-   "src": "Douglas Elliman Real Estate - The Sarkis Team",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2-Pelham-Ter_Boston_MA_02118_M49632-16110",
-   "propertyType": "townhouse",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "4042795969",
-   "img": "img/usc-boston/2026-12-09-4042795969.jpg",
-   "title": "4-bed house",
-   "area": "Back Bay, Boston",
-   "facts": [
-    "5,124 sq ft",
-    "4 bed",
-    "6 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 7900000,
-   "mat": "sidingGray",
-   "door": "#0B2A4A",
-   "blurb": "Set along one of Back Bay's most picturesque tree-lined streets, this distinguished single-family residence pairs timeless architectural elegance…",
-   "tr": "A distinguished house on a tree-lined street. Even a pizza delivery looks like it ought to arrive in a town car.",
-   "src": "Campion & Company Fine Homes Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/122-Marlborough-St_Boston_MA_02116_M40427-95969",
-   "propertyType": "house",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "9423516807",
-   "img": "img/usc-boston/2026-12-09-9423516807.jpg",
-   "title": "5-bed townhouse",
-   "area": "Back Bay, Boston",
-   "facts": [
-    "5,061 sq ft",
-    "5 bed",
-    "5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 5200000,
-   "mat": "sidingWhite",
-   "door": "#5B3A2E",
-   "blurb": "Introducing a magnificent townhome ideally situated at the corner of Exeter and Beacon Streets in Boston's prestigious Back Bay.",
-   "tr": "Five bedrooms in a corner townhouse. When guests ask which room is theirs, you might need to start numbering doors.",
-   "src": "Campion & Company Back Bay",
-   "url": "https://www.realtor.com/realestateandhomes-detail/299-Beacon-St_Boston_MA_02116_M94235-16807",
-   "propertyType": "townhouse",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "4316935615",
-   "img": "img/usc-boston/2026-12-09-4316935615.jpg",
-   "title": "1-bed condo",
-   "area": "Back Bay, Boston",
-   "facts": [
-    "471 sq ft",
+    "698 sq ft",
     "1 bed",
     "1 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 599000,
+   "ask": 569900,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "private patio with direct access to a fenced-in backyard",
+   "tr": "The living room opens straight onto a fenced yard. Technically, the dog has a commute.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/46-Everett-St-Unit-1-Boston-MA-02128/2KVKT9_pid/"
+  },
+  {
+   "id": "3249012501",
+   "img": "img/usc-boston/2026-12-10-3249012501-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-10-3249012501-1.jpg",
+    "img/usc-boston/2026-12-10-3249012501-2.jpg",
+    "img/usc-boston/2026-12-10-3249012501-3.jpg"
+   ],
+   "title": "4 bed detached house",
+   "propertyType": "house",
+   "neighborhood": "Mattapan",
+   "area": "Mattapan, Boston, MA",
+   "facts": [
+    "2,336 sq ft",
+    "4 bed",
+    "2.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 699900,
    "mat": "sidingBlue",
-   "door": "#EFEDE6",
-   "blurb": "Timeless architecture and modern comforts come together in this beautifully appointed one bedroom residence on prestigious Beacon Street.",
-   "tr": "At 471 square feet, ‘timeless architecture’ doesn’t buy you room for a sectional. Measure first.",
-   "src": "Coldwell Banker Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/411-Beacon-St-Apt-5_Boston_MA_02115_M43169-35615",
+   "door": "#6E3434",
+   "blurb": "a large driveway that can fit multiple cars",
+   "tr": "Guests can park in the driveway. You can stop ending invitations with “but read the street signs.”",
+   "copyStyle": "bespoke-v1",
+   "src": "Moor Realty Group",
+   "url": "https://www.moorrealty.com/property-search/detail/102/73606862/1-stonecrest-rd-boston-ma-02126/"
+  },
+  {
+   "id": "bos-cp-1ysn95",
+   "img": "img/usc-boston/2026-12-10-bos-cp-1ysn95-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-10-bos-cp-1ysn95-1.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-1ysn95-2.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-1ysn95-3.jpg"
+   ],
+   "title": "1 bed condo",
    "propertyType": "condo",
-   "copyStyle": "bespoke-v1"
+   "neighborhood": "Back Bay",
+   "area": "Back Bay, Boston, MA",
+   "facts": [
+    "724 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 879900,
+   "mat": "sidingSage",
+   "door": "#34576A",
+   "blurb": "a bay of three soaring 10' windows",
+   "tr": "The windows are ten feet tall. If you become a curtains person, this is gonna be expensive.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/41-Commonwealth-Ave-Unit-3-Boston-MA-02116/1YSN95_pid/"
+  },
+  {
+   "id": "bos-cp-1y7zwi",
+   "img": "img/usc-boston/2026-12-10-bos-cp-1y7zwi-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-10-bos-cp-1y7zwi-1.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-1y7zwi-2.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-1y7zwi-3.jpg"
+   ],
+   "title": "2 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Charlestown",
+   "area": "Charlestown, Boston, MA",
+   "facts": [
+    "841 sq ft",
+    "2 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 785000,
+   "mat": "sidingYellow",
+   "door": "#335746",
+   "blurb": "taking the water shuttle for a quick commute to downtown Boston",
+   "tr": "Some people take the train to work. You can take a boat and call it a really short cruise.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/45-1st-Ave-Unit-309-Boston-MA-02129/1Y7ZWI_pid/"
+  },
+  {
+   "id": "bos-cp-1t59u7",
+   "img": "img/usc-boston/2026-12-10-bos-cp-1t59u7-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-10-bos-cp-1t59u7-1.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-1t59u7-2.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-1t59u7-3.jpg"
+   ],
+   "title": "5 bed two-family home",
+   "propertyType": "multi-family",
+   "neighborhood": "Dorchester",
+   "area": "Dorchester, Boston, MA",
+   "facts": [
+    "3,239 sq ft",
+    "5 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1350000,
+   "mat": "sidingGray",
+   "door": "#2F4F4F",
+   "blurb": "a walk-through closet with integrated laundry",
+   "tr": "The washer lives in the closet. For once, the laundry pile is in the right place.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/36-38-St-Gregory-St-Boston-MA-02124/1T59U7_pid/"
+  },
+  {
+   "id": "bos-cp-1ynpx8",
+   "img": "img/usc-boston/2026-12-10-bos-cp-1ynpx8-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-10-bos-cp-1ynpx8-1.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-1ynpx8-2.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-1ynpx8-3.jpg"
+   ],
+   "title": "2 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Jamaica Plain",
+   "area": "Jamaica Plain, Boston, MA",
+   "facts": [
+    "831 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 550000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "brand-new soft-close cabinetry",
+   "tr": "The kitchen has soft-close cabinets. If you’re mad, you’ll have to find another way to let everybody know.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/332-Jamaicaway-Unit-403-Boston-MA-02130/1YNPX8_pid/"
+  },
+  {
+   "id": "bos-cp-1zro5d",
+   "img": "img/usc-boston/2026-12-10-bos-cp-1zro5d-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-10-bos-cp-1zro5d-1.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-1zro5d-2.jpg",
+    "img/usc-boston/2026-12-10-bos-cp-1zro5d-3.jpg"
+   ],
+   "title": "1 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Beacon Hill",
+   "area": "Beacon Hill, Boston, MA",
+   "facts": [
+    "779 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1295000,
+   "mat": "sidingBlue",
+   "door": "#85392B",
+   "blurb": "Sliding doors, camouflaged closets",
+   "tr": "The closets blend right into the walls. Give yourself an extra minute to find the vacuum.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/48-Beacon-St-Unit-12F-Boston-MA-02108/1ZRO5D_pid/"
   }
  ]
 }

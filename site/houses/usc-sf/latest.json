@@ -1,161 +1,199 @@
 {
  "country": "usc-sf",
- "date": "2026-12-09",
- "day": 24,
+ "date": "2026-12-10",
+ "day": 25,
  "v": 3,
  "houses": [
   {
-   "id": "2007610561",
-   "img": "img/usc-sf/2026-12-09-2007610561.jpg",
-   "title": "4-bed house",
-   "area": "Mission Terrace, San Francisco",
+   "id": "sf-cp-2ldcg1",
+   "area": "SoMa, San Francisco, CA",
+   "neighborhood": "SoMa",
+   "ask": 549000,
+   "title": "1 bed condo",
+   "propertyType": "condo",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/988-Harrison-St-Unit-NE5-San-Francisco-CA-94107/2LDCG1_pid/",
+   "mat": "sidingWhite",
+   "door": "#1B3A5C",
+   "img": "img/usc-sf/2026-12-10-sf-cp-2ldcg1-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-10-sf-cp-2ldcg1-1.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-2ldcg1-2.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-2ldcg1-3.jpg"
+   ],
    "facts": [
-    "1,954 sq ft",
-    "4 bed",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "blurb": "a dedicated dog relief area",
+   "tr": "The roof has panoramic views and a dog bathroom. Nobody tells the dog which one is the selling point.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "2614944998",
+   "area": "Excelsior, San Francisco, CA",
+   "neighborhood": "Excelsior",
+   "ask": 999000,
+   "title": "3 bed house",
+   "propertyType": "house",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/286-Trumbull-St-San-Francisco-CA-94112/1R0KWN_pid/",
+   "mat": "sidingBlue",
+   "door": "#D4A017",
+   "img": "img/usc-sf/2026-12-10-2614944998-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-10-2614944998-1.jpg",
+    "img/usc-sf/2026-12-10-2614944998-2.jpg",
+    "img/usc-sf/2026-12-10-2614944998-3.jpg"
+   ],
+   "facts": [
+    "1,455 sq ft",
+    "3 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "blurb": "a farmhouse sink overlooking the garden",
+   "tr": "Even the dishes get a garden view. They still won’t wash themselves.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1qnnti",
+   "area": "Civic Center, San Francisco, CA",
+   "neighborhood": "Civic Center",
+   "ask": 799000,
+   "title": "1 bed condo",
+   "propertyType": "condo",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/77-Van-Ness-Ave-Unit-801-San-Francisco-CA-94102/1QNNTI_pid/",
+   "mat": "sidingSage",
+   "door": "#1F2A2E",
+   "img": "img/usc-sf/2026-12-10-sf-cp-1qnnti-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-10-sf-cp-1qnnti-1.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-1qnnti-2.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-1qnnti-3.jpg"
+   ],
+   "facts": [
+    "835 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "blurb": "1 deeded parking space in a stacking system",
+   "tr": "A parking spot is included. Even your car gets to live in a high-rise.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1p97ev",
+   "area": "Potrero Hill, San Francisco, CA",
+   "neighborhood": "Potrero Hill",
+   "ask": 1550000,
+   "title": "3 bed house",
+   "propertyType": "house",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/1027-Rhode-Island-St-San-Francisco-CA-94107/1P97EV_pid/",
+   "mat": "sidingYellow",
+   "door": "#0B2A4A",
+   "img": "img/usc-sf/2026-12-10-sf-cp-1p97ev-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-10-sf-cp-1p97ev-1.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-1p97ev-2.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-1p97ev-3.jpg"
+   ],
+   "facts": [
+    "2,218 sq ft",
+    "3 bed",
     "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1368000,
-   "mat": "sidingWhite",
-   "door": "#2E6B4E",
-   "blurb": "Bathed in natural light, this south facing, gorgeously reimagined two level residence blends modern sophistication with a versatile and…",
-   "tr": "South-facing windows. Your houseplants can stop pretending the grow light is the sun.",
-   "src": "RedFin",
-   "url": "https://www.realtor.com/realestateandhomes-detail/119-Trumbull-St_San-Francisco_CA_94112_M20076-10561",
-   "propertyType": "house",
+   "blurb": "a separate basement storage area and dedicated workshop room",
+   "tr": "A whole room for the project you said would take one weekend.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "2890663873",
-   "img": "img/usc-sf/2026-12-09-2890663873.jpg",
-   "title": "2-bed house",
-   "area": "Eureka Valley, San Francisco",
+   "id": "sf-cp-1jv3fy",
+   "area": "Bayview, San Francisco, CA",
+   "neighborhood": "Bayview",
+   "ask": 1295000,
+   "title": "Edwardian duplex",
+   "propertyType": "multi-family",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/1789-McKinnon-Ave-San-Francisco-CA-94124/1JV3FY_pid/",
+   "mat": "sidingGray",
+   "door": "#D4A017",
+   "img": "img/usc-sf/2026-12-10-sf-cp-1jv3fy-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-10-sf-cp-1jv3fy-1.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-1jv3fy-2.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-1jv3fy-3.jpg"
+   ],
    "facts": [
-    "1,696 sq ft",
+    "3,200 sq ft",
+    "2 units"
+   ],
+   "ber": "",
+   "el": "",
+   "blurb": "a traditional double parlor",
+   "tr": "Two parlors in the upstairs flat. One for company, one for pretending you didn’t hear the doorbell.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1p58q1",
+   "area": "Outer Parkside, San Francisco, CA",
+   "neighborhood": "Outer Parkside",
+   "ask": 999000,
+   "title": "2 bed house",
+   "propertyType": "house",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/2694-47th-Ave-San-Francisco-CA-94116/1P58Q1_pid/",
+   "mat": "sidingWhite",
+   "door": "#2E6B4E",
+   "img": "img/usc-sf/2026-12-10-sf-cp-1p58q1-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-10-sf-cp-1p58q1-1.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-1p58q1-2.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-1p58q1-3.jpg"
+   ],
+   "facts": [
     "2 bed",
     "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1950000,
+   "blurb": "a cedar-lined closet adds a thoughtful touch",
+   "tr": "A cedar-lined closet. Even your collection of “just in case” jackets gets the good wood.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1pzn7u",
+   "area": "Lake Street, San Francisco, CA",
+   "neighborhood": "Lake Street",
+   "ask": 5500000,
+   "title": "4 bed house",
+   "propertyType": "house",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/102-3rd-Ave-San-Francisco-CA-94118/1PZN7U_pid/",
    "mat": "sidingBlue",
-   "door": "#D4A017",
-   "blurb": "On a private cul-de-sac and a short walk to a plethora of conveniences the Castro District has to offer.",
-   "tr": "Close enough to walk to dinner, tucked away enough to leave the rest of the night to the cul-de-sac.",
-   "src": "Sotheby's International Realty - San Francisco Brokerage â€“ Eureka Valley",
-   "url": "https://www.realtor.com/realestateandhomes-detail/180-Yukon-St_San-Francisco_CA_94114_M28906-63873",
-   "propertyType": "house",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "1206071925",
-   "img": "img/usc-sf/2026-12-09-1206071925.jpg",
-   "title": "4-bed house",
-   "area": "Outer Mission / Excelsior border, San Francisco",
-   "facts": [
-    "1,930 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 695000,
-   "mat": "sidingSage",
-   "door": "#2E6B4E",
-   "blurb": "Phenomenal opportunity to own a four-bedroom, three-bath fully detached home in a fantastic location and on the border of three flourishing…",
-   "tr": "Fully detached means you can drop a pan without your neighbor hearing the whole recipe.",
-   "src": "COMPASS",
-   "url": "https://www.realtor.com/realestateandhomes-detail/483-Ellington-Ave_San-Francisco_CA_94112_M12060-71925",
-   "propertyType": "house",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "2759400384",
-   "img": "img/usc-sf/2026-12-09-2759400384.jpg",
-   "title": "3-bed TIC",
-   "area": "Inner Richmond, San Francisco",
-   "facts": [
-    "1,878 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 2065000,
-   "mat": "sidingYellow",
    "door": "#5B3A2E",
-   "blurb": "One of 8 beautifully renovated TIC's in a fantastic Inner Richmond neighborhood, adjacent to Presidio Heights and the Lake Corridor.",
-   "tr": "The unit got a remodel. The shared ownership still comes with homework.",
-   "src": "Sotheby's International Realty - San Francisco Brokerage",
-   "url": "https://www.realtor.com/realestateandhomes-detail/210-4th-Ave_San-Francisco_CA_94118_M27594-00384",
-   "propertyType": "tic",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "9542675495",
-   "img": "img/usc-sf/2026-12-09-9542675495.jpg",
-   "title": "3-bed TIC",
-   "area": "Mission Dolores, San Francisco",
+   "img": "img/usc-sf/2026-12-10-sf-cp-1pzn7u-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-10-sf-cp-1pzn7u-1.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-1pzn7u-2.jpg",
+    "img/usc-sf/2026-12-10-sf-cp-1pzn7u-3.jpg"
+   ],
    "facts": [
-    "1,285 sq ft",
-    "3 bed",
-    "1 bath"
+    "2,625 sq ft",
+    "4 bed"
    ],
    "ber": "",
    "el": "",
-   "ask": 639000,
-   "mat": "sidingGray",
-   "door": "#5B3A2E",
-   "blurb": "Welcome to your Dolores Park half-floor flat brimming with potential.",
-   "tr": "Half a floor by Dolores Park, with potential. You’ve already got a place to sit outside while the paint dries.",
-   "src": "Nova Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/380-Dolores-St-Apt-10_San-Francisco_CA_94110_M95426-75495",
-   "propertyType": "tic",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "2735787077",
-   "img": "img/usc-sf/2026-12-09-2735787077.jpg",
-   "title": "5-bed house",
-   "area": "Crocker-Amazon, San Francisco",
-   "facts": [
-    "1,993 sq ft",
-    "5 bed",
-    "5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1398880,
-   "mat": "sidingWhite",
-   "door": "#B03A2E",
-   "blurb": "Versatile living and income potential await you!",
-   "tr": "Five bedrooms and five baths. The group chat can take ‘who’s in the bathroom?’ off mute.",
-   "src": "COMPASS",
-   "url": "https://www.realtor.com/realestateandhomes-detail/230-Curtis-St_San-Francisco_CA_94112_M27357-87077",
-   "propertyType": "house",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "1547204363",
-   "img": "img/usc-sf/2026-12-09-1547204363.jpg",
-   "title": "3-bed house",
-   "area": "St. Mary’s Park, San Francisco",
-   "facts": [
-    "2,080 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1500000,
-   "mat": "sidingBlue",
-   "door": "#EFEDE6",
-   "blurb": "Victorian shingle-style residence nestled on a picturesque, tree-lined street in the sought-after St.",
-   "tr": "A shingled Victorian on a tree-lined street. The house brought the curb appeal; the trees brought the shade.",
-   "src": "Intero Real Estate Services",
-   "url": "https://www.realtor.com/realestateandhomes-detail/123-Milton-St_San-Francisco_CA_94112_M15472-04363",
-   "propertyType": "house",
+   "blurb": "herringbone white oak floors with radiant heating",
+   "tr": "Even the floor has a heating plan. That’s as close to a barefoot commute as you’re getting.",
    "copyStyle": "bespoke-v1"
   }
  ]
