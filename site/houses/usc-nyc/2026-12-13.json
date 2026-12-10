@@ -1,0 +1,204 @@
+{
+  "country": "usc-nyc",
+  "day": 28,
+  "date": "2026-12-13",
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "nyc-cp-2kyeg8",
+      "img": "img/usc-nyc/2026-12-13-nyc-cp-2kyeg8-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-13-nyc-cp-2kyeg8-1.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-2kyeg8-2.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-2kyeg8-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "1-bed co-op",
+      "area": "Riverdale, Bronx, NY",
+      "neighborhood": "Riverdale",
+      "ask": 360000,
+      "facts": [
+        "885 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/3333-Henry-Hudson-Pkwy-Unit-LG-Bronx-NY-10463/2KYEG8_pid/",
+      "src": "Compass",
+      "blurb": "18' x 12' private patio",
+      "tr": "The patio’s big enough for a dinner table and a second dinner table when everyone says they’re just bringing one friend.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20t0pv",
+      "img": "img/usc-nyc/2026-12-13-nyc-cp-20t0pv-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-13-nyc-cp-20t0pv-1.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-20t0pv-2.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-20t0pv-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "1-bed co-op",
+      "area": "Kensington, Brooklyn, NY",
+      "neighborhood": "Kensington",
+      "ask": 430000,
+      "facts": [
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingBlue",
+      "door": "#20434A",
+      "url": "https://www.compass.com/homedetails/599-E-7th-St-Unit-4P-Brooklyn-NY-11218/20T0PV_pid/",
+      "src": "Compass",
+      "blurb": "a corner for plants and weights",
+      "tr": "The plants and dumbbells have the same corner. Water one set, lift the other.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-203q8d",
+      "img": "img/usc-nyc/2026-12-13-nyc-cp-203q8d-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-13-nyc-cp-203q8d-1.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-203q8d-2.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-203q8d-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "4-bed semi-detached house",
+      "area": "Great Kills, Staten Island, NY",
+      "neighborhood": "Great Kills",
+      "ask": 830000,
+      "facts": [
+        "2,091 sq ft",
+        "4 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingSage",
+      "door": "#534739",
+      "url": "https://www.compass.com/homedetails/94-Giffords-Ln-Staten-Island-NY-10308/203Q8D_pid/",
+      "src": "Compass",
+      "blurb": "An extra-large driveway provides ample parking",
+      "tr": "Here’s a thing you can do with a driveway: arrive home without circling the block to cool off.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-211his",
+      "img": "img/usc-nyc/2026-12-13-nyc-cp-211his-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-13-nyc-cp-211his-1.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-211his-2.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-211his-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Upper West Side, Manhattan, NY",
+      "neighborhood": "Upper West Side",
+      "ask": 835000,
+      "facts": [
+        "892 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingYellow",
+      "door": "#364557",
+      "url": "https://www.compass.com/homedetails/220-Manhattan-Ave-Unit-2H-Manhattan-NY-10025/211HIS_pid/",
+      "src": "Compass",
+      "blurb": "eight oversized windows in the living room",
+      "tr": "Eight living-room windows. You’re going to need a whole afternoon to decide which one gets the good chair.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20bxxi",
+      "img": "img/usc-nyc/2026-12-13-nyc-cp-20bxxi-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-13-nyc-cp-20bxxi-1.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-20bxxi-2.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-20bxxi-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Long Island City, Queens, NY",
+      "neighborhood": "Long Island City",
+      "ask": 1195000,
+      "facts": [
+        "918 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingGray",
+      "door": "#823F3F",
+      "url": "https://www.compass.com/homedetails/24-16-Queens-Plaza-S-Unit-17A-Queens-NY-11101/20BXXI_pid/",
+      "src": "Compass",
+      "blurb": "113-square-foot private terrace",
+      "tr": "The terrace is private. If you have toast in your pajamas, that’s between you and the pigeons.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20w5m2",
+      "img": "img/usc-nyc/2026-12-13-nyc-cp-20w5m2-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-13-nyc-cp-20w5m2-1.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-20w5m2-2.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-20w5m2-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Multi-family townhouse",
+      "area": "Hamilton Heights, Manhattan, NY",
+      "neighborhood": "Hamilton Heights",
+      "ask": 2200000,
+      "facts": [
+        "3,328 sq ft",
+        "7 bed total",
+        "5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#4F2527",
+      "url": "https://www.compass.com/homedetails/596-W-152nd-St-Manhattan-NY-10031/20W5M2_pid/",
+      "src": "Compass",
+      "blurb": "Delivered vacant",
+      "tr": "An entire vacant townhouse. For once, the person who borrows the tape measure will be you.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-212up9",
+      "img": "img/usc-nyc/2026-12-13-nyc-cp-212up9-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-13-nyc-cp-212up9-1.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-212up9-2.jpg",
+        "img/usc-nyc/2026-12-13-nyc-cp-212up9-3.jpg"
+      ],
+      "propertyType": "townhouse",
+      "title": "2-bed townhouse with loft",
+      "area": "Park Slope, Brooklyn, NY",
+      "neighborhood": "Park Slope",
+      "ask": 2795000,
+      "facts": [
+        "2,187 sq ft",
+        "2 bed + loft",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingBlue",
+      "door": "#5F4036",
+      "url": "https://www.compass.com/homedetails/297-14th-St-Brooklyn-NY-11215/212UP9_pid/",
+      "src": "Compass",
+      "blurb": "two bedrooms and a versatile loft",
+      "tr": "The loft can be an art studio or a place to put the art supplies you swear you’re going to use.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
+}
