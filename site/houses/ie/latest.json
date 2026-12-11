@@ -1,182 +1,183 @@
 {
  "country": "ie",
- "date": "2026-12-10",
- "day": 32,
+ "date": "2026-12-11",
+ "day": 33,
  "v": 3,
  "houses": [
   {
-   "id": "direct-d517837f2f0042aa",
-   "img": "img/ie/2026-12-10/direct-d517837f2f0042aa-1.jpg",
+   "id": "direct-1625c2bc5bece296",
+   "img": "img/ie/2026-12-11/direct-1625c2bc5bece296-1.jpg",
    "imgs": [
-    "img/ie/2026-12-10/direct-d517837f2f0042aa-1.jpg",
-    "img/ie/2026-12-10/direct-d517837f2f0042aa-2.jpg",
-    "img/ie/2026-12-10/direct-d517837f2f0042aa-3.jpg"
+    "img/ie/2026-12-11/direct-1625c2bc5bece296-1.jpg",
+    "img/ie/2026-12-11/direct-1625c2bc5bece296-2.jpg",
+    "img/ie/2026-12-11/direct-1625c2bc5bece296-3.jpg"
    ],
-   "title": "3 bed detached bungalow",
-   "area": "Cloghan, Co. Donegal",
+   "title": "2 bed duplex apartment",
+   "area": "Kilmainham, Dublin 8",
    "facts": [
-    "3 bed",
-    "1 bath",
-    "0.71 acres"
+    "128 m²",
+    "2 bed",
+    "2 bath"
    ],
-   "ber": "",
+   "ber": "B",
    "el": "BER",
-   "ask": 245000,
+   "ask": 345000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "a garage and a separate workshop, both with power and electric roller doors",
-   "tr": "The half-finished DIY projects finally get an address of their own.",
-   "src": "Rainey Estate Agents",
-   "url": "https://raineyproperty.ie/property/countryside-living-a-three-bedroom-bungalow-on-0-71-acres-minutes-from-cloghan-village/"
+   "blurb": "a home office, stylish interior, river views and a designated car space",
+   "tr": "The best part of the commute is the bit between the office and the river view.",
+   "src": "Brock DeLappe",
+   "url": "https://www.brockdelappe.ie/listings/18-kearns-court-kilmainham-dublin-8/"
   },
   {
-   "id": "direct-c3d0fbf3620eefed",
-   "img": "img/ie/2026-12-10/direct-c3d0fbf3620eefed-1.jpg",
+   "id": "direct-b3e843ad37dfe7e4",
+   "img": "img/ie/2026-12-11/direct-b3e843ad37dfe7e4-1.jpg",
    "imgs": [
-    "img/ie/2026-12-10/direct-c3d0fbf3620eefed-1.jpg",
-    "img/ie/2026-12-10/direct-c3d0fbf3620eefed-2.jpg",
-    "img/ie/2026-12-10/direct-c3d0fbf3620eefed-3.jpg"
+    "img/ie/2026-12-11/direct-b3e843ad37dfe7e4-1.jpg",
+    "img/ie/2026-12-11/direct-b3e843ad37dfe7e4-2.jpg",
+    "img/ie/2026-12-11/direct-b3e843ad37dfe7e4-3.jpg"
    ],
-   "title": "3 bed semi-detached house",
-   "area": "Castleknock, Dublin 15",
+   "title": "5 bed detached house",
+   "area": "Ahakista, West Cork",
    "facts": [
-    "109 m²",
-    "3 bed",
+    "182 m²",
+    "5 bed",
     "3 bath"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 593000,
+   "ask": 895000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "a cobblelock driveway for two car spaces",
-   "tr": "A two-car driveway: finally, a family argument that doesn’t have to happen on the street.",
-   "src": "Brock DeLappe",
-   "url": "https://www.brockdelappe.ie/listings/71-diswellstown-way-castleknock-dublin-15/"
+   "blurb": "The property includes private sea frontage and mooring",
+   "tr": "His-and-hers parking, assuming one of you drives a boat.",
+   "src": "Hodnett Forde Property Services",
+   "url": "https://www.hodnettforde.com/properties/whispering-pines-ahakista-bantry-west-cork-p75nh21/"
   },
   {
-   "id": "direct-a1fef4be02f24de7",
-   "img": "img/ie/2026-12-10/direct-a1fef4be02f24de7-1.jpg",
+   "id": "direct-5fd7222ff3ebd2e5",
+   "img": "img/ie/2026-12-11/direct-5fd7222ff3ebd2e5-1.jpg",
    "imgs": [
-    "img/ie/2026-12-10/direct-a1fef4be02f24de7-1.jpg",
-    "img/ie/2026-12-10/direct-a1fef4be02f24de7-2.jpg",
-    "img/ie/2026-12-10/direct-a1fef4be02f24de7-3.jpg"
+    "img/ie/2026-12-11/direct-5fd7222ff3ebd2e5-1.jpg",
+    "img/ie/2026-12-11/direct-5fd7222ff3ebd2e5-2.jpg",
+    "img/ie/2026-12-11/direct-5fd7222ff3ebd2e5-3.jpg"
    ],
-   "title": "3 bed terraced house",
+   "title": "2 bed semi-detached house",
    "area": "Clonmel, Co. Tipperary",
    "facts": [
-    "79 m²",
-    "3 bed",
+    "58 m²",
+    "2 bed",
     "1 bath"
    ],
-   "ber": "G",
+   "ber": "C",
    "el": "BER",
-   "ask": 165000,
+   "ask": 215000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "an expansive rear garden which provides access to a laneway",
-   "tr": "There’s a back way in, which is exactly what you’ll want when the mower breaks halfway down.",
+   "blurb": "block shed which has an electricity supply",
+   "tr": "The shed is on the grid. The drill you got for Christmas can finally come out of the box.",
    "src": "PF Quirke & Co",
-   "url": "https://pfq.ie/property/55-baron-park-clonmel-e91-h958/"
+   "url": "https://pfq.ie/property/11-kickham-park-clonmel-e91-yr68/"
   },
   {
-   "id": "direct-15787243a534505f",
-   "img": "img/ie/2026-12-10/direct-15787243a534505f-1.jpg",
+   "id": "direct-33789f8584fe096f",
+   "img": "img/ie/2026-12-11/direct-33789f8584fe096f-1.jpg",
    "imgs": [
-    "img/ie/2026-12-10/direct-15787243a534505f-1.jpg",
-    "img/ie/2026-12-10/direct-15787243a534505f-2.jpg",
-    "img/ie/2026-12-10/direct-15787243a534505f-3.jpg"
+    "img/ie/2026-12-11/direct-33789f8584fe096f-1.jpg",
+    "img/ie/2026-12-11/direct-33789f8584fe096f-2.jpg",
+    "img/ie/2026-12-11/direct-33789f8584fe096f-3.jpg"
    ],
-   "title": "2 bed penthouse apartment",
-   "area": "Rahoon, Galway",
+   "title": "6 bed detached house",
+   "area": "Fahan, Co. Donegal",
    "facts": [
-    "95 m²",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "A2",
-   "el": "BER",
-   "ask": 440000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "lift access directly to the apartment`s front door",
-   "tr": "The lift drops you at your door. No last-minute chat with the neighbours while the ice cream melts.",
-   "src": "Colleran Auctioneers",
-   "url": "https://collerans.com/property/apt-55-block-d-fanan-letteragh-road-rahoon-galway-h91/"
-  },
-  {
-   "id": "direct-4ba89ebe79970531",
-   "img": "img/ie/2026-12-10/direct-4ba89ebe79970531-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-10/direct-4ba89ebe79970531-1.jpg",
-    "img/ie/2026-12-10/direct-4ba89ebe79970531-2.jpg",
-    "img/ie/2026-12-10/direct-4ba89ebe79970531-3.jpg"
-   ],
-   "title": "4 bed detached house",
-   "area": "Carrigaline, Co. Cork",
-   "facts": [
-    "280 m²",
-    "4 bed",
+    "325 m²",
+    "6 bed",
     "4 bath"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 900000,
+   "ask": 400000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "a charming natural stone bridge",
-   "tr": "If you tell the kids to go outside, ask which side of the bridge they’ll be on.",
-   "src": "Dennehy Auctioneers",
-   "url": "https://dennehyauctioneers.ie/properties/bothar-glas-kilmoney-carrigaline-co-cork-p43c307/"
+   "blurb": "Built around 2008 and never lived in",
+   "tr": "This house has waited since the iPod era for someone to argue over where the telly goes.",
+   "src": "Franklins",
+   "url": "https://franklins.ie/for-sale/1-crislamore-manor-fahan-co-donegal-f93-a314/"
   },
   {
-   "id": "direct-249910e936f482eb",
-   "img": "img/ie/2026-12-10/direct-249910e936f482eb-1.jpg",
+   "id": "direct-a4c7532e6e539903",
+   "img": "img/ie/2026-12-11/direct-a4c7532e6e539903-1.jpg",
    "imgs": [
-    "img/ie/2026-12-10/direct-249910e936f482eb-1.jpg",
-    "img/ie/2026-12-10/direct-249910e936f482eb-2.jpg",
-    "img/ie/2026-12-10/direct-249910e936f482eb-3.jpg"
+    "img/ie/2026-12-11/direct-a4c7532e6e539903-1.jpg",
+    "img/ie/2026-12-11/direct-a4c7532e6e539903-2.jpg",
+    "img/ie/2026-12-11/direct-a4c7532e6e539903-3.jpg"
    ],
-   "title": "3 bed semi-detached house",
-   "area": "Rathmolyon, Co. Meath",
+   "title": "3 bed terraced house",
+   "area": "Ferrybank, Waterford",
    "facts": [
     "3 bed",
-    "3 bath"
+    "3 bath",
+    "New build"
    ],
-   "ber": "A2",
+   "ber": "A",
    "el": "BER",
-   "ask": 395000,
+   "ask": 365000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "a large pod suitable for a variety of purposes",
-   "tr": "Office Monday to Friday. Dibs on Saturday go to whoever finds the extension lead first.",
-   "src": "Lydon Farrell Property",
-   "url": "https://lydonfarrellproperty.ie/property/7-the-glebe-rathmolyon-co-meath/"
+   "blurb": "all electrical appliances included",
+   "tr": "No first-night takeaway on account of having no oven. You’ll have to think up a fresh excuse.",
+   "src": "Liberty Blue Property Sales",
+   "url": "https://libertyblue.ie/properties-for-sale/3-bedrooms-terraced-house-in-9-the-green-abbey-meadows-ferrybank-x91/766687-4494/"
   },
   {
-   "id": "direct-b78121361fdf390e",
-   "img": "img/ie/2026-12-10/direct-b78121361fdf390e-1.jpg",
+   "id": "direct-0200d556ab0b4564",
+   "img": "img/ie/2026-12-11/direct-0200d556ab0b4564-1.jpg",
    "imgs": [
-    "img/ie/2026-12-10/direct-b78121361fdf390e-1.jpg",
-    "img/ie/2026-12-10/direct-b78121361fdf390e-2.jpg",
-    "img/ie/2026-12-10/direct-b78121361fdf390e-3.jpg"
+    "img/ie/2026-12-11/direct-0200d556ab0b4564-1.jpg",
+    "img/ie/2026-12-11/direct-0200d556ab0b4564-2.jpg",
+    "img/ie/2026-12-11/direct-0200d556ab0b4564-3.jpg"
    ],
-   "title": "4 bed detached house",
-   "area": "Cashel, Co. Tipperary",
+   "title": "3 bed semi-detached house",
+   "area": "Carrigaline, Co. Cork",
    "facts": [
-    "211 m²",
-    "4 bed",
-    "2 bath"
+    "88 m²",
+    "3 bed",
+    "1 bath"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 550000,
+   "ask": 380000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "the iconic Rock of Cashel visible to the front",
-   "tr": "Visitors asking for directions can just keep driving until the castle lines up with your front door.",
-   "src": "Maher Auctioneers",
-   "url": "https://maherauctioneers.ie/property/golden-rd-cashel/"
+   "blurb": "the unusually large rear garden",
+   "tr": "When the kids kick the ball over the fence, they’ve really put their foot through it.",
+   "src": "Dennehy Auctioneers",
+   "url": "https://dennehyauctioneers.ie/properties/31-ashgrove-close-carrigaline-co-cork-p43rh42/"
+  },
+  {
+   "id": "direct-da4ca996688955f1",
+   "img": "img/ie/2026-12-11/direct-da4ca996688955f1-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-11/direct-da4ca996688955f1-1.jpg",
+    "img/ie/2026-12-11/direct-da4ca996688955f1-2.jpg",
+    "img/ie/2026-12-11/direct-da4ca996688955f1-3.jpg"
+   ],
+   "title": "3 bed duplex apartment",
+   "area": "Kill, Co. Kildare",
+   "facts": [
+    "110 m²",
+    "3 bed",
+    "3 bath"
+   ],
+   "ber": "B",
+   "el": "BER",
+   "ask": 350000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "French doors opening onto the balcony",
+   "tr": "Somewhere to take your coffee outside without having to say “I’m off for a walk”.",
+   "src": "CME Estate Agents",
+   "url": "https://cmeestateagents.ie/Apartment-for-sale/Residential/89-Embassy-Manor-Kill-Co-Kildare-W91-F6P/3577"
   }
  ]
 }

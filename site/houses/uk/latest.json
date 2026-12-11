@@ -1,188 +1,189 @@
 {
  "country": "uk",
- "date": "2026-12-10",
- "day": 32,
+ "date": "2026-12-11",
+ "day": 33,
  "v": 3,
  "houses": [
   {
-   "id": "92764851",
-   "img": "img/uk/2026-12-10-92764851-gallery-1.jpg",
+   "id": "direct-1e1cfa76ae343044",
+   "img": "img/uk/2026-12-11-direct-1e1cfa76ae343044-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-10-92764851-gallery-1.jpg",
-    "img/uk/2026-12-10-92764851-gallery-2.jpg",
-    "img/uk/2026-12-10-92764851-gallery-3.jpg"
+    "img/uk/2026-12-11-direct-1e1cfa76ae343044-gallery-1.jpg",
+    "img/uk/2026-12-11-direct-1e1cfa76ae343044-gallery-2.jpg",
+    "img/uk/2026-12-11-direct-1e1cfa76ae343044-gallery-3.jpg"
    ],
-   "title": "4 bed terraced house",
-   "area": "Crystal Palace, London",
+   "title": "3 bed house",
+   "area": "Upper Norwood, London",
+   "facts": [
+    "3 bed",
+    "1 bath",
+    "Garage"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 700000,
+   "mat": "red",
+   "door": "#5B3A2E",
+   "blurb": "108ft garden with decking",
+   "tr": "The garden is over a hundred feet long. By the time you reach the end, it counts as a walk.",
+   "src": "Winkworth, Crystal Palace",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/beulah-hill-london-se19/CRY260249",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-cb8067be73cee14e",
+   "img": "img/uk/2026-12-11-direct-cb8067be73cee14e-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-11-direct-cb8067be73cee14e-gallery-1.jpg",
+    "img/uk/2026-12-11-direct-cb8067be73cee14e-gallery-2.jpg",
+    "img/uk/2026-12-11-direct-cb8067be73cee14e-gallery-3.jpg"
+   ],
+   "title": "4 bed house",
+   "area": "Ealing Common, London",
    "facts": [
     "4 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 600000,
-   "mat": "red",
-   "door": "#EFEDE6",
-   "blurb": "70ft rear garden",
-   "tr": "The garden is 70 feet long. By the time you’ve fetched the football, everyone has gone inside.",
-   "src": "Winkworth, Crystal Palace",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/beauchamp-road-london-se19/CRY260262",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-250f5e21d54c9944",
-   "img": "img/uk/2026-12-10-direct-250f5e21d54c9944-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-10-direct-250f5e21d54c9944-gallery-1.jpg",
-    "img/uk/2026-12-10-direct-250f5e21d54c9944-gallery-2.jpg",
-    "img/uk/2026-12-10-direct-250f5e21d54c9944-gallery-3.jpg"
-   ],
-   "title": "2 bed flat",
-   "area": "Chiswick, London",
-   "facts": [
-    "2 bed",
-    "1 bath",
-    "Lift"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 450000,
-   "mat": "newred",
-   "door": "#8C1C13",
-   "blurb": "balcony with views towards the River Thames",
-   "tr": "A river view from the kitchen balcony. The kettle can take as long as it likes.",
-   "src": "Winkworth, Chiswick",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/hartington-road-london-w4/CHI260102",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-e354f9f2df4cf725",
-   "img": "img/uk/2026-12-10-direct-e354f9f2df4cf725-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-10-direct-e354f9f2df4cf725-gallery-1.jpg",
-    "img/uk/2026-12-10-direct-e354f9f2df4cf725-gallery-2.jpg",
-    "img/uk/2026-12-10-direct-e354f9f2df4cf725-gallery-3.jpg"
-   ],
-   "title": "2 bed detached cottage",
-   "area": "Maybury, Edinburgh",
-   "facts": [
-    "2 bed",
     "2 bath",
-    "Driveway"
+    "Garden studio"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 1360000,
+   "mat": "newred",
+   "door": "#0B2A4A",
+   "blurb": "spacious studio within the private rear garden",
+   "tr": "The garden studio can be an office, a gym or the room where the treadmill holds your coats.",
+   "src": "Winkworth, Ealing & Acton",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/warwick-road-london-w5/EAL260246",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-a53b9356e789b6e5",
+   "img": "img/uk/2026-12-11-direct-a53b9356e789b6e5-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-11-direct-a53b9356e789b6e5-gallery-1.jpg",
+    "img/uk/2026-12-11-direct-a53b9356e789b6e5-gallery-2.jpg",
+    "img/uk/2026-12-11-direct-a53b9356e789b6e5-gallery-3.jpg"
+   ],
+   "title": "3 bed flat",
+   "area": "Wester Hailes, Edinburgh",
+   "facts": [
+    "3 bed",
+    "1 bath",
+    "Balcony"
    ],
    "ber": "C",
    "el": "EPC",
-   "ask": 400000,
+   "ask": 180000,
    "mat": "mixed",
-   "door": "#4A2C5A",
-   "blurb": "Sleek fitted kitchen with island",
-   "tr": "A cottage with an island. It’s in the kitchen, so you won’t need a ferry.",
+   "door": "#1B3A5C",
+   "blurb": "a bathroom and a separate WC",
+   "tr": "One loo, one bathroom. Finally, a floor plan that takes the morning queue seriously.",
    "src": "Ralph Sayer",
-   "url": "https://ralphsayer.com/property/25-turnhouse-road-maybury-edinburgh-eh12-0ax-294859",
+   "url": "https://ralphsayer.com/property/76/5-harvesters-way-wester-hailes-edinburgh-eh14-3jj-300060",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-21b421435b4e1f21",
-   "img": "img/uk/2026-12-10-direct-21b421435b4e1f21-gallery-1.jpg",
+   "id": "direct-f0faddbd4a8f04d0",
+   "img": "img/uk/2026-12-11-direct-f0faddbd4a8f04d0-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-10-direct-21b421435b4e1f21-gallery-1.jpg",
-    "img/uk/2026-12-10-direct-21b421435b4e1f21-gallery-2.jpg",
-    "img/uk/2026-12-10-direct-21b421435b4e1f21-gallery-3.jpg"
+    "img/uk/2026-12-11-direct-f0faddbd4a8f04d0-gallery-1.jpg",
+    "img/uk/2026-12-11-direct-f0faddbd4a8f04d0-gallery-2.jpg",
+    "img/uk/2026-12-11-direct-f0faddbd4a8f04d0-gallery-3.jpg"
    ],
-   "title": "1 bed flat",
-   "area": "Roath, Cardiff",
+   "title": "4 bed terraced house",
+   "area": "Barry, Vale of Glamorgan",
    "facts": [
-    "1 bed",
-    "1 bath",
-    "506 sq ft"
+    "1,302 sq ft",
+    "4 bed",
+    "2 baths"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 159950,
+   "ask": 275000,
    "mat": "red",
-   "door": "#0B2A4A",
-   "blurb": "top floor, no chain, one bedroom apartment",
-   "tr": "Top-floor flat: nobody upstairs to make you wonder why they’re moving furniture at midnight.",
+   "door": "#D4A017",
+   "blurb": "ground floor shower room and upstairs bathroom",
+   "tr": "There’s a shower downstairs, so muddy football boots don’t have to do the grand staircase tour.",
    "src": "MGY",
-   "url": "https://mgy.co.uk/properties/1-bedroom-apartment-on-connaught-road-roath-cardiff-cf24-3pu-56afd95f-f302-4af6-834b-47f927505c41/",
+   "url": "https://mgy.co.uk/properties/4-bedroom-house-on-george-street-barry-cf63-422ad974-dc79-4674-a7c6-c9dd8258a49d/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-af8d39dd529891ee",
-   "img": "img/uk/2026-12-10-direct-af8d39dd529891ee-gallery-1.jpg",
+   "id": "direct-408a184a5c93c879",
+   "img": "img/uk/2026-12-11-direct-408a184a5c93c879-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-10-direct-af8d39dd529891ee-gallery-1.jpg",
-    "img/uk/2026-12-10-direct-af8d39dd529891ee-gallery-2.jpg",
-    "img/uk/2026-12-10-direct-af8d39dd529891ee-gallery-3.jpg"
+    "img/uk/2026-12-11-direct-408a184a5c93c879-gallery-1.jpg",
+    "img/uk/2026-12-11-direct-408a184a5c93c879-gallery-2.jpg",
+    "img/uk/2026-12-11-direct-408a184a5c93c879-gallery-3.jpg"
    ],
-   "title": "2 bed terraced house",
-   "area": "Thornbury, South Gloucestershire",
+   "title": "8 bed Georgian townhouse",
+   "area": "The Circus, Bath",
    "facts": [
-    "2 bed",
-    "1 bath",
-    "Garden office"
+    "6,415 sq ft",
+    "8 bed",
+    "Wine cellar"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 289000,
+   "ask": 2500000,
    "mat": "cream",
-   "door": "#EFEDE6",
-   "blurb": "Garden Office",
-   "tr": "The commute’s across the courtyard. On a bad day, you might have to give way to a snail.",
-   "src": "Milburys",
-   "url": "https://www.milburys.co.uk/property-details/30333791/south-gloucestershire/thornbury/st-john-street",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-c4e92c4da9ab531d",
-   "img": "img/uk/2026-12-10-direct-c4e92c4da9ab531d-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-10-direct-c4e92c4da9ab531d-gallery-1.jpg",
-    "img/uk/2026-12-10-direct-c4e92c4da9ab531d-gallery-2.jpg",
-    "img/uk/2026-12-10-direct-c4e92c4da9ab531d-gallery-3.jpg"
-   ],
-   "title": "2 bed house",
-   "area": "Lansdown, Bath",
-   "facts": [
-    "808 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 450000,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "a garden to the front",
-   "tr": "The garden’s out front. Your attempts at topiary will be open to public review.",
+   "door": "#4A2C5A",
+   "blurb": "original inlaid mahogany handrail",
+   "tr": "The staircase has an inlaid mahogany handrail. Even going upstairs feels like you should be wearing a waistcoat.",
    "src": "Carter Jonas",
-   "url": "https://www.carterjonas.co.uk/house/for-sale/bath/bth260219",
+   "url": "https://www.carterjonas.co.uk/house/for-sale/bath/bth240254",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-b2920dbef837154d",
-   "img": "img/uk/2026-12-10-direct-b2920dbef837154d-gallery-1.jpg",
+   "id": "direct-af4568203e6a430e",
+   "img": "img/uk/2026-12-11-direct-af4568203e6a430e-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-10-direct-b2920dbef837154d-gallery-1.jpg",
-    "img/uk/2026-12-10-direct-b2920dbef837154d-gallery-2.jpg",
-    "img/uk/2026-12-10-direct-b2920dbef837154d-gallery-3.jpg"
+    "img/uk/2026-12-11-direct-af4568203e6a430e-gallery-1.jpg",
+    "img/uk/2026-12-11-direct-af4568203e6a430e-gallery-2.jpg",
+    "img/uk/2026-12-11-direct-af4568203e6a430e-gallery-3.jpg"
    ],
    "title": "3 bed semi-detached house",
-   "area": "Ormeau, Belfast",
+   "area": "Dunmurry, County Antrim",
    "facts": [
     "3 bed",
     "2 receptions",
-    "Attached garage"
+    "Detached garage"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 335000,
-   "mat": "newred",
+   "ask": 249950,
+   "mat": "white",
    "door": "#EFEDE6",
-   "blurb": "an attached garage",
-   "tr": "A parking space and a garage. You can have a car and still keep every cardboard box you’ve ever owned.",
+   "blurb": "rear garden backing onto mature trees",
+   "tr": "The back neighbours are trees. They’re excellent at minding their own business.",
    "src": "Templeton Robinson",
-   "url": "https://www.templetonrobinson.com/property/ormeau/trltrl103355/14-haypark-avenue/",
+   "url": "https://www.templetonrobinson.com/property/dunmurry/trlistrl39965/30-glenariff-drive/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-092885689fc32c6e",
+   "img": "img/uk/2026-12-11-direct-092885689fc32c6e-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-11-direct-092885689fc32c6e-gallery-1.jpg",
+    "img/uk/2026-12-11-direct-092885689fc32c6e-gallery-2.jpg",
+    "img/uk/2026-12-11-direct-092885689fc32c6e-gallery-3.jpg"
+   ],
+   "title": "3 bed semi-detached house",
+   "area": "Orangefield, Belfast",
+   "facts": [
+    "3 bed",
+    "2 receptions",
+    "Deck"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 255000,
+   "mat": "newred",
+   "door": "#B03A2E",
+   "blurb": "double doors to deck area",
+   "tr": "Double doors onto the deck. Carrying the barbecue plates out no longer requires a sideways shuffle.",
+   "src": "Templeton Robinson",
+   "url": "https://www.templetonrobinson.com/property/orangefield/tretre103680/71-sandhill-park/",
    "copyStyle": "bespoke-v1"
   }
  ]

@@ -1,200 +1,198 @@
 {
  "country": "usc-sf",
- "date": "2026-12-10",
- "day": 25,
+ "date": "2026-12-11",
+ "day": 26,
  "v": 3,
  "houses": [
   {
-   "id": "sf-cp-2ldcg1",
-   "area": "SoMa, San Francisco, CA",
-   "neighborhood": "SoMa",
-   "ask": 549000,
-   "title": "1 bed condo",
+   "id": "sf-cp-1qn174",
    "propertyType": "condo",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/988-Harrison-St-Unit-NE5-San-Francisco-CA-94107/2LDCG1_pid/",
-   "mat": "sidingWhite",
-   "door": "#1B3A5C",
-   "img": "img/usc-sf/2026-12-10-sf-cp-2ldcg1-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-10-sf-cp-2ldcg1-1.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-2ldcg1-2.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-2ldcg1-3.jpg"
-   ],
+   "title": "1-bed condo",
+   "area": "Jordan Park, San Francisco",
+   "ask": 1100000,
    "facts": [
+    "1,237 sq ft",
     "1 bed",
     "1 bath"
    ],
+   "url": "https://www.compass.com/homedetails/100-Parker-Ave-Unit-201-San-Francisco-CA-94118/1QN174_pid/",
+   "src": "Compass",
+   "blurb": "The large bedroom features two walk-in closets.",
+   "tr": "Two walk-ins for one bedroom. One for your clothes and one for the jackets you thought you wouldn’t need.",
+   "mat": "sidingWhite",
+   "door": "#354951",
    "ber": "",
    "el": "",
-   "blurb": "a dedicated dog relief area",
-   "tr": "The roof has panoramic views and a dog bathroom. Nobody tells the dog which one is the selling point.",
+   "imgs": [
+    "img/usc-sf/2026-12-11-sf-cp-1qn174-1.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1qn174-2.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1qn174-3.jpg"
+   ],
+   "img": "img/usc-sf/2026-12-11-sf-cp-1qn174-1.jpg",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "2614944998",
-   "area": "Excelsior, San Francisco, CA",
-   "neighborhood": "Excelsior",
-   "ask": 999000,
-   "title": "3 bed house",
+   "id": "sf-cp-1ptl2h",
    "propertyType": "house",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/286-Trumbull-St-San-Francisco-CA-94112/1R0KWN_pid/",
-   "mat": "sidingBlue",
-   "door": "#D4A017",
-   "img": "img/usc-sf/2026-12-10-2614944998-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-10-2614944998-1.jpg",
-    "img/usc-sf/2026-12-10-2614944998-2.jpg",
-    "img/usc-sf/2026-12-10-2614944998-3.jpg"
-   ],
+   "title": "5-bed house",
+   "area": "Bernal Heights, San Francisco",
+   "ask": 2495000,
    "facts": [
-    "1,455 sq ft",
-    "3 bed",
+    "2,264 sq ft",
+    "5 bed",
+    "4 bath"
+   ],
+   "url": "https://www.compass.com/homedetails/532-Franconia-St-San-Francisco-CA-94110/1PTL2H_pid/",
+   "src": "Compass",
+   "blurb": "an appliance garage",
+   "tr": "Even the toaster gets its own garage.",
+   "mat": "sidingBlue",
+   "door": "#AE5D45",
+   "ber": "",
+   "el": "",
+   "imgs": [
+    "img/usc-sf/2026-12-11-sf-cp-1ptl2h-1.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1ptl2h-2.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1ptl2h-3.jpg"
+   ],
+   "img": "img/usc-sf/2026-12-11-sf-cp-1ptl2h-1.jpg",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1paxmq",
+   "propertyType": "condo",
+   "title": "2-bed condo",
+   "area": "East Cut, San Francisco",
+   "ask": 2295000,
+   "facts": [
+    "1,940 sq ft",
+    "2 bed",
     "3 bath"
    ],
-   "ber": "",
-   "el": "",
-   "blurb": "a farmhouse sink overlooking the garden",
-   "tr": "Even the dishes get a garden view. They still won’t wash themselves.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "sf-cp-1qnnti",
-   "area": "Civic Center, San Francisco, CA",
-   "neighborhood": "Civic Center",
-   "ask": 799000,
-   "title": "1 bed condo",
-   "propertyType": "condo",
+   "url": "https://www.compass.com/homedetails/18-Lansing-St-Unit-401-San-Francisco-CA-94105/1PAXMQ_pid/",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/77-Van-Ness-Ave-Unit-801-San-Francisco-CA-94102/1QNNTI_pid/",
+   "blurb": "a 126-bottle wine library",
+   "tr": "A wine library with 126 slots. Somehow that still won’t stop people from showing up with another bottle.",
    "mat": "sidingSage",
-   "door": "#1F2A2E",
-   "img": "img/usc-sf/2026-12-10-sf-cp-1qnnti-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-10-sf-cp-1qnnti-1.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-1qnnti-2.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-1qnnti-3.jpg"
-   ],
-   "facts": [
-    "835 sq ft",
-    "1 bed",
-    "1 bath"
-   ],
+   "door": "#24493B",
    "ber": "",
    "el": "",
-   "blurb": "1 deeded parking space in a stacking system",
-   "tr": "A parking spot is included. Even your car gets to live in a high-rise.",
+   "imgs": [
+    "img/usc-sf/2026-12-11-sf-cp-1paxmq-1.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1paxmq-2.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1paxmq-3.jpg"
+   ],
+   "img": "img/usc-sf/2026-12-11-sf-cp-1paxmq-1.jpg",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "sf-cp-1p97ev",
-   "area": "Potrero Hill, San Francisco, CA",
-   "neighborhood": "Potrero Hill",
-   "ask": 1550000,
-   "title": "3 bed house",
-   "propertyType": "house",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/1027-Rhode-Island-St-San-Francisco-CA-94107/1P97EV_pid/",
-   "mat": "sidingYellow",
-   "door": "#0B2A4A",
-   "img": "img/usc-sf/2026-12-10-sf-cp-1p97ev-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-10-sf-cp-1p97ev-1.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-1p97ev-2.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-1p97ev-3.jpg"
-   ],
-   "facts": [
-    "2,218 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "blurb": "a separate basement storage area and dedicated workshop room",
-   "tr": "A whole room for the project you said would take one weekend.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "sf-cp-1jv3fy",
-   "area": "Bayview, San Francisco, CA",
-   "neighborhood": "Bayview",
-   "ask": 1295000,
-   "title": "Edwardian duplex",
+   "id": "sf-cp-1r4agf",
    "propertyType": "multi-family",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/1789-McKinnon-Ave-San-Francisco-CA-94124/1JV3FY_pid/",
-   "mat": "sidingGray",
-   "door": "#D4A017",
-   "img": "img/usc-sf/2026-12-10-sf-cp-1jv3fy-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-10-sf-cp-1jv3fy-1.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-1jv3fy-2.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-1jv3fy-3.jpg"
-   ],
+   "title": "4-bed duplex",
+   "area": "Inner Richmond, San Francisco",
+   "ask": 3099000,
    "facts": [
-    "3,200 sq ft",
-    "2 units"
+    "2,579 sq ft",
+    "4 bed",
+    "4.5 bath"
    ],
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/239-241-11th-Ave-San-Francisco-CA-94118/1R4AGF_pid/",
+   "blurb": "a built-in coffee machine",
+   "tr": "Two homes under one roof, and the coffee machine already got its own permanent spot.",
+   "mat": "sidingYellow",
+   "door": "#314964",
    "ber": "",
    "el": "",
-   "blurb": "a traditional double parlor",
-   "tr": "Two parlors in the upstairs flat. One for company, one for pretending you didn’t hear the doorbell.",
+   "imgs": [
+    "img/usc-sf/2026-12-11-sf-cp-1r4agf-1.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1r4agf-2.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1r4agf-3.jpg"
+   ],
+   "img": "img/usc-sf/2026-12-11-sf-cp-1r4agf-1.jpg",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "sf-cp-1p58q1",
-   "area": "Outer Parkside, San Francisco, CA",
-   "neighborhood": "Outer Parkside",
-   "ask": 999000,
-   "title": "2 bed house",
-   "propertyType": "house",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/2694-47th-Ave-San-Francisco-CA-94116/1P58Q1_pid/",
-   "mat": "sidingWhite",
-   "door": "#2E6B4E",
-   "img": "img/usc-sf/2026-12-10-sf-cp-1p58q1-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-10-sf-cp-1p58q1-1.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-1p58q1-2.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-1p58q1-3.jpg"
-   ],
+   "id": "sf-cp-1pl9ku",
+   "propertyType": "condo",
+   "title": "2-bed condo",
+   "area": "Downtown, San Francisco",
+   "ask": 1050000,
    "facts": [
+    "1,304 sq ft",
     "2 bed",
     "2 bath"
    ],
+   "url": "https://www.compass.com/homedetails/795-Sutter-St-Unit-502-San-Francisco-CA-94109/1PL9KU_pid/",
+   "src": "Compass",
+   "blurb": "rich mahogany wall paneling in the formal dining room",
+   "tr": "That much mahogany is doing everything it can to stop you from calling it the takeout room.",
+   "mat": "sidingGray",
+   "door": "#2B4A3F",
    "ber": "",
    "el": "",
-   "blurb": "a cedar-lined closet adds a thoughtful touch",
-   "tr": "A cedar-lined closet. Even your collection of “just in case” jackets gets the good wood.",
+   "imgs": [
+    "img/usc-sf/2026-12-11-sf-cp-1pl9ku-1.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1pl9ku-2.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1pl9ku-3.jpg"
+   ],
+   "img": "img/usc-sf/2026-12-11-sf-cp-1pl9ku-1.jpg",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "sf-cp-1pzn7u",
-   "area": "Lake Street, San Francisco, CA",
-   "neighborhood": "Lake Street",
-   "ask": 5500000,
-   "title": "4 bed house",
-   "propertyType": "house",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/102-3rd-Ave-San-Francisco-CA-94118/1PZN7U_pid/",
-   "mat": "sidingBlue",
-   "door": "#5B3A2E",
-   "img": "img/usc-sf/2026-12-10-sf-cp-1pzn7u-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-10-sf-cp-1pzn7u-1.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-1pzn7u-2.jpg",
-    "img/usc-sf/2026-12-10-sf-cp-1pzn7u-3.jpg"
-   ],
+   "id": "sf-cp-1qu2dx",
+   "propertyType": "multi-family",
+   "title": "Four-unit home",
+   "area": "NoPa, San Francisco",
+   "ask": 1450000,
    "facts": [
-    "2,625 sq ft",
-    "4 bed"
+    "2,900 sq ft",
+    "5 bed total",
+    "4 bath"
    ],
+   "url": "https://www.compass.com/homedetails/1254-56-Fell-St-San-Francisco-CA-94117/1QU2DX_pid/",
+   "src": "Compass",
+   "blurb": "four distinct, residential units with separate entrances for each unit",
+   "tr": "Four front doors. Imagine the delivery driver’s face when you say, ‘Just leave it at the door.’",
+   "mat": "sidingWhite",
+   "door": "#54435C",
    "ber": "",
    "el": "",
-   "blurb": "herringbone white oak floors with radiant heating",
-   "tr": "Even the floor has a heating plan. That’s as close to a barefoot commute as you’re getting.",
+   "imgs": [
+    "img/usc-sf/2026-12-11-sf-cp-1qu2dx-1.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1qu2dx-2.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1qu2dx-3.jpg"
+   ],
+   "img": "img/usc-sf/2026-12-11-sf-cp-1qu2dx-1.jpg",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1q2bln",
+   "propertyType": "house",
+   "title": "4-bed house",
+   "area": "Central Richmond, San Francisco",
+   "ask": 4000000,
+   "facts": [
+    "4,224 sq ft",
+    "4 bed",
+    "4.5 bath"
+   ],
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/629-29th-Ave-San-Francisco-CA-94121/1Q2BLN_pid/",
+   "blurb": "Four private decks each offer their own view",
+   "tr": "There are four decks. ‘I’m outside’ is going to need a follow-up question.",
+   "mat": "sidingBlue",
+   "door": "#673936",
+   "ber": "",
+   "el": "",
+   "imgs": [
+    "img/usc-sf/2026-12-11-sf-cp-1q2bln-1.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1q2bln-2.jpg",
+    "img/usc-sf/2026-12-11-sf-cp-1q2bln-3.jpg"
+   ],
+   "img": "img/usc-sf/2026-12-11-sf-cp-1q2bln-1.jpg",
    "copyStyle": "bespoke-v1"
   }
- ]
+ ],
+ "editorialRelease": "reviewed-us-city-v1"
 }

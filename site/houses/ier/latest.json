@@ -1,181 +1,183 @@
 {
  "country": "ier",
- "date": "2026-12-10",
- "day": 26,
+ "date": "2026-12-11",
+ "day": 27,
  "v": 3,
  "houses": [
   {
-   "id": "6737578",
-   "img": "img/ier/2026-12-10-6737578.jpg",
+   "id": "6731071",
+   "img": "img/ier/2026-12-11-6731071.jpg",
    "imgs": [
-    "img/ier/2026-12-10-6737578.jpg",
-    "img/ier/2026-12-10-6737578-2.jpg",
-    "img/ier/2026-12-10-6737578-3.jpg"
+    "img/ier/2026-12-11-6731071.jpg",
+    "img/ier/2026-12-11-6731071-2.jpg",
+    "img/ier/2026-12-11-6731071-3.jpg"
    ],
-   "title": "1 bed apartment",
-   "area": "Drumcondra, Dublin 9",
-   "facts": [
-    "1 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 1800,
-   "mat": "pebble",
-   "door": "#5B3A2E",
-   "blurb": "a separate large bathroom",
-   "tr": "A one-bed where the bathroom gets its own billing. Honestly, fair enough.",
-   "src": "Buckley Real Estate",
-   "url": "https://www.daft.ie/for-rent/saint-brigids-road-upper-drumcondra-dublin-9/6737578",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "6737280",
-   "img": "img/ier/2026-12-10-6737280.jpg",
-   "imgs": [
-    "img/ier/2026-12-10-6737280.jpg",
-    "img/ier/2026-12-10-6737280-2.jpg",
-    "img/ier/2026-12-10-6737280-3.jpg"
-   ],
-   "title": "2 bed house",
-   "area": "Athlone, Co. Westmeath",
+   "title": "2 bed apartment",
+   "area": "Montenotte, Co. Cork",
    "facts": [
     "2 bed",
     "1 bath"
    ],
-   "ber": "C3",
+   "ber": "B2",
    "el": "BER",
-   "ask": 1750,
-   "mat": "white",
+   "ask": 2300,
+   "mat": "pebble",
    "door": "#D4A017",
-   "blurb": "well proportioned bedrooms",
-   "tr": "The rooms are well proportioned. You might get the wardrobe in without first dismantling the bed.",
-   "src": "Mark Nestor Property Services Ltd",
-   "url": "https://www.daft.ie/for-rent/-northgate-street-athlone-athlone-co-westmeath/6737280",
+   "blurb": "modern fitted kitchen, spacious living and dining area",
+   "tr": "A fitted kitchen and room to dine. Dinner on the sofa can be a choice again.",
+   "src": "Powell Property",
+   "url": "https://www.daft.ie/for-rent/apartment-2-summerlee-woodside-t23xd70-montenotte-co-cork/6731071",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "6734499",
-   "img": "img/ier/2026-12-10-6734499.jpg",
+   "id": "6736727",
+   "img": "img/ier/2026-12-11-6736727.jpg",
    "imgs": [
-    "img/ier/2026-12-10-6734499.jpg",
-    "img/ier/2026-12-10-6734499-2.jpg",
-    "img/ier/2026-12-10-6734499-3.jpg"
+    "img/ier/2026-12-11-6736727.jpg",
+    "img/ier/2026-12-11-6736727-2.jpg",
+    "img/ier/2026-12-11-6736727-3.jpg"
    ],
-   "title": "Studio apartment",
-   "area": "Clonee, Co. Meath",
+   "title": "4 bed house",
+   "area": "Tallaght, Dublin 24",
    "facts": [
-    "1 bed"
+    "4 bed",
+    "3 bath"
+   ],
+   "ber": "G",
+   "el": "BER",
+   "ask": 3645,
+   "mat": "white",
+   "door": "#4A2C5A",
+   "blurb": "direct access to the private, walled rear garden",
+   "tr": "Straight from the kitchen to the walled garden. You can eat dinner outside without giving the neighbours a review copy.",
+   "src": "Doran Estates",
+   "url": "https://www.daft.ie/for-rent/100-the-dale-belgard-heights-tallaght-dublin-24/6736727",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-efb012d3886dbc54",
+   "img": "img/ier/2026-12-11-direct-efb012d3886dbc54-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-11-direct-efb012d3886dbc54-gallery-1.jpg",
+    "img/ier/2026-12-11-direct-efb012d3886dbc54-gallery-2.jpg",
+    "img/ier/2026-12-11-direct-efb012d3886dbc54-gallery-3.jpg"
+   ],
+   "title": "4 bed semi-detached house",
+   "area": "Tramore, Co. Waterford",
+   "facts": [
+    "4 bed",
+    "3 bath",
+    "Driveway"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 1300,
+   "ask": 2000,
    "mat": "cream",
-   "door": "#5B3A2E",
-   "blurb": "",
-   "tr": "Bedroom, living room and the walk between them all fit on the one floor plan.",
-   "src": "Hosting Power / hostingpower.ie",
-   "url": "https://www.daft.ie/for-rent/bracetown-clonee-co-meath/6734499",
+   "door": "#0B2A4A",
+   "blurb": "Enclosed, low-maintenance rear garden",
+   "tr": "A low-maintenance garden. The lawnmower can have weekends off too.",
+   "src": "Liberty Blue Estate Agents",
+   "url": "https://libertyblue.ie/properties-for-letting/4-bedrooms-semi-detached-house-in-19-the-dunes-somerville-tramore-x91/766687-4062/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "6730712",
-   "img": "img/ier/2026-12-10-6730712.jpg",
+   "id": "6736136",
+   "img": "img/ier/2026-12-11-6736136.jpg",
    "imgs": [
-    "img/ier/2026-12-10-6730712.jpg",
-    "img/ier/2026-12-10-6730712-2.jpg",
-    "img/ier/2026-12-10-6730712-3.jpg"
+    "img/ier/2026-12-11-6736136.jpg",
+    "img/ier/2026-12-11-6736136-2.jpg",
+    "img/ier/2026-12-11-6736136-3.jpg"
    ],
    "title": "4 bed house",
-   "area": "Milltown, Dublin 6",
+   "area": "Mullingar, Co. Westmeath",
    "facts": [
     "4 bed",
     "2 bath"
    ],
-   "ber": "D1",
+   "ber": "",
    "el": "BER",
-   "ask": 3800,
+   "ask": 1750,
    "mat": "red",
    "door": "#D4A017",
-   "blurb": "peaceful residential living and everyday convenience",
-   "tr": "Peaceful enough for a lie-in. Convenient enough that nobody buys your excuse for not doing the big shop.",
-   "src": "Bergins Property Consultants",
-   "url": "https://www.daft.ie/for-rent/41-glenmalure-square-dublin-6-milltown-dublin-6/6730712",
+   "blurb": "",
+   "tr": "Four bedrooms. Plenty of room for guests, or the same laundry pile in four different stages.",
+   "src": "John Coyne Estates",
+   "url": "https://www.daft.ie/for-rent/7-chestnut-grove-mullingar-co-westmeath/6736136",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "6735941",
-   "img": "img/ier/2026-12-10-6735941.jpg",
+   "id": "6737102",
+   "img": "img/ier/2026-12-11-6737102.jpg",
    "imgs": [
-    "img/ier/2026-12-10-6735941.jpg",
-    "img/ier/2026-12-10-6735941-2.jpg",
-    "img/ier/2026-12-10-6735941-3.jpg"
+    "img/ier/2026-12-11-6737102.jpg",
+    "img/ier/2026-12-11-6737102-2.jpg",
+    "img/ier/2026-12-11-6737102-3.jpg"
    ],
-   "title": "3 bed house",
-   "area": "Grantstown, Co. Waterford",
+   "title": "4 bed house",
+   "area": "Wexford Town, Co. Wexford",
    "facts": [
-    "3 bed",
+    "4 bed",
     "3 bath"
    ],
-   "ber": "A",
+   "ber": "",
    "el": "BER",
-   "ask": 2300,
+   "ask": 2000,
    "mat": "mixed",
    "door": "#1F2A2E",
-   "blurb": "utility room, storage room and guest WC",
-   "tr": "The downstairs has separate rooms for the laundry, the clutter and the visitors. At last, a sensible seating plan.",
-   "src": "Brophy Cusack",
-   "url": "https://www.daft.ie/for-rent/71-c-l-dara-williamstown-road-grantstown-co-waterford/6735941",
+   "blurb": "complete with fireplace and stove",
+   "tr": "The living room gets both a fireplace and a stove. Even the Christmas stockings get a choice.",
+   "src": "LWK Group",
+   "url": "https://www.daft.ie/for-rent/152-cluain-dara-wexford-town-co-wexford/6737102",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "6735790",
-   "img": "img/ier/2026-12-10-6735790.jpg",
+   "id": "6731928",
+   "img": "img/ier/2026-12-11-6731928.jpg",
    "imgs": [
-    "img/ier/2026-12-10-6735790.jpg",
-    "img/ier/2026-12-10-6735790-2.jpg",
-    "img/ier/2026-12-10-6735790-3.jpg"
+    "img/ier/2026-12-11-6731928.jpg",
+    "img/ier/2026-12-11-6731928-2.jpg",
+    "img/ier/2026-12-11-6731928-3.jpg"
    ],
    "title": "2 bed apartment",
-   "area": "Galway City, Co. Galway",
+   "area": "Oldbawn, Dublin 24",
    "facts": [
     "2 bed",
     "2 bath"
    ],
-   "ber": "D1",
+   "ber": "C3",
    "el": "BER",
-   "ask": 2100,
+   "ask": 2300,
    "mat": "white",
-   "door": "#1B3A5C",
-   "blurb": "an area known as Ballybane",
-   "tr": "The listing introduces Ballybane as if it’s just been discovered. The entire northside would like a word.",
-   "src": "REA McGreal Burke",
-   "url": "https://www.daft.ie/for-rent/the-mews-ballybane-cottages-galway-city-co-galway/6735790",
+   "door": "#0B2A4A",
+   "blurb": "Underground parking is also available",
+   "tr": "Balcony upstairs, parking underground. The car gets the better deal when it rains.",
+   "src": "Murphy Mullan",
+   "url": "https://www.daft.ie/for-rent/new-seskin-court-arena-oldbawn-dublin-24/6731928",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "6736672",
-   "img": "img/ier/2026-12-10-6736672.jpg",
+   "id": "6736034",
+   "img": "img/ier/2026-12-11-6736034.jpg",
    "imgs": [
-    "img/ier/2026-12-10-6736672.jpg",
-    "img/ier/2026-12-10-6736672-2.jpg",
-    "img/ier/2026-12-10-6736672-3.jpg"
+    "img/ier/2026-12-11-6736034.jpg",
+    "img/ier/2026-12-11-6736034-2.jpg",
+    "img/ier/2026-12-11-6736034-3.jpg"
    ],
-   "title": "3 bed house",
-   "area": "Shanakiel, Co. Cork",
+   "title": "4 bed house",
+   "area": "Ballyduff, Co. Kerry",
    "facts": [
-    "3 bed",
+    "4 bed",
     "3 bath"
    ],
-   "ber": "B3",
+   "ber": "A",
    "el": "BER",
-   "ask": 2500,
+   "ask": 2000,
    "mat": "pebble",
-   "door": "#EFEDE6",
-   "blurb": "open-plan kitchen/dining area, a spacious living room",
-   "tr": "You can talk across the kitchen and dining table, then take your tea somewhere nobody can ask you to stir anything.",
-   "src": "Behan Irwin & Gosling",
-   "url": "https://www.daft.ie/for-rent/101-milestream-shanakiel-shanakiel-co-cork/6736672",
+   "door": "#2E6B4E",
+   "blurb": "the quality of this home is rarely seen in rental homes",
+   "tr": "The ad reckons you don’t see many rentals finished like this. Better put the good mugs out.",
+   "src": "Tommy Carmody's Property House",
+   "url": "https://www.daft.ie/for-rent/corbally-ballyduff-ballyduff-co-kerry/6736034",
    "copyStyle": "bespoke-v1"
   }
  ]
