@@ -1,0 +1,190 @@
+{
+  "country": "ier",
+  "date": "2026-12-15",
+  "day": 31,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-6c0ce13d448dccf3",
+      "img": "img/ier/2026-12-15-direct-6c0ce13d448dccf3-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-15-direct-6c0ce13d448dccf3-gallery-1.jpg",
+        "img/ier/2026-12-15-direct-6c0ce13d448dccf3-gallery-2.jpg",
+        "img/ier/2026-12-15-direct-6c0ce13d448dccf3-gallery-3.jpg"
+      ],
+      "title": "1 bed apartment",
+      "area": "Amiens Street, Dublin 1",
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "Furnished"
+      ],
+      "ber": "C1",
+      "el": "BER",
+      "ask": 1700,
+      "mat": "pebble",
+      "door": "#D4A017",
+      "blurb": "Located nearby Connolly Train Station",
+      "tr": "You can leave the house at the same time most people leave for the station.",
+      "src": "Ray Cooke Lettings",
+      "url": "https://raycooke.ie/properties/amiens-street-dublin-1-2/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-b5a86e040e2784eb",
+      "img": "img/ier/2026-12-15-direct-b5a86e040e2784eb-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-15-direct-b5a86e040e2784eb-gallery-1.jpg",
+        "img/ier/2026-12-15-direct-b5a86e040e2784eb-gallery-2.jpg",
+        "img/ier/2026-12-15-direct-b5a86e040e2784eb-gallery-3.jpg"
+      ],
+      "title": "2 bed end-terrace townhouse",
+      "area": "South Dock Street, Dublin 4",
+      "facts": [
+        "2 bed",
+        "2 bath",
+        "97 m²"
+      ],
+      "ber": "A2",
+      "el": "BER",
+      "ask": 3400,
+      "mat": "white",
+      "door": "#4A2C5A",
+      "blurb": "completely maintenance free",
+      "tr": "The garden is maintenance-free. The lawnmower can stay in your parents’ shed.",
+      "src": "Owen Reilly",
+      "url": "https://www.owenreilly.ie/property/the-dockyard-south-dock-street-dublin-4-d04-y9c2/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-5b7ae7501e476fe3",
+      "img": "img/ier/2026-12-15-direct-5b7ae7501e476fe3-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-15-direct-5b7ae7501e476fe3-gallery-1.jpg",
+        "img/ier/2026-12-15-direct-5b7ae7501e476fe3-gallery-2.jpg",
+        "img/ier/2026-12-15-direct-5b7ae7501e476fe3-gallery-3.jpg"
+      ],
+      "title": "3 bed end-terrace house",
+      "area": "Finglas, Dublin 11",
+      "facts": [
+        "3 bed",
+        "1 bath",
+        "Garden"
+      ],
+      "ber": "C",
+      "el": "BER",
+      "ask": 2600,
+      "mat": "cream",
+      "door": "#0B2A4A",
+      "blurb": "a private garden, while the front offers off-street parking",
+      "tr": "A garden out back and room for the car out front. Finally, the patio furniture and the hatchback needn’t share.",
+      "src": "Ray Cooke Lettings",
+      "url": "https://raycooke.ie/properties/dunsink-drive-finglas-dublin-11-2/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-5e77f1888377ffde",
+      "img": "img/ier/2026-12-15-direct-5e77f1888377ffde-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-15-direct-5e77f1888377ffde-gallery-1.jpg",
+        "img/ier/2026-12-15-direct-5e77f1888377ffde-gallery-2.jpg",
+        "img/ier/2026-12-15-direct-5e77f1888377ffde-gallery-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Roebuck, Dublin 14",
+      "facts": [
+        "2 bed",
+        "2 bath",
+        "73 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2500,
+      "mat": "red",
+      "door": "#D4A017",
+      "blurb": "Floor-to-ceiling windows in the living room",
+      "tr": "The living room gets lovely light. The window cleaner gets a proper workout.",
+      "src": "Owen Reilly",
+      "url": "https://www.owenreilly.ie/property/the-atrium-roebuck-hill-roebuck-road-dublin-14-d14-p234/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-0d291467f96427f8",
+      "img": "img/ier/2026-12-15-direct-0d291467f96427f8-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-15-direct-0d291467f96427f8-gallery-1.jpg",
+        "img/ier/2026-12-15-direct-0d291467f96427f8-gallery-2.jpg",
+        "img/ier/2026-12-15-direct-0d291467f96427f8-gallery-3.jpg"
+      ],
+      "title": "1 bed apartment",
+      "area": "Drury Street, Dublin 2",
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "45 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2400,
+      "mat": "mixed",
+      "door": "#1F2A2E",
+      "blurb": "overlooking a quiet courtyard",
+      "tr": "City-centre rent, but at least the courtyard lets you sleep through other people’s night out.",
+      "src": "Owen Reilly",
+      "url": "https://www.owenreilly.ie/property/drury-hall-dublin-2-d02-ax94/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-e80b8d4598576338",
+      "img": "img/ier/2026-12-15-direct-e80b8d4598576338-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-15-direct-e80b8d4598576338-gallery-1.jpg",
+        "img/ier/2026-12-15-direct-e80b8d4598576338-gallery-2.jpg",
+        "img/ier/2026-12-15-direct-e80b8d4598576338-gallery-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "North Docklands, Dublin 1",
+      "facts": [
+        "2 bed",
+        "2 bath",
+        "68 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2600,
+      "mat": "white",
+      "door": "#0B2A4A",
+      "blurb": "a storage room and hot press",
+      "tr": "An actual storage room and a hot press. Your duvet can finally move out of the oven.",
+      "src": "Owen Reilly",
+      "url": "https://www.owenreilly.ie/property/castleforbes-square-docklands-dublin-1-d01-hc04/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-1adc27ffcd4fa110",
+      "img": "img/ier/2026-12-15-direct-1adc27ffcd4fa110-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-15-direct-1adc27ffcd4fa110-gallery-1.jpg",
+        "img/ier/2026-12-15-direct-1adc27ffcd4fa110-gallery-2.jpg",
+        "img/ier/2026-12-15-direct-1adc27ffcd4fa110-gallery-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "The Gasworks, Dublin 4",
+      "facts": [
+        "2 bed",
+        "2 bath",
+        "70 m²"
+      ],
+      "ber": "C2",
+      "el": "BER",
+      "ask": 2800,
+      "mat": "pebble",
+      "door": "#2E6B4E",
+      "blurb": "On the doorstep of Google’s EMEA HQ.",
+      "tr": "At least your commute is one thing you won’t have to Google.",
+      "src": "Owen Reilly",
+      "url": "https://www.owenreilly.ie/property/the-clayton-the-gasworks-dublin-4-d04-xd42/",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
+}
