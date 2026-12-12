@@ -12,6 +12,28 @@ const HASH = c => c === 'ier' ? 'rent' : c === 'ukr' ? 'rent-uk' : c === 'usr' ?
 const FROM = 'Guess the Ask <houses@guesstheask.com>';
 const hourIn = c => Number(new Date().toLocaleString('en-GB', { timeZone: TZ[c], hour: '2-digit', hourCycle: 'h23' }));
 
+// The editions curated in advance already have their dated game live before
+// the nightly job updates latest.json. Keep other editions on their existing path.
+const DATE_FIRST = new Set(['ie', 'uk', 'ier', 'ukr']);
+const readDeck = (c, file) => fetch(`${RAW}${c}/${file}?t=${Date.now()}`, {
+  signal: AbortSignal.timeout(6000),
+}).then(r => r.ok ? r.json() : null).catch(() => null);
+
+async function reminderDeck(c, date) {
+  if (!DATE_FIRST.has(c)) {
+    const day = await fetch(`${RAW}${c}/latest.json?t=${Date.now()}`).then(r => r.ok ? r.json() : null).catch(() => null);
+    return day?.date === date ? day : null;
+  }
+
+  const ready = d => d?.date === date && d.country === c
+    && Number.isInteger(d.day) && d.day > 0
+    && Array.isArray(d.houses) && d.houses.length === 7;
+  const dated = await readDeck(c, `${date}.json`);
+  if (ready(dated)) return dated;
+  const latest = await readDeck(c, 'latest.json');
+  return ready(latest) ? latest : null;
+}
+
 function mail(c, no, token) {
   const play = `https://guesstheask.com/?s=email#${HASH(c)}`, out = `https://guesstheask.com/api/remind?u=${token}`;
   return {
@@ -47,8 +69,8 @@ export default async () => {
     const h = hourIn(c), date = today(c);
     if (h < 8 || h > 11) continue;
     if (await store.get(`sent/${c}/${date}`)) continue;
-    const day = await fetch(`${RAW}${c}/latest.json?t=${Date.now()}`).then(r => r.ok ? r.json() : null).catch(() => null);
-    if (!day || day.date !== date) { console.log(`${c}: today's houses not live yet`); continue; }
+    const day = await reminderDeck(c, date);
+    if (!day) { console.log(`${c}: today's houses not live yet`); continue; }
     const { blobs } = await store.list({ prefix: 'e/' });
     const subs = (await Promise.all(blobs.map(b => store.get(b.key, { type: 'json' })))).filter(s => s && s.c && s.c.includes(c));
     await store.set(`sent/${c}/${date}`, String(subs.length));   // mark first, so a retry never double-sends
