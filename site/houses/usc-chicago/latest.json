@@ -1,195 +1,203 @@
 {
  "country": "usc-chicago",
- "day": 26,
- "date": "2026-12-11",
+ "date": "2026-12-12",
+ "day": 27,
  "v": 3,
+ "editorialRelease": "reviewed-us-city-v1",
  "houses": [
   {
-   "id": "chi-cp-1waplw",
+   "id": "chi-cp-1wwi0v",
+   "img": "img/usc-chicago/2026-12-12-chi-cp-1wwi0v-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-12-chi-cp-1wwi0v-1.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1wwi0v-2.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1wwi0v-3.jpg"
+   ],
    "propertyType": "condo",
    "title": "2-bed condo",
-   "area": "East Lincoln Park, Chicago",
-   "ask": 379500,
+   "area": "East Rogers Park, Chicago, IL",
+   "neighborhood": "East Rogers Park",
+   "ask": 275000,
    "facts": [
+    "1,000 sq ft",
     "2 bed",
-    "1 bath"
+    "2 bath"
    ],
-   "url": "https://www.compass.com/homedetails/2000-N-Lincoln-Park-W-Unit-1214-Chicago-IL-60614/1WAPLW_pid/",
-   "src": "Compass",
-   "blurb": "views of Lake Michigan, Lincoln Park, and the city skyline",
-   "tr": "The lake, the park, the skyline. The window seat’s getting better ratings than whatever’s on TV.",
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
    "door": "#354951",
-   "imgs": [
-    "img/usc-chicago/2026-12-11-chi-cp-1waplw-1.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1waplw-2.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1waplw-3.jpg"
-   ],
-   "img": "img/usc-chicago/2026-12-11-chi-cp-1waplw-1.jpg",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "chi-cp-1oy0s6",
-   "propertyType": "house",
-   "title": "6-bed house",
-   "area": "Auburn Gresham, Chicago",
-   "ask": 349900,
-   "facts": [
-    "2,756 sq ft",
-    "6 bed",
-    "3 bath"
-   ],
-   "url": "https://www.compass.com/homedetails/7601-S-Aberdeen-St-Chicago-IL-60620/1OY0S6_pid/",
+   "url": "https://www.compass.com/homedetails/1641-W-Farwell-Ave-Unit-2N-Chicago-IL-60626/1WWI0V_pid/",
    "src": "Compass",
-   "blurb": "perfect for a media room, home gym, or creative studio",
-   "tr": "The basement could be a home gym or a movie room. Either way, nobody upstairs has to hear you lose to the treadmill.",
-   "ber": "",
-   "el": "",
-   "mat": "sidingBlue",
-   "door": "#AE5D45",
-   "imgs": [
-    "img/usc-chicago/2026-12-11-chi-cp-1oy0s6-1.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1oy0s6-2.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1oy0s6-3.jpg"
-   ],
-   "img": "img/usc-chicago/2026-12-11-chi-cp-1oy0s6-1.jpg",
+   "blurb": "exposed brick wall",
+   "tr": "The exposed brick does the decorating for you. Put the gallery-wall measuring tape away.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "chi-cp-1vpzct",
-   "propertyType": "townhouse",
-   "title": "3-bed townhouse",
-   "area": "Southport Corridor (Lake View), Chicago",
-   "ask": 825000,
-   "facts": [
-    "3 bed",
-    "2 bath"
-   ],
-   "url": "https://www.compass.com/homedetails/3543-N-Bosworth-Ave-Unit-D-Chicago-IL-60657/1VPZCT_pid/",
-   "src": "Compass",
-   "blurb": "a private rooftop deck with treetop views",
-   "tr": "Dinner on the roof sounds fancy until you realize somebody has to carry the dishes back down.",
-   "ber": "",
-   "el": "",
-   "mat": "sidingSage",
-   "door": "#24493B",
+   "id": "chi-cp-1w84kh",
+   "img": "img/usc-chicago/2026-12-12-chi-cp-1w84kh-1.jpg",
    "imgs": [
-    "img/usc-chicago/2026-12-11-chi-cp-1vpzct-1.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1vpzct-2.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1vpzct-3.jpg"
+    "img/usc-chicago/2026-12-12-chi-cp-1w84kh-1.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1w84kh-2.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1w84kh-3.jpg"
    ],
-   "img": "img/usc-chicago/2026-12-11-chi-cp-1vpzct-1.jpg",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "chi-cp-1wae1i",
    "propertyType": "condo",
    "title": "2-bed condo",
-   "area": "Lincoln Square, Chicago",
-   "ask": 374500,
+   "area": "East Humboldt Park, Chicago, IL",
+   "neighborhood": "East Humboldt Park",
+   "ask": 363000,
    "facts": [
-    "1,079 sq ft",
     "2 bed",
     "2 bath"
    ],
-   "url": "https://www.compass.com/homedetails/5300-N-Lincoln-Ave-Unit-5C-Chicago-IL-60625/1WAE1I_pid/",
-   "src": "Compass",
-   "blurb": "heated garage parking is included",
-   "tr": "The parking spot is heated. For once, the first thing you scrape in the morning might be burnt toast.",
-   "ber": "",
-   "el": "",
-   "mat": "sidingYellow",
-   "door": "#314964",
-   "imgs": [
-    "img/usc-chicago/2026-12-11-chi-cp-1wae1i-1.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1wae1i-2.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1wae1i-3.jpg"
-   ],
-   "img": "img/usc-chicago/2026-12-11-chi-cp-1wae1i-1.jpg",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "chi-cp-1w7ui0",
-   "propertyType": "house",
-   "title": "4-bed house",
-   "area": "Roseland, Chicago",
-   "ask": 210000,
-   "facts": [
-    "1,520 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "url": "https://www.compass.com/homedetails/9738-S-La-Salle-St-Chicago-IL-60628/1W7UI0_pid/",
-   "src": "Compass",
-   "blurb": "a highly desirable first-floor bedroom",
-   "tr": "The guest room can be on the first floor. Nobody has to drag a suitcase upstairs just to use it for one night.",
-   "ber": "",
-   "el": "",
-   "mat": "sidingGray",
-   "door": "#2B4A3F",
-   "imgs": [
-    "img/usc-chicago/2026-12-11-chi-cp-1w7ui0-1.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1w7ui0-2.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1w7ui0-3.jpg"
-   ],
-   "img": "img/usc-chicago/2026-12-11-chi-cp-1w7ui0-1.jpg",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "chi-cp-1w6lvb",
-   "propertyType": "multi-family",
-   "title": "Three-flat",
-   "area": "West Town, Chicago",
-   "ask": 1500000,
-   "facts": [
-    "9 bed total",
-    "6 bath"
-   ],
-   "url": "https://www.compass.com/homedetails/1637-N-Richmond-St-Chicago-IL-60647/1W6LVB_pid/",
-   "src": "Compass",
-   "blurb": "a dedicated parking space for every unit",
-   "tr": "Three flats, three parking spots. For once, nobody has to appoint themselves the block’s dibs commissioner.",
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
-   "door": "#54435C",
-   "imgs": [
-    "img/usc-chicago/2026-12-11-chi-cp-1w6lvb-1.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1w6lvb-2.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1w6lvb-3.jpg"
-   ],
-   "img": "img/usc-chicago/2026-12-11-chi-cp-1w6lvb-1.jpg",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/1430-N-Maplewood-Ave-Unit-402-Chicago-IL-60622/1W84KH_pid/",
+   "src": "Compass",
+   "blurb": "a deck shared with the neighboring unit",
+   "tr": "You share the deck with one neighbor. Get the good chair before they do.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "chi-cp-1wj1oh",
-   "propertyType": "house",
-   "title": "4-bed house",
-   "area": "Montclare, Chicago",
-   "ask": 399000,
-   "facts": [
-    "1,800 sq ft",
-    "4 bed",
-    "2 bath"
+   "id": "chi-cp-1wmcxm",
+   "img": "img/usc-chicago/2026-12-12-chi-cp-1wmcxm-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-12-chi-cp-1wmcxm-1.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1wmcxm-2.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1wmcxm-3.jpg"
    ],
-   "url": "https://www.compass.com/homedetails/2714-N-Sayre-Ave-Chicago-IL-60707/1WJ1OH_pid/",
-   "src": "Compass",
-   "blurb": "the deck conveniently located just off the kitchen",
-   "tr": "The deck is right off the kitchen. You can grill dinner and reach the ketchup without handing the tongs to a guest.",
+   "propertyType": "townhouse",
+   "title": "3-bed townhouse",
+   "area": "West Loop, Chicago, IL",
+   "neighborhood": "West Loop",
+   "ask": 850000,
+   "facts": [
+    "2,500 sq ft",
+    "3 bed",
+    "2.5 bath"
+   ],
    "ber": "",
    "el": "",
-   "mat": "sidingBlue",
-   "door": "#673936",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/310-N-Des-Plaines-St-Unit-A-Chicago-IL-60661/1WMCXM_pid/",
+   "src": "Compass",
+   "blurb": "Attached heated garage parking space with EV charging",
+   "tr": "The car has heating and its own place to charge. At this point it’s basically your most comfortable roommate.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1wb8x1",
+   "img": "img/usc-chicago/2026-12-12-chi-cp-1wb8x1-1.jpg",
    "imgs": [
-    "img/usc-chicago/2026-12-11-chi-cp-1wj1oh-1.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1wj1oh-2.jpg",
-    "img/usc-chicago/2026-12-11-chi-cp-1wj1oh-3.jpg"
+    "img/usc-chicago/2026-12-12-chi-cp-1wb8x1-1.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1wb8x1-2.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1wb8x1-3.jpg"
    ],
-   "img": "img/usc-chicago/2026-12-11-chi-cp-1wj1oh-1.jpg",
+   "propertyType": "house",
+   "title": "5-bed Victorian house",
+   "area": "Hyde Park, Chicago, IL",
+   "neighborhood": "Hyde Park",
+   "ask": 1300000,
+   "facts": [
+    "3,860 sq ft",
+    "5 bed",
+    "4.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/5756-S-Harper-Ave-Chicago-IL-60637/1WB8X1_pid/",
+   "src": "Compass",
+   "blurb": "beautiful period details",
+   "tr": "It still has the kind of staircase you’d use to make an entrance, even if everyone came over in sweatpants.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1vrttp",
+   "img": "img/usc-chicago/2026-12-12-chi-cp-1vrttp-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-12-chi-cp-1vrttp-1.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1vrttp-2.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1vrttp-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed condo",
+   "area": "Lake View East, Chicago, IL",
+   "neighborhood": "Lake View East",
+   "ask": 695000,
+   "facts": [
+    "1,893 sq ft",
+    "3 bed",
+    "2.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/3300-N-Lake-Shore-Dr-Unit-7C-Chicago-IL-60657/1VRTTP_pid/",
+   "src": "Compass",
+   "blurb": "a maid's room that is the perfect modern-day home office",
+   "tr": "The little room off the kitchen has a new job. It’s hosting your meetings, which makes the snack breaks suspiciously convenient.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1wtgjw",
+   "img": "img/usc-chicago/2026-12-12-chi-cp-1wtgjw-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-12-chi-cp-1wtgjw-1.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1wtgjw-2.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1wtgjw-3.jpg"
+   ],
+   "propertyType": "multi-family",
+   "title": "Four-flat",
+   "area": "Wicker Park, Chicago, IL",
+   "neighborhood": "Wicker Park",
+   "ask": 1050000,
+   "facts": [
+    "4 units",
+    "2 bed / 1 bath per unit"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/1702-N-Campbell-Ave-Chicago-IL-60647/1WTGJW_pid/",
+   "src": "Compass",
+   "blurb": "Four spacious 2BD/1BA apartments",
+   "tr": "Four apartments in one building. That’s four different definitions of a reasonable time to run the vacuum.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1y2zt2",
+   "img": "img/usc-chicago/2026-12-12-chi-cp-1y2zt2-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-12-chi-cp-1y2zt2-1.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1y2zt2-2.jpg",
+    "img/usc-chicago/2026-12-12-chi-cp-1y2zt2-3.jpg"
+   ],
+   "propertyType": "house",
+   "title": "4-bed house",
+   "area": "Mayfair, Chicago, IL",
+   "neighborhood": "Mayfair",
+   "ask": 1549000,
+   "facts": [
+    "3,068 sq ft",
+    "4 bed",
+    "4 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/4522-N-Kenton-Ave-Chicago-IL-60630/1Y2ZT2_pid/",
+   "src": "Compass",
+   "blurb": "a front-row view of neighborhood T-ball, softball and soccer games",
+   "tr": "The porch comes with season tickets to T-ball. The concession stand is your fridge.",
    "copyStyle": "bespoke-v1"
   }
- ],
- "editorialRelease": "reviewed-us-city-v1"
+ ]
 }
