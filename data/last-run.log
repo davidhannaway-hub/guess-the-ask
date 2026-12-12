@@ -1,107 +1,27 @@
-[14:53:03] ie: today's game was made ahead, now promoted to latest
-[14:53:03] ie: tomorrow's game already made
-[14:53:03] ie: day after tomorrow's game already made
-[14:53:03] uk: today's game was made ahead, now promoted to latest
-[14:53:03] uk: tomorrow's game already made
-[14:53:03] uk: day after tomorrow's game already made
-[14:53:03] ier: today's game was made ahead, now promoted to latest
-[14:53:03] ier: tomorrow's game already made
-[14:53:03] ier: day after tomorrow's game already made
-[14:53:03] ukr: today's game was made ahead, now promoted to latest
-[14:53:03] ukr: tomorrow's game already made
-[14:53:03] ukr: day after tomorrow's game already made
-[14:53:03] usc-nyc: today's game was made ahead, now promoted to latest
-[14:53:03] usc-nyc: tomorrow's game already made
-[14:53:03] usc-nyc: day after tomorrow's game already made
-[14:53:03] usc-sf: today's game was made ahead, now promoted to latest
-[14:53:03] usc-sf: tomorrow's game already made
-[14:53:03] started solidcode~realtorcom-scraper run 1zfx20jHtfvuCTjGs
-[14:53:03] started solidcode~realtorcom-scraper run TidvieQZJeHj90Hdd
-[14:53:04] started solidcode~realtorcom-scraper run 0zDTPAayDuCyMGEmm
-[14:53:24] solidcode~realtorcom-scraper run 0zDTPAayDuCyMGEmm finished: SUCCEEDED
-[14:53:44] solidcode~realtorcom-scraper run 1zfx20jHtfvuCTjGs finished: SUCCEEDED
-[14:53:54] solidcode~realtorcom-scraper run TidvieQZJeHj90Hdd finished: SUCCEEDED
-[14:53:54] started solidcode~realtorcom-scraper run 7yo9DKEYvDmNZ8fkW
-[14:54:04] usc-sf townhomes pull 94116 failed (main pull unaffected): Unexpected token '<', "<html>
-<h"... is not valid JSON
-[14:54:04] started solidcode~realtorcom-scraper run VMBm8U1qtNAEXXVUd
-[14:54:35] solidcode~realtorcom-scraper run VMBm8U1qtNAEXXVUd finished: SUCCEEDED
-[14:54:35] usc-sf: condos pull for 94116 gave 1 listings
-[14:54:35] started solidcode~realtorcom-scraper run n72WdvUS4wVZyVk7v
-[14:55:25] solidcode~realtorcom-scraper run n72WdvUS4wVZyVk7v finished: SUCCEEDED
-[14:55:25] usc-sf: townhomes pull for 94122 gave 0 listings
-[14:55:26] started solidcode~realtorcom-scraper run VIvcdU5SKvcAy2Jc5
-[14:55:46] solidcode~realtorcom-scraper run VIvcdU5SKvcAy2Jc5 finished: SUCCEEDED
-[14:55:46] usc-sf: condos pull for 94122 gave 2 listings
-[14:55:46] started solidcode~realtorcom-scraper run raYXAVclkSKK1KScv
-[14:55:56] solidcode~realtorcom-scraper run raYXAVclkSKK1KScv finished: SUCCEEDED
-[14:55:56] usc-sf: townhomes pull for 94127 gave 0 listings
-[14:55:56] started solidcode~realtorcom-scraper run DGfluKAr8eTDhNVWq
-[14:56:16] solidcode~realtorcom-scraper run DGfluKAr8eTDhNVWq finished: SUCCEEDED
-[14:56:16] usc-sf: condos pull for 94127 gave 0 listings
-[14:56:16] usc-sf: 25 rows from Apify
-[14:56:16] usc-sf: 15 usable new listings added to pool
-[14:56:16] usc-sf: what the 25 rows were {"new":15,"already used":10}
-[14:56:16] usc-sf: house types in the pull {"single family":22,"condos":3}
-[14:56:17] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3643100977od-w1024_h768.jpg
-[14:56:17] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3643100977rd-w1024_h768.jpg
-[14:56:17] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3643100977s.jpg
-[14:56:17] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2072835093od-w1024_h768.jpg
-[14:56:17] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2072835093rd-w1024_h768.jpg
-[14:56:18] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2072835093s.jpg
-[14:56:18] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m48278931od-w1024_h768.jpg
-[14:56:18] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m48278931rd-w1024_h768.jpg
-[14:56:18] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m48278931s.jpg
-[14:56:19] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m1024464696od-w1024_h768.jpg
-[14:56:19] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m1024464696rd-w1024_h768.jpg
-[14:56:19] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m1024464696s.jpg
-[14:56:19] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m875262872od-w1024_h768.jpg
-[14:56:19] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m875262872rd-w1024_h768.jpg
-[14:56:19] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m875262872s.jpg
-[14:56:20] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3675975604od-w1024_h768.jpg
-[14:56:20] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3675975604rd-w1024_h768.jpg
-[14:56:20] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3675975604s.jpg
-[14:56:20] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2546142717od-w1024_h768.jpg
-[14:56:20] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2546142717rd-w1024_h768.jpg
-[14:56:20] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2546142717s.jpg
-[14:56:21] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2238918952od-w1024_h768.jpg
-[14:56:21] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2238918952rd-w1024_h768.jpg
-[14:56:21] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2238918952s.jpg
-[14:56:21] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m249506239od-w1024_h768.jpg
-[14:56:21] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m249506239rd-w1024_h768.jpg
-[14:56:21] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m249506239s.jpg
-[14:56:23] not the front of the house (0.02) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2136160651s.jpg
-[14:56:23] usc-sf: no outside photo for 2176347600 (459 Flood Ave, San Francisco, CA), skipped
-[14:56:23] image too small (513px) https://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m2578695603od-w1024_h768.jpg
-[14:56:23] image too small (513px) https://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m2578695603rd-w1024_h768.jpg
-[14:56:23] image too small (120px) http://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m2578695603s.jpg
-[14:56:24] not the front of the house (0.07) http://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m707772261s.jpg
-[14:56:24] image too small (512px) https://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m2293200977od-w1024_h768.jpg
-[14:56:24] image too small (512px) https://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m2293200977rd-w1024_h768.jpg
-[14:56:25] image too small (120px) http://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m2293200977s.jpg
-[14:56:25] image too small (513px) https://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m935446690od-w1024_h768.jpg
-[14:56:25] image too small (513px) https://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m935446690rd-w1024_h768.jpg
-[14:56:25] image too small (120px) http://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m935446690s.jpg
-[14:56:26] not the front of the house (0.14) http://ap.rdcpix.com/3962e7a826081a787f69c381642240fdl-m3691764645s.jpg
-[14:56:28] image too small (576px) https://ap.rdcpix.com/8cba7b74715d13213bfb40df2c4b0388l-m3549810175od-w1024_h768.jpg
-[14:56:29] image too small (576px) https://ap.rdcpix.com/8cba7b74715d13213bfb40df2c4b0388l-m3549810175rd-w1024_h768.jpg
-[14:56:29] image too small (120px) http://ap.rdcpix.com/8cba7b74715d13213bfb40df2c4b0388l-m3549810175s.jpg
-[14:56:29] usc-sf: no outside photo for 1867745181 (614 Judah St, San Francisco, CA), skipped
-[14:56:32] ::warning::usc-sf 2026-12-14: verified mix short (0 unit galleries, 1 named neighborhoods, 1 property types); use only validated listings
-[14:56:32] usc-sf: game No. 29 for 2026-12-14 written (made ahead), 29 left in pool
-[14:56:32]   San Francisco, CA · 3 bed house · 1397000 · 
-[14:56:32]   San Francisco, CA · 3 bed house · 1999999 · 
-[14:56:32]   San Francisco, CA · 3 bed house · 3497000 · 
-[14:56:32]   Parkside, San Francisco, CA · House · 1295000 · 
-[14:56:32]   San Francisco, CA · 4 bed house · 1300000 · 
-[14:56:32]   San Francisco, CA · 2 bed house · 799999 · 
-[14:56:32]   San Francisco, CA · 4 bed house · 950000 · 
-[14:56:32] usc-chicago: today's game was made ahead, now promoted to latest
-[14:56:32] usc-chicago: tomorrow's game already made
-[14:56:32] usc-chicago: day after tomorrow's game already made
-[14:56:32] usc-seattle: today's game was made ahead, now promoted to latest
-[14:56:32] usc-seattle: tomorrow's game already made
-[14:56:32] usc-seattle: day after tomorrow's game already made
-[14:56:32] usc-boston: today's game was made ahead, now promoted to latest
-[14:56:32] usc-boston: tomorrow's game already made
-[14:56:32] usc-boston: day after tomorrow's game already made
+[16:07:04] ie: today's game already exists, left unchanged
+[16:07:04] ie: tomorrow's game already made
+[16:07:04] ie: day after tomorrow's game already made
+[16:07:04] uk: today's game already exists, left unchanged
+[16:07:04] uk: tomorrow's game already made
+[16:07:04] uk: day after tomorrow's game already made
+[16:07:04] ier: today's game already exists, left unchanged
+[16:07:04] ier: tomorrow's game already made
+[16:07:04] ier: day after tomorrow's game already made
+[16:07:04] ukr: today's game already exists, left unchanged
+[16:07:04] ukr: tomorrow's game already made
+[16:07:04] ukr: day after tomorrow's game already made
+[16:07:04] usc-nyc: today's game already exists, left unchanged
+[16:07:04] usc-nyc: tomorrow's game already made
+[16:07:04] usc-nyc: day after tomorrow's game already made
+[16:07:04] usc-sf: today's game already exists, left unchanged
+[16:07:04] usc-sf: tomorrow's game already made
+[16:07:04] usc-sf: day after tomorrow's game already made
+[16:07:04] usc-chicago: today's game already exists, left unchanged
+[16:07:04] usc-chicago: tomorrow's game already made
+[16:07:04] usc-chicago: day after tomorrow's game already made
+[16:07:04] usc-seattle: today's game already exists, left unchanged
+[16:07:04] usc-seattle: tomorrow's game already made
+[16:07:04] usc-seattle: day after tomorrow's game already made
+[16:07:04] usc-boston: today's game already exists, left unchanged
+[16:07:04] usc-boston: tomorrow's game already made
+[16:07:04] usc-boston: day after tomorrow's game already made
