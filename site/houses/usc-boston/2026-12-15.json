@@ -1,0 +1,205 @@
+{
+  "country": "usc-boston",
+  "date": "2026-12-15",
+  "day": 30,
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "bos-cp-1yujit",
+      "img": "img/usc-boston/2026-12-15-bos-cp-1yujit-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-15-bos-cp-1yujit-1.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1yujit-2.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1yujit-3.jpg"
+      ],
+      "title": "2 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Metropolitan Hill",
+      "area": "Roslindale, Boston, MA",
+      "facts": [
+        "1,285 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 650999,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "your own exclusive use of TWO porches",
+      "tr": "One porch for coffee, the other for pretending the first porch is too busy.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/15-Whitford-St-Unit-2-Boston-MA-02131/1YUJIT_pid/"
+    },
+    {
+      "id": "bos-cp-2lf1jm",
+      "img": "img/usc-boston/2026-12-15-bos-cp-2lf1jm-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-15-bos-cp-2lf1jm-1.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-2lf1jm-2.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-2lf1jm-3.jpg"
+      ],
+      "title": "8 bed 3-family home",
+      "propertyType": "multi-family",
+      "neighborhood": "Orient Heights",
+      "area": "East Boston, Boston, MA",
+      "facts": [
+        "3,413 sq ft",
+        "8 bed",
+        "6 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 2100000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "two penthouses each offer three bedrooms, two bathrooms, and a private roof deck",
+      "tr": "Two private roof decks. At a cookout, nobody downstairs gets to tell either grill what to do.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/30-A-Swan-Ave-Boston-MA-02128/2LF1JM_pid/"
+    },
+    {
+      "id": "bos-cp-1y7760",
+      "img": "img/usc-boston/2026-12-15-bos-cp-1y7760-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-15-bos-cp-1y7760-1.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1y7760-2.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1y7760-3.jpg"
+      ],
+      "title": "1 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "South End",
+      "area": "South End, Boston, MA",
+      "facts": [
+        "640 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 799000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "Pet spa, bike/ski storage",
+      "tr": "Your dog gets a spa. Your skis get a closet. Everyone’s clear on where they stand.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/1395-Washington-St-Unit-403-Boston-MA-02118/1Y7760_pid/"
+    },
+    {
+      "id": "bos-cp-1ymmlo",
+      "img": "img/usc-boston/2026-12-15-bos-cp-1ymmlo-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-15-bos-cp-1ymmlo-1.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1ymmlo-2.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1ymmlo-3.jpg"
+      ],
+      "title": "5 bed brownstone",
+      "propertyType": "townhouse",
+      "neighborhood": "Back Bay",
+      "area": "Back Bay, Boston, MA",
+      "facts": [
+        "3,743 sq ft",
+        "5 bed",
+        "6 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 5825000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "rear and roof decks",
+      "tr": "Two outdoor options. When the grill smoke blows your way, you can move the party up a floor.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/18-Follen-St-Boston-MA-02116/1YMMLO_pid/"
+    },
+    {
+      "id": "bos-cp-1yen0o",
+      "img": "img/usc-boston/2026-12-15-bos-cp-1yen0o-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-15-bos-cp-1yen0o-1.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1yen0o-2.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1yen0o-3.jpg"
+      ],
+      "title": "2 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Beacon Hill",
+      "area": "Beacon Hill, Boston, MA",
+      "facts": [
+        "954 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 969000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "A graceful bay of windows anchors the beautifully proportioned living room",
+      "tr": "The bay window is going to be the dog’s favorite room, no matter what the floor plan calls it.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/13-Bowdoin-St-Unit-3AB-Boston-MA-02114/1YEN0O_pid/"
+    },
+    {
+      "id": "bos-cp-1yfsq8",
+      "img": "img/usc-boston/2026-12-15-bos-cp-1yfsq8-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-15-bos-cp-1yfsq8-1.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1yfsq8-2.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1yfsq8-3.jpg"
+      ],
+      "title": "2 bed condo + enclosed den",
+      "propertyType": "condo",
+      "neighborhood": "Back Bay",
+      "area": "Back Bay, Boston, MA",
+      "facts": [
+        "2,658 sq ft",
+        "2 bed + den",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 4950000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "floor-to-ceiling glass (complete with motorized shades)",
+      "tr": "The windows do the entertaining. You press a button when you want the city to go home.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/100-Belvidere-St-Unit-7G-Boston-MA-02199/1YFSQ8_pid/"
+    },
+    {
+      "id": "bos-cp-1yq7dz",
+      "img": "img/usc-boston/2026-12-15-bos-cp-1yq7dz-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-15-bos-cp-1yq7dz-1.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1yq7dz-2.jpg",
+        "img/usc-boston/2026-12-15-bos-cp-1yq7dz-3.jpg"
+      ],
+      "title": "1 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Beacon Hill",
+      "area": "Beacon Hill, Boston, MA",
+      "facts": [
+        "749 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 899000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "a dedicated dining or home office nook",
+      "tr": "One nook for dinner and work. You can clock out by turning the laptop away from your plate.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/10-Bowdoin-St-Unit-409-Boston-MA-02114/1YQ7DZ_pid/"
+    }
+  ]
+}

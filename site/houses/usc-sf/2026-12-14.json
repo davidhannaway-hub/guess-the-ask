@@ -1,155 +1,204 @@
 {
- "country": "usc-sf",
- "date": "2026-12-14",
- "day": 29,
- "v": 3,
- "houses": [
-  {
-   "id": "2107609606",
-   "img": "img/usc-sf/2026-12-14-2107609606.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "1,825 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1397000,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "Living, dining and kitchen with cabinets, granite counters, in unit washer & dryer hookups, new floors all in one of the most desirable locations…",
-   "tr": "",
-   "src": "Realty Connection Group",
-   "url": "https://www.realtor.com/realestateandhomes-detail/615-Mount-Vernon-Ave_San-Francisco_CA_94112_M21076-09606"
-  },
-  {
-   "id": "2675003176",
-   "img": "img/usc-sf/2026-12-14-2675003176.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "1,727 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1999999,
-   "mat": "sidingBlue",
-   "door": "#5B3A2E",
-   "blurb": "Easy living awaits in this upgraded 3BD/2BA contemporary home, wonderfully located in San Francisco's Sunnyside with shopping, dining, parks,…",
-   "tr": "",
-   "src": "Keller Williams Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/471-Joost-Ave_San-Francisco_CA_94127_M26750-03176"
-  },
-  {
-   "id": "2911093958",
-   "img": "img/usc-sf/2026-12-14-2911093958.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "2,900 sq ft",
-    "3 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 3497000,
-   "mat": "sidingSage",
-   "door": "#5B3A2E",
-   "blurb": "The spacious layout provides comfortable living areas, a welcoming fireplace, and an attached garage.",
-   "tr": "",
-   "src": "Serhant California, Inc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/171-Twin-Peaks-Blvd_San-Francisco_CA_94114_M29110-93958"
-  },
-  {
-   "id": "1976352659",
-   "img": "img/usc-sf/2026-12-14-1976352659.jpg",
-   "propertyType": "house",
-   "neighborhood": "Parkside",
-   "title": "House",
-   "area": "Parkside, San Francisco, CA",
-   "facts": [
-    "1,630 sq ft",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1295000,
-   "mat": "sidingYellow",
-   "door": "#0B2A4A",
-   "blurb": "Social room with bath and closet and 1 car garage in lower level.",
-   "tr": "",
-   "src": "California Realty & Land, Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2442-19th-Ave_San-Francisco_CA_94116_M19763-52659"
-  },
-  {
-   "id": "1383234216",
-   "img": "img/usc-sf/2026-12-14-1383234216.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "1,586 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1300000,
-   "mat": "sidingGray",
-   "door": "#2E6B4E",
-   "blurb": "Exterior features include an attached laundry room and a detached two-room storage shed in the rear yard.",
-   "tr": "",
-   "src": "homecoin.com",
-   "url": "https://www.realtor.com/realestateandhomes-detail/286-Sagamore-St_San-Francisco_CA_94112_M13832-34216"
-  },
-  {
-   "id": "2012096996",
-   "img": "img/usc-sf/2026-12-14-2012096996.jpg",
-   "propertyType": "house",
-   "title": "2 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "840 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 799999,
-   "mat": "sidingWhite",
-   "door": "#0B2A4A",
-   "blurb": "Tenant Occupied As-Is Sale.",
-   "tr": "",
-   "src": "Gd Commercial Real Estate Inc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/164-Bertita-St_San-Francisco_CA_94112_M20120-96996"
-  },
-  {
-   "id": "1286835446",
-   "img": "img/usc-sf/2026-12-14-1286835446.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "960 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 950000,
-   "mat": "sidingBlue",
-   "door": "#8C1C13",
-   "blurb": "Located in San Francisco's Westwood Park neighborhood, this charming 1920 Craftsman is ready for a buyer with vision to renovate and restore its…",
-   "tr": "",
-   "src": "eXp Realty of California Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1-Ridgewood-Ave_San-Francisco_CA_94112_M12868-35446"
-  }
- ]
+  "country": "usc-sf",
+  "date": "2026-12-14",
+  "day": 29,
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "sf-cp-1qxku6",
+      "img": "img/usc-sf/2026-12-14-sf-cp-1qxku6-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-14-sf-cp-1qxku6-1.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1qxku6-2.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1qxku6-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "SoMa, San Francisco, CA",
+      "neighborhood": "SoMa",
+      "ask": 784000,
+      "facts": [
+        "933 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1075-Market-St-Unit-412-San-Francisco-CA-94103/1QXKU6_pid/",
+      "src": "Compass",
+      "blurb": "With the push of a button, it directs your bagged refuse to the selected bin",
+      "tr": "The trash chute has buttons for compost, recycling, and trash. Finally, a machine that’ll listen when you tell it where the pizza box goes.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-2l81oi",
+      "img": "img/usc-sf/2026-12-14-sf-cp-2l81oi-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-14-sf-cp-2l81oi-1.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-2l81oi-2.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-2l81oi-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Two-unit home",
+      "area": "North of the Panhandle, San Francisco, CA",
+      "neighborhood": "North of the Panhandle",
+      "ask": 1995000,
+      "facts": [
+        "3,451 sq ft",
+        "2 units",
+        "4 bed total"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/130-132-Baker-St-San-Francisco-CA-94117/2L81OI_pid/",
+      "src": "Compass",
+      "blurb": "held by the same family for approximately 50 years",
+      "tr": "One family held on to this place for about 50 years. Give the garage a minute before you volunteer to clear it out.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1p834q",
+      "img": "img/usc-sf/2026-12-14-sf-cp-1p834q-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-14-sf-cp-1p834q-1.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1p834q-2.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1p834q-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "1-bed condo",
+      "area": "South Beach, San Francisco, CA",
+      "neighborhood": "South Beach",
+      "ask": 859900,
+      "facts": [
+        "671 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/280-Spear-St-Unit-3U-San-Francisco-CA-94105/1P834Q_pid/",
+      "src": "Compass",
+      "blurb": "there's 24-hour valet parking",
+      "tr": "There’s a 24-hour valet. Even your car gets to say, “I’m just popping upstairs.”",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1paqx1",
+      "img": "img/usc-sf/2026-12-14-sf-cp-1paqx1-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-14-sf-cp-1paqx1-1.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1paqx1-2.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1paqx1-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Four-unit home",
+      "area": "Central Richmond, San Francisco, CA",
+      "neighborhood": "Central Richmond",
+      "ask": 2700000,
+      "facts": [
+        "3,420 sq ft",
+        "4 units"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/3127-Anza-St-San-Francisco-CA-94121/1PAQX1_pid/",
+      "src": "Compass",
+      "blurb": "within a single three-story structure",
+      "tr": "Four units across three floors. The delivery driver is going to need more than “upstairs” in the instructions.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1oziw2",
+      "img": "img/usc-sf/2026-12-14-sf-cp-1oziw2-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-14-sf-cp-1oziw2-1.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1oziw2-2.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1oziw2-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Yerba Buena, San Francisco, CA",
+      "neighborhood": "Yerba Buena",
+      "ask": 1225000,
+      "facts": [
+        "1,129 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/74-New-Montgomery-St-Unit-302-San-Francisco-CA-94105/1OZIW2_pid/",
+      "src": "Compass",
+      "blurb": "oversized operable windows",
+      "tr": "The windows are big, and they actually open. Your cooking smoke has options besides setting off the alarm.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1r5dkf",
+      "img": "img/usc-sf/2026-12-14-sf-cp-1r5dkf-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-14-sf-cp-1r5dkf-1.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1r5dkf-2.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1r5dkf-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Nob Hill, San Francisco, CA",
+      "neighborhood": "Nob Hill",
+      "ask": 1499000,
+      "facts": [
+        "1,705 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1340-Clay-St-Unit-603-San-Francisco-CA-94109/1R5DKF_pid/",
+      "src": "Compass",
+      "blurb": "European-themed trompe l'oiel mural",
+      "tr": "There’s a mural painted to fool the eye. Save that reveal for the guest who insists they spotted a whole extra courtyard.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1pmiwo",
+      "img": "img/usc-sf/2026-12-14-sf-cp-1pmiwo-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-14-sf-cp-1pmiwo-1.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1pmiwo-2.jpg",
+        "img/usc-sf/2026-12-14-sf-cp-1pmiwo-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "House with a separate ADU",
+      "area": "Nob Hill / Russian Hill border, San Francisco, CA",
+      "neighborhood": "Nob Hill / Russian Hill border",
+      "ask": 6400000,
+      "facts": [
+        "4,100 sq ft",
+        "6 bed total",
+        "5 full + 2 half baths"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/160-Bernard-St-San-Francisco-CA-94109/1PMIWO_pid/",
+      "src": "Compass",
+      "blurb": "A private elevator allows for easy access to all 5 levels",
+      "tr": "Five levels and a private elevator. You can forget your phone downstairs without getting in a second workout.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
