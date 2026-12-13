@@ -1,157 +1,204 @@
 {
- "country": "usc-chicago",
- "date": "2026-12-15",
- "day": 30,
- "v": 3,
- "houses": [
-  {
-   "id": "8662412790",
-   "img": "img/usc-chicago/2026-12-15-8662412790.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "2,786 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 650000,
-   "mat": "sidingWhite",
-   "door": "#4A2C5A",
-   "blurb": "The living room features floor to ceiling windows, a gas lit fireplace and an adjoining dining area.",
-   "tr": "",
-   "src": "Molloy & Associates, Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/9336-S-Bell-Ave_Chicago_IL_60643_M86624-12790"
-  },
-  {
-   "id": "8515881361",
-   "img": "img/usc-chicago/2026-12-15-8515881361.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "2,565 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 594900,
-   "mat": "sidingBlue",
-   "door": "#1B3A5C",
-   "blurb": "Rebuilt open oak staircase to the second floor leads to a cozy and charming second floor with a primary bedroom, two skylights, a hallway set for…",
-   "tr": "",
-   "src": "Berkshire Hathaway HomeServices Chicago",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5941-W-Waveland-Ave_Chicago_IL_60634_M85158-81361"
-  },
-  {
-   "id": "8234721198",
-   "img": "img/usc-chicago/2026-12-15-8234721198.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "1,536 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 639900,
-   "mat": "sidingSage",
-   "door": "#D4A017",
-   "blurb": "Unfinished basement provides laundry (a new washer/dryer will soon be installed), mechanicals, storage, and plenty of potential.",
-   "tr": "",
-   "src": "Baird & Warner Edgebrook",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4149-N-Laramie-Ave_Chicago_IL_60641_M82347-21198"
-  },
-  {
-   "id": "8322831185",
-   "img": "img/usc-chicago/2026-12-15-8322831185.jpg",
-   "propertyType": "house",
-   "neighborhood": "Portage Park",
-   "title": "4 bed house",
-   "area": "Portage Park, Chicago, IL",
-   "facts": [
-    "3,340 sq ft",
-    "4 bed",
-    "5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 850000,
-   "mat": "sidingYellow",
-   "door": "#D4A017",
-   "blurb": "Custom millwork and extensive hardwood flooring throughout create a polished interior that balances style and function.",
-   "tr": "",
-   "src": "Baird & Warner Lincoln Park",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5808-W-Waveland-Ave_Chicago_IL_60634_M83228-31185"
-  },
-  {
-   "id": "9538967013",
-   "img": "img/usc-chicago/2026-12-15-9538967013.jpg",
-   "propertyType": "house",
-   "neighborhood": "Bridgeport",
-   "title": "3 bed house",
-   "area": "Bridgeport, Chicago, IL",
-   "facts": [
-    "1,638 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 580000,
-   "mat": "sidingGray",
-   "door": "#1F2A2E",
-   "blurb": "This is a great opportunity to own new construction in Bridgeport-ideal for first-time buyers or anyone looking for a modern home in a strong,…",
-   "tr": "",
-   "src": "Kale Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/541-W-31st-St-2_Chicago_IL_60616_M95389-67013"
-  },
-  {
-   "id": "8868984910",
-   "img": "img/usc-chicago/2026-12-15-8868984910.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "2,432 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 499900,
-   "mat": "sidingWhite",
-   "door": "#0B2A4A",
-   "blurb": "The lower level offers a fireplace family room, bonus room, and remodeled full bath, while the finished sub-basement provides a bar area,…",
-   "tr": "",
-   "src": "Berkshire Hathaway HomeServices Chicago",
-   "url": "https://www.realtor.com/realestateandhomes-detail/10158-S-Talman-Ave_Chicago_IL_60655_M88689-84910"
-  },
-  {
-   "id": "7884073350",
-   "img": "img/usc-chicago/2026-12-15-7884073350.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "3,000 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 759000,
-   "mat": "sidingBlue",
-   "door": "#4A2C5A",
-   "blurb": "Thoughtfully redesigned from top to bottom, this move-in-ready home combines timeless character, modern luxury, and an exceptionally versatile…",
-   "tr": "",
-   "src": "Remax City",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5748-W-Eastwood-Ave_Chicago_IL_60630_M78840-73350"
-  }
- ]
+  "country": "usc-chicago",
+  "date": "2026-12-15",
+  "day": 30,
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "chi-cp-1wjxbh",
+      "img": "img/usc-chicago/2026-12-15-chi-cp-1wjxbh-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-15-chi-cp-1wjxbh-1.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1wjxbh-2.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1wjxbh-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "2-bed co-op",
+      "area": "Hyde Park, Chicago, IL",
+      "neighborhood": "Hyde Park",
+      "ask": 199000,
+      "facts": [
+        "920 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/5529-S-University-Ave-Unit-4W-Chicago-IL-60637/1WJXBH_pid/",
+      "src": "Compass",
+      "blurb": "decorative fireplace",
+      "tr": "The fireplace is decorative. All the holiday-card potential, none of the argument about whose turn it is to buy logs.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1w8uwv",
+      "img": "img/usc-chicago/2026-12-15-chi-cp-1w8uwv-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-15-chi-cp-1w8uwv-1.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1w8uwv-2.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1w8uwv-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "3-bed condo",
+      "area": "East Hyde Park, Chicago, IL",
+      "neighborhood": "East Hyde Park",
+      "ask": 245000,
+      "facts": [
+        "1,535 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/5201-S-Cornell-Ave-Unit-4C-Chicago-IL-60615/1W8UWV_pid/",
+      "src": "Compass",
+      "blurb": "basic wireless internet service",
+      "tr": "The building includes basic Wi-Fi. You can spend move-in day arguing over the couch instead of the router.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1wxra0",
+      "img": "img/usc-chicago/2026-12-15-chi-cp-1wxra0-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-15-chi-cp-1wxra0-1.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1wxra0-2.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1wxra0-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "5-bed house",
+      "area": "Portage Park, Chicago, IL",
+      "neighborhood": "Portage Park",
+      "ask": 635000,
+      "facts": [
+        "2,050 sq ft",
+        "5 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/5708-W-Waveland-Ave-Chicago-IL-60634/1WXRA0_pid/",
+      "src": "Compass",
+      "blurb": "A walk-in pantry gives you a ton of storage for snacks and gadgets",
+      "tr": "The pantry is a walk-in. This is how you end up getting your money’s worth out of a Costco membership.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-29y6dd",
+      "img": "img/usc-chicago/2026-12-15-chi-cp-29y6dd-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-15-chi-cp-29y6dd-1.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-29y6dd-2.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-29y6dd-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "3-bed condo",
+      "area": "Ukrainian Village, Chicago, IL",
+      "neighborhood": "Ukrainian Village",
+      "ask": 925000,
+      "facts": [
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/2254-W-Chicago-Ave-Unit-2N-Chicago-IL-60622/29Y6DD_pid/",
+      "src": "Compass",
+      "blurb": "over 1,000 SF private rooftop deck",
+      "tr": "The private deck is bigger than some apartments. It’s nice of the listing to include an indoor option, too.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1weg4m",
+      "img": "img/usc-chicago/2026-12-15-chi-cp-1weg4m-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-15-chi-cp-1weg4m-1.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1weg4m-2.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1weg4m-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Three-flat",
+      "area": "East Ukrainian Village, Chicago, IL",
+      "neighborhood": "East Ukrainian Village",
+      "ask": 1149900,
+      "facts": [
+        "3 units",
+        "8 bed total",
+        "3 bath total"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1812-W-Erie-St-Chicago-IL-60622/1WEG4M_pid/",
+      "src": "Compass",
+      "blurb": "Each tenant pays their own utilities and internet",
+      "tr": "Everyone pays for their own Wi-Fi. That’s one fewer reason for a three-floor group chat.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1wvfpu",
+      "img": "img/usc-chicago/2026-12-15-chi-cp-1wvfpu-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-15-chi-cp-1wvfpu-1.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1wvfpu-2.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1wvfpu-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "3-bed condo",
+      "area": "Lincoln Park, Chicago, IL",
+      "neighborhood": "Lincoln Park",
+      "ask": 1199500,
+      "facts": [
+        "2,000 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1750-N-Clybourn-Ave-Unit-402-Chicago-IL-60614/1WVFPU_pid/",
+      "src": "Compass",
+      "blurb": "MASSIVE MARBLE BREAKFAST BAR",
+      "tr": "The breakfast bar gets its own billing. It’s marble, so it can absorb the full prestige of a bowl of cereal.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1t55do",
+      "img": "img/usc-chicago/2026-12-15-chi-cp-1t55do-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-15-chi-cp-1t55do-1.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1t55do-2.jpg",
+        "img/usc-chicago/2026-12-15-chi-cp-1t55do-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "6-bed house",
+      "area": "Ravenswood, Chicago, IL",
+      "neighborhood": "Ravenswood",
+      "ask": 3950000,
+      "facts": [
+        "5,660 sq ft",
+        "6 bed",
+        "5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/2163-W-Windsor-Ave-Chicago-IL-60625/1T55DO_pid/",
+      "src": "Compass",
+      "blurb": "two washers, two dryers",
+      "tr": "Two washers and two dryers. You can still put off doing laundry, but you’ll have to come up with a better excuse.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
