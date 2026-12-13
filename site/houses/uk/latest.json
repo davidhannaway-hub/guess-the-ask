@@ -1,196 +1,196 @@
 {
  "country": "uk",
- "date": "2026-12-12",
- "day": 34,
+ "date": "2026-12-13",
+ "day": 35,
  "v": 3,
  "houses": [
   {
-   "id": "direct-d8b791641069abcf",
-   "img": "img/uk/2026-12-12-direct-d8b791641069abcf-gallery-1.jpg",
+   "id": "direct-4230f133a79f4f3d",
+   "img": "img/uk/2026-12-13-direct-4230f133a79f4f3d-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-12-direct-d8b791641069abcf-gallery-1.jpg",
-    "img/uk/2026-12-12-direct-d8b791641069abcf-gallery-2.jpg",
-    "img/uk/2026-12-12-direct-d8b791641069abcf-gallery-3.jpg"
+    "img/uk/2026-12-13-direct-4230f133a79f4f3d-gallery-1.jpg",
+    "img/uk/2026-12-13-direct-4230f133a79f4f3d-gallery-2.jpg",
+    "img/uk/2026-12-13-direct-4230f133a79f4f3d-gallery-3.jpg"
    ],
-   "title": "2 bed maisonette",
-   "area": "Chiswick, London",
-   "propertyType": "maisonette",
+   "title": "2 bed terraced house",
+   "area": "Riverside, Cardiff",
+   "propertyType": "house",
    "facts": [
     "2 bed",
-    "2 bathrooms",
-    "Roof terrace"
+    "1 bath",
+    "2 receptions"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 600000,
+   "ask": 220000,
    "mat": "red",
    "door": "#5B3A2E",
-   "blurb": "roof terrace which enjoys an Easterly aspect",
-   "tr": "The roof terrace faces east. Excellent for your first cuppa, less useful if you only emerge at lunchtime.",
-   "src": "Winkworth, Chiswick",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/carlton-road-london-w4/CHI260071",
+   "blurb": "low maintenance South facing rear garden",
+   "tr": "The garden gets the sun and won’t eat your Saturdays. The deckchair may see more action than the lawnmower.",
+   "src": "MGY",
+   "url": "https://mgy.co.uk/properties/2-bedroom-house-on-craddock-street-riverside-cardiff-cf11-6ey-a146590d-24b5-4955-9d2f-b505a9926cb1/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-ca55a3e09824b002",
-   "img": "img/uk/2026-12-12-direct-ca55a3e09824b002-gallery-1.jpg",
+   "id": "direct-3322a92a462812a3",
+   "img": "img/uk/2026-12-13-direct-3322a92a462812a3-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-12-direct-ca55a3e09824b002-gallery-1.jpg",
-    "img/uk/2026-12-12-direct-ca55a3e09824b002-gallery-2.jpg",
-    "img/uk/2026-12-12-direct-ca55a3e09824b002-gallery-3.jpg"
+    "img/uk/2026-12-13-direct-3322a92a462812a3-gallery-1.jpg",
+    "img/uk/2026-12-13-direct-3322a92a462812a3-gallery-2.jpg",
+    "img/uk/2026-12-13-direct-3322a92a462812a3-gallery-3.jpg"
    ],
-   "title": "4 bed cottage",
-   "area": "Innerwick, East Lothian",
+   "title": "3 bed flat",
+   "area": "Ealing, London",
+   "propertyType": "flat",
+   "facts": [
+    "3 bed",
+    "2 bathrooms",
+    "Private balcony"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 675000,
+   "mat": "newred",
+   "door": "#0B2A4A",
+   "blurb": "open-plan reception, dining room and kitchen measuring over 21 ft",
+   "tr": "At 21 feet, it’s just far enough from the sofa to the fridge to make you think twice about seconds.",
+   "src": "Winkworth, Ealing & Acton",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/underhill-gardens-london-w5/EAL260256",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-2ff1e2feadc65770",
+   "img": "img/uk/2026-12-13-direct-2ff1e2feadc65770-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-13-direct-2ff1e2feadc65770-gallery-1.jpg",
+    "img/uk/2026-12-13-direct-2ff1e2feadc65770-gallery-2.jpg",
+    "img/uk/2026-12-13-direct-2ff1e2feadc65770-gallery-3.jpg"
+   ],
+   "title": "4 bed semi-detached house",
+   "area": "Lisburn, County Antrim",
    "propertyType": "house",
    "facts": [
     "4 bed",
-    "1 bath",
-    "Wood-burning stove"
-   ],
-   "ber": "D",
-   "el": "EPC",
-   "ask": 300000,
-   "mat": "newred",
-   "door": "#0B2A4A",
-   "blurb": "Range cooker available by separate negotiation",
-   "tr": "The cottage comes with the kitchen. The range cooker apparently needs its own round of talks.",
-   "src": "Ralph Sayer",
-   "url": "https://ralphsayer.com/property/2-crowhill-cottages-crowhill-innerwick-east-lothian-eh42-1qt-300184",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-d268c38f462fe5ac",
-   "img": "img/uk/2026-12-12-direct-d268c38f462fe5ac-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-12-direct-d268c38f462fe5ac-gallery-1.jpg",
-    "img/uk/2026-12-12-direct-d268c38f462fe5ac-gallery-2.jpg",
-    "img/uk/2026-12-12-direct-d268c38f462fe5ac-gallery-3.jpg"
-   ],
-   "title": "3 bed semi-detached house",
-   "area": "Pentrebane, Cardiff",
-   "propertyType": "house",
-   "facts": [
-    "3 bed",
     "2 receptions",
-    "Conservatory"
+    "Log burner"
    ],
-   "ber": "C",
+   "ber": "B",
    "el": "EPC",
-   "ask": 290000,
+   "ask": 325000,
    "mat": "mixed",
    "door": "#1B3A5C",
-   "blurb": "potential for a utility room, home office or hobby room",
-   "tr": "One spare room for the washing, another for your hobby. Or two rooms for washing, depending on how the week goes.",
-   "src": "Hern & Crabtree",
-   "url": "https://www.hern-crabtree.co.uk/property/elderberry-road-pentrebane-cf5/herna-006493/1",
+   "blurb": "a generous dual-aspect lounge with a charming log-burning stove",
+   "tr": "Windows on two sides for the daylight. A log burner for the other eleven months.",
+   "src": "Templeton Robinson",
+   "url": "https://www.templetonrobinson.com/property/lisburn-city/trlistrlis103663/1-aikins-hill/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-90fb6616cc47993a",
-   "img": "img/uk/2026-12-12-direct-90fb6616cc47993a-gallery-1.jpg",
+   "id": "direct-fcdf7b875da201cc",
+   "img": "img/uk/2026-12-13-direct-fcdf7b875da201cc-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-12-direct-90fb6616cc47993a-gallery-1.jpg",
-    "img/uk/2026-12-12-direct-90fb6616cc47993a-gallery-2.jpg",
-    "img/uk/2026-12-12-direct-90fb6616cc47993a-gallery-3.jpg"
+    "img/uk/2026-12-13-direct-fcdf7b875da201cc-gallery-1.jpg",
+    "img/uk/2026-12-13-direct-fcdf7b875da201cc-gallery-2.jpg",
+    "img/uk/2026-12-13-direct-fcdf7b875da201cc-gallery-3.jpg"
    ],
-   "title": "3 bed detached house",
-   "area": "Coombe, Gloucestershire",
+   "title": "4 bed detached house",
+   "area": "Chipping Sodbury, South Gloucestershire",
    "propertyType": "house",
    "facts": [
-    "3 bed",
-    "Downstairs shower",
-    "Workshop"
+    "4 bed",
+    "3 bathrooms",
+    "Large garden"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 579995,
+   "ask": 899995,
    "mat": "red",
    "door": "#D4A017",
-   "blurb": "Workshop providing useful storage or hobby space",
-   "tr": "The workshop is where your unfinished projects can live without taking up a single inch of the dining table.",
+   "blurb": "all with double wardrobes",
+   "tr": "Not just four double bedrooms. Four double wardrobes, so at last everyone can hide their own laundry.",
    "src": "Milburys",
-   "url": "https://www.milburys.co.uk/property-details/30267418/gloucestershire/wottonunderedge/coombe",
+   "url": "https://www.milburys.co.uk/property-details/31057624/south-gloucestershire/chipping-sodbury/horse-street-2",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-56fef62fdb1bbaef",
-   "img": "img/uk/2026-12-12-direct-56fef62fdb1bbaef-gallery-1.jpg",
+   "id": "direct-94ba335bed576b6b",
+   "img": "img/uk/2026-12-13-direct-94ba335bed576b6b-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-12-direct-56fef62fdb1bbaef-gallery-1.jpg",
-    "img/uk/2026-12-12-direct-56fef62fdb1bbaef-gallery-2.jpg",
-    "img/uk/2026-12-12-direct-56fef62fdb1bbaef-gallery-3.jpg"
+    "img/uk/2026-12-13-direct-94ba335bed576b6b-gallery-1.jpg",
+    "img/uk/2026-12-13-direct-94ba335bed576b6b-gallery-2.jpg",
+    "img/uk/2026-12-13-direct-94ba335bed576b6b-gallery-3.jpg"
+   ],
+   "title": "1 bed flat",
+   "area": "Crystal Palace, London",
+   "propertyType": "flat",
+   "facts": [
+    "1 bed",
+    "1 bath",
+    "Communal garden"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 250000,
+   "mat": "cream",
+   "door": "#4A2C5A",
+   "blurb": "off street parking and access to a communal garden",
+   "tr": "Off-street parking and a shared garden. Two fewer things to argue about, assuming everyone takes a turn with the mower.",
+   "src": "Winkworth, Crystal Palace",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/church-road-london-se19/CRY260318",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-4b05bd458277cc4e",
+   "img": "img/uk/2026-12-13-direct-4b05bd458277cc4e-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-13-direct-4b05bd458277cc4e-gallery-1.jpg",
+    "img/uk/2026-12-13-direct-4b05bd458277cc4e-gallery-2.jpg",
+    "img/uk/2026-12-13-direct-4b05bd458277cc4e-gallery-3.jpg"
    ],
    "title": "2 bed flat",
-   "area": "Anerley, London",
+   "area": "Canonmills, Edinburgh",
    "propertyType": "flat",
    "facts": [
     "2 bed",
-    "1 bath",
-    "Skyline views"
+    "2 bathrooms",
+    "Private balcony"
    ],
-   "ber": "",
+   "ber": "C",
    "el": "EPC",
-   "ask": 400000,
-   "mat": "cream",
-   "door": "#4A2C5A",
-   "blurb": "impressive views stretching across the South London skyline",
-   "tr": "A proper skyline view from the sofa. Finally, a reason to look out the window instead of at your phone.",
-   "src": "Winkworth, Crystal Palace",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/apple-yard-london-se20/CRY260280",
+   "ask": 340000,
+   "mat": "white",
+   "door": "#EFEDE6",
+   "blurb": "the practical appeal of two bathrooms",
+   "tr": "Two bathrooms: one for a quick shower and one for whoever says they’ll only be five minutes.",
+   "src": "Ralph Sayer",
+   "url": "https://ralphsayer.com/property/2/9-hatters-lane-canonmills-edinburgh-eh7-4gz-299771",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-fa9ba2e03c3fbfb1",
-   "img": "img/uk/2026-12-12-direct-fa9ba2e03c3fbfb1-gallery-1.jpg",
+   "id": "direct-7dfe35060d0ac0bc",
+   "img": "img/uk/2026-12-13-direct-7dfe35060d0ac0bc-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-12-direct-fa9ba2e03c3fbfb1-gallery-1.jpg",
-    "img/uk/2026-12-12-direct-fa9ba2e03c3fbfb1-gallery-2.jpg",
-    "img/uk/2026-12-12-direct-fa9ba2e03c3fbfb1-gallery-3.jpg"
+    "img/uk/2026-12-13-direct-7dfe35060d0ac0bc-gallery-1.jpg",
+    "img/uk/2026-12-13-direct-7dfe35060d0ac0bc-gallery-2.jpg",
+    "img/uk/2026-12-13-direct-7dfe35060d0ac0bc-gallery-3.jpg"
    ],
-   "title": "4 bed Victorian end-terrace",
-   "area": "Bangor, County Down",
+   "title": "4 bed detached village house",
+   "area": "Lower Almondsbury, South Gloucestershire",
    "propertyType": "house",
    "facts": [
     "4 bed",
-    "2 receptions",
-    "South-facing garden"
-   ],
-   "ber": "D",
-   "el": "EPC",
-   "ask": 499950,
-   "mat": "white",
-   "door": "#EFEDE6",
-   "blurb": "floor-to-ceiling glazing and doors to the south-facing rear garden",
-   "tr": "The garden gets the sunshine, and the floor-to-ceiling glass makes sure the kitchen doesn’t miss out.",
-   "src": "Templeton Robinson",
-   "url": "https://www.templetonrobinson.com/property/bangor/trhtrb48412/1-princetown-road/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-d8e6a49e51e83c73",
-   "img": "img/uk/2026-12-12-direct-d8e6a49e51e83c73-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-12-direct-d8e6a49e51e83c73-gallery-1.jpg",
-    "img/uk/2026-12-12-direct-d8e6a49e51e83c73-gallery-2.jpg",
-    "img/uk/2026-12-12-direct-d8e6a49e51e83c73-gallery-3.jpg"
-   ],
-   "title": "3 bed semi-detached house",
-   "area": "Thornbury, South Gloucestershire",
-   "propertyType": "house",
-   "facts": [
-    "3 bed",
-    "Garage",
-    "Garden"
+    "0.33 acres",
+    "Orchard"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 325000,
+   "ask": 949950,
    "mat": "newred",
    "door": "#B03A2E",
-   "blurb": "Full Re-Wire, Consumer Unit And Plug Sockets",
-   "tr": "The house has been rewired. Plug the kettle in wherever you like instead of mapping out the one socket that works.",
+   "blurb": "Formal Gardens And Orchard",
+   "tr": "A garden with its own orchard. Guests are welcome, but they might be leaving with a bag of apples.",
    "src": "Milburys",
-   "url": "https://www.milburys.co.uk/property-details/30275551/south-gloucestershire/south-gloucestershire/thornbury-15",
+   "url": "https://www.milburys.co.uk/property-details/29461097/south-gloucestershire/lower-almondsbury/knole-close",
    "copyStyle": "bespoke-v1"
   }
  ]

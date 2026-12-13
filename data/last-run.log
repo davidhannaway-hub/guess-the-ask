@@ -1,27 +1,126 @@
-[20:07:07] ie: today's game already exists, left unchanged
-[20:07:07] ie: tomorrow's game already made
-[20:07:07] ie: day after tomorrow's game already made
-[20:07:07] uk: today's game already exists, left unchanged
-[20:07:07] uk: tomorrow's game already made
-[20:07:07] uk: day after tomorrow's game already made
-[20:07:07] ier: today's game already exists, left unchanged
-[20:07:07] ier: tomorrow's game already made
-[20:07:07] ier: day after tomorrow's game already made
-[20:07:07] ukr: today's game already exists, left unchanged
-[20:07:07] ukr: tomorrow's game already made
-[20:07:07] ukr: day after tomorrow's game already made
-[20:07:07] usc-nyc: today's game already exists, left unchanged
-[20:07:07] usc-nyc: tomorrow's game already made
-[20:07:07] usc-nyc: day after tomorrow's game already made
-[20:07:07] usc-sf: today's game already exists, left unchanged
-[20:07:07] usc-sf: tomorrow's game already made
-[20:07:07] usc-sf: day after tomorrow's game already made
-[20:07:07] usc-chicago: today's game already exists, left unchanged
-[20:07:07] usc-chicago: tomorrow's game already made
-[20:07:07] usc-chicago: day after tomorrow's game already made
-[20:07:07] usc-seattle: today's game already exists, left unchanged
-[20:07:07] usc-seattle: tomorrow's game already made
-[20:07:07] usc-seattle: day after tomorrow's game already made
-[20:07:07] usc-boston: today's game already exists, left unchanged
-[20:07:07] usc-boston: tomorrow's game already made
-[20:07:07] usc-boston: day after tomorrow's game already made
+[13:33:28] ie: today's game was made ahead, now promoted to latest
+[13:33:28] ie: tomorrow's game already made
+[13:33:28] ie: day after tomorrow's game already made
+[13:33:28] uk: today's game was made ahead, now promoted to latest
+[13:33:28] uk: tomorrow's game already made
+[13:33:28] uk: day after tomorrow's game already made
+[13:33:28] ier: today's game was made ahead, now promoted to latest
+[13:33:28] ier: tomorrow's game already made
+[13:33:28] ier: day after tomorrow's game already made
+[13:33:28] ukr: today's game was made ahead, now promoted to latest
+[13:33:28] ukr: tomorrow's game already made
+[13:33:28] ukr: day after tomorrow's game already made
+[13:33:28] usc-nyc: today's game was made ahead, now promoted to latest
+[13:33:28] usc-nyc: tomorrow's game already made
+[13:33:28] usc-nyc: day after tomorrow's game already made
+[13:33:28] usc-sf: today's game was made ahead, now promoted to latest
+[13:33:28] usc-sf: tomorrow's game already made
+[13:33:28] started solidcode~realtorcom-scraper run DVYtNnzZK4CcCwffa
+[13:33:28] started solidcode~realtorcom-scraper run M8D8mdaTOy2aNY6E8
+[13:33:28] started solidcode~realtorcom-scraper run Bxh92tLUUHvGdGDsk
+[13:34:39] solidcode~realtorcom-scraper run DVYtNnzZK4CcCwffa finished: SUCCEEDED
+[13:35:09] solidcode~realtorcom-scraper run Bxh92tLUUHvGdGDsk finished: SUCCEEDED
+[13:36:39] solidcode~realtorcom-scraper run M8D8mdaTOy2aNY6E8 finished: SUCCEEDED
+[13:36:40] started solidcode~realtorcom-scraper run QohS0HZf8dOKZOHcw
+[13:37:10] solidcode~realtorcom-scraper run QohS0HZf8dOKZOHcw finished: SUCCEEDED
+[13:37:10] usc-sf: townhomes pull for 94131 gave 0 listings
+[13:37:10] started solidcode~realtorcom-scraper run Nnr0PUv1BvUqyGZmH
+[13:38:31] solidcode~realtorcom-scraper run Nnr0PUv1BvUqyGZmH finished: SUCCEEDED
+[13:38:31] usc-sf: condos pull for 94131 gave 5 listings
+[13:38:31] started solidcode~realtorcom-scraper run 2IgQ7MhYWSvwsEq5H
+[13:38:51] solidcode~realtorcom-scraper run 2IgQ7MhYWSvwsEq5H finished: SUCCEEDED
+[13:38:51] usc-sf: townhomes pull for 94134 gave 0 listings
+[13:38:51] started solidcode~realtorcom-scraper run RmqtOnsdfbXyH2HcM
+[13:39:22] solidcode~realtorcom-scraper run RmqtOnsdfbXyH2HcM finished: SUCCEEDED
+[13:39:22] usc-sf: condos pull for 94134 gave 5 listings
+[13:39:22] started solidcode~realtorcom-scraper run AUSrHdsSjclT6BZ9w
+[13:39:42] solidcode~realtorcom-scraper run AUSrHdsSjclT6BZ9w finished: SUCCEEDED
+[13:39:42] usc-sf: townhomes pull for 94117 gave 0 listings
+[13:39:42] started solidcode~realtorcom-scraper run 74a3i6CVtZ30DcCdL
+[13:40:13] solidcode~realtorcom-scraper run 74a3i6CVtZ30DcCdL finished: SUCCEEDED
+[13:40:13] usc-sf: condos pull for 94117 gave 5 listings
+[13:40:13] usc-sf: 60 rows from Apify
+[13:40:13] usc-sf: 8 usable new listings added to pool
+[13:40:13] usc-sf: what the 60 rows were {"already used":51,"new":8,"other unusable":1}
+[13:40:13] usc-sf: house types in the pull {"single family":45,"condos":15}
+[13:40:14] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3643100977od-w1024_h768.jpg
+[13:40:14] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3643100977rd-w1024_h768.jpg
+[13:40:14] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3643100977s.jpg
+[13:40:14] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2072835093od-w1024_h768.jpg
+[13:40:14] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2072835093rd-w1024_h768.jpg
+[13:40:14] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2072835093s.jpg
+[13:40:14] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m48278931od-w1024_h768.jpg
+[13:40:14] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m48278931rd-w1024_h768.jpg
+[13:40:14] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m48278931s.jpg
+[13:40:14] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m1024464696od-w1024_h768.jpg
+[13:40:14] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m1024464696rd-w1024_h768.jpg
+[13:40:14] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m1024464696s.jpg
+[13:40:15] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m875262872od-w1024_h768.jpg
+[13:40:15] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m875262872rd-w1024_h768.jpg
+[13:40:15] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m875262872s.jpg
+[13:40:15] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3675975604od-w1024_h768.jpg
+[13:40:15] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3675975604rd-w1024_h768.jpg
+[13:40:15] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3675975604s.jpg
+[13:40:15] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2546142717od-w1024_h768.jpg
+[13:40:15] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2546142717rd-w1024_h768.jpg
+[13:40:15] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2546142717s.jpg
+[13:40:15] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2238918952od-w1024_h768.jpg
+[13:40:15] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2238918952rd-w1024_h768.jpg
+[13:40:15] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2238918952s.jpg
+[13:40:15] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m249506239od-w1024_h768.jpg
+[13:40:15] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m249506239rd-w1024_h768.jpg
+[13:40:15] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m249506239s.jpg
+[13:40:15] not the front of the house (0.03) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2136160651s.jpg
+[13:40:15] usc-sf: no outside photo for 2176347600 (459 Flood Ave, San Francisco, CA), skipped
+[13:40:16] not the front of the house (0.41) http://ap.rdcpix.com/0a118ffc39570c1d5c6f6695e4beda77l-m1575534336s.jpg
+[13:40:17] not the front of the house (0.03) http://ap.rdcpix.com/d44e8037f591479810e25887d6878bael-m3012275496s.jpg
+[13:40:17] not the front of the house (0.13) http://ap.rdcpix.com/d44e8037f591479810e25887d6878bael-m773722290s.jpg
+[13:40:18] not the front of the house (0.07) http://ap.rdcpix.com/d44e8037f591479810e25887d6878bael-m3254605623s.jpg
+[13:40:18] not the front of the house (0.07) http://ap.rdcpix.com/d44e8037f591479810e25887d6878bael-m3054540064s.jpg
+[13:40:18] not the front of the house (0.15) http://ap.rdcpix.com/d44e8037f591479810e25887d6878bael-m992361024s.jpg
+[13:40:19] not the front of the house (0.10) http://ap.rdcpix.com/d44e8037f591479810e25887d6878bael-m2772834849s.jpg
+[13:40:19] not the front of the house (0.10) http://ap.rdcpix.com/d44e8037f591479810e25887d6878bael-m2785652123s.jpg
+[13:40:20] not the front of the house (0.06) http://ap.rdcpix.com/d44e8037f591479810e25887d6878bael-m3988264093s.jpg
+[13:40:20] not the front of the house (0.09) http://ap.rdcpix.com/d44e8037f591479810e25887d6878bael-m2632754122s.jpg
+[13:40:21] not the front of the house (0.15) http://ap.rdcpix.com/d44e8037f591479810e25887d6878bael-m3482955716s.jpg
+[13:40:21] usc-sf: no outside photo for 1809624832 (2340 Funston Ave, San Francisco, CA), skipped
+[13:40:22] not the front of the house (0.04) http://ap.rdcpix.com/77ab70391e40cc723860a61b47efff1al-m264275367s.jpg
+[13:40:24] ::warning::usc-sf 2026-12-15: verified mix short (0 unit galleries, 1 named neighborhoods, 1 property types); use only validated listings
+[13:40:24] usc-sf: game No. 30 for 2026-12-15 written (made ahead), 30 left in pool
+[13:40:24]   San Francisco, CA · 3 bed house · 1595000 · 
+[13:40:24]   San Francisco, CA · 2 bed house · 999000 · 
+[13:40:24]   San Francisco, CA · 4 bed house · 1599000 · 
+[13:40:24]   Visitacion Valley, San Francisco, CA · 2 bed house · 799998 · 
+[13:40:24]   San Francisco, CA · 4 bed house · 1099900 · 
+[13:40:24]   San Francisco, CA · 3 bed house · 2498000 · 
+[13:40:24]   San Francisco, CA · 7 bed house · 4790000 · 
+[13:40:24] usc-chicago: today's game was made ahead, now promoted to latest
+[13:40:24] usc-chicago: tomorrow's game already made
+[13:40:25] image too small (549px) https://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m827479042od-w1024_h768.jpg
+[13:40:25] image too small (549px) https://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m827479042rd-w1024_h768.jpg
+[13:40:25] image too small (120px) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m827479042s.jpg
+[13:40:26] not the front of the house (0.10) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m4077923381s.jpg
+[13:40:26] not the front of the house (0.07) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2553123277s.jpg
+[13:40:26] not the front of the house (0.17) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m350537851s.jpg
+[13:40:27] not the front of the house (0.07) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m854494398s.jpg
+[13:40:27] not the front of the house (0.07) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m396096112s.jpg
+[13:40:28] not the front of the house (0.09) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m934807252s.jpg
+[13:40:28] not the front of the house (0.22) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2091604411s.jpg
+[13:40:28] not the front of the house (0.12) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2950195213s.jpg
+[13:40:29] not the front of the house (0.13) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3928795015s.jpg
+[13:40:29] usc-chicago: no outside photo for 7011276481 (5555 N Sheridan Rd Apt 515, Chicago, IL), skipped
+[13:40:31] ::warning::usc-chicago 2026-12-15: verified mix short (0 unit galleries, 2 named neighborhoods, 1 property types); use only validated listings
+[13:40:31] usc-chicago: game No. 30 for 2026-12-15 written (made ahead), 40 left in pool
+[13:40:31]   Chicago, IL · 3 bed house · 650000 · 
+[13:40:31]   Chicago, IL · 4 bed house · 594900 · 
+[13:40:31]   Chicago, IL · 4 bed house · 639900 · 
+[13:40:31]   Portage Park, Chicago, IL · 4 bed house · 850000 · 
+[13:40:31]   Bridgeport, Chicago, IL · 3 bed house · 580000 · 
+[13:40:31]   Chicago, IL · 4 bed house · 499900 · 
+[13:40:31]   Chicago, IL · 4 bed house · 759000 · 
+[13:40:31] usc-seattle: today's game was made ahead, now promoted to latest
+[13:40:31] usc-seattle: tomorrow's game already made
+[13:40:31] usc-seattle: day after tomorrow's game already made
+[13:40:31] usc-boston: today's game was made ahead, now promoted to latest
+[13:40:31] usc-boston: tomorrow's game already made
+[13:40:31] usc-boston: day after tomorrow's game already made
