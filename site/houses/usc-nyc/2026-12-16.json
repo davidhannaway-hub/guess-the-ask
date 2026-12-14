@@ -1,162 +1,204 @@
 {
- "country": "usc-nyc",
- "date": "2026-12-16",
- "day": 31,
- "v": 3,
- "houses": [
-  {
-   "id": "3068197781",
-   "img": "img/usc-nyc/2026-12-16-3068197781.jpg",
-   "propertyType": "house",
-   "neighborhood": "Stapleton",
-   "title": "3 bed house",
-   "area": "Stapleton, Staten Island, NY",
-   "facts": [
-    "1,207 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 589888,
-   "mat": "sidingWhite",
-   "door": "#4A2C5A",
-   "blurb": "some photos are digitally staged and enhanced to give a vision to possible buyer for basement) Full Unfinished Basement.",
-   "tr": "",
-   "src": "SI PREMIERE PROPERTIES",
-   "url": "https://www.realtor.com/realestateandhomes-detail/463-Van-Duzer-St_Staten-Island_NY_10304_M30681-97781"
-  },
-  {
-   "id": "4184581325",
-   "img": "img/usc-nyc/2026-12-16-4184581325.jpg",
-   "propertyType": "house",
-   "neighborhood": "Whitestone",
-   "title": "4 bed house",
-   "area": "Whitestone, Queens, NY",
-   "facts": [
-    "1,740 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1375000,
-   "mat": "sidingBlue",
-   "door": "#EFEDE6",
-   "blurb": "The exterior of the home is equally well maintained, featuring professionally installed and routinely maintained landscaping, accented by…",
-   "tr": "",
-   "src": "RE/MAX Team",
-   "url": "https://www.realtor.com/realestateandhomes-detail/14618-13th-Ave_Whitestone_NY_11357_M41845-81325"
-  },
-  {
-   "id": "3595636667",
-   "img": "img/usc-nyc/2026-12-16-3595636667.jpg",
-   "propertyType": "house",
-   "neighborhood": "Forest Hills",
-   "title": "3 bed house",
-   "area": "Forest Hills, Queens, NY",
-   "facts": [
-    "1,350 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1275000,
-   "mat": "sidingSage",
-   "door": "#EFEDE6",
-   "blurb": "Charming detached colonial on a quiet Forest Hills street, featuring a sun-filled living room that opens to a formal dining area for seamless…",
-   "tr": "",
-   "src": "EXP Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/6939-Manse-St_Forest-Hills_NY_11375_M35956-36667"
-  },
-  {
-   "id": "3026184542",
-   "img": "img/usc-nyc/2026-12-16-3026184542.jpg",
-   "propertyType": "house",
-   "neighborhood": "Tottenville",
-   "title": "3 bed house",
-   "area": "Tottenville, Staten Island, NY",
-   "facts": [
-    "1,600 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 799999,
-   "mat": "sidingYellow",
-   "door": "#EFEDE6",
-   "blurb": "Coming Soon in Tottenville!",
-   "tr": "",
-   "src": "Keller Williams Realty Staten Island",
-   "url": "https://www.realtor.com/realestateandhomes-detail/186-Brehaut-Ave_Staten-Island_NY_10307_M30261-84542"
-  },
-  {
-   "id": "3667056892",
-   "img": "img/usc-nyc/2026-12-16-3667056892.jpg",
-   "propertyType": "house",
-   "neighborhood": "Huguenot",
-   "title": "5 bed house",
-   "area": "Huguenot, Staten Island, NY",
-   "facts": [
-    "4,784 sq ft",
-    "5 bed",
-    "6 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1949000,
-   "mat": "sidingGray",
-   "door": "#8C1C13",
-   "blurb": "Lush landscaping, PVC fencing and charming light posts make evenings magical.A private gate opens to the street behind the home.",
-   "tr": "",
-   "src": "Berkshire Hathaway HomeServices Cangiano Estates",
-   "url": "https://www.realtor.com/realestateandhomes-detail/318-S-Railroad-St_Staten-Island_NY_10312_M36670-56892"
-  },
-  {
-   "id": "4676968365",
-   "img": "img/usc-nyc/2026-12-16-4676968365.jpg",
-   "propertyType": "house",
-   "neighborhood": "Bergen Beach",
-   "title": "5 bed house",
-   "area": "Bergen Beach, Brooklyn, NY",
-   "facts": [
-    "2,172 sq ft",
-    "5 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 999000,
-   "mat": "sidingWhite",
-   "door": "#0B2A4A",
-   "blurb": "This home offers a custom kitchen, with granite counter tops and large windows for plenty of light.",
-   "tr": "",
-   "src": "BERGEN BASIN REALTY",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2409-E-70th-St_Brooklyn_NY_11234_M46769-68365"
-  },
-  {
-   "id": "3004612117",
-   "img": "img/usc-nyc/2026-12-16-3004612117.jpg",
-   "propertyType": "house",
-   "neighborhood": "Woodside",
-   "title": "3 bed house",
-   "area": "Woodside, Queens, NY",
-   "facts": [
-    "1,258 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 850000,
-   "mat": "sidingBlue",
-   "door": "#4A2C5A",
-   "blurb": "Some TLC is needed for this home.",
-   "tr": "",
-   "src": "Tiffany Moves You Inc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4825-65th-St_Woodside_NY_11377_M30046-12117"
-  }
- ]
+  "country": "usc-nyc",
+  "day": 31,
+  "date": "2026-12-16",
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "nyc-cp-2kgbu5",
+      "img": "img/usc-nyc/2026-12-16-nyc-cp-2kgbu5-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-16-nyc-cp-2kgbu5-1.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-2kgbu5-2.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-2kgbu5-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "Studio co-op",
+      "area": "Jackson Heights, Queens, NY",
+      "neighborhood": "Jackson Heights",
+      "ask": 299000,
+      "facts": [
+        "425 sq ft",
+        "Studio",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/34-41-85th-St-Unit-6D-Queens-NY-11372/2KGBU5_pid/",
+      "src": "Compass",
+      "blurb": "a raised dining nook wraps around three corner windows",
+      "tr": "Three windows around the breakfast table. Even a bowl of cereal gets corner-office light.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-2khvnh",
+      "img": "img/usc-nyc/2026-12-16-nyc-cp-2khvnh-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-16-nyc-cp-2khvnh-1.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-2khvnh-2.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-2khvnh-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "2-bed co-op",
+      "area": "Sunnyside, Queens, NY",
+      "neighborhood": "Sunnyside",
+      "ask": 675000,
+      "facts": [
+        "950 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/45-08-40th-St-Unit-F34-Queens-NY-11104/2KHVNH_pid/",
+      "src": "Compass",
+      "blurb": "a striking exposed brick accent wall",
+      "tr": "The brick wall’s already exposed. One less thing to demolish for your renovation show.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-1n564k",
+      "img": "img/usc-nyc/2026-12-16-nyc-cp-1n564k-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-16-nyc-cp-1n564k-1.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-1n564k-2.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-1n564k-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "1-bed co-op",
+      "area": "Upper West Side, Manhattan, NY",
+      "neighborhood": "Upper West Side",
+      "ask": 799000,
+      "facts": [
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/215-W-75th-St-Unit-7B-Manhattan-NY-10023/1N564K_pid/",
+      "src": "Compass",
+      "blurb": "18-foot-long bedroom",
+      "tr": "An 18-foot bedroom: if the alarm’s at the other end, your morning walk is sorted.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-202ma3",
+      "img": "img/usc-nyc/2026-12-16-nyc-cp-202ma3-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-16-nyc-cp-202ma3-1.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-202ma3-2.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-202ma3-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed corner condo",
+      "area": "South Slope, Brooklyn, NY",
+      "neighborhood": "South Slope",
+      "ask": 1100000,
+      "facts": [
+        "800 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/362-15th-St-Unit-3F-Brooklyn-NY-11215/202MA3_pid/",
+      "src": "Compass",
+      "blurb": "a charming bay window",
+      "tr": "The bedroom has a bay window. Finally, a front-row seat for the neighbor’s parallel parking.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-1ox3sz",
+      "img": "img/usc-nyc/2026-12-16-nyc-cp-1ox3sz-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-16-nyc-cp-1ox3sz-1.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-1ox3sz-2.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-1ox3sz-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "Detached single-family home",
+      "area": "Bay Ridge, Brooklyn, NY",
+      "neighborhood": "Bay Ridge",
+      "ask": 1995000,
+      "facts": [
+        "2,804 sq ft",
+        "4 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/159-87th-St-Brooklyn-NY-11209/1OX3SZ_pid/",
+      "src": "Compass",
+      "blurb": "A portable gas fireplace",
+      "tr": "The fireplace is portable. For once, rearranging the living room includes moving the fire.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20v4jc",
+      "img": "img/usc-nyc/2026-12-16-nyc-cp-20v4jc-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-16-nyc-cp-20v4jc-1.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-20v4jc-2.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-20v4jc-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Three-family townhouse",
+      "area": "Bedford-Stuyvesant, Brooklyn, NY",
+      "neighborhood": "Bedford-Stuyvesant",
+      "ask": 2250000,
+      "facts": [
+        "5,550 sq ft",
+        "6 bed",
+        "6.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/913-Lafayette-Ave-Brooklyn-NY-11221/20V4JC_pid/",
+      "src": "Compass",
+      "blurb": "25-Foot-Wide Three-Family Townhouse",
+      "tr": "Twenty-five feet wide. If a friend offers to help you move, make sure they mean all three apartments.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20h7at",
+      "img": "img/usc-nyc/2026-12-16-nyc-cp-20h7at-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-16-nyc-cp-20h7at-1.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-20h7at-2.jpg",
+        "img/usc-nyc/2026-12-16-nyc-cp-20h7at-3.jpg"
+      ],
+      "propertyType": "townhouse",
+      "title": "Two-family Queen Anne townhouse",
+      "area": "North Slope, Brooklyn, NY",
+      "neighborhood": "North Slope",
+      "ask": 6850000,
+      "facts": [
+        "4,774 sq ft",
+        "7 bed",
+        "4.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/872-Carroll-St-Brooklyn-NY-11215/20H7AT_pid/",
+      "src": "Compass",
+      "blurb": "skylights over the stairwell",
+      "tr": "Skylights over the stairs. Five floors up and the weather still can’t mind its own business.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

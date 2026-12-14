@@ -1,162 +1,205 @@
 {
- "country": "usc-boston",
- "date": "2026-12-16",
- "day": 31,
- "v": 3,
- "houses": [
-  {
-   "id": "3137521024",
-   "img": "img/usc-boston/2026-12-16-3137521024.jpg",
-   "propertyType": "house",
-   "neighborhood": "Jamaica Plain",
-   "title": "3 bed house",
-   "area": "Jamaica Plain, Boston, MA",
-   "facts": [
-    "2,380 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1599000,
-   "mat": "sidingWhite",
-   "door": "#0B2A4A",
-   "blurb": "Nestled on a quiet dead-end street in Jamaica Plain's highly desirable Moss Hill neighborhood, this rarely available 3-bedroom, 2.5-bath home…",
-   "tr": "",
-   "src": "Mappraisers Llc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/10-Jaeger-Ter_Boston_MA_02130_M31375-21024"
-  },
-  {
-   "id": "9604457857",
-   "img": "img/usc-boston/2026-12-16-9604457857.jpg",
-   "propertyType": "townhouse",
-   "neighborhood": "Allston",
-   "title": "3 bed townhouse",
-   "area": "Allston, Boston, MA",
-   "facts": [
-    "2,829 sq ft",
-    "3 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1439000,
-   "mat": "sidingBlue",
-   "door": "#1B3A5C",
-   "blurb": "Upstairs, three well-proportioned bedrooms include a luxurious primary suite with walk-in closet and spa-like bath.",
-   "tr": "",
-   "src": "Efron Property Group, LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/21A-S-Waverly-St_Brighton_MA_02135_M96044-57857"
-  },
-  {
-   "id": "9669947875",
-   "img": "img/usc-boston/2026-12-16-9669947875.jpg",
-   "propertyType": "house",
-   "neighborhood": "Roslindale",
-   "title": "4 bed house",
-   "area": "Roslindale, Boston, MA",
-   "facts": [
-    "2,475 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1299000,
-   "mat": "sidingSage",
-   "door": "#8C1C13",
-   "blurb": "The first floor features an en suite bedroom, tiled mudroom, and an oversized 2-car garage.",
-   "tr": "",
-   "src": "Choose Boston, LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/130-Kittredge-St-A_Boston_MA_02131_M96699-47875"
-  },
-  {
-   "id": "4105339593",
-   "img": "img/usc-boston/2026-12-16-4105339593.jpg",
-   "propertyType": "house",
-   "neighborhood": "West Roxbury",
-   "title": "3 bed house",
-   "area": "West Roxbury, Boston, MA",
-   "facts": [
-    "2,149 sq ft",
-    "3 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1149000,
-   "mat": "sidingYellow",
-   "door": "#5B3A2E",
-   "blurb": "A pantry, laundry room & access to the garage complete the basement.",
-   "tr": "",
-   "src": "Ownerentry.Com",
-   "url": "https://www.realtor.com/realestateandhomes-detail/37-Cotuit-St_Boston_MA_02132_M41053-39593"
-  },
-  {
-   "id": "3076785058",
-   "img": "img/usc-boston/2026-12-16-3076785058.jpg",
-   "propertyType": "house",
-   "neighborhood": "Mattapan",
-   "title": "4 bed house",
-   "area": "Mattapan, Boston, MA",
-   "facts": [
-    "1,709 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 449000,
-   "mat": "sidingGray",
-   "door": "#0B2A4A",
-   "blurb": "Large Single Family with Four Bedrooms, 1 Full Bath and 1 half bath in a great neighborhood in need of substantial rehab.",
-   "tr": "",
-   "src": "Remax Partners",
-   "url": "https://www.realtor.com/realestateandhomes-detail/152-Savannah-Ave_Boston_MA_02126_M30767-85058"
-  },
-  {
-   "id": "3920187869",
-   "img": "img/usc-boston/2026-12-16-3920187869.jpg",
-   "propertyType": "house",
-   "neighborhood": "Hyde Park",
-   "title": "2 bed house",
-   "area": "Hyde Park, Boston, MA",
-   "facts": [
-    "671 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 589900,
-   "mat": "sidingWhite",
-   "door": "#4A2C5A",
-   "blurb": "Whether you're downsizing or purchasing your first home, this charming property offers comfort, efficiency, and future potential.",
-   "tr": "",
-   "src": "Conway - West Roxbury",
-   "url": "https://www.realtor.com/realestateandhomes-detail/120-Deforest-St_Boston_MA_02131_M39201-87869"
-  },
-  {
-   "id": "4628733457",
-   "img": "img/usc-boston/2026-12-16-4628733457.jpg",
-   "propertyType": "house",
-   "neighborhood": "Dorchester",
-   "title": "5 bed house",
-   "area": "Dorchester, Boston, MA",
-   "facts": [
-    "3,550 sq ft",
-    "5 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 699000,
-   "mat": "sidingBlue",
-   "door": "#4A2C5A",
-   "blurb": "A partially finished walkout basement adds flexible space and opens directly to the outdoors.",
-   "tr": "",
-   "src": "Keller Williams Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/9-Holiday-St_Dorchester_MA_02122_M46287-33457"
-  }
- ]
+  "country": "usc-boston",
+  "date": "2026-12-16",
+  "day": 31,
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "bos-cp-1yzxu1",
+      "img": "img/usc-boston/2026-12-16-bos-cp-1yzxu1-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-16-bos-cp-1yzxu1-1.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1yzxu1-2.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1yzxu1-3.jpg"
+      ],
+      "title": "3 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Allston",
+      "area": "Allston, Boston, MA",
+      "facts": [
+        "1,270 sq ft",
+        "3 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 499000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "a large dedicated pantry room",
+      "tr": "A whole room for the pantry. The Costco haul no longer gets half the kitchen.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/16-Glenville-Ave-Unit-1-Boston-MA-02134/1YZXU1_pid/"
+    },
+    {
+      "id": "bos-cp-1yb825",
+      "img": "img/usc-boston/2026-12-16-bos-cp-1yb825-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-16-bos-cp-1yb825-1.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1yb825-2.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1yb825-3.jpg"
+      ],
+      "title": "2 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Roslindale",
+      "area": "Roslindale, Boston, MA",
+      "facts": [
+        "1,020 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 549000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "a garage space + additional driveway spot",
+      "tr": "One car gets the garage; one gets the driveway. You can decide whose windshield deserves to be scraped.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/1540-Centre-St-Unit-2-Boston-MA-02131/1YB825_pid/"
+    },
+    {
+      "id": "bos-cp-1yii3w",
+      "img": "img/usc-boston/2026-12-16-bos-cp-1yii3w-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-16-bos-cp-1yii3w-1.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1yii3w-2.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1yii3w-3.jpg"
+      ],
+      "title": "2 bed townhouse",
+      "propertyType": "townhouse",
+      "neighborhood": "Washington Park",
+      "area": "Washington Park, Roxbury, Boston, MA",
+      "facts": [
+        "1,224 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 575000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "14-foot cathedral ceilings and skylights",
+      "tr": "Fourteen-foot bedroom ceilings and skylights. The alarm clock has backup from the actual sun.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/2-Akron-Pl-Boston-MA-02119/1YII3W_pid/"
+    },
+    {
+      "id": "bos-cp-1yazcx",
+      "img": "img/usc-boston/2026-12-16-bos-cp-1yazcx-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-16-bos-cp-1yazcx-1.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1yazcx-2.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1yazcx-3.jpg"
+      ],
+      "title": "3 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Dorchester Center",
+      "area": "Dorchester Center, Boston, MA",
+      "facts": [
+        "1,665 sq ft",
+        "3 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 629900,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "walk-up loft-style primary bedroom",
+      "tr": "The main bedroom is up its own stairs. Going back for your charger counts as a second trip to bed.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/43-Whitfield-St-Unit-3-Boston-MA-02124/1YAZCX_pid/"
+    },
+    {
+      "id": "bos-cp-1zesxp",
+      "img": "img/usc-boston/2026-12-16-bos-cp-1zesxp-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-16-bos-cp-1zesxp-1.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1zesxp-2.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1zesxp-3.jpg"
+      ],
+      "title": "4 bed townhouse",
+      "propertyType": "townhouse",
+      "neighborhood": "Telegraph Hill",
+      "area": "Telegraph Hill, South Boston, Boston, MA",
+      "facts": [
+        "2,384 sq ft",
+        "4 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1925000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "side-by-side off-street parking for two cars",
+      "tr": "The two cars park side by side. Nobody needs to move the Subaru so the other one can leave.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/129-I-St-Boston-MA-02127/1ZESXP_pid/"
+    },
+    {
+      "id": "bos-cp-2g6gkg",
+      "img": "img/usc-boston/2026-12-16-bos-cp-2g6gkg-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-16-bos-cp-2g6gkg-1.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-2g6gkg-2.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-2g6gkg-3.jpg"
+      ],
+      "title": "15 bed 3-family home",
+      "propertyType": "multi-family",
+      "neighborhood": "Fort Hill",
+      "area": "Fort Hill, Roxbury, Boston, MA",
+      "facts": [
+        "5,748 sq ft",
+        "15 bed",
+        "6 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 2375000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "the added convenience of in-unit laundry",
+      "tr": "Each apartment has its own laundry. Nobody has to negotiate with the neighbors over a dryer full of someone else’s socks.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/83-85-Highland-St-Boston-MA-02119/2G6GKG_pid/"
+    },
+    {
+      "id": "bos-cp-1zt7i5",
+      "img": "img/usc-boston/2026-12-16-bos-cp-1zt7i5-1.jpg",
+      "imgs": [
+        "img/usc-boston/2026-12-16-bos-cp-1zt7i5-1.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1zt7i5-2.jpg",
+        "img/usc-boston/2026-12-16-bos-cp-1zt7i5-3.jpg"
+      ],
+      "title": "3 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Beacon Hill",
+      "area": "Beacon Hill, Boston, MA",
+      "facts": [
+        "1,855 sq ft",
+        "3 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 2750000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "a separate laundry room with a wet bar",
+      "tr": "There’s a wet bar in the laundry room. Folding towels is suddenly a much more popular chore.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/47-Hancock-St-Unit-2-Boston-MA-02114/1ZT7I5_pid/"
+    }
+  ]
 }
