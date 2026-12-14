@@ -1,25 +1,81 @@
 {
  "country": "usc-sf",
- "date": "2026-12-13",
- "day": 28,
+ "date": "2026-12-14",
+ "day": 29,
  "v": 3,
  "editorialRelease": "reviewed-us-city-v1",
  "houses": [
   {
-   "id": "sf-cp-1qwi0v",
-   "img": "img/usc-sf/2026-12-13-sf-cp-1qwi0v-1.jpg",
+   "id": "sf-cp-1qxku6",
+   "img": "img/usc-sf/2026-12-14-sf-cp-1qxku6-1.jpg",
    "imgs": [
-    "img/usc-sf/2026-12-13-sf-cp-1qwi0v-1.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1qwi0v-2.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1qwi0v-3.jpg"
+    "img/usc-sf/2026-12-14-sf-cp-1qxku6-1.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1qxku6-2.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1qxku6-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed condo",
+   "area": "SoMa, San Francisco, CA",
+   "neighborhood": "SoMa",
+   "ask": 784000,
+   "facts": [
+    "933 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/1075-Market-St-Unit-412-San-Francisco-CA-94103/1QXKU6_pid/",
+   "src": "Compass",
+   "blurb": "With the push of a button, it directs your bagged refuse to the selected bin",
+   "tr": "The trash chute has buttons for compost, recycling, and trash. Finally, a machine that’ll listen when you tell it where the pizza box goes.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-2l81oi",
+   "img": "img/usc-sf/2026-12-14-sf-cp-2l81oi-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-14-sf-cp-2l81oi-1.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-2l81oi-2.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-2l81oi-3.jpg"
+   ],
+   "propertyType": "multi-family",
+   "title": "Two-unit home",
+   "area": "North of the Panhandle, San Francisco, CA",
+   "neighborhood": "North of the Panhandle",
+   "ask": 1995000,
+   "facts": [
+    "3,451 sq ft",
+    "2 units",
+    "4 bed total"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/130-132-Baker-St-San-Francisco-CA-94117/2L81OI_pid/",
+   "src": "Compass",
+   "blurb": "held by the same family for approximately 50 years",
+   "tr": "One family held on to this place for about 50 years. Give the garage a minute before you volunteer to clear it out.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1p834q",
+   "img": "img/usc-sf/2026-12-14-sf-cp-1p834q-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-14-sf-cp-1p834q-1.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1p834q-2.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1p834q-3.jpg"
    ],
    "propertyType": "condo",
    "title": "1-bed condo",
-   "area": "Mint Plaza (SoMa), San Francisco, CA",
-   "neighborhood": "Mint Plaza (SoMa)",
-   "ask": 525000,
+   "area": "South Beach, San Francisco, CA",
+   "neighborhood": "South Beach",
+   "ask": 859900,
    "facts": [
-    "739 sq ft",
+    "671 sq ft",
     "1 bed",
     "1 bath"
    ],
@@ -27,82 +83,54 @@
    "el": "",
    "mat": "sidingWhite",
    "door": "#354951",
-   "url": "https://www.compass.com/homedetails/2-Mint-Plaza-Unit-408-San-Francisco-CA-94103/1QWI0V_pid/",
+   "url": "https://www.compass.com/homedetails/280-Spear-St-Unit-3U-San-Francisco-CA-94105/1P834Q_pid/",
    "src": "Compass",
-   "blurb": "A frosted glass bedroom wall",
-   "tr": "The bedroom wall lets the light through without making you look at the chair full of laundry.",
+   "blurb": "there's 24-hour valet parking",
+   "tr": "There’s a 24-hour valet. Even your car gets to say, “I’m just popping upstairs.”",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "sf-cp-1padym",
-   "img": "img/usc-sf/2026-12-13-sf-cp-1padym-1.jpg",
+   "id": "sf-cp-1paqx1",
+   "img": "img/usc-sf/2026-12-14-sf-cp-1paqx1-1.jpg",
    "imgs": [
-    "img/usc-sf/2026-12-13-sf-cp-1padym-1.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1padym-2.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1padym-3.jpg"
+    "img/usc-sf/2026-12-14-sf-cp-1paqx1-1.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1paqx1-2.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1paqx1-3.jpg"
    ],
    "propertyType": "multi-family",
    "title": "Four-unit home",
-   "area": "Lower Pacific Heights, San Francisco, CA",
-   "neighborhood": "Lower Pacific Heights",
-   "ask": 1795000,
+   "area": "Central Richmond, San Francisco, CA",
+   "neighborhood": "Central Richmond",
+   "ask": 2700000,
    "facts": [
-    "3,274 sq ft",
+    "3,420 sq ft",
     "4 units"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
    "door": "#354951",
-   "url": "https://www.compass.com/homedetails/2900-2906-Pine-St-San-Francisco-CA-94115/1PADYM_pid/",
+   "url": "https://www.compass.com/homedetails/3127-Anza-St-San-Francisco-CA-94121/1PAQX1_pid/",
    "src": "Compass",
-   "blurb": "radiant heating",
-   "tr": "The renovated one-bed has radiant heat. For once the warmest spot in the apartment isn’t the patch of sun on the floor.",
+   "blurb": "within a single three-story structure",
+   "tr": "Four units across three floors. The delivery driver is going to need more than “upstairs” in the instructions.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "sf-cp-1parw1",
-   "img": "img/usc-sf/2026-12-13-sf-cp-1parw1-1.jpg",
+   "id": "sf-cp-1oziw2",
+   "img": "img/usc-sf/2026-12-14-sf-cp-1oziw2-1.jpg",
    "imgs": [
-    "img/usc-sf/2026-12-13-sf-cp-1parw1-1.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1parw1-2.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1parw1-3.jpg"
+    "img/usc-sf/2026-12-14-sf-cp-1oziw2-1.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1oziw2-2.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1oziw2-3.jpg"
    ],
    "propertyType": "condo",
-   "title": "1-bed loft condo",
-   "area": "Western SoMa, San Francisco, CA",
-   "neighborhood": "Western SoMa",
-   "ask": 849000,
+   "title": "2-bed condo",
+   "area": "Yerba Buena, San Francisco, CA",
+   "neighborhood": "Yerba Buena",
+   "ask": 1225000,
    "facts": [
-    "1,024 sq ft",
-    "1 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/360-10th-St-Unit-6-San-Francisco-CA-94103/1PARW1_pid/",
-   "src": "Compass",
-   "blurb": "oversized, uniquely shaped windows",
-   "tr": "The windows are oversized and not quite the usual shape. Whoever makes the blinds is about to earn it.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "sf-cp-1pepr9",
-   "img": "img/usc-sf/2026-12-13-sf-cp-1pepr9-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-13-sf-cp-1pepr9-1.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1pepr9-2.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1pepr9-3.jpg"
-   ],
-   "propertyType": "tic",
-   "title": "2-bed TIC flat",
-   "area": "Inner Mission, San Francisco, CA",
-   "neighborhood": "Inner Mission",
-   "ask": 1200000,
-   "facts": [
-    "1,136 sq ft",
+    "1,129 sq ft",
     "2 bed",
     "2 bath"
    ],
@@ -110,27 +138,27 @@
    "el": "",
    "mat": "sidingWhite",
    "door": "#354951",
-   "url": "https://www.compass.com/homedetails/3426-A-19th-St-San-Francisco-CA-94110/1PEPR9_pid/",
+   "url": "https://www.compass.com/homedetails/74-New-Montgomery-St-Unit-302-San-Francisco-CA-94105/1OZIW2_pid/",
    "src": "Compass",
-   "blurb": "A large deeded ground-floor storage room with lighting and power",
-   "tr": "The storage room has lighting and power. Your half-finished project can stay downstairs without taking the extension cord with it.",
+   "blurb": "oversized operable windows",
+   "tr": "The windows are big, and they actually open. Your cooking smoke has options besides setting off the alarm.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "sf-cp-1qyw22",
-   "img": "img/usc-sf/2026-12-13-sf-cp-1qyw22-1.jpg",
+   "id": "sf-cp-1r5dkf",
+   "img": "img/usc-sf/2026-12-14-sf-cp-1r5dkf-1.jpg",
    "imgs": [
-    "img/usc-sf/2026-12-13-sf-cp-1qyw22-1.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1qyw22-2.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1qyw22-3.jpg"
+    "img/usc-sf/2026-12-14-sf-cp-1r5dkf-1.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1r5dkf-2.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1r5dkf-3.jpg"
    ],
    "propertyType": "condo",
-   "title": "2-bed penthouse condo",
+   "title": "2-bed condo",
    "area": "Nob Hill, San Francisco, CA",
    "neighborhood": "Nob Hill",
-   "ask": 1699000,
+   "ask": 1499000,
    "facts": [
-    "1,458 sq ft",
+    "1,705 sq ft",
     "2 bed",
     "2 bath"
    ],
@@ -138,65 +166,38 @@
    "el": "",
    "mat": "sidingWhite",
    "door": "#354951",
-   "url": "https://www.compass.com/homedetails/1101-Pacific-Ave-Unit-602-San-Francisco-CA-94133/1QYW22_pid/",
+   "url": "https://www.compass.com/homedetails/1340-Clay-St-Unit-603-San-Francisco-CA-94109/1R5DKF_pid/",
    "src": "Compass",
-   "blurb": "both with gas grills",
-   "tr": "There’s a grill on the roof and another in the courtyard. “I’m at the grill” is no longer a useful text.",
+   "blurb": "European-themed trompe l'oiel mural",
+   "tr": "There’s a mural painted to fool the eye. Save that reveal for the guest who insists they spotted a whole extra courtyard.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "sf-cp-2iktjw",
-   "img": "img/usc-sf/2026-12-13-sf-cp-2iktjw-1.jpg",
+   "id": "sf-cp-1pmiwo",
+   "img": "img/usc-sf/2026-12-14-sf-cp-1pmiwo-1.jpg",
    "imgs": [
-    "img/usc-sf/2026-12-13-sf-cp-2iktjw-1.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-2iktjw-2.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-2iktjw-3.jpg"
+    "img/usc-sf/2026-12-14-sf-cp-1pmiwo-1.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1pmiwo-2.jpg",
+    "img/usc-sf/2026-12-14-sf-cp-1pmiwo-3.jpg"
    ],
    "propertyType": "multi-family",
-   "title": "Three-unit home",
-   "area": "North Beach, San Francisco, CA",
-   "neighborhood": "North Beach",
-   "ask": 3195000,
+   "title": "House with a separate ADU",
+   "area": "Nob Hill / Russian Hill border, San Francisco, CA",
+   "neighborhood": "Nob Hill / Russian Hill border",
+   "ask": 6400000,
    "facts": [
-    "4,104 sq ft",
-    "3 units"
+    "4,100 sq ft",
+    "6 bed total",
+    "5 full + 2 half baths"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
    "door": "#354951",
-   "url": "https://www.compass.com/homedetails/526-530-Lombard-St-San-Francisco-CA-94133/2IKTJW_pid/",
+   "url": "https://www.compass.com/homedetails/160-Bernard-St-San-Francisco-CA-94109/1PMIWO_pid/",
    "src": "Compass",
-   "blurb": "Rear-facing rooms enjoy sweeping Bay and Alcatraz views",
-   "tr": "The rear windows look toward Alcatraz. Good luck making the case for a front-facing apartment.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "sf-cp-1r2crk",
-   "img": "img/usc-sf/2026-12-13-sf-cp-1r2crk-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-13-sf-cp-1r2crk-1.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1r2crk-2.jpg",
-    "img/usc-sf/2026-12-13-sf-cp-1r2crk-3.jpg"
-   ],
-   "propertyType": "house",
-   "title": "4-bed house",
-   "area": "Russian Hill, San Francisco, CA",
-   "neighborhood": "Russian Hill",
-   "ask": 6495000,
-   "facts": [
-    "3,480 sq ft",
-    "4 bed",
-    "3.5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/1269-Vallejo-St-San-Francisco-CA-94109/1R2CRK_pid/",
-   "src": "Compass",
-   "blurb": "an elevator connecting the two-car garage to each floor above",
-   "tr": "The elevator starts in the garage. A trunk full of groceries now counts as a direct flight.",
+   "blurb": "A private elevator allows for easy access to all 5 levels",
+   "tr": "Five levels and a private elevator. You can forget your phone downstairs without getting in a second workout.",
    "copyStyle": "bespoke-v1"
   }
  ]
