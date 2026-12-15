@@ -932,7 +932,7 @@ function homeCard(h){const locked=!!window.GTA_NOCITY,im=$('himg'),ld=$('lede');
  const src=RENT?'/ed/'+DK()+'.jpg':h.img;
  if(src&&im.getAttribute('src')!==src)im.src=src;im.alt=RENT?'A house to rent':h.title+' in '+h.area;
  $('hq').textContent=window.GTA_DONE?'How close were you?':RENT?"What's the rent?":'What are they asking?';
- $('hsub').textContent=RENT?'7 real rentals \u00b7 30 seconds each':[h.area].concat((h.facts||[]).filter(f=>/bed|m\u00b2|sq ft/i.test(f)).slice(0,2)).join(' \u00b7 ');
+ $('hsub').textContent=RENT?'7 real rentals \u00b7 30 seconds each':[h.area].concat((Array.isArray(h.facts)?h.facts:[]).filter(f=>/bed|m\u00b2|sq ft/i.test(f)).slice(0,2)).join(' \u00b7 ');
  const l=$('knocklbl');if(!window.GTA_DONE&&!locked)l.textContent=results.length?'Carry on: '+(RENT?'rental ':'house ')+(round+1)+' of '+ROUNDS+' \u2192':RENT?'Play \u2192':'Play \u2192'}
 $('hcard').addEventListener('click',()=>$('knock').click());
 /* the USA with no city picked yet: still show a real house, today's first from Boston */
@@ -1041,7 +1041,7 @@ function showHouse(){
  $('play').hidden=false;$('end').hidden=true;
  $('pic').src=h.img;$('pic').alt=(GTA_US_PROPERTY?'Listing photo of the ':'Front of the ')+h.title.toLowerCase()+' in '+h.area;$('photo').classList.remove('full');$('peek').textContent='See whole photo';
  gallery(h);$('ttl').textContent=h.title;$('where').textContent=h.area;
- const f=$('facts');f.innerHTML='';addPropertyType(f,h);h.facts.forEach(t=>{const s=document.createElement('span');s.textContent=t;f.appendChild(s)});
+ const f=$('facts');f.innerHTML='';addPropertyType(f,h);(Array.isArray(h.facts)?h.facts:String(h.facts||'').split(/\s*\u00b7\s*/).filter(Boolean)).forEach(t=>{const s=document.createElement('span');s.textContent=t;f.appendChild(s)});
  if(h.ber){const b=document.createElement('span');b.className='ber';b.textContent=(h.el||('BER'))+' '+h.ber;b.style.background=BERC[h.ber[0].toUpperCase()]||'#eee';f.appendChild(b);}
  $('blurb').textContent=h.blurb||'';$('blurb').parentNode.hidden=!h.blurb&&!h.tr;$('tr').textContent=h.tr?'Real meaning: '+h.tr:'';$('tr').hidden=!h.tr;$('trbtn').hidden=true;
  $('guessUI').hidden=false;$('guessUI').style.display='flex';$('revealUI').hidden=true;
