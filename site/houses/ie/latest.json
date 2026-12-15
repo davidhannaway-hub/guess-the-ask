@@ -1,189 +1,182 @@
 {
  "country": "ie",
- "date": "2026-12-14",
- "day": 36,
+ "date": "2026-12-15",
+ "day": 37,
  "v": 3,
  "houses": [
   {
-   "id": "direct-69705435fd71b653",
-   "img": "img/ie/2026-12-14/direct-69705435fd71b653-1.jpg",
+   "id": "direct-b6c20b7683a71806",
+   "img": "img/ie/2026-12-15/direct-b6c20b7683a71806-1.jpg",
    "imgs": [
-    "img/ie/2026-12-14/direct-69705435fd71b653-1.jpg",
-    "img/ie/2026-12-14/direct-69705435fd71b653-2.jpg",
-    "img/ie/2026-12-14/direct-69705435fd71b653-3.jpg"
+    "img/ie/2026-12-15/direct-b6c20b7683a71806-1.jpg",
+    "img/ie/2026-12-15/direct-b6c20b7683a71806-2.jpg",
+    "img/ie/2026-12-15/direct-b6c20b7683a71806-3.jpg"
    ],
-   "title": "2 bed apartment",
-   "area": "Navan, Co. Meath",
+   "title": "1 bed ground-floor apartment",
+   "area": "Ballymahon, Co. Longford",
    "facts": [
-    "60 m²",
-    "2 bed",
+    "1 bed",
     "1 bath"
    ],
-   "ber": "C2",
+   "ber": "C",
    "el": "BER",
-   "ask": 235000,
+   "ask": 149000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "its own front and rear doors",
-   "tr": "Two doors in a ground-floor flat. A lovely way to leave for a walk without passing the shoes you meant to put away.",
-   "src": "Raymond Potterton Auctioneers",
-   "url": "https://raymondpotterton.com/property/48-blackcastle-lodge-navan-co-meath-c15yd58/",
+   "blurb": "south-facing rear patio/garden area",
+   "tr": "The back garden works the sunny shift. The deckchair has no intention of doing overtime indoors.",
+   "src": "Raymond White Auctioneering",
+   "url": "https://raymondwhite.ie/property/8-moycourt-moyvale-ballymahon-co-longford-n39f8p8/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-b3e0e28e1a5ed133",
-   "img": "img/ie/2026-12-14/direct-b3e0e28e1a5ed133-1.jpg",
+   "id": "direct-de2bd7ed939e4a9c",
+   "img": "img/ie/2026-12-15/direct-de2bd7ed939e4a9c-1.jpg",
    "imgs": [
-    "img/ie/2026-12-14/direct-b3e0e28e1a5ed133-1.jpg",
-    "img/ie/2026-12-14/direct-b3e0e28e1a5ed133-2.jpg",
-    "img/ie/2026-12-14/direct-b3e0e28e1a5ed133-3.jpg"
+    "img/ie/2026-12-15/direct-de2bd7ed939e4a9c-1.jpg",
+    "img/ie/2026-12-15/direct-de2bd7ed939e4a9c-2.jpg",
+    "img/ie/2026-12-15/direct-de2bd7ed939e4a9c-3.jpg"
    ],
-   "title": "2 bed terraced house",
-   "area": "Ballyfermot, Dublin 10",
-   "facts": [
-    "85 m²",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "C3",
+   "title": "2-bed terraced house",
+   "area": "Crosshaven, Co. Cork",
+   "facts": "2 beds · 3 baths · 71 m²",
+   "ber": "",
    "el": "BER",
    "ask": 345000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "the original parlour room which could be used as a downstairs bedroom, a home office, a playroom or a separate living space",
-   "tr": "The parlour can be an office or a playroom. Either way, someone’s going to ask you for a snack in a meeting.",
-   "src": "Brock DeLappe",
-   "url": "https://www.brockdelappe.ie/listings/93-lally-road-ballyfermot-dublin-10-2/",
+   "blurb": "outright ownership of one parking space",
+   "tr": "The parking spot comes with the house. No need to defend a space with a wheelie bin.",
+   "src": "Dennehy Auctioneers",
+   "url": "https://dennehyauctioneers.ie/properties/145-brightwater-crosshaven-co-cork-p43kh66/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-d29908b096cbf457",
-   "img": "img/ie/2026-12-14/direct-d29908b096cbf457-1.jpg",
+   "id": "direct-0b25b7d169d5dd55",
+   "img": "img/ie/2026-12-15/direct-0b25b7d169d5dd55-1.jpg",
    "imgs": [
-    "img/ie/2026-12-14/direct-d29908b096cbf457-1.jpg",
-    "img/ie/2026-12-14/direct-d29908b096cbf457-2.jpg",
-    "img/ie/2026-12-14/direct-d29908b096cbf457-3.jpg"
+    "img/ie/2026-12-15/direct-0b25b7d169d5dd55-1.jpg",
+    "img/ie/2026-12-15/direct-0b25b7d169d5dd55-2.jpg",
+    "img/ie/2026-12-15/direct-0b25b7d169d5dd55-3.jpg"
    ],
    "title": "2 bed apartment",
-   "area": "Galway City, Co. Galway",
+   "area": "Dublin 2",
    "facts": [
-    "50 m²",
+    "53 m²",
     "2 bed",
-    "1 bath"
-   ],
-   "ber": "B",
-   "el": "BER",
-   "ask": 295000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "two bedrooms with built-in wardrobes",
-   "tr": "Built-in wardrobes in both bedrooms. Nobody has to move in with a flat-pack and a grudge.",
-   "src": "Colleran Auctioneers",
-   "url": "https://collerans.com/property/apt-35-h-merchants-dock-merchants-road-galway-h91-x688/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-e92d44e3b9030762",
-   "img": "img/ie/2026-12-14/direct-e92d44e3b9030762-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-14/direct-e92d44e3b9030762-1.jpg",
-    "img/ie/2026-12-14/direct-e92d44e3b9030762-2.jpg",
-    "img/ie/2026-12-14/direct-e92d44e3b9030762-3.jpg"
-   ],
-   "title": "5 bed detached house",
-   "area": "Letterkenny, Co. Donegal",
-   "facts": [
-    "249 m²",
-    "5 bed",
-    "3 bath"
+    "2 bath"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 575000,
+   "ask": 345000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "a large triple-aspect sitting room filled with light and views over the football pitch",
-   "tr": "A front-row seat for the football, and you don’t have to pretend a flask keeps your tea hot.",
-   "src": "Rainey Estate Agents",
-   "url": "https://raineyproperty.ie/property/a-rare-town-centre-family-home-space-to-grow-room-to-work-everything-on-your-doorstep/",
+   "blurb": "Own-door entrance, behind gates",
+   "tr": "An apartment with its own front door. No communal hallway in which to explain why you’re carrying a takeaway and a bag of chips.",
+   "src": "Moovingo",
+   "url": "https://www.moovingo.com/property-detail/apt-8-palace-gardens-dublin-2-d02-vf70-3636",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-c2b370bf16ea9c88",
-   "img": "img/ie/2026-12-14/direct-c2b370bf16ea9c88-1.jpg",
+   "id": "direct-0f2575329ce55df0",
+   "img": "img/ie/2026-12-15/direct-0f2575329ce55df0-1.jpg",
    "imgs": [
-    "img/ie/2026-12-14/direct-c2b370bf16ea9c88-1.jpg",
-    "img/ie/2026-12-14/direct-c2b370bf16ea9c88-2.jpg",
-    "img/ie/2026-12-14/direct-c2b370bf16ea9c88-3.jpg"
+    "img/ie/2026-12-15/direct-0f2575329ce55df0-1.jpg",
+    "img/ie/2026-12-15/direct-0f2575329ce55df0-2.jpg",
+    "img/ie/2026-12-15/direct-0f2575329ce55df0-3.jpg"
    ],
-   "title": "4 bed detached bungalow",
-   "area": "Clonakilty, Co. Cork",
+   "title": "5 bed detached bungalow",
+   "area": "Dunmore, Co. Galway",
    "facts": [
-    "117 m²",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 450000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "fantastic private garden which faces southwest",
-   "tr": "The garden faces southwest. The deckchair has the evening shift covered.",
-   "src": "Martin Kelleher",
-   "url": "https://martinkelleher.ie/property/6-bay-view-clonakilty-co-cork-p85-v052/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-16c37df482922cfb",
-   "img": "img/ie/2026-12-14/direct-16c37df482922cfb-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-14/direct-16c37df482922cfb-1.jpg",
-    "img/ie/2026-12-14/direct-16c37df482922cfb-2.jpg",
-    "img/ie/2026-12-14/direct-16c37df482922cfb-3.jpg"
-   ],
-   "title": "4 bed detached house",
-   "area": "Ratoath, Co. Meath",
-   "facts": [
-    "294 m²",
-    "4 bed",
+    "250 m²",
+    "5 bed",
     "5 bath"
    ],
    "ber": "B3",
    "el": "BER",
-   "ask": 995000,
+   "ask": 430000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "three of which boast en-suites",
-   "tr": "Three bedrooms have their own bathrooms. Someone’s going to take the phrase ‘pick a room’ very seriously.",
-   "src": "Gordon Hughes Estate Agents",
-   "url": "https://ghproperty.com/property/50-fairyhouse-lodge-ratoath-co-meath-a85-ya03/",
+   "blurb": "a hot tub area, and multiple patio spaces",
+   "tr": "There’s a hot tub area and more than one patio. Even the barbecue needs a forwarding address.",
+   "src": "John Roche Auctioneering",
+   "url": "https://johnrocheauctioneering.ie/property_listing/carrowntryla-dunmore-co-galway-h54-e224/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-66571cbe567872b7",
-   "img": "img/ie/2026-12-14/direct-66571cbe567872b7-1.jpg",
+   "id": "direct-6e20932e195da6ef",
+   "img": "img/ie/2026-12-15/direct-6e20932e195da6ef-1.jpg",
    "imgs": [
-    "img/ie/2026-12-14/direct-66571cbe567872b7-1.jpg",
-    "img/ie/2026-12-14/direct-66571cbe567872b7-2.jpg",
-    "img/ie/2026-12-14/direct-66571cbe567872b7-3.jpg"
+    "img/ie/2026-12-15/direct-6e20932e195da6ef-1.jpg",
+    "img/ie/2026-12-15/direct-6e20932e195da6ef-2.jpg",
+    "img/ie/2026-12-15/direct-6e20932e195da6ef-3.jpg"
    ],
-   "title": "4 bed detached house",
-   "area": "Wexford Town, Co. Wexford",
+   "title": "2 bed terraced house",
+   "area": "Clonmel, Co. Tipperary",
    "facts": [
-    "173 m²",
-    "4 bed",
-    "4 bath"
+    "57 m²",
+    "2 bed",
+    "1 bath"
    ],
-   "ber": "C2",
+   "ber": "F",
    "el": "BER",
-   "ask": 445000,
+   "ask": 185000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "Quartz outdoor kitchen",
-   "tr": "A quartz kitchen outside. The barbecue is starting to look like it came on a camping trip.",
-   "src": "Moovingo",
-   "url": "https://www.moovingo.com/property-detail/32-heathfield-clonard-road-wexford-town-y35-p5d2-3639",
+   "blurb": "electric fireplace, timber surround",
+   "tr": "The fireplace has a proper timber mantel, but the only fuel you’ll need to carry in is a finger for the switch.",
+   "src": "PF Quirke & Co",
+   "url": "https://pfq.ie/property/17-william-obrien-street-clonmel-e91-y157-e91-y157/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-cb1b9c2bb17cc8f9",
+   "img": "img/ie/2026-12-15/direct-cb1b9c2bb17cc8f9-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-15/direct-cb1b9c2bb17cc8f9-1.jpg",
+    "img/ie/2026-12-15/direct-cb1b9c2bb17cc8f9-2.jpg",
+    "img/ie/2026-12-15/direct-cb1b9c2bb17cc8f9-3.jpg"
+   ],
+   "title": "4 bed semi-detached house",
+   "area": "Tramore, Co. Waterford",
+   "facts": [
+    "4 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 350000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "within a five-minute walk of Tramore`s promenade and beachfront",
+   "tr": "Five minutes to the beach. The sand will make it back to the hallway in four.",
+   "src": "Liberty Blue Property Sales",
+   "url": "https://libertyblue.ie/properties-for-sale/4-bedrooms-semi-detached-house-in-16-ard-haven-tramore-x91/766687-4615/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-3692dcb4772d5ff7",
+   "img": "img/ie/2026-12-15/direct-3692dcb4772d5ff7-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-15/direct-3692dcb4772d5ff7-1.jpg",
+    "img/ie/2026-12-15/direct-3692dcb4772d5ff7-2.jpg",
+    "img/ie/2026-12-15/direct-3692dcb4772d5ff7-3.jpg"
+   ],
+   "title": "4 bed detached house",
+   "area": "Castlebridge, Co. Wexford",
+   "facts": [
+    "355 m²",
+    "4 bed"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 650000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "A meandering, tree-lined avenue",
+   "tr": "The driveway takes the scenic route. You can have a nice Sunday drive and still technically be at home.",
+   "src": "Kehoe & Associates",
+   "url": "https://kehoeproperty.com/property/brookfield-house-garrylough-castlebridge-co-wexford/",
    "copyStyle": "bespoke-v1"
   }
  ]

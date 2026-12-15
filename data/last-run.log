@@ -1,27 +1,73 @@
-[21:39:03] ie: today's game already exists, left unchanged
-[21:39:03] ie: tomorrow's game already made
-[21:39:03] ie: day after tomorrow's game already made
-[21:39:03] uk: today's game already exists, left unchanged
-[21:39:03] uk: tomorrow's game already made
-[21:39:03] uk: day after tomorrow's game already made
-[21:39:03] ier: today's game already exists, left unchanged
-[21:39:03] ier: tomorrow's game already made
-[21:39:03] ier: day after tomorrow's game already made
-[21:39:03] ukr: today's game already exists, left unchanged
-[21:39:03] ukr: tomorrow's game already made
-[21:39:03] ukr: day after tomorrow's game already made
-[21:39:03] usc-nyc: today's game already exists, left unchanged
-[21:39:03] usc-nyc: tomorrow's game already made
-[21:39:03] usc-nyc: day after tomorrow's game already made
-[21:39:03] usc-sf: today's game already exists, left unchanged
-[21:39:03] usc-sf: tomorrow's game already made
-[21:39:03] usc-sf: day after tomorrow's game already made
-[21:39:03] usc-chicago: today's game already exists, left unchanged
-[21:39:03] usc-chicago: tomorrow's game already made
-[21:39:03] usc-chicago: day after tomorrow's game already made
-[21:39:03] usc-seattle: today's game already exists, left unchanged
-[21:39:03] usc-seattle: tomorrow's game already made
-[21:39:03] usc-seattle: day after tomorrow's game already made
-[21:39:03] usc-boston: today's game already exists, left unchanged
-[21:39:03] usc-boston: tomorrow's game already made
-[21:39:03] usc-boston: day after tomorrow's game already made
+[00:07:04] ie: today's game was made ahead, now promoted to latest
+[00:07:04] ie: tomorrow's game already made
+[00:07:04] ie: day after tomorrow's game already made
+[00:07:04] uk: today's game was made ahead, now promoted to latest
+[00:07:04] uk: tomorrow's game already made
+[00:07:04] started khadinakbar~rightmove-all-in-one-scraper run AQYVcKnxCwO3Phm0v
+[00:07:04] started khadinakbar~rightmove-all-in-one-scraper run woCk43YAI2lqtJN50
+[00:07:04] started khadinakbar~rightmove-all-in-one-scraper run nHNah3CIKcyfH3flM
+[00:07:04] started khadinakbar~rightmove-all-in-one-scraper run 7npskTJaKx0bFPRNq
+[00:07:04] started khadinakbar~rightmove-all-in-one-scraper run DyDu2RvdPkeOJtIn3
+[00:07:35] khadinakbar~rightmove-all-in-one-scraper run woCk43YAI2lqtJN50 finished: SUCCEEDED
+[00:07:45] khadinakbar~rightmove-all-in-one-scraper run nHNah3CIKcyfH3flM finished: SUCCEEDED
+[00:08:05] khadinakbar~rightmove-all-in-one-scraper run AQYVcKnxCwO3Phm0v finished: SUCCEEDED
+[00:08:16] khadinakbar~rightmove-all-in-one-scraper run 7npskTJaKx0bFPRNq finished: SUCCEEDED
+[00:08:36] khadinakbar~rightmove-all-in-one-scraper run DyDu2RvdPkeOJtIn3 finished: SUCCEEDED
+[00:08:36] uk: 50 rows from Apify
+[00:08:36] uk: 20 usable new listings added to pool
+[00:08:36] uk: what the 50 rows were {"new":20,"bad type apartment":13,"bad type flat":3,"already in pool":12,"bad type maisonette":1,"bad type block of apartments":1}
+[00:08:36] uk: house types in the pull {"terraced":8,"apartment":13,"flat":3,"semi-detached":4,"cottage":2,"detached":14,"barn conversion":1,"penthouse":2,"maisonette":1,"block of apartments":1,"end of terrace":1}
+[00:08:37] 90887718: area district from the map: Blackbird Leys
+[00:08:39] 96336003: area district from the map: Hollingdean
+[00:08:39] not the front of the house (0.10) https://media.rightmove.co.uk/property-photo/a0291835b/96313869/a0291835bcd4c55601e07ac260725f6c.jpeg
+[00:08:40] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/41947820c/96313869/41947820cdd94201adde3c5e9bc10e81.jpeg
+[00:08:40] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/1a75435d1/96313869/1a75435d12d71f5b301ae0185e91f71d.jpeg
+[00:08:40] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/1d0ec20a7/96313869/1d0ec20a7c5ec3e711291429c870e637.jpeg
+[00:08:40] not the front of the house (0.09) https://media.rightmove.co.uk/property-photo/b6bf6285d/96313869/b6bf6285d30e699c6118a3e717b10bc3.jpeg
+[00:08:41] not the front of the house (0.12) https://media.rightmove.co.uk/property-photo/dfdb5f0e2/96313869/dfdb5f0e23f39efeb8e2036310037197.jpeg
+[00:08:41] not the front of the house (0.14) https://media.rightmove.co.uk/property-photo/b7500a5f9/96313869/b7500a5f9fa7db5a54fd78caeb0fa806.jpeg
+[00:08:41] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/abc9b58f0/96313869/abc9b58f0752486fd13e70b35ca30fde.jpeg
+[00:08:41] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/dbd7b9fd0/96313869/dbd7b9fd0b0671146ed50a5030377c39.jpeg
+[00:08:42] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/62be675e7/96313869/62be675e7efbe6320267625c20484b15.jpeg
+[00:08:42] uk: no outside photo for 96313869 (Sunfields Place, London, SE3), skipped
+[00:08:42] not the front of the house (0.23) https://media.rightmove.co.uk/property-photo/bc36146a4/96466026/bc36146a452c96ffd9200bbe80d3ec36.jpeg
+[00:08:43] not the front of the house (0.18) https://media.rightmove.co.uk/property-photo/e14d827f6/96466026/e14d827f62b13f7c608ac72a6dd14413.jpeg
+[00:08:43] not the front of the house (0.20) https://media.rightmove.co.uk/property-photo/144e5c1a8/96466026/144e5c1a8be6a6f3f272296cf33c2caf.jpeg
+[00:08:43] not the front of the house (0.13) https://media.rightmove.co.uk/property-photo/c0b8d90dc/96466026/c0b8d90dc1ef30c3d34dacb83e1a8b2f.jpeg
+[00:08:43] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/6e6bf4636/96466026/6e6bf46368051ff940b91acc175abab8.jpeg
+[00:08:44] not the front of the house (0.13) https://media.rightmove.co.uk/property-photo/d9ec270c2/96466026/d9ec270c284295d2f8d537b0e4264198.jpeg
+[00:08:44] not the front of the house (0.17) https://media.rightmove.co.uk/property-photo/d79672504/96466026/d796725041eb2cfa20db814dd6cfda99.jpeg
+[00:08:44] not the front of the house (0.19) https://media.rightmove.co.uk/property-photo/de29a9e8d/96466026/de29a9e8d761c0e7df628ad6cb6ca339.jpeg
+[00:08:45] 96466026: area district from the map: Stockwell
+[00:08:46] not the front of the house (0.14) https://media.rightmove.co.uk/property-photo/333d5daeb/92568846/333d5daeb4e90898088bf00765c86e9f.jpeg
+[00:08:46] not the front of the house (0.13) https://media.rightmove.co.uk/property-photo/290fac5d7/92568846/290fac5d7fba6ace33ca395f66b19372.jpeg
+[00:08:46] 92568846: area district from the map: Leyton
+[00:08:46] uk: game No. 39 for 2026-12-17 written (made ahead), 261 left in pool
+[00:08:46]   Blackbird Leys, Oxford · 2 bed semi-detached house · 285000 · 
+[00:08:46]   Hollingdean, Brighton · 4 bed terraced house · 825000 · 
+[00:08:46]   Bugle, Cornwall · 3 bed terraced house · 195000 · 
+[00:08:46]   Stockwell, London · 4 bed terraced house · 975000 · 
+[00:08:46]   Grovesend, Swansea · 2 bed bungalow · 180000 · 
+[00:08:46]   Loverose Wy, Aberdeen · 4 bed detached house · 319995 · 
+[00:08:46]   Leyton, London · 3 bed terraced house · 675000 · 
+[00:08:46] ier: today's game was made ahead, now promoted to latest
+[00:08:46] ier: tomorrow's game already made
+[00:08:46] ier: day after tomorrow's game already made
+[00:08:46] ukr: today's game was made ahead, now promoted to latest
+[00:08:46] ukr: tomorrow's game already made
+[00:08:46] ukr: day after tomorrow's game already made
+[00:08:46] usc-nyc: today's game already exists, left unchanged
+[00:08:46] usc-nyc: tomorrow's game already made
+[00:08:46] usc-nyc: day after tomorrow's game already made
+[00:08:46] usc-sf: today's game already exists, left unchanged
+[00:08:46] usc-sf: tomorrow's game already made
+[00:08:46] usc-sf: day after tomorrow's game already made
+[00:08:46] usc-chicago: today's game already exists, left unchanged
+[00:08:46] usc-chicago: tomorrow's game already made
+[00:08:46] usc-chicago: day after tomorrow's game already made
+[00:08:46] usc-seattle: today's game already exists, left unchanged
+[00:08:46] usc-seattle: tomorrow's game already made
+[00:08:46] usc-seattle: day after tomorrow's game already made
+[00:08:46] usc-boston: today's game already exists, left unchanged
+[00:08:46] usc-boston: tomorrow's game already made
+[00:08:46] usc-boston: day after tomorrow's game already made
