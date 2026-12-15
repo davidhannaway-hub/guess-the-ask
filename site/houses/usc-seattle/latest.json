@@ -1,72 +1,16 @@
 {
  "country": "usc-seattle",
- "date": "2026-12-14",
- "day": 29,
+ "date": "2026-12-15",
+ "day": 30,
  "v": 3,
  "houses": [
   {
-   "id": "sea-cp-27kt7m",
-   "img": "img/usc-seattle/2026-12-14-sea-cp-27kt7m-1.jpg",
+   "id": "sea-cp-28jwof",
+   "img": "img/usc-seattle/2026-12-15-sea-cp-28jwof-1.jpg",
    "imgs": [
-    "img/usc-seattle/2026-12-14-sea-cp-27kt7m-1.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-27kt7m-2.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-27kt7m-3.jpg"
-   ],
-   "title": "2 bed house",
-   "propertyType": "house",
-   "neighborhood": "Greenwood",
-   "area": "Greenwood, Seattle, WA",
-   "facts": [
-    "931 sq ft",
-    "2 bed",
-    "1.75 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 569900,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "a dedicated private garage and an additional off-street parking directly in front",
-   "tr": "A garage and a spot out front. You can finally give a guest directions that end with ‘you’re here,’ not ‘keep circling.’",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/516-N-102nd-St-Seattle-WA-98133/27KT7M_pid/"
-  },
-  {
-   "id": "sea-cp-1t4wfd",
-   "img": "img/usc-seattle/2026-12-14-sea-cp-1t4wfd-1.jpg",
-   "imgs": [
-    "img/usc-seattle/2026-12-14-sea-cp-1t4wfd-1.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-1t4wfd-2.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-1t4wfd-3.jpg"
-   ],
-   "title": "1 bed condo",
-   "propertyType": "condo",
-   "neighborhood": "Belltown",
-   "area": "Belltown, Seattle, WA",
-   "facts": [
-    "531 sq ft",
-    "1 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 425000,
-   "mat": "sidingBlue",
-   "door": "#6E3434",
-   "blurb": "a private balcony overlooking the courtyard",
-   "tr": "The balcony looks onto the courtyard. All the pleasure of people-watching without having to bring the good mug downstairs.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/2415-2nd-Ave-Unit-427-Seattle-WA-98121/1T4WFD_pid/"
-  },
-  {
-   "id": "sea-cp-2exvzp",
-   "img": "img/usc-seattle/2026-12-14-sea-cp-2exvzp-1.jpg",
-   "imgs": [
-    "img/usc-seattle/2026-12-14-sea-cp-2exvzp-1.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-2exvzp-2.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-2exvzp-3.jpg"
+    "img/usc-seattle/2026-12-15-sea-cp-28jwof-1.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-28jwof-2.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-28jwof-3.jpg"
    ],
    "title": "3 bed townhouse",
    "propertyType": "townhouse",
@@ -79,126 +23,183 @@
    ],
    "ber": "",
    "el": "",
-   "ask": 729950,
-   "mat": "sidingSage",
-   "door": "#34576A",
-   "blurb": "The large rooftop is pet-friendly",
-   "tr": "The roof comes with grass tiles. Congratulations to the dog on its penthouse lawn.",
+   "ask": 759000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "a peninsula island ideal for entertaining",
+   "tr": "That counter is where everyone will stand at the party. You can save the money you were about to spend on dining chairs.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/4347-SW-Willow-St-Seattle-WA-98136/2EXVZP_pid/"
+   "url": "https://www.compass.com/homedetails/4353-SW-Willow-St-Seattle-WA-98136/28JWOF_pid/"
   },
   {
-   "id": "sea-cp-1rv5ko",
-   "img": "img/usc-seattle/2026-12-14-sea-cp-1rv5ko-1.jpg",
+   "id": "sea-cp-1spemw",
+   "img": "img/usc-seattle/2026-12-15-sea-cp-1spemw-1.jpg",
    "imgs": [
-    "img/usc-seattle/2026-12-14-sea-cp-1rv5ko-1.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-1rv5ko-2.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-1rv5ko-3.jpg"
+    "img/usc-seattle/2026-12-15-sea-cp-1spemw-1.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1spemw-2.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1spemw-3.jpg"
    ],
    "title": "2 bed condo",
    "propertyType": "condo",
-   "neighborhood": "Lower Queen Anne",
-   "area": "Lower Queen Anne, Seattle, WA",
+   "neighborhood": "Ballard",
+   "area": "Ballard, Seattle, WA",
    "facts": [
-    "693 sq ft",
+    "916 sq ft",
     "2 bed",
     "1.75 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 450000,
-   "mat": "sidingYellow",
-   "door": "#335746",
-   "blurb": "two additional tandem carport spaces",
-   "tr": "Tandem parking is when you own both spots and still have to ask someone to move their car.",
+   "ask": 569950,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "walk-in closets in both bedrooms",
+   "tr": "Both bedrooms get a walk-in closet. Nobody has to store their winter coat in the hall.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/626-4th-Ave-W-Unit-504-Seattle-WA-98119/1RV5KO_pid/"
+   "url": "https://www.compass.com/homedetails/5440-Leary-Ave-NW-Unit-401-Seattle-WA-98107/1SPEMW_pid/"
   },
   {
-   "id": "sea-cp-2gau8y",
-   "img": "img/usc-seattle/2026-12-14-sea-cp-2gau8y-1.jpg",
+   "id": "sea-cp-1sty38",
+   "img": "img/usc-seattle/2026-12-15-sea-cp-1sty38-1.jpg",
    "imgs": [
-    "img/usc-seattle/2026-12-14-sea-cp-2gau8y-1.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-2gau8y-2.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-2gau8y-3.jpg"
+    "img/usc-seattle/2026-12-15-sea-cp-1sty38-1.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1sty38-2.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1sty38-3.jpg"
+   ],
+   "title": "2 bed house",
+   "propertyType": "house",
+   "neighborhood": "Matthews Beach",
+   "area": "Matthews Beach, Seattle, WA",
+   "facts": [
+    "820 sq ft",
+    "2 bed",
+    "0.75 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 725000,
+   "mat": "sidingSage",
+   "door": "#34576A",
+   "blurb": "a detached garage conversion",
+   "tr": "The garage has been promoted to a studio. Your car can deal with the demotion.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/4530-NE-94th-St-Seattle-WA-98115/1STY38_pid/"
+  },
+  {
+   "id": "sea-cp-1t196r",
+   "img": "img/usc-seattle/2026-12-15-sea-cp-1t196r-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-15-sea-cp-1t196r-1.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1t196r-2.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1t196r-3.jpg"
+   ],
+   "title": "1 bed floating home",
+   "propertyType": "house",
+   "neighborhood": "Wallingford",
+   "area": "Wallingford, Seattle, WA",
+   "facts": [
+    "370 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 318000,
+   "mat": "sidingYellow",
+   "door": "#335746",
+   "blurb": "paddle-boarding from your doorstep",
+   "tr": "You can take the paddleboard out the front door. It’s the one place ‘watch your step’ includes a life jacket.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/2143-N-Northlake-Way-Unit-34-Seattle-WA-98103/1T196R_pid/"
+  },
+  {
+   "id": "sea-cp-1sagg1",
+   "img": "img/usc-seattle/2026-12-15-sea-cp-1sagg1-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-15-sea-cp-1sagg1-1.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1sagg1-2.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1sagg1-3.jpg"
+   ],
+   "title": "3 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Capitol Hill",
+   "area": "Capitol Hill, Seattle, WA",
+   "facts": [
+    "1,265 sq ft",
+    "3 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 824950,
+   "mat": "sidingGray",
+   "door": "#2F4F4F",
+   "blurb": "the unit includes 4 secure garage parking spaces",
+   "tr": "Four parking spots. You can have people over without the first ten minutes being a group text about where to park.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/700-E-Denny-Way-Unit-603-Seattle-WA-98122/1SAGG1_pid/"
+  },
+  {
+   "id": "sea-cp-1rvnyb",
+   "img": "img/usc-seattle/2026-12-15-sea-cp-1rvnyb-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-15-sea-cp-1rvnyb-1.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1rvnyb-2.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1rvnyb-3.jpg"
+   ],
+   "title": "3 bed townhouse",
+   "propertyType": "townhouse",
+   "neighborhood": "North Capitol Hill",
+   "area": "North Capitol Hill, Seattle, WA",
+   "facts": [
+    "1,852 sq ft",
+    "3 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1195000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "professional-grade art lighting",
+   "tr": "The lighting is gallery-grade. Even your kid’s macaroni art is getting an opening night.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/1116-Broadway-E-Unit-C-Seattle-WA-98102/1RVNYB_pid/"
+  },
+  {
+   "id": "sea-cp-1smge0",
+   "img": "img/usc-seattle/2026-12-15-sea-cp-1smge0-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-15-sea-cp-1smge0-1.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1smge0-2.jpg",
+    "img/usc-seattle/2026-12-15-sea-cp-1smge0-3.jpg"
    ],
    "title": "5 bed house",
    "propertyType": "house",
-   "neighborhood": "Magnolia",
-   "area": "Magnolia, Seattle, WA",
+   "neighborhood": "Seward Park",
+   "area": "Seward Park, Seattle, WA",
    "facts": [
-    "2,694 sq ft",
+    "4,530 sq ft",
     "5 bed",
     "3.5 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1525000,
-   "mat": "sidingGray",
-   "door": "#2F4F4F",
-   "blurb": "9-foot island and walk-in pantry (aka scullery)",
-   "tr": "They’re calling it a scullery. That’s your cue to shove the air fryer in there and keep the island looking presentable.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/3312-W-Dravus-St-Seattle-WA-98199/2GAU8Y_pid/"
-  },
-  {
-   "id": "sea-cp-1s554e",
-   "img": "img/usc-seattle/2026-12-14-sea-cp-1s554e-1.jpg",
-   "imgs": [
-    "img/usc-seattle/2026-12-14-sea-cp-1s554e-1.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-1s554e-2.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-1s554e-3.jpg"
-   ],
-   "title": "2 bed condo",
-   "propertyType": "condo",
-   "neighborhood": "Capitol Hill",
-   "area": "Capitol Hill, Seattle, WA",
-   "facts": [
-    "928 sq ft",
-    "2 bed",
-    "1.75 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 485000,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "gas fireplace, skylights, covered balcony",
-   "tr": "There are skylights and a covered balcony. You can watch the rain from two different angles without getting out of your slippers.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/1819-E-Denny-Way-Unit-302-Seattle-WA-98122/1S554E_pid/"
-  },
-  {
-   "id": "sea-cp-1ri3j0",
-   "img": "img/usc-seattle/2026-12-14-sea-cp-1ri3j0-1.jpg",
-   "imgs": [
-    "img/usc-seattle/2026-12-14-sea-cp-1ri3j0-1.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-1ri3j0-2.jpg",
-    "img/usc-seattle/2026-12-14-sea-cp-1ri3j0-3.jpg"
-   ],
-   "title": "3 bed condo",
-   "propertyType": "condo",
-   "neighborhood": "East Queen Anne",
-   "area": "East Queen Anne, Seattle, WA",
-   "facts": [
-    "2,517 sq ft",
-    "3 bed",
-    "1.5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1385000,
+   "ask": 4250000,
    "mat": "sidingBlue",
    "door": "#85392B",
-   "blurb": "front-row seats to float planes and Fourth of July fireworks",
-   "tr": "It’s got three decks and a view of the floatplanes. Pick one deck as departures and another as arrivals.",
+   "blurb": "64 feet of waterfront, a private dock",
+   "tr": "Sixty-four feet of waterfront and a private dock. The kayak finally has a commute shorter than yours.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/2400-Aurora-Ave-N-Unit-210-Seattle-WA-98109/1RI3J0_pid/"
+   "url": "https://www.compass.com/homedetails/7734-Seward-Park-Ave-S-Seattle-WA-98118/1SMGE0_pid/"
   }
- ]
+ ],
+ "editorialRelease": "reviewed-us-city-v1"
 }

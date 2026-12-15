@@ -1,696 +1,319 @@
 [
  {
-  "property_id": "2276638475",
-  "listing_id": "3004222218",
+  "property_id": "1118163492",
+  "listing_id": "3003667944",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/570-44th-Ave_San-Francisco_CA_94121_M22766-38475",
-  "list_price": 1998000,
-  "last_sold_price": 1300000,
-  "last_sold_date": "2026-02-06",
-  "list_date": "2026-12-08T01:01:38Z",
-  "days_on_market": 6,
-  "photo_count": 111,
-  "address_line": "570 44th Ave",
+  "href": "https://www.realtor.com/realestateandhomes-detail/2518-Pacific-Ave_San-Francisco_CA_94115_M11181-63492",
+  "list_price": 19000000,
+  "last_sold_price": 523000,
+  "last_sold_date": "1980-03-17",
+  "list_date": "2026-11-16T18:39:36Z",
+  "days_on_market": 29,
+  "photo_count": 31,
+  "address_line": "2518 Pacific Ave",
   "address_city": "San Francisco",
   "address_state": "California",
   "address_state_code": "CA",
-  "address_postal_code": "94121",
-  "address_lat": 37.777799,
-  "address_lon": -122.504651,
+  "address_postal_code": "94115",
+  "address_lat": 37.793254,
+  "address_lon": -122.437517,
   "county_name": "San Francisco",
   "county_fips": "06075",
-  "beds": 4,
-  "baths": 3,
-  "baths_full": 3,
-  "baths_consolidated": "3",
-  "sqft": 1940,
-  "lot_sqft": 3000,
-  "year_built": 1925,
-  "garage": 1,
+  "beds": 7,
+  "baths": 7,
+  "baths_full": 5,
+  "baths_half": 2,
+  "baths_consolidated": "5.5+",
+  "sqft": 10085,
+  "lot_sqft": 9566,
+  "year_built": 1900,
+  "garage": 2,
   "property_type": "single_family",
-  "source_name": "MLSListings",
+  "source_name": "SanFrancisco",
   "source_type": "mls",
-  "source_listing_id": "ML82068287",
-  "primary_agent_name": "Jenny Wang",
-  "primary_agent_email": "lulu.scnu@gmail.com",
-  "primary_agent_phone": "4088506900",
-  "primary_office_name": "COMPASS",
+  "source_listing_id": "426176692",
+  "primary_agent_name": "Neal Ward",
+  "primary_agent_email": "neal@compass.com",
+  "primary_agent_phone": "4152699933",
+  "primary_office_name": "Compass",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Jenny Wang",
-    "email": "lulu.scnu@gmail.com",
-    "fulfillment_id": "4481266",
+    "name": "Neal Ward",
+    "email": "neal@compass.com",
+    "fulfillment_id": "1390550",
     "office": {
-     "name": "COMPASS"
+     "name": "Compass"
     },
     "phones": [
      {
-      "number": "4088506900",
-      "type": "BUSINESS_PHONE"
-     }
-    ]
-   }
-  ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m4263269313s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m4049723831s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3063899915s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1182565564s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2547580097s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2279364467s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3627842098s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3974402378s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2336126335s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m4006770052s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m86483351s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2727071802s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1392668088s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m4082341338s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2684928685s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m4163931310s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m545442252s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1158028650s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1961917016s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1061850923s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1173410901s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1330311171s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1664155504s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m44812305s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3645039074s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3667755489s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m4136624337s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1750539945s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m4160530098s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2242594812s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m385891521s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m717847340s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1260531908s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3554505314s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m152022405s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m467844916s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3241732514s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m267642046s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2067233959s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2326181671s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3475516742s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3725055112s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m782433176s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m995232193s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3939901067s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3728935070s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1838493842s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2413359026s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1126274975s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3020608409s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3436248452s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2550010056s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3837507322s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2069233327s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m765098256s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2938806857s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1320261862s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1997493042s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m826174822s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2167482097s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1510727003s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2175125396s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2741897835s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3652505076s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3723313836s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2475742270s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1441900401s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m38929394s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m344560143s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2033236324s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1428949404s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m526338560s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m848607821s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3127160257s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2659113102s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3079435637s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2819635892s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3610620756s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1528933387s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2453027982s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m375717674s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2207786878s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m347776777s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1256822391s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3313228417s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m958085943s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3056817174s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2279209924s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m839001786s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3887243167s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m737353671s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3828771740s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3921195647s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1366097555s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2542573941s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2386548378s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2039688280s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1558157316s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2256633049s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3631546508s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2547861656s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3195575928s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2129743126s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m222125824s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1946009577s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3259401589s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2017574087s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m192256210s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m2427746757s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m3388643466s.jpg",
-   "http://ap.rdcpix.com/d90cc17d414319207a84862958372101l-m1187223019s.jpg"
-  ],
-  "is_pending": true,
-  "scraped_at": "2026-12-14T14:20:49Z",
-  "price_per_sqft": 1030,
-  "address_country": "USA",
-  "neighborhoods": "Sutro Heights, Northwest San Francisco",
-  "stories": 2,
-  "description_text": "Welcome to 570 44th Avenue, a stunning transformation in San Franciscos coveted Outer Richmond neighborhood. This exquisitely reimagined 4-bedroom, 3-bathroom residence showcases exceptional craftsmanship, artistic design, and modern sophistication. Extensively renovated down to the studs, the home features a new roof, windows, electrical and plumbing systems, a tankless water heater, and a built-in sound system. The beautifully appointed chefs kitchen features premium Viking appliances, an integrated panel-ready refrigerator, elegant cabinetry, and distinctive designer finishes. The thoughtfully designed floor plan offers inviting living and entertaining spaces, spacious bedrooms, and beautifully appointed bathrooms. Artistic details throughout blend contemporary luxury with timeless elegance. A beautifully designed, low-maintenance backyard provides an inviting outdoor retreat, while a one-car garage completes the home. Ideally located near Ocean Beach, Golden Gate Park, Lands End, neighborhood cafes, restaurants, and local shops, this exceptional residence offers the perfect balance of sophisticated city living and a relaxed coastal lifestyle. More than a renovation, 570 44th Avenue is where art, architecture, and modern living come together.",
-  "tags": [
-   "central_heat",
-   "dishwasher",
-   "fireplace",
-   "hardwood_floors",
-   "pets_allowed",
-   "two_or_more_stories",
-   "garage_1_or_more",
-   "floor_plan",
-   "new_roof",
-   "beach",
-   "chefs_kitchen",
-   "den",
-   "shopping"
-  ],
-  "details": [
-   {
-    "category": "Appliances",
-    "text": [
-     "Dishwasher",
-     "GarbageDisposal",
-     "HoodOverRange",
-     "OvenRange",
-     "Laundry Features: InUtilityRoom"
-    ]
-   },
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 4"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Full Bathrooms: 3"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Fireplace Features: LivingRoom",
-     "Heating Features: CentralForcedAir",
-     "Heating: Yes",
-     "Number of Fireplaces: 1"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Description: BreakfastBar,DiningAreainLivingRoom"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Flooring: Hardwood"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Family Room Description: SeparateFamilyRoom"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Garage Spaces: 1",
-     "Parking Features: AttachedGarage"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Lot Size Acres: 0.0688705",
-     "Lot Size Source: Assessor",
-     "Lot Size Square Feet: 3000"
-    ]
-   },
-   {
-    "category": "Homeowners Association",
-    "text": [
-     "Association: No",
-     "Calculated Total Monthly Association Fees: 0"
-    ]
-   },
-   {
-    "category": "School Information",
-    "text": [
-     "Elementary School: SanFranciscoUnified",
-     "Elementary School District: SanFranciscoUnified",
-     "High School: SanFranciscoUnified",
-     "High School District: SanFranciscoUnified"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Standard",
-     "Source Listing Status: Pending",
-     "County: SanFrancisco",
-     "Cross Street: Anza",
-     "Source Property Type: Residential",
-     "Area: OuterRichmond",
-     "Source Neighborhood: OuterRichmond",
-     "Parcel Number: 1501-029",
-     "Postal City: SanFrancisco",
-     "Zoning: RH1",
-     "Property Subtype: SingleFamilyResidence"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 1940",
-     "Year Built: 1925",
-     "Foundation Details: Slab, ConcreteGrid",
-     "Property Age: 101",
-     "Property Attached: No",
-     "Roof: Bitumen",
-     "Levels or Stories: 2",
-     "Year Built Details: 2",
-     "Year Built Source: Assessor"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Sewer: PublicSewer",
-     "PublicUtilities",
-     "WaterPublic",
-     "Water Source: Public"
-    ]
-   }
-  ],
-  "hoa_fee": 0,
-  "mortgage_monthly_payment": 13348,
-  "assigned_schools": [
-   {
-    "name": "Lafayette Elementary School",
-    "distance_in_miles": 0.4,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5"
-    ],
-    "rating": 7
-   },
-   {
-    "name": "St. Thomas The Apostle School",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "PK",
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": null
-   },
-   {
-    "name": "Washington (George) High School",
-    "distance_in_miles": 0.7,
-    "education_levels": [
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 8
-   },
-   {
-    "name": "Presidio Middle School",
-    "distance_in_miles": 0.8,
-    "education_levels": [
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 9
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-12-08",
-    "event_name": "Listed",
-    "price": 1998000,
-    "source_name": "MLSListings"
-   },
-   {
-    "date": "2026-02-06",
-    "event_name": "Sold",
-    "price": 1300000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1986-03-06",
-    "event_name": "Sold",
-    "price": 123000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1978-05-02",
-    "event_name": "Sold",
-    "price": 74000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1978-01-01",
-    "event_name": "Sold",
-    "price": 74000,
-    "source_name": "Public Record"
-   }
-  ],
-  "local_flood_score": 1,
-  "local_flood_severity": "minimal",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 2,
-  "local_heat_severity": "Minor",
-  "local_wind_score": 1,
-  "local_wind_severity": "Minimal",
-  "local_air_score": 7,
-  "local_air_severity": "Severe",
-  "estimates_current": [
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 1596300,
-    "estimate_high": 1981700,
-    "estimate_low": 1210900,
-    "date": "2026-11-09"
-   },
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 1443000,
-    "estimate_high": 1659500,
-    "estimate_low": 1226600,
-    "date": "2026-12-04"
-   },
-   {
-    "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 1666285,
-    "estimate_high": 1932890,
-    "estimate_low": 1399679,
-    "date": "2026-12-09"
-   }
-  ],
-  "_search": "94121"
- },
- {
-  "property_id": "1464788545",
-  "listing_id": "3004217448",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/807-37th-Ave_San-Francisco_CA_94121_M14647-88545",
-  "list_price": 1800000,
-  "last_sold_price": 37500,
-  "last_sold_date": "1972-01-28",
-  "list_date": "2026-12-07T22:37:08Z",
-  "days_on_market": 6,
-  "photo_count": 33,
-  "address_line": "807 37th Ave",
-  "address_city": "San Francisco",
-  "address_state": "California",
-  "address_state_code": "CA",
-  "address_postal_code": "94121",
-  "address_lat": 37.773624,
-  "address_lon": -122.497415,
-  "county_name": "San Francisco",
-  "county_fips": "06075",
-  "beds": 3,
-  "baths": 3,
-  "baths_full": 3,
-  "baths_consolidated": "3",
-  "sqft": 2523,
-  "lot_sqft": 2060,
-  "year_built": 1931,
-  "garage": 1,
-  "property_type": "single_family",
-  "source_name": "BayEast",
-  "source_type": "mls",
-  "source_listing_id": "41155024",
-  "primary_agent_name": "Dewey Vuong",
-  "primary_agent_email": "",
-  "primary_office_name": "eXp Realty of California Inc.",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Dewey Vuong",
-    "email": "",
-    "fulfillment_id": "100381730",
-    "office": {
-     "name": "eXp Realty of California Inc."
-    },
-    "phones": null
-   },
-   {
-    "type": "co_seller",
-    "name": "Peter Ly",
-    "email": "hello@peterlyagent.com",
-    "fulfillment_id": "4404728",
-    "office": {
-     "name": "eXp Realty of California Inc."
-    },
-    "phones": [
+      "number": "4152699933",
+      "type": "Mobile"
+     },
      {
-      "number": "5103255373",
+      "number": "4156609955",
       "type": "Office"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m578633684s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m3600709327s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m960766201s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m827379874s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m1717433076s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m990578361s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m2913376050s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m3015675398s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m293918938s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m272854247s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m87505272s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m586684786s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m986434109s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m3072990475s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m4183726107s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m153120386s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m1580767784s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m1215112131s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m3391299594s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m249601043s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m2790234271s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m2213115929s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m3638340852s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m784153222s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m236013859s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m3559319268s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m2015103640s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m2303771868s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m2311234390s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m1526012823s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m490262976s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m1149595687s.jpg",
-   "http://ap.rdcpix.com/4b71df0b579c6c441cd8f5b8267740c4l-m794768905s.jpg"
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m901014197s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m3023152576s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2722530080s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m108884914s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m343180309s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2095942731s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2044141356s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2244644970s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m3070321752s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m3367301751s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m1823427726s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m4120073172s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2035629747s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m1780540699s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2075598180s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m3565389214s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2001774373s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2178996621s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2616560515s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2432144300s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m699609814s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2607826137s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m3554277895s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m1120207987s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2223481665s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m3593841344s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m3386716737s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m4066184442s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m1588351627s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2884249232s.jpg",
+   "http://ap.rdcpix.com/8b4482b7d06caa16b73db0ece6ae03b9l-m2284689554s.jpg"
   ],
-  "scraped_at": "2026-12-14T14:20:51Z",
-  "price_per_sqft": 713,
+  "is_pending": true,
+  "scraped_at": "2026-12-15T19:37:42Z",
+  "price_per_sqft": 1884,
   "address_country": "USA",
-  "neighborhoods": "Outer Richmond, Northwest San Francisco",
-  "stories": 2,
-  "description_text": "This Outer Richmond home makes a memorable first impression: a distinctive arched window, Spanish-inspired details and a welcoming front porch set the tone for a home with plenty of personality. Inside, 2,523 square feet stretch across two levels, with hardwood floors, skylights and a fireplace adding warmth and character. The upper level keeps daily life connected, with the living room flowing toward the dining room and kitchen. The kitchen pairs rich wood cabinetry with stainless steel appliances and a tiled backsplash. Just off the kitchen, the original breakfast nook has built-in bookshelves and works beautifully as a home office. Two bedrooms and a full bath complete this floor. Downstairs, a third bedroom, two bathrooms and flexible living space create a comfortable second zone, while the one-car garage keeps parking simple. A bonus area connects the two levels, with room for a workspace, hobby spot or extra lounge. At the rear, the sunroom opens toward the backyard, making a bright place to enjoy a quiet morning or bring your favorite plants indoors. Set in the Outer Richmond, this home puts neighborhood favorites within easy reach. Spend a morning among the paths and gardens of Golden Gate Park, catch the ocean breeze at Ocean Beach, or head to Clement and Balboa Streets for cafes, shops and dinner. San Francisco State University is nearby, too. Character, flexible space and a backyard connection make this a home with plenty of room to settle in and plenty to explore just beyond the front door.",
+  "neighborhoods": "Pacific Heights, Northwest San Francisco",
+  "description_text": "An exceptional Pacific Heights residence of striking presence, situated on the north side of a notably flat block of Pacific Avenue among some of San Francisco's finest private homes. Fully detached, with approximately 10,085 square feet, seven bedrooms, extraordinary principal rooms, panoramic Golden Gate Bridge and Bay views, and an expansive landscaped garden. The home's classical architecture is distinguished by a handsome brick faade and prominent rounded bay. Inside, a magnificent reception gallery with 10-foot ceilings opens to a grand staircase rising through a skylit hall to the uppermost floor. The sun-filled formal living room, with its beautiful marble fireplace, measures approximately 35 by 22 feet before extending into a rounded bay with a formal dining area. An extraordinary opportunity lies in two generously proportioned north-facing rooms overlooking the Golden Gate Bridge, Bay, and rear lawn. Originally configured as a formal dining room and adjoining study, these rooms could be transformed into an approximately 42-foot great room combining a new kitchen, family dining, and living spaces. Enlarged windows could further embrace the panoramic views, while the existing kitchen could become a separate chef's kitchen. The primary suite features a private lounge opening to a terrace with even more expansive views of the Golden Gate Bridge and Bay. Separate bathrooms, dressing areas, generous closets, and a study complete the suite. Two additional south-facing rooms on this level, currently used as a study and family room, could be transformed into guest bedrooms with ensuite baths. The uppermost floor includes five bedrooms and two baths, with opportunities to create beautiful living spaces that take advantage of the panoramic views. A magnificent, nearly level rear lawn is framed by mature landscaping and established hedges, offering generous space for outdoor living and recreation. The service level includes a staff bedroom and bath, wine cellar, mechanical room, two-car garage with interior access, and a large north-facing room with Bay views suited to a gym or recreation room. An elevator serves all four levels. A remarkable opportunity to bring the architectural distinction and scale of a great historic San Francisco residence into the 21st century.",
   "tags": [
+   "community_security_features",
+   "den_or_office",
+   "dishwasher",
+   "family_room",
    "fireplace",
-   "forced_air",
-   "two_or_more_stories",
-   "garage_1_or_more",
-   "front_porch",
-   "beach",
-   "porch",
    "hardwood_floors",
-   "home_office",
-   "office",
+   "laundry_room",
+   "ocean_view",
+   "spa_or_hot_tub",
+   "view",
+   "washer_dryer",
+   "water_view",
+   "basement",
+   "garage_1_or_more",
+   "garage_2_or_more",
+   "two_or_more_stories",
+   "waterfront",
+   "updated_kitchen",
+   "high_ceiling",
+   "wine_cellar",
+   "elevator",
+   "ensuite",
+   "views",
+   "chefs_kitchen",
    "den",
-   "shopping"
+   "game_room",
+   "great_room",
+   "groundscare"
   ],
   "details": [
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 3"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 9"
+     "Bedrooms: 7",
+     "Primary Bedroom Features: Balcony,Sitting Room,Walk-In Closet(s)"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 3",
-     "Full Bathrooms: 3"
-    ]
-   },
-   {
-    "category": "Appliances",
-    "text": [
-     "Range",
-     "Laundry Features: Hookups Only"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Fireplace Features: Family Room",
-     "Heating Features: Forced Air",
-     "Heating: Yes",
-     "Number of Fireplaces: 1"
+     "Total Bathrooms: 7",
+     "Full Bathrooms: 5",
+     "1/2 Bathrooms: 2",
+     "Primary Bathroom Features: Bidet, Jetted Tub, Stone, Walk-In Closet(s)"
     ]
    },
    {
     "category": "Interior Features",
     "text": [
-     "Flooring: Vinyl, Carpet"
+     "Elevator",
+     "Formal Entry",
+     "Storage",
+     "Flooring: Stone, Tile, Wood",
+     "Window Features: Bay Window(s), Skylight(s)"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Trash Compactor",
+     "Dishwasher",
+     "Gas Cooktop",
+     "Range Hood",
+     "Dryer",
+     "Washer",
+     "Laundry Features: Inside Room"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Family Room",
+     "Kitchen",
+     "Laundry",
+     "Library",
+     "Living Room",
+     "Office",
+     "Storage",
+     "Wine Cellar",
+     "Family Room Level: Main",
+     "Living Room Level: Main",
+     "Family Room Features: View",
+     "Basement Description: Finished"
     ]
    },
    {
     "category": "Kitchen and Dining",
     "text": [
-     "Kitchen Features: Range/Oven Built-in"
+     "Granite Counters",
+     "Dining Room Level: Main",
+     "Kitchen Features: Granite Counters",
+     "Kitchen Level: Main"
     ]
    },
    {
-    "category": "Exterior and Lot Features",
+    "category": "Heating and Cooling",
     "text": [
-     "Fencing: Fenced"
+     "Fireplace Features: Den, Family Room, Living Room, Master Bedroom",
+     "Number of Fireplaces: 5"
     ]
    },
    {
     "category": "Land Info",
     "text": [
-     "Lot Size Acres: 0.0472911",
-     "Lot Size Square Feet: 2060"
+     "Landscaped",
+     "Landscape Front",
+     "Lot Description: Landscaped, Landscape Front",
+     "Lot Size Acres: 0.2196",
+     "Lot Size Square Feet: 9566"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
-     "Garage Spaces: 1",
-     "Parking Features: Garage"
+     "Attached Garage: Yes",
+     "Covered Spaces: 2",
+     "Garage Spaces: 2",
+     "Open Parking Spaces: 1",
+     "Open Parking: Yes",
+     "Parking Features: Attached, Inside Entrance, Side by Side, On Site (Single Family Only)",
+     "Parking Total: 3"
+    ]
+   },
+   {
+    "category": "Pool and Spa",
+    "text": [
+     "Spa Features: Jetted Tub",
+     "Spa: Yes"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Road Responsibility: Public Maintained Road"
+    ]
+   },
+   {
+    "category": "Home Features",
+    "text": [
+     "View: Bay, Golden Gate Bridge, Panoramic",
+     "Security Features: Security System Owned"
+    ]
+   },
+   {
+    "category": "Rental Info",
+    "text": [
+     "Existing Lease Type: Net",
+     "Leasable Area Units: Square Feet"
     ]
    },
    {
     "category": "Homeowners Association",
     "text": [
      "Association: No",
-     "Calculated Total Monthly Association Fees: 0"
+     "Calculated Total Monthly Association Fees: 0",
+     "Senior Community: No"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Source Listing Status: Coming Soon",
+     "Source Listing Status: Pending",
      "County: San Francisco",
-     "Cross Street: Cabrillo St",
-     "Directions: Park Presidio Blvd > Geary Blvd > 37th Ave..",
+     "Cross Street: Pierce",
+     "Disclaimer: Information is not verified or guaranteed and is subject to change. Offers of compensation are made exclusively to Participants of the MLS and their data-share partners where the subject listing is filed. Copyright (C)2026 SFAR MLS and Rapattoni Corp. All rights reserved.",
+     "List Price Low: 19000000",
      "Source Property Type: Residential",
-     "Area: Listing",
-     "Source Neighborhood: Outer Richmond",
-     "Subdivision: Outer Richmond",
-     "Property Subtype: Detached"
+     "Area: SF District 7",
+     "MLS Area Minor: Pacific Heights",
+     "Source Neighborhood: SF District 7",
+     "Parcel Number: 0583011",
+     "Property Subtype: Single Family Residence"
+    ]
+   },
+   {
+    "category": "Farm Info",
+    "text": [
+     "Irrigation Water Rights: No"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 2523",
-     "Year Built: 1931",
-     "Construction Materials: Stucco",
-     "Foundation Details: Concrete",
-     "Levels: Two Story",
-     "Property Age: 95",
-     "Property Condition: Existing",
-     "Roof: Tar/Gravel",
-     "Levels or Stories: 2",
-     "Architectural Style: Spanish"
+     "Total Square Feet Living: 10085",
+     "Year Built: 1900",
+     "Building Area Source: Graphic Artist",
+     "Building Area Total: 10085",
+     "Building Area Units: Square Feet",
+     "Entry Level: 0",
+     "Living Area Source: Graphic Artist",
+     "Living Area Units: Square Feet",
+     "Property Age: 126",
+     "Property Attached: No",
+     "Roof: Shingle",
+     "Levels or Stories: 0",
+     "Elevation Units: Feet",
+     "Year Built Source: Assessor Auto-Fill",
+     "Architectural Style: Traditional"
     ]
    },
    {
     "category": "Utilities",
     "text": [
-     "Electric: No Solar",
+     "Sewer: Public Sewer",
+     "Internet Available",
+     "Natural Gas Connected",
+     "Sewer Connected",
      "Water Source: Public"
     ]
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 12025,
+  "mortgage_monthly_payment": 126933,
   "assigned_schools": [
    {
-    "name": "Lafayette Elementary School",
-    "distance_in_miles": 0.3,
+    "name": "Cobb (William L.) Elementary School",
+    "distance_in_miles": 0.4,
     "education_levels": [
      "elementary"
     ],
@@ -703,59 +326,61 @@
      "4",
      "5"
     ],
-    "rating": 7
+    "rating": 3
    },
    {
-    "name": "Terra San Francisco",
-    "distance_in_miles": 0.2,
+    "name": "Sterne School",
+    "distance_in_miles": 0.1,
     "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "private",
-    "grades": null,
-    "rating": null
-   },
-   {
-    "name": "Washington (George) High School",
-    "distance_in_miles": 0.4,
-    "education_levels": [
+     "elementary",
+     "middle",
      "high"
     ],
-    "funding_type": "public",
+    "funding_type": "private",
     "grades": [
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
      "9",
      "10",
      "11",
      "12"
     ],
-    "rating": 8
+    "rating": null
    },
    {
-    "name": "Presidio Middle School",
-    "distance_in_miles": 0.7,
+    "name": "Mary L. Booker Leadership Academy",
+    "distance_in_miles": 0.2,
     "education_levels": [
-     "middle"
+     "middle",
+     "high"
     ],
     "funding_type": "public",
     "grades": [
      "6",
      "7",
-     "8"
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
     ],
-    "rating": 9
+    "rating": null
    }
   ],
   "property_history": [
    {
-    "date": "2026-12-07",
+    "date": "2026-11-16",
     "event_name": "Listed",
-    "price": 1800000,
-    "source_name": "BayEast"
+    "price": 19000000,
+    "source_name": "SanFrancisco"
    },
    {
-    "date": "1972-01-28",
+    "date": "1980-03-17",
     "event_name": "Sold",
-    "price": 37500,
+    "price": 523000,
     "source_name": "Public Record"
    }
   ],
@@ -767,7 +392,430 @@
   "local_heat_severity": "Minor",
   "local_wind_score": 1,
   "local_wind_severity": "Minimal",
-  "local_air_score": 7,
+  "local_air_score": 8,
+  "local_air_severity": "Severe",
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 16260020,
+    "estimate_high": 20812825,
+    "estimate_low": 11707214,
+    "date": "2026-12-09"
+   },
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 18403600,
+    "estimate_high": 23924600,
+    "estimate_low": 12882500,
+    "date": "2026-11-09"
+   }
+  ],
+  "_search": "94115"
+ },
+ {
+  "property_id": "2267407894",
+  "listing_id": "3003459956",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/2770-Broadway-St_San-Francisco_CA_94115_M22674-07894",
+  "list_price": 34950000,
+  "last_sold_price": 3950000,
+  "last_sold_date": "1989-06-30",
+  "list_date": "2026-11-09T19:18:01Z",
+  "days_on_market": 36,
+  "photo_count": 38,
+  "address_line": "2770 Broadway St",
+  "address_city": "San Francisco",
+  "address_state": "California",
+  "address_state_code": "CA",
+  "address_postal_code": "94115",
+  "address_lat": 37.793604,
+  "address_lon": -122.44256,
+  "county_name": "San Francisco",
+  "county_fips": "06075",
+  "beds": 7,
+  "baths": 7,
+  "baths_full": 6,
+  "baths_half": 1,
+  "baths_consolidated": "6.5",
+  "sqft": 9001,
+  "lot_sqft": 6874,
+  "year_built": 1908,
+  "garage": 2,
+  "property_type": "single_family",
+  "source_name": "SanFrancisco",
+  "source_type": "mls",
+  "source_listing_id": "426175159",
+  "primary_agent_name": "Neal Ward",
+  "primary_agent_email": "neal@compass.com",
+  "primary_agent_phone": "4152699933",
+  "primary_office_name": "Compass",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Neal Ward",
+    "email": "neal@compass.com",
+    "fulfillment_id": "1390550",
+    "office": {
+     "name": "Compass"
+    },
+    "phones": [
+     {
+      "number": "4152699933",
+      "type": "Mobile"
+     },
+     {
+      "number": "4156609955",
+      "type": "Office"
+     }
+    ]
+   }
+  ],
+  "photo_urls": [
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m3212182743s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m1231953570s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m272407395s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m3583330986s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m928203982s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2615976710s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m4247084898s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m3598456397s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m3339118297s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2053921174s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m1177409004s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m1954227934s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2762347487s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m102995952s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m3489993968s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m3097371338s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m776775997s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2336329077s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2709765003s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m1342653379s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2548003023s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m3964653083s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2988567418s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2629416505s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2615139433s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m160104620s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2841181009s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m18561521s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m902842263s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m3841806704s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m974902656s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2262157306s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m817059s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m2370565860s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m4247614671s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m1641705641s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m3887908416s.jpg",
+   "http://ap.rdcpix.com/27ed94fbbb56bd2fbcce103a42c71043l-m717419081s.jpg"
+  ],
+  "scraped_at": "2026-12-15T19:37:46Z",
+  "price_per_sqft": 3883,
+  "address_country": "USA",
+  "neighborhoods": "Pacific Heights, Northwest San Francisco",
+  "description_text": "San Francisco's Gold Coast, three blocks of the City's most exclusive residences, is home to 2770 Broadway, a pedigreed residence of rare refinement and architectural distinction. Sited on an exceptional 50-foot-wide double lot on the north side of Broadway, the home commands panoramic views of San Francisco Bay, the Golden Gate Bridge, the Palace of Fine Arts, Alcatraz, and the Marin Headlands. Designed in 1894 by Reid & Reid, the celebrated firm behind the Fairmont Hotel, the residence was masterfully reconstructed in 2007 by architect Jim Jennings and Van Acker Construction. Spanning more than 9,000 square feet across four levels, the home pairs grand proportions and gracious flow with the ease of modern family living. Manicured hedges and trained ivy frame the traditional faade, establishing a sense of privacy. Inside, herringbone floors, custom arched openings, fitted bookshelves, finely crafted millwork, and a sculptural staircase beneath a stained-glass skylight reflect the home's architectural pedigree. The formal living room pairs extraordinary scale with uninterrupted Bay and Golden Gate views. Rare among the Gold Coast's historic residences, the light-filled family living and dining space centers on a fireplace and opens to a broad terrace overlooking the Bay. A professional-grade kitchen with butler's pantry and a formal dining room designed for entertaining on a grand scale complete the main level. The north-facing primary suite takes in sweeping views from the Golden Gate Bridge to Alcatraz and features separate baths and dressing areas, with a large adjoining dressing room and walk-in closet. Two additional bedrooms, a full bath, and a spacious playroom complete the floor. Above, a north-facing office with high ceilings, a fireplace, built-ins, and commanding Bay and Golden Gate views anchors a level with four additional bedrooms and two full baths. The lower level includes a gym or staff quarters, wine cellar, secondary laundry and service areas, extensive storage, and two-car parking. An elevator serves all four levels. The property's full width is realized at the rear, where an expansive, private, level sport court is framed by mature greenery and enjoys year-round sunlight. With its celebrated Reid & Reid provenance, grand scale, and prized position above the Bay, 2770 Broadway is a home of enduring significance, woven into San Francisco's architectural history and ready for its next generation of stewardship.",
+  "tags": [
+   "central_heat",
+   "community_security_features",
+   "den_or_office",
+   "dining_room",
+   "dishwasher",
+   "family_room",
+   "fireplace",
+   "hardwood_floors",
+   "laundry_room",
+   "ocean_view",
+   "spa_or_hot_tub",
+   "view",
+   "washer_dryer",
+   "water_view",
+   "basement",
+   "garage_1_or_more",
+   "garage_2_or_more",
+   "two_or_more_stories",
+   "waterfront",
+   "high_ceiling",
+   "wine_cellar",
+   "elevator",
+   "views",
+   "walk_in_closet",
+   "office",
+   "den"
+  ],
+  "details": [
+   {
+    "category": "Appliances",
+    "text": [
+     "Trash Compactor",
+     "Dishwasher",
+     "Disposal",
+     "Double Oven",
+     "Gas Cooktop",
+     "Range Hood",
+     "Dryer",
+     "Washer",
+     "Laundry Features: In Basement, Inside Room, Upper Level"
+    ]
+   },
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 7",
+     "Primary Bedroom Features: Sitting Area,Walk-In Closet(s)"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Elevator",
+     "Formal Entry",
+     "Flooring: Carpet, Marble, Wood"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 7",
+     "Full Bathrooms: 6",
+     "1/2 Bathrooms: 1",
+     "Primary Bathroom Features: Double Vanity, Jetted Tub, Marble, Shower Stall(s), Sitting Area, Walk-In Closet(s), Window",
+     "Bathroom 1 Features: Marble, Tub w/Shower Over"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Butlers Pantry",
+     "Granite Counters",
+     "Kitchen Island",
+     "Island w/Sink",
+     "Dining Room Features: Dining/Family Combo",
+     "Dining Room Level: Main",
+     "Kitchen Features: Butlers Pantry,Granite Counters,Kitchen Island,Island w/Sink",
+     "Kitchen Level: Main"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Dining Room",
+     "Family Room",
+     "Kitchen",
+     "Laundry",
+     "Living Room",
+     "Office",
+     "Storage",
+     "Wine Cellar",
+     "Family Room Level: Main",
+     "Living Room Level: Main",
+     "Family Room Features: Deck Attached",
+     "Living Room Features: View",
+     "Basement Description: Finished"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Fireplace Features: Dining Room, Family Room, Living Room, Master Bedroom",
+     "Heating Features: Central, Zoned",
+     "Heating: Yes",
+     "Number of Fireplaces: 7"
+    ]
+   },
+   {
+    "category": "Pool and Spa",
+    "text": [
+     "Spa Features: Jetted Tub",
+     "Spa: Yes"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Covered Spaces: 2",
+     "Garage Spaces: 2",
+     "Open Parking Spaces: 4",
+     "Parking Features: Inside Entrance, Tandem, Uncovered Parking Spaces 2+, On Site (Single Family Only)",
+     "Parking Total: 6"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Size Acres: 0.1578",
+     "Lot Size Square Feet: 6875"
+    ]
+   },
+   {
+    "category": "Home Features",
+    "text": [
+     "View: Bay, Golden Gate Bridge, Marina, Panoramic, San Francisco",
+     "Security Features: Security System Owned"
+    ]
+   },
+   {
+    "category": "Homeowners Association",
+    "text": [
+     "Association: No",
+     "Calculated Total Monthly Association Fees: 0",
+     "Senior Community: No"
+    ]
+   },
+   {
+    "category": "Rental Info",
+    "text": [
+     "Existing Lease Type: Net",
+     "Leasable Area Units: Square Feet"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Source Listing Status: Active",
+     "County: San Francisco",
+     "Cross Street: Broderick",
+     "Disclaimer: Information is not verified or guaranteed and is subject to change. Offers of compensation are made exclusively to Participants of the MLS and their data-share partners where the subject listing is filed. Copyright (C)2026 SFAR MLS and Rapattoni Corp. All rights reserved.",
+     "List Price Low: 34950000",
+     "Source Property Type: Residential",
+     "Area: SF District 7",
+     "MLS Area Minor: Pacific Heights",
+     "Source Neighborhood: SF District 7",
+     "Parcel Number: 0959011",
+     "Property Subtype: Single Family Residence"
+    ]
+   },
+   {
+    "category": "Farm Info",
+    "text": [
+     "Irrigation Water Rights: No"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 9001",
+     "Year Built: 1908",
+     "Building Area Source: Graphic Artist",
+     "Building Area Total: 9001",
+     "Building Area Units: Square Feet",
+     "Entry Level: 0",
+     "Living Area Source: Graphic Artist",
+     "Living Area Units: Square Feet",
+     "Property Age: 118",
+     "Property Condition: Updated/Remodeled",
+     "Levels or Stories: 0",
+     "Elevation Units: Feet",
+     "Architectural Style: Traditional"
+    ]
+   },
+   {
+    "category": "Accessibility Features",
+    "text": [
+     "Accessibility  Features: Accessible Elevator Installed"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Sewer: Public Sewer",
+     "Water Source: Public"
+    ]
+   }
+  ],
+  "hoa_fee": 0,
+  "mortgage_monthly_payment": 233488,
+  "assigned_schools": [
+   {
+    "name": "Cobb (William L.) Elementary School",
+    "distance_in_miles": 0.4,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "rating": 3
+   },
+   {
+    "name": "Cow Hollow Kindergarten",
+    "distance_in_miles": 0.1,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Mary L. Booker Leadership Academy",
+    "distance_in_miles": 0.5,
+    "education_levels": [
+     "middle",
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": null
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-11-09",
+    "event_name": "Listed",
+    "price": 34950000,
+    "source_name": "SanFrancisco"
+   },
+   {
+    "date": "1989-06-30",
+    "event_name": "Sold",
+    "price": 3950000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "1979-01-04",
+    "event_name": "Sold",
+    "price": 525000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "1978-01-01",
+    "event_name": "Sold",
+    "price": 525000,
+    "source_name": "Public Record"
+   }
+  ],
+  "local_flood_score": 1,
+  "local_flood_severity": "minimal",
+  "local_fire_score": 1,
+  "local_fire_severity": "Minimal",
+  "local_heat_score": 2,
+  "local_heat_severity": "Minor",
+  "local_wind_score": 1,
+  "local_wind_severity": "Minimal",
+  "local_air_score": 8,
   "local_air_severity": "Severe",
   "estimates_current": [
    {
@@ -775,32 +823,22 @@
      "name": "Cotality™",
      "type": "corelogic"
     },
-    "estimate": 1700200,
-    "estimate_high": 2210300,
-    "estimate_low": 1190100,
+    "estimate": 15114300,
+    "estimate_high": 19648700,
+    "estimate_low": 10580000,
     "date": "2026-11-09"
-   },
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 2080000,
-    "estimate_high": 2308800,
-    "estimate_low": 1851200,
-    "date": "2026-12-04"
    },
    {
     "source": {
      "name": "Quantarium",
      "type": "quantarium"
     },
-    "estimate": 1652931,
-    "estimate_high": 2148810,
-    "estimate_low": 1157051,
-    "date": "2026-12-09"
+    "estimate": 16754850,
+    "estimate_high": 21781305,
+    "estimate_low": 11728395,
+    "date": "2026-11-04"
    }
   ],
-  "_search": "94121"
+  "_search": "94115"
  }
 ]

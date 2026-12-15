@@ -1,73 +1,190 @@
-[00:07:04] ie: today's game was made ahead, now promoted to latest
-[00:07:04] ie: tomorrow's game already made
-[00:07:04] ie: day after tomorrow's game already made
-[00:07:04] uk: today's game was made ahead, now promoted to latest
-[00:07:04] uk: tomorrow's game already made
-[00:07:04] started khadinakbar~rightmove-all-in-one-scraper run AQYVcKnxCwO3Phm0v
-[00:07:04] started khadinakbar~rightmove-all-in-one-scraper run woCk43YAI2lqtJN50
-[00:07:04] started khadinakbar~rightmove-all-in-one-scraper run nHNah3CIKcyfH3flM
-[00:07:04] started khadinakbar~rightmove-all-in-one-scraper run 7npskTJaKx0bFPRNq
-[00:07:04] started khadinakbar~rightmove-all-in-one-scraper run DyDu2RvdPkeOJtIn3
-[00:07:35] khadinakbar~rightmove-all-in-one-scraper run woCk43YAI2lqtJN50 finished: SUCCEEDED
-[00:07:45] khadinakbar~rightmove-all-in-one-scraper run nHNah3CIKcyfH3flM finished: SUCCEEDED
-[00:08:05] khadinakbar~rightmove-all-in-one-scraper run AQYVcKnxCwO3Phm0v finished: SUCCEEDED
-[00:08:16] khadinakbar~rightmove-all-in-one-scraper run 7npskTJaKx0bFPRNq finished: SUCCEEDED
-[00:08:36] khadinakbar~rightmove-all-in-one-scraper run DyDu2RvdPkeOJtIn3 finished: SUCCEEDED
-[00:08:36] uk: 50 rows from Apify
-[00:08:36] uk: 20 usable new listings added to pool
-[00:08:36] uk: what the 50 rows were {"new":20,"bad type apartment":13,"bad type flat":3,"already in pool":12,"bad type maisonette":1,"bad type block of apartments":1}
-[00:08:36] uk: house types in the pull {"terraced":8,"apartment":13,"flat":3,"semi-detached":4,"cottage":2,"detached":14,"barn conversion":1,"penthouse":2,"maisonette":1,"block of apartments":1,"end of terrace":1}
-[00:08:37] 90887718: area district from the map: Blackbird Leys
-[00:08:39] 96336003: area district from the map: Hollingdean
-[00:08:39] not the front of the house (0.10) https://media.rightmove.co.uk/property-photo/a0291835b/96313869/a0291835bcd4c55601e07ac260725f6c.jpeg
-[00:08:40] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/41947820c/96313869/41947820cdd94201adde3c5e9bc10e81.jpeg
-[00:08:40] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/1a75435d1/96313869/1a75435d12d71f5b301ae0185e91f71d.jpeg
-[00:08:40] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/1d0ec20a7/96313869/1d0ec20a7c5ec3e711291429c870e637.jpeg
-[00:08:40] not the front of the house (0.09) https://media.rightmove.co.uk/property-photo/b6bf6285d/96313869/b6bf6285d30e699c6118a3e717b10bc3.jpeg
-[00:08:41] not the front of the house (0.12) https://media.rightmove.co.uk/property-photo/dfdb5f0e2/96313869/dfdb5f0e23f39efeb8e2036310037197.jpeg
-[00:08:41] not the front of the house (0.14) https://media.rightmove.co.uk/property-photo/b7500a5f9/96313869/b7500a5f9fa7db5a54fd78caeb0fa806.jpeg
-[00:08:41] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/abc9b58f0/96313869/abc9b58f0752486fd13e70b35ca30fde.jpeg
-[00:08:41] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/dbd7b9fd0/96313869/dbd7b9fd0b0671146ed50a5030377c39.jpeg
-[00:08:42] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/62be675e7/96313869/62be675e7efbe6320267625c20484b15.jpeg
-[00:08:42] uk: no outside photo for 96313869 (Sunfields Place, London, SE3), skipped
-[00:08:42] not the front of the house (0.23) https://media.rightmove.co.uk/property-photo/bc36146a4/96466026/bc36146a452c96ffd9200bbe80d3ec36.jpeg
-[00:08:43] not the front of the house (0.18) https://media.rightmove.co.uk/property-photo/e14d827f6/96466026/e14d827f62b13f7c608ac72a6dd14413.jpeg
-[00:08:43] not the front of the house (0.20) https://media.rightmove.co.uk/property-photo/144e5c1a8/96466026/144e5c1a8be6a6f3f272296cf33c2caf.jpeg
-[00:08:43] not the front of the house (0.13) https://media.rightmove.co.uk/property-photo/c0b8d90dc/96466026/c0b8d90dc1ef30c3d34dacb83e1a8b2f.jpeg
-[00:08:43] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/6e6bf4636/96466026/6e6bf46368051ff940b91acc175abab8.jpeg
-[00:08:44] not the front of the house (0.13) https://media.rightmove.co.uk/property-photo/d9ec270c2/96466026/d9ec270c284295d2f8d537b0e4264198.jpeg
-[00:08:44] not the front of the house (0.17) https://media.rightmove.co.uk/property-photo/d79672504/96466026/d796725041eb2cfa20db814dd6cfda99.jpeg
-[00:08:44] not the front of the house (0.19) https://media.rightmove.co.uk/property-photo/de29a9e8d/96466026/de29a9e8d761c0e7df628ad6cb6ca339.jpeg
-[00:08:45] 96466026: area district from the map: Stockwell
-[00:08:46] not the front of the house (0.14) https://media.rightmove.co.uk/property-photo/333d5daeb/92568846/333d5daeb4e90898088bf00765c86e9f.jpeg
-[00:08:46] not the front of the house (0.13) https://media.rightmove.co.uk/property-photo/290fac5d7/92568846/290fac5d7fba6ace33ca395f66b19372.jpeg
-[00:08:46] 92568846: area district from the map: Leyton
-[00:08:46] uk: game No. 39 for 2026-12-17 written (made ahead), 261 left in pool
-[00:08:46]   Blackbird Leys, Oxford · 2 bed semi-detached house · 285000 · 
-[00:08:46]   Hollingdean, Brighton · 4 bed terraced house · 825000 · 
-[00:08:46]   Bugle, Cornwall · 3 bed terraced house · 195000 · 
-[00:08:46]   Stockwell, London · 4 bed terraced house · 975000 · 
-[00:08:46]   Grovesend, Swansea · 2 bed bungalow · 180000 · 
-[00:08:46]   Loverose Wy, Aberdeen · 4 bed detached house · 319995 · 
-[00:08:46]   Leyton, London · 3 bed terraced house · 675000 · 
-[00:08:46] ier: today's game was made ahead, now promoted to latest
-[00:08:46] ier: tomorrow's game already made
-[00:08:46] ier: day after tomorrow's game already made
-[00:08:46] ukr: today's game was made ahead, now promoted to latest
-[00:08:46] ukr: tomorrow's game already made
-[00:08:46] ukr: day after tomorrow's game already made
-[00:08:46] usc-nyc: today's game already exists, left unchanged
-[00:08:46] usc-nyc: tomorrow's game already made
-[00:08:46] usc-nyc: day after tomorrow's game already made
-[00:08:46] usc-sf: today's game already exists, left unchanged
-[00:08:46] usc-sf: tomorrow's game already made
-[00:08:46] usc-sf: day after tomorrow's game already made
-[00:08:46] usc-chicago: today's game already exists, left unchanged
-[00:08:46] usc-chicago: tomorrow's game already made
-[00:08:46] usc-chicago: day after tomorrow's game already made
-[00:08:46] usc-seattle: today's game already exists, left unchanged
-[00:08:46] usc-seattle: tomorrow's game already made
-[00:08:46] usc-seattle: day after tomorrow's game already made
-[00:08:46] usc-boston: today's game already exists, left unchanged
-[00:08:46] usc-boston: tomorrow's game already made
-[00:08:46] usc-boston: day after tomorrow's game already made
+[19:37:15] ie: today's game already exists, left unchanged
+[19:37:15] ie: tomorrow's game already made
+[19:37:15] ie: day after tomorrow's game already made
+[19:37:15] uk: today's game already exists, left unchanged
+[19:37:15] uk: tomorrow's game already made
+[19:37:15] uk: day after tomorrow's game already made
+[19:37:15] ier: today's game already exists, left unchanged
+[19:37:15] ier: tomorrow's game already made
+[19:37:15] ier: day after tomorrow's game already made
+[19:37:15] ukr: today's game already exists, left unchanged
+[19:37:15] ukr: tomorrow's game already made
+[19:37:15] ukr: day after tomorrow's game already made
+[19:37:15] usc-nyc: today's game was made ahead, now promoted to latest
+[19:37:15] usc-nyc: tomorrow's game already made
+[19:37:16] not the front of the house (0.38) http://ap.rdcpix.com/ea0c0e61d962510cfa9c7dff92c8bc8al-m3831985707s.jpg
+[19:37:16] not the front of the house (0.04) http://ap.rdcpix.com/ea0c0e61d962510cfa9c7dff92c8bc8al-m3279735707s.jpg
+[19:37:17] not the front of the house (0.09) http://ap.rdcpix.com/ea0c0e61d962510cfa9c7dff92c8bc8al-m4043254751s.jpg
+[19:37:17] not the front of the house (0.10) http://ap.rdcpix.com/ea0c0e61d962510cfa9c7dff92c8bc8al-m2718465669s.jpg
+[19:37:17] not the front of the house (0.08) http://ap.rdcpix.com/ea0c0e61d962510cfa9c7dff92c8bc8al-m419376531s.jpg
+[19:37:17] not the front of the house (0.06) http://ap.rdcpix.com/ea0c0e61d962510cfa9c7dff92c8bc8al-m2182733867s.jpg
+[19:37:17] not the front of the house (0.04) http://ap.rdcpix.com/ea0c0e61d962510cfa9c7dff92c8bc8al-m2627286623s.jpg
+[19:37:18] not the front of the house (0.14) http://ap.rdcpix.com/ea0c0e61d962510cfa9c7dff92c8bc8al-m3014427385s.jpg
+[19:37:18] not the front of the house (0.08) http://ap.rdcpix.com/ea0c0e61d962510cfa9c7dff92c8bc8al-m3023278362s.jpg
+[19:37:18] not the front of the house (0.08) http://ap.rdcpix.com/ea0c0e61d962510cfa9c7dff92c8bc8al-m3195763391s.jpg
+[19:37:18] usc-nyc: no outside photo for 3086505355 (1205 Beverley Rd, Brooklyn, NY), skipped
+[19:37:22] ::warning::usc-nyc 2026-12-17: verified mix short (0 unit galleries, 7 named neighborhoods, 2 property types); use only validated listings
+[19:37:22] usc-nyc: game No. 32 for 2026-12-17 written (made ahead), 46 left in pool
+[19:37:22]   Dyker Heights, Brooklyn, NY · 3 bed house · 1299000 · 
+[19:37:22]   Huguenot, Staten Island, NY · 3 bed townhouse · 629999 · 
+[19:37:22]   Great Kills, Staten Island, NY · 3 bed house · 735000 · 
+[19:37:22]   Sheepshead Bay, Brooklyn, NY · 3 bed house · 1550000 · 
+[19:37:22]   New Dorp Beach, Staten Island, NY · 2 bed house · 599000 · 
+[19:37:22]   Saint Albans, Queens, NY · 3 bed house · 915000 · 
+[19:37:22]   Sunnyside, Staten Island, NY · 3 bed house · 699000 · 
+[19:37:22] usc-sf: today's game was made ahead, now promoted to latest
+[19:37:22] usc-sf: tomorrow's game already made
+[19:37:22] started solidcode~realtorcom-scraper run 23Vzzn2kaYjVsnAa9
+[19:37:22] started solidcode~realtorcom-scraper run RenIqcnAdoFG3O8kh
+[19:37:22] started solidcode~realtorcom-scraper run oLGRTpWVv93j8Cj8b
+[19:38:23] solidcode~realtorcom-scraper run oLGRTpWVv93j8Cj8b finished: SUCCEEDED
+[19:39:03] solidcode~realtorcom-scraper run 23Vzzn2kaYjVsnAa9 finished: SUCCEEDED
+[19:39:03] solidcode~realtorcom-scraper run RenIqcnAdoFG3O8kh finished: SUCCEEDED
+[19:39:03] started solidcode~realtorcom-scraper run sPTGsGr5GgXtkghKt
+[19:40:04] solidcode~realtorcom-scraper run sPTGsGr5GgXtkghKt finished: SUCCEEDED
+[19:40:04] usc-sf: townhomes pull for 94124 gave 5 listings
+[19:40:04] started solidcode~realtorcom-scraper run e9jLtzajle3dg9IqV
+[19:40:54] solidcode~realtorcom-scraper run e9jLtzajle3dg9IqV finished: SUCCEEDED
+[19:40:55] usc-sf: condos pull for 94124 gave 5 listings
+[19:40:55] started solidcode~realtorcom-scraper run ajSAboUw0Snro80eW
+[19:41:55] solidcode~realtorcom-scraper run ajSAboUw0Snro80eW finished: SUCCEEDED
+[19:41:55] usc-sf: townhomes pull for 94132 gave 0 listings
+[19:41:55] started solidcode~realtorcom-scraper run bMqCs2qihTqXjB15C
+[19:42:46] solidcode~realtorcom-scraper run bMqCs2qihTqXjB15C finished: SUCCEEDED
+[19:42:46] usc-sf: condos pull for 94132 gave 2 listings
+[19:42:46] started solidcode~realtorcom-scraper run q4fpkkDLdFAGzZSo2
+[19:43:06] solidcode~realtorcom-scraper run q4fpkkDLdFAGzZSo2 finished: SUCCEEDED
+[19:43:06] usc-sf: townhomes pull for 94115 gave 0 listings
+[19:43:07] started solidcode~realtorcom-scraper run pflMpQN2h5sFVpT1n
+[19:43:57] solidcode~realtorcom-scraper run pflMpQN2h5sFVpT1n finished: SUCCEEDED
+[19:43:57] usc-sf: condos pull for 94115 gave 5 listings
+[19:43:57] usc-sf: 40 rows from Apify
+[19:43:57] usc-sf: 23 usable new listings added to pool
+[19:43:57] usc-sf: what the 40 rows were {"over max price":2,"already used":13,"new":23,"other unusable":1,"no photos":1}
+[19:43:57] usc-sf: house types in the pull {"single family":23,"townhomes":5,"condos":12}
+[19:43:59] not the front of the house (0.33) http://ap.rdcpix.com/5fe31f5d40d2d013ff47b549ff6a636cl-m1634634361s.jpg
+[19:43:59] not the front of the house (0.08) http://ap.rdcpix.com/5fe31f5d40d2d013ff47b549ff6a636cl-m243661318s.jpg
+[19:44:00] not the front of the house (0.08) http://ap.rdcpix.com/5fe31f5d40d2d013ff47b549ff6a636cl-m2615268420s.jpg
+[19:44:00] not the front of the house (0.22) http://ap.rdcpix.com/5fe31f5d40d2d013ff47b549ff6a636cl-m1810482356s.jpg
+[19:44:01] not the front of the house (0.40) http://ap.rdcpix.com/5fe31f5d40d2d013ff47b549ff6a636cl-m2345933517s.jpg
+[19:44:01] not the front of the house (0.14) http://ap.rdcpix.com/5fe31f5d40d2d013ff47b549ff6a636cl-m2164845920s.jpg
+[19:44:01] not the front of the house (0.08) http://ap.rdcpix.com/5fe31f5d40d2d013ff47b549ff6a636cl-m953029459s.jpg
+[19:44:02] not the front of the house (0.18) http://ap.rdcpix.com/5fe31f5d40d2d013ff47b549ff6a636cl-m1447278368s.jpg
+[19:44:02] not the front of the house (0.04) http://ap.rdcpix.com/5fe31f5d40d2d013ff47b549ff6a636cl-m3299500655s.jpg
+[19:44:03] not the front of the house (0.11) http://ap.rdcpix.com/5fe31f5d40d2d013ff47b549ff6a636cl-m4139745657s.jpg
+[19:44:03] usc-sf: no outside photo for 1917207295 (1344 Eddy St, San Francisco, CA), skipped
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3643100977od-w1024_h768.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3643100977rd-w1024_h768.jpg
+[19:44:03] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3643100977s.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2072835093od-w1024_h768.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2072835093rd-w1024_h768.jpg
+[19:44:03] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2072835093s.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m48278931od-w1024_h768.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m48278931rd-w1024_h768.jpg
+[19:44:03] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m48278931s.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m1024464696od-w1024_h768.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m1024464696rd-w1024_h768.jpg
+[19:44:03] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m1024464696s.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m875262872od-w1024_h768.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m875262872rd-w1024_h768.jpg
+[19:44:03] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m875262872s.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3675975604od-w1024_h768.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3675975604rd-w1024_h768.jpg
+[19:44:03] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m3675975604s.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2546142717od-w1024_h768.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2546142717rd-w1024_h768.jpg
+[19:44:03] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2546142717s.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2238918952od-w1024_h768.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2238918952rd-w1024_h768.jpg
+[19:44:03] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2238918952s.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m249506239od-w1024_h768.jpg
+[19:44:03] image too small (576px) https://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m249506239rd-w1024_h768.jpg
+[19:44:03] image too small (120px) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m249506239s.jpg
+[19:44:03] not the front of the house (0.03) http://ap.rdcpix.com/4f39f2800aeeadcab0ee36210ecdb0a6l-m2136160651s.jpg
+[19:44:03] usc-sf: no outside photo for 2176347600 (459 Flood Ave, San Francisco, CA), skipped
+[19:44:04] not the front of the house (0.09) http://ap.rdcpix.com/b7c364571544026788f63239b7da0151l-m2628284525s.jpg
+[19:44:04] not the front of the house (0.27) http://ap.rdcpix.com/b7c364571544026788f63239b7da0151l-m2503779742s.jpg
+[19:44:05] not the front of the house (0.21) http://ap.rdcpix.com/b7c364571544026788f63239b7da0151l-m3590276601s.jpg
+[19:44:05] not the front of the house (0.04) http://ap.rdcpix.com/b7c364571544026788f63239b7da0151l-m1438043575s.jpg
+[19:44:06] not the front of the house (0.08) http://ap.rdcpix.com/2e2a64f2a3dcab7c71cc6421077c96f8l-m1789150007s.jpg
+[19:44:07] not the front of the house (0.16) http://ap.rdcpix.com/2e2a64f2a3dcab7c71cc6421077c96f8l-m1168018827s.jpg
+[19:44:07] not the front of the house (0.07) http://ap.rdcpix.com/2e2a64f2a3dcab7c71cc6421077c96f8l-m2561621023s.jpg
+[19:44:07] not the front of the house (0.11) http://ap.rdcpix.com/2e2a64f2a3dcab7c71cc6421077c96f8l-m3078387011s.jpg
+[19:44:08] not the front of the house (0.07) http://ap.rdcpix.com/2e2a64f2a3dcab7c71cc6421077c96f8l-m3252646338s.jpg
+[19:44:08] not the front of the house (0.20) http://ap.rdcpix.com/2e2a64f2a3dcab7c71cc6421077c96f8l-m3071092910s.jpg
+[19:44:09] not the front of the house (0.05) http://ap.rdcpix.com/2e2a64f2a3dcab7c71cc6421077c96f8l-m828438593s.jpg
+[19:44:09] not the front of the house (0.08) http://ap.rdcpix.com/2e2a64f2a3dcab7c71cc6421077c96f8l-m3808993004s.jpg
+[19:44:10] not the front of the house (0.05) http://ap.rdcpix.com/2e2a64f2a3dcab7c71cc6421077c96f8l-m1767229970s.jpg
+[19:44:10] not the front of the house (0.08) http://ap.rdcpix.com/2e2a64f2a3dcab7c71cc6421077c96f8l-m3273968570s.jpg
+[19:44:10] usc-sf: no outside photo for 9101658432 (831 Broderick St Apt 4, San Francisco, CA), skipped
+[19:44:10] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m2863779008od-w1024_h768.jpg
+[19:44:10] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m2863779008rd-w1024_h768.jpg
+[19:44:10] image too small (120px) http://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m2863779008s.jpg
+[19:44:11] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m414087837od-w1024_h768.jpg
+[19:44:11] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m414087837rd-w1024_h768.jpg
+[19:44:11] image too small (120px) http://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m414087837s.jpg
+[19:44:11] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m1486386800od-w1024_h768.jpg
+[19:44:11] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m1486386800rd-w1024_h768.jpg
+[19:44:11] image too small (120px) http://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m1486386800s.jpg
+[19:44:12] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m1092837650od-w1024_h768.jpg
+[19:44:12] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m1092837650rd-w1024_h768.jpg
+[19:44:12] image too small (120px) http://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m1092837650s.jpg
+[19:44:12] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m201593577od-w1024_h768.jpg
+[19:44:12] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m201593577rd-w1024_h768.jpg
+[19:44:12] image too small (120px) http://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m201593577s.jpg
+[19:44:13] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m2210224309od-w1024_h768.jpg
+[19:44:13] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m2210224309rd-w1024_h768.jpg
+[19:44:13] image too small (120px) http://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m2210224309s.jpg
+[19:44:13] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m183842044od-w1024_h768.jpg
+[19:44:13] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m183842044rd-w1024_h768.jpg
+[19:44:13] image too small (120px) http://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m183842044s.jpg
+[19:44:14] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m3488564142od-w1024_h768.jpg
+[19:44:14] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m3488564142rd-w1024_h768.jpg
+[19:44:14] image too small (120px) http://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m3488564142s.jpg
+[19:44:14] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m1427334670od-w1024_h768.jpg
+[19:44:14] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m1427334670rd-w1024_h768.jpg
+[19:44:15] image too small (120px) http://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m1427334670s.jpg
+[19:44:15] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m3106153459od-w1024_h768.jpg
+[19:44:15] image too small (576px) https://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m3106153459rd-w1024_h768.jpg
+[19:44:15] image too small (120px) http://ap.rdcpix.com/da6ee3855347c7cb03d6d01977fdee44l-m3106153459s.jpg
+[19:44:15] usc-sf: no outside photo for 2521619705 (1310 Bowdoin St, San Francisco, CA), skipped
+[19:44:16] not the front of the house (0.12) http://ap.rdcpix.com/05dc28ee845a0f01f583d9f1d29277e1l-m3568745085s.jpg
+[19:44:18] ::warning::usc-sf 2026-12-17: verified mix short (0 unit galleries, 3 named neighborhoods, 2 property types); use only validated listings
+[19:44:18] usc-sf: game No. 32 for 2026-12-17 written (made ahead), 46 left in pool
+[19:44:18]   San Francisco, CA · 4 bed townhouse · 475000 · 
+[19:44:18]   San Francisco, CA · 3 bed house · 1495000 · 
+[19:44:18]   Silver Terrace, San Francisco, CA · 3 bed house · 1149000 · 
+[19:44:18]   Lower Pacific Heights, San Francisco, CA · 4 bed house · 4980000 · 
+[19:44:18]   Bayview, San Francisco, CA · 3 bed house · 888988 · 
+[19:44:18]   San Francisco, CA · 3 bed house · 699000 · 
+[19:44:18]   San Francisco, CA · 3 bed house · 1280000 · 
+[19:44:18] usc-chicago: today's game was made ahead, now promoted to latest
+[19:44:18] usc-chicago: tomorrow's game already made
+[19:44:18] image too small (549px) https://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m827479042od-w1024_h768.jpg
+[19:44:18] image too small (549px) https://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m827479042rd-w1024_h768.jpg
+[19:44:18] image too small (120px) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m827479042s.jpg
+[19:44:19] not the front of the house (0.10) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m4077923381s.jpg
+[19:44:19] not the front of the house (0.07) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2553123277s.jpg
+[19:44:19] not the front of the house (0.17) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m350537851s.jpg
+[19:44:19] not the front of the house (0.07) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m854494398s.jpg
+[19:44:19] not the front of the house (0.07) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m396096112s.jpg
+[19:44:19] not the front of the house (0.09) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m934807252s.jpg
+[19:44:20] not the front of the house (0.22) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2091604411s.jpg
+[19:44:20] not the front of the house (0.12) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m2950195213s.jpg
+[19:44:20] not the front of the house (0.13) http://ap.rdcpix.com/f6840a69a2d57de16febc83f232ec0a7l-m3928795015s.jpg
+[19:44:20] usc-chicago: no outside photo for 7011276481 (5555 N Sheridan Rd Apt 515, Chicago, IL), skipped
+[19:44:23] ::warning::usc-chicago 2026-12-17: verified mix short (0 unit galleries, 1 named neighborhoods, 1 property types); use only validated listings
+[19:44:23] usc-chicago: game No. 32 for 2026-12-17 written (made ahead), 26 left in pool
+[19:44:23]   Portage Park, Chicago, IL · 3 bed house · 850000 · 
+[19:44:23]   Chicago, IL · 2 bed house · 749900 · 
+[19:44:23]   Chicago, IL · 3 bed house · 350000 · 
+[19:44:23]   Chicago, IL · 3 bed house · 375000 · 
+[19:44:23]   Chicago, IL · 3 bed house · 399700 · 
+[19:44:23]   Chicago, IL · 3 bed house · 650000 · 
+[19:44:23]   Chicago, IL · 5 bed house · 999999 · 
+[19:44:23] usc-seattle: today's game was made ahead, now promoted to latest
+[19:44:23] usc-seattle: tomorrow's game already made
+[19:44:23] usc-seattle: day after tomorrow's game already made
+[19:44:23] usc-boston: today's game was made ahead, now promoted to latest
+[19:44:23] usc-boston: tomorrow's game already made
+[19:44:23] usc-boston: day after tomorrow's game already made
