@@ -1,0 +1,18 @@
+name: Validate houses
+# Runs on every push and pull request that touches game data or the game page.
+# A red cross here means a game file is malformed and could freeze the game for players.
+on:
+  push:
+    paths: ["site/houses/**", "site/img/**", "site/index.html", "scripts/validate-houses.mjs"]
+  pull_request:
+    paths: ["site/houses/**", "site/img/**", "site/index.html", "scripts/validate-houses.mjs"]
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/validate-houses.mjs

@@ -116,6 +116,8 @@ jobs:
             fi
           done
           [ ! -f /tmp/blocked ] || exit 1
+      - name: "Check: every game file is well-formed (blocks a bad file going live)"
+        run: node scripts/validate-houses.mjs
       - name: Save
         if: always()
         run: |
