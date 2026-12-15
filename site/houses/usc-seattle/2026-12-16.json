@@ -1,160 +1,205 @@
 {
- "country": "usc-seattle",
- "date": "2026-12-16",
- "day": 31,
- "v": 3,
- "houses": [
-  {
-   "id": "9098053321",
-   "img": "img/usc-seattle/2026-12-16-9098053321.jpg",
-   "propertyType": "house",
-   "title": "5 bed house",
-   "area": "Seattle, WA",
-   "facts": [
-    "4,356 sq ft",
-    "5 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 2465000,
-   "mat": "sidingWhite",
-   "door": "#EFEDE6",
-   "blurb": "Rich in historic charm and architectural character, the home surprises at every turn.",
-   "tr": "",
-   "src": "Realogics Sotheby's International Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2117-N-36th-St_Seattle_WA_98103_M90980-53321"
-  },
-  {
-   "id": "1953021518",
-   "img": "img/usc-seattle/2026-12-16-1953021518.jpg",
-   "propertyType": "house",
-   "neighborhood": "Beacon Hill",
-   "title": "2 bed house",
-   "area": "Beacon Hill, Seattle, WA",
-   "facts": [
-    "990 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 574900,
-   "mat": "sidingBlue",
-   "door": "#0B2A4A",
-   "blurb": "Detached garage has been converted to studio with one full bath, Representatives have no knowledge of permits for studio, conversion could be…",
-   "tr": "",
-   "src": "Triwood Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/9201-36th-Ave-S_Seattle_WA_98118_M19530-21518"
-  },
-  {
-   "id": "9654384977",
-   "img": "img/usc-seattle/2026-12-16-9654384977.jpg",
-   "propertyType": "townhouse",
-   "title": "3 bed townhouse",
-   "area": "Seattle, WA",
-   "facts": [
-    "1,559 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 849900,
-   "mat": "sidingSage",
-   "door": "#EFEDE6",
-   "blurb": "Come home to a brand new, gated, boutique community by esteemed local developer Bungalow Builders, where Built Green efficiency meets quality…",
-   "tr": "",
-   "src": "RE MAX Metro Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4326-Woodlawn-Ave-N-B_Seattle_WA_98103_M96543-84977"
-  },
-  {
-   "id": "1557531917",
-   "img": "img/usc-seattle/2026-12-16-1557531917.jpg",
-   "propertyType": "house",
-   "neighborhood": "North Beacon Hill",
-   "title": "3 bed house",
-   "area": "North Beacon Hill, Seattle, WA",
-   "facts": [
-    "1,460 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 645950,
-   "mat": "sidingYellow",
-   "door": "#1F2A2E",
-   "blurb": "A rare opportunity to own a fully detached townhome in the heart of North Beacon Hill, just blocks from the Judkins Park light rail station.",
-   "tr": "",
-   "src": "Coldwell Banker Bain of Capitol Hill",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1761-20th-Ave-S_Seattle_WA_98144_M15575-31917"
-  },
-  {
-   "id": "1173015779",
-   "img": "img/usc-seattle/2026-12-16-1173015779.jpg",
-   "propertyType": "house",
-   "neighborhood": "South Beacon Hill",
-   "title": "4 bed house",
-   "area": "South Beacon Hill, Seattle, WA",
-   "facts": [
-    "2,400 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 850000,
-   "mat": "sidingGray",
-   "door": "#D4A017",
-   "blurb": "Enjoy peace of mind with a brand-new roof and thoughtfully refreshed spaces designed for modern living.",
-   "tr": "",
-   "src": "John L. Scott - Renton",
-   "url": "https://www.realtor.com/realestateandhomes-detail/7301-32nd-Ave-S_Seattle_WA_98118_M11730-15779"
-  },
-  {
-   "id": "1301763130",
-   "img": "img/usc-seattle/2026-12-16-1301763130.jpg",
-   "propertyType": "house",
-   "neighborhood": "Queen Anne",
-   "title": "3 bed house",
-   "area": "Queen Anne, Seattle, WA",
-   "facts": [
-    "2,080 sq ft",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 895000,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "This well-maintained, west slope, craftsman home is move-in ready with room to grow with high ceilings in the basement!",
-   "tr": "",
-   "src": "Compass - Seattle WA",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1916-11th-Ave-W_Seattle_WA_98119_M13017-63130"
-  },
-  {
-   "id": "9234245776",
-   "img": "img/usc-seattle/2026-12-16-9234245776.jpg",
-   "propertyType": "townhouse",
-   "neighborhood": "Wallingford",
-   "title": "2 bed townhouse",
-   "area": "Wallingford, Seattle, WA",
-   "facts": [
-    "1,033 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 675000,
-   "mat": "sidingBlue",
-   "door": "#B03A2E",
-   "blurb": "The kitchen anchors the open living area with quartz countertops, a generous peninsula eating bar, under-cabinet lighting, and premium SS appliances.",
-   "tr": "",
-   "src": "Real Property Associates",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4701G-Wallingford-Ave-N_Seattle_WA_98103_M92342-45776"
-  }
- ]
+  "country": "usc-seattle",
+  "date": "2026-12-16",
+  "day": 31,
+  "v": 3,
+  "houses": [
+    {
+      "id": "sea-cp-1rlpbp",
+      "img": "img/usc-seattle/2026-12-16-sea-cp-1rlpbp-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-16-sea-cp-1rlpbp-1.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-1rlpbp-2.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-1rlpbp-3.jpg"
+      ],
+      "title": "2 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "West Queen Anne",
+      "area": "West Queen Anne, Seattle, WA",
+      "facts": [
+        "1,113 sq ft",
+        "2 bed",
+        "2.25 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 848000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "polished concrete floors on the main level",
+      "tr": "Polished concrete downstairs. Now when you spill coffee, you only have to mourn the coffee.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/1619-3rd-Ave-W-Seattle-WA-98119/1RLPBP_pid/"
+    },
+    {
+      "id": "sea-cp-1s42hf",
+      "img": "img/usc-seattle/2026-12-16-sea-cp-1s42hf-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-16-sea-cp-1s42hf-1.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-1s42hf-2.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-1s42hf-3.jpg"
+      ],
+      "title": "2 bed house",
+      "propertyType": "house",
+      "neighborhood": "Leschi",
+      "area": "Leschi, Seattle, WA",
+      "facts": [
+        "1,094 sq ft",
+        "2 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 697000,
+      "mat": "sidingBlue",
+      "door": "#6E3434",
+      "blurb": "Two bedrooms each with their own bathroom",
+      "tr": "Two bedrooms, two bathrooms. Go ahead and invite the friend who takes twenty minutes to get ready.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/908-29th-Ave-S-Seattle-WA-98144/1S42HF_pid/"
+    },
+    {
+      "id": "sea-cp-1slc5r",
+      "img": "img/usc-seattle/2026-12-16-sea-cp-1slc5r-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-16-sea-cp-1slc5r-1.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-1slc5r-2.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-1slc5r-3.jpg"
+      ],
+      "title": "2 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "First Hill",
+      "area": "First Hill, Seattle, WA",
+      "facts": [
+        "1,265 sq ft",
+        "2 bed",
+        "1.75 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 650000,
+      "mat": "sidingSage",
+      "door": "#34576A",
+      "blurb": "a soaking tub and separate walk-in shower",
+      "tr": "There’s a walk-in shower for weekdays and a soaking tub for canceling your evening plans.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/1301-Spring-St-Unit-5A-Seattle-WA-98104/1SLC5R_pid/"
+    },
+    {
+      "id": "sea-cp-1rul3e",
+      "img": "img/usc-seattle/2026-12-16-sea-cp-1rul3e-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-16-sea-cp-1rul3e-1.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-1rul3e-2.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-1rul3e-3.jpg"
+      ],
+      "title": "4 bed house",
+      "propertyType": "house",
+      "neighborhood": "Southeast Magnolia",
+      "area": "Southeast Magnolia, Seattle, WA",
+      "facts": [
+        "3,480 sq ft",
+        "4 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1567000,
+      "mat": "sidingYellow",
+      "door": "#335746",
+      "blurb": "a sun-filled loft that doubles as a playroom or fitness space",
+      "tr": "The loft can handle a playroom or a home gym. Either way, the rest of the house gets a break from things you can trip over.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/2568-28th-Ave-W-Seattle-WA-98199/1RUL3E_pid/"
+    },
+    {
+      "id": "sea-cp-2eykgs",
+      "img": "img/usc-seattle/2026-12-16-sea-cp-2eykgs-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-16-sea-cp-2eykgs-1.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-2eykgs-2.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-2eykgs-3.jpg"
+      ],
+      "title": "2 bed floating home",
+      "propertyType": "house",
+      "neighborhood": "Portage Bay",
+      "area": "Portage Bay, Seattle, WA",
+      "facts": [
+        "780 sq ft",
+        "2 bed",
+        "0.75 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 695000,
+      "mat": "sidingGray",
+      "door": "#2F4F4F",
+      "blurb": "a 51' slip on a co-op dock",
+      "tr": "The dock is shared. Your version of the neighbor waving from their driveway is somebody paddling past in a kayak.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/2818-Boyer-Ave-E-Unit-8-Seattle-WA-98102/2EYKGS_pid/"
+    },
+    {
+      "id": "sea-cp-1t3bct",
+      "img": "img/usc-seattle/2026-12-16-sea-cp-1t3bct-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-16-sea-cp-1t3bct-1.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-1t3bct-2.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-1t3bct-3.jpg"
+      ],
+      "title": "3 bed house",
+      "propertyType": "house",
+      "neighborhood": "Fremont",
+      "area": "Fremont, Seattle, WA",
+      "facts": [
+        "1,725 sq ft",
+        "3 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1004950,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "oversized doors & fresh interior paint",
+      "tr": "The doors are oversized. You can own a real couch without first learning the geometry of the hallway.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/3812-Whitman-Ave-N-Seattle-WA-98103/1T3BCT_pid/"
+    },
+    {
+      "id": "sea-cp-2kup5z",
+      "img": "img/usc-seattle/2026-12-16-sea-cp-2kup5z-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-16-sea-cp-2kup5z-1.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-2kup5z-2.jpg",
+        "img/usc-seattle/2026-12-16-sea-cp-2kup5z-3.jpg"
+      ],
+      "title": "2 bed condo cottage",
+      "propertyType": "condo",
+      "neighborhood": "Madison Valley",
+      "area": "Madison Valley, Seattle, WA",
+      "facts": [
+        "1,132 sq ft",
+        "2 bed",
+        "2.25 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 759000,
+      "mat": "sidingBlue",
+      "door": "#85392B",
+      "blurb": "Both bedrooms are en-suite",
+      "tr": "Both bedrooms have their own bathroom. A roommate agreement just lost its longest section.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/1709-B-Martin-Luther-King-Jr-Way-Seattle-WA-98122/2KUP5Z_pid/"
+    }
+  ],
+  "editorialRelease": "reviewed-us-city-v1"
 }
