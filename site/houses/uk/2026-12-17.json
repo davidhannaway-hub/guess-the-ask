@@ -1,146 +1,197 @@
 {
- "country": "uk",
- "date": "2026-12-17",
- "day": 39,
- "v": 3,
- "houses": [
-  {
-   "id": "90887718",
-   "img": "img/uk/2026-12-17-90887718.jpg",
-   "title": "2 bed semi-detached house",
-   "area": "Blackbird Leys, Oxford",
-   "facts": [
-    "570 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 285000,
-   "mat": "red",
-   "door": "#1B3A5C",
-   "blurb": "Boasting an open-plan living space, private garden, and excellent access to local schools and the Oxford Science Park.",
-   "tr": "",
-   "src": "Chancellors, East Oxford",
-   "url": "https://www.rightmove.co.uk/properties/90887718"
-  },
-  {
-   "id": "96336003",
-   "img": "img/uk/2026-12-17-96336003.jpg",
-   "title": "4 bed terraced house",
-   "area": "Hollingdean, Brighton",
-   "facts": [
-    "1,335 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 825000,
-   "mat": "newred",
-   "door": "#1B3A5C",
-   "blurb": "A Stunning & Beautifully Presented 4 bedroom, 2 bathroom Victorian Terraced House.",
-   "tr": "",
-   "src": "David & Co, Brighton",
-   "url": "https://www.rightmove.co.uk/properties/96336003"
-  },
-  {
-   "id": "96397566",
-   "img": "img/uk/2026-12-17-96397566.jpg",
-   "title": "3 bed terraced house",
-   "area": "Bugle, Cornwall",
-   "facts": [
-    "853 sq ft",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 195000,
-   "mat": "mixed",
-   "door": "#1B3A5C",
-   "blurb": "A three bedroom home with a garage, its own driveway and a private, low maintenance garden that offers no onward chain.",
-   "tr": "",
-   "src": "Karen Trace & Partners, Powered by eXp UK, Covering Mid Cornwall",
-   "url": "https://www.rightmove.co.uk/properties/96397566"
-  },
-  {
-   "id": "96466026",
-   "img": "img/uk/2026-12-17-96466026.jpg",
-   "title": "4 bed terraced house",
-   "area": "Stockwell, London",
-   "facts": [
-    "1,877 sq ft",
-    "4 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 975000,
-   "mat": "red",
-   "door": "#EFEDE6",
-   "blurb": "of internal accommodation, a private west-facing garden and excellent potential to create an exceptional family home.",
-   "tr": "",
-   "src": "LUGUS HOMES, London",
-   "url": "https://www.rightmove.co.uk/properties/96466026"
-  },
-  {
-   "id": "96323571",
-   "img": "img/uk/2026-12-17-96323571.jpg",
-   "title": "2 bed bungalow",
-   "area": "Grovesend, Swansea",
-   "facts": [
-    "1,098 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 180000,
-   "mat": "cream",
-   "door": "#4A2C5A",
-   "blurb": "Requiring modernisation throughout, the property offers excellent potential for a purchaser to create a superb home tailored to their own tastes…",
-   "tr": "",
-   "src": "John Francis, Gorseinon",
-   "url": "https://www.rightmove.co.uk/properties/96323571"
-  },
-  {
-   "id": "96155589",
-   "img": "img/uk/2026-12-17-96155589.jpg",
-   "title": "4 bed detached house",
-   "area": "Loverose Wy, Aberdeen",
-   "facts": [
-    "1,298 sq ft",
-    "4 bed"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 319995,
-   "mat": "white",
-   "door": "#1F2A2E",
-   "blurb": "The open plan kitchen/dining room is ideal for modern living, while the separate lounge offers a cosy retreat.",
-   "tr": "",
-   "src": "Persimmon Homes North Scotland",
-   "url": "https://www.rightmove.co.uk/properties/96155589"
-  },
-  {
-   "id": "92568846",
-   "img": "img/uk/2026-12-17-92568846.jpg",
-   "title": "3 bed terraced house",
-   "area": "Leyton, London",
-   "facts": [
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 675000,
-   "mat": "newred",
-   "door": "#B03A2E",
-   "blurb": "The Grade II-listed library has undergone an award-winning extension incorporating a café and adaptable community space, creating an attractive…",
-   "tr": "",
-   "src": "Yopa, East Anglia & London",
-   "url": "https://www.rightmove.co.uk/properties/92568846"
-  }
- ]
+  "country": "uk",
+  "date": "2026-12-17",
+  "day": 39,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-44b46bc488752c13",
+      "img": "img/uk/2026-12-17-direct-44b46bc488752c13-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-17-direct-44b46bc488752c13-gallery-1.jpg",
+        "img/uk/2026-12-17-direct-44b46bc488752c13-gallery-2.jpg",
+        "img/uk/2026-12-17-direct-44b46bc488752c13-gallery-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Cheltenham, Gloucestershire",
+      "propertyType": "house",
+      "facts": [
+        "3 bed",
+        "2 receptions",
+        "741 sq ft"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 260000,
+      "blurb": "Two Single Garages and Parking",
+      "tr": "Two single garages. One for the car, one for everything you said you’d take to the tip.",
+      "src": "Hunters, Cheltenham",
+      "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-broad-oak-way-cheltenham-gloucestershire-gl51/35105780/",
+      "copyStyle": "bespoke-v1",
+      "mat": "red",
+      "door": "#1B3A5C"
+    },
+    {
+      "id": "direct-0130d9c17090a739",
+      "img": "img/uk/2026-12-17-direct-0130d9c17090a739-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-17-direct-0130d9c17090a739-gallery-1.jpg",
+        "img/uk/2026-12-17-direct-0130d9c17090a739-gallery-2.jpg",
+        "img/uk/2026-12-17-direct-0130d9c17090a739-gallery-3.jpg"
+      ],
+      "title": "3 bed apartment",
+      "area": "Harrow on the Hill, London",
+      "propertyType": "apartment",
+      "facts": [
+        "3 beds",
+        "3 en-suites",
+        "1,300 sq ft"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 700000,
+      "mat": "newred",
+      "door": "#1B3A5C",
+      "blurb": "three luxurious en-suite bedrooms",
+      "tr": "Three bedrooms, three en-suites. No more toothbrush summit in the hallway.",
+      "src": "Winkworth, Harrow",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/west-hill-harrow-ha2/HRR260252",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-f2e08a2ebe593dd7",
+      "img": "img/uk/2026-12-17-direct-f2e08a2ebe593dd7-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-17-direct-f2e08a2ebe593dd7-gallery-1.jpg",
+        "img/uk/2026-12-17-direct-f2e08a2ebe593dd7-gallery-2.jpg",
+        "img/uk/2026-12-17-direct-f2e08a2ebe593dd7-gallery-3.jpg"
+      ],
+      "title": "3 bed penthouse apartment",
+      "area": "The Cocoa Works, York",
+      "propertyType": "apartment",
+      "facts": [
+        "3 bed",
+        "1,114 sq ft",
+        "Private roof terrace"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 600000,
+      "blurb": "Concierge Service & Lift Access",
+      "tr": "A concierge and a lift. Even forgetting your keys feels a bit more upmarket.",
+      "src": "Hunters, York",
+      "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-flat-in-the-cocoa-works-haxby-road-york-yo31/34741969/",
+      "copyStyle": "bespoke-v1",
+      "mat": "mixed",
+      "door": "#1B3A5C"
+    },
+    {
+      "id": "direct-3d88a8a31e5e1179",
+      "img": "img/uk/2026-12-17-direct-3d88a8a31e5e1179-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-17-direct-3d88a8a31e5e1179-gallery-1.jpg",
+        "img/uk/2026-12-17-direct-3d88a8a31e5e1179-gallery-2.jpg",
+        "img/uk/2026-12-17-direct-3d88a8a31e5e1179-gallery-3.jpg"
+      ],
+      "title": "2 bed cottage with attic room",
+      "area": "Houndslow, Scottish Borders",
+      "propertyType": "house",
+      "facts": [
+        "2 double bedrooms",
+        "Attic room",
+        "Integral garage"
+      ],
+      "ber": "E",
+      "el": "EPC",
+      "ask": 160000,
+      "mat": "red",
+      "door": "#EFEDE6",
+      "blurb": "an additional attic room, identified on the floor plan as a reduced bedroom",
+      "tr": "The attic can be an office or somewhere for guests. Either way, anyone tall will remember to duck.",
+      "src": "Ralph Sayer",
+      "url": "https://ralphsayer.com/property/sunshine-cottage-houndslow-gordon-td3-6lx-287003",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-4553e0144f5f7a45",
+      "img": "img/uk/2026-12-17-direct-4553e0144f5f7a45-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-17-direct-4553e0144f5f7a45-gallery-1.jpg",
+        "img/uk/2026-12-17-direct-4553e0144f5f7a45-gallery-2.jpg",
+        "img/uk/2026-12-17-direct-4553e0144f5f7a45-gallery-3.jpg"
+      ],
+      "title": "4 bed detached house",
+      "area": "Olveston, South Gloucestershire",
+      "propertyType": "house",
+      "facts": [
+        "4 bed",
+        "4 baths",
+        "Study"
+      ],
+      "ber": "B",
+      "el": "EPC",
+      "ask": 1100000,
+      "blurb": "Spacious Lounge With Hard Wood Floors And Wood-Burning Stove",
+      "tr": "There’s a wood-burner in the lounge. Putting the kettle on is apparently too low-effort a way to warm up.",
+      "src": "Milburys",
+      "url": "https://www.milburys.co.uk/property-details/31310483/south-gloucestershire/olveston/olveston",
+      "copyStyle": "bespoke-v1",
+      "mat": "cream",
+      "door": "#4A2C5A"
+    },
+    {
+      "id": "direct-1fce353a81fd7a7c",
+      "img": "img/uk/2026-12-17-direct-1fce353a81fd7a7c-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-17-direct-1fce353a81fd7a7c-gallery-1.jpg",
+        "img/uk/2026-12-17-direct-1fce353a81fd7a7c-gallery-2.jpg",
+        "img/uk/2026-12-17-direct-1fce353a81fd7a7c-gallery-3.jpg"
+      ],
+      "title": "3 bed terraced house",
+      "area": "Shooters Hill, London",
+      "propertyType": "house",
+      "facts": [
+        "3 beds",
+        "2 receptions",
+        "50 ft garden"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 550000,
+      "mat": "white",
+      "door": "#1F2A2E",
+      "blurb": "Recently paved, the garden provides a low-maintenance outdoor setting",
+      "tr": "Fifty feet of garden and not a blade to mow. The lawnmower can go straight on Gumtree.",
+      "src": "Winkworth, Blackheath",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/donaldson-road-shooters-hill-london-se18/BLA260628",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-86c82c6ba3e04659",
+      "img": "img/uk/2026-12-17-direct-86c82c6ba3e04659-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-17-direct-86c82c6ba3e04659-gallery-1.jpg",
+        "img/uk/2026-12-17-direct-86c82c6ba3e04659-gallery-2.jpg",
+        "img/uk/2026-12-17-direct-86c82c6ba3e04659-gallery-3.jpg"
+      ],
+      "title": "5 bed detached house",
+      "area": "Bedwas, Caerphilly",
+      "propertyType": "house",
+      "facts": [
+        "5 bed",
+        "3 en suites",
+        "4 stables"
+      ],
+      "ber": "D",
+      "el": "EPC",
+      "ask": 1100000,
+      "blurb": "Four stable block with tack room and grazing land",
+      "tr": "Four stables and a tack room. Even the horses get somewhere to dump their coats.",
+      "src": "Hern & Crabtree",
+      "url": "https://www.hern-crabtree.co.uk/property/mountain-road-bedwas-cf83/herna-006030/1",
+      "copyStyle": "bespoke-v1",
+      "mat": "newred",
+      "door": "#B03A2E"
+    }
+  ]
 }

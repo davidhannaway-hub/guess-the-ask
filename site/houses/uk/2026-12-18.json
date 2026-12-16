@@ -1,145 +1,197 @@
 {
- "country": "uk",
- "date": "2026-12-18",
- "day": 40,
- "v": 3,
- "houses": [
-  {
-   "id": "96123846",
-   "img": "img/uk/2026-12-18-96123846.jpg",
-   "title": "2 bed detached house",
-   "area": "St Mawes, Cornwall",
-   "facts": [
-    "1,119 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 925000,
-   "mat": "red",
-   "door": "#8C1C13",
-   "blurb": "Offering flexible living, a sunny south-facing garden, and exciting potential to extend, it’s a rare opportunity to create your perfect escape in…",
-   "tr": "",
-   "src": "H Tiddy, St Mawes",
-   "url": "https://www.rightmove.co.uk/properties/96123846"
-  },
-  {
-   "id": "96451797",
-   "img": "img/uk/2026-12-18-96451797.jpg",
-   "title": "4 bed detached house",
-   "area": "Lisvane, Cardiff",
-   "facts": [
-    "1,280 sq ft",
-    "4 bed"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 524995,
-   "mat": "newred",
-   "door": "#EFEDE6",
-   "blurb": "This includes deposit protection from exchange of contracts, a two-year builder warranty from legal completion, and then eight years of structural…",
-   "tr": "",
-   "src": "Bellway Homes (Wales)",
-   "url": "https://www.rightmove.co.uk/properties/96451797"
-  },
-  {
-   "id": "173480309",
-   "img": "img/uk/2026-12-18-173480309.jpg",
-   "title": "1 bed end-of-terrace house",
-   "area": "Teversham, Cambridge",
-   "facts": [
-    "420 sq ft",
-    "1 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 220000,
-   "mat": "mixed",
-   "door": "#0B2A4A",
-   "blurb": "Externally, the property boasts a good-sized front garden along with additional side space ideal for storing bins or bicycles.",
-   "tr": "",
-   "src": "haart, Cambridge",
-   "url": "https://www.rightmove.co.uk/properties/173480309"
-  },
-  {
-   "id": "96422214",
-   "img": "img/uk/2026-12-18-96422214.jpg",
-   "title": "3 bed terraced house",
-   "area": "South Queensferry, Edinburgh",
-   "facts": [
-    "1,012 sq ft",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 255000,
-   "mat": "red",
-   "door": "#1B3A5C",
-   "blurb": "Forming part of a residential estate, this lovely and well-presented extended mid terraced villa is situated within the sought after town of South…",
-   "tr": "",
-   "src": "Deans Properties, Newington",
-   "url": "https://www.rightmove.co.uk/properties/96422214"
-  },
-  {
-   "id": "96417297",
-   "img": "img/uk/2026-12-18-96417297.jpg",
-   "title": "5 bed detached house",
-   "area": "Dawlish, Devon",
-   "facts": [
-    "1,604 sq ft",
-    "5 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 550000,
-   "mat": "cream",
-   "door": "#8C1C13",
-   "blurb": "An Impressive Four/Five Bedroom Detached Family Home Situated Within A Quiet Cul-De-Sac On The Popular Redrow Copse Development.",
-   "tr": "",
-   "src": "Complete, Teignmouth",
-   "url": "https://www.rightmove.co.uk/properties/96417297"
-  },
-  {
-   "id": "95305548",
-   "img": "img/uk/2026-12-18-95305548.jpg",
-   "title": "2 bed terraced house",
-   "area": "Perry Vale, London",
-   "facts": [
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 450000,
-   "mat": "white",
-   "door": "#4A2C5A",
-   "blurb": "CHAINFREE London Borough of Lewisham - Council Tax Band - C Energy Efficiency Rating - C Chain Free.",
-   "tr": "",
-   "src": "Acorn, Forest Hill",
-   "url": "https://www.rightmove.co.uk/properties/95305548"
-  },
-  {
-   "id": "96422346",
-   "img": "img/uk/2026-12-18-96422346.jpg",
-   "title": "3 bed end-of-terrace house",
-   "area": "Morden, London",
-   "facts": [
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 525000,
-   "mat": "newred",
-   "door": "#4A2C5A",
-   "blurb": "Combined with a fibre broadband connection, this provides excellent potential for reliable high-speed internet connectivity, ideal for home…",
-   "tr": "",
-   "src": "TAUK, Covering Nationwide",
-   "url": "https://www.rightmove.co.uk/properties/96422346"
-  }
- ]
+  "country": "uk",
+  "date": "2026-12-18",
+  "day": 40,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-ec9070ffbc7928af",
+      "img": "img/uk/2026-12-18-direct-ec9070ffbc7928af-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-18-direct-ec9070ffbc7928af-gallery-1.jpg",
+        "img/uk/2026-12-18-direct-ec9070ffbc7928af-gallery-2.jpg",
+        "img/uk/2026-12-18-direct-ec9070ffbc7928af-gallery-3.jpg"
+      ],
+      "title": "2 bed bungalow",
+      "area": "Fishponds, Bristol",
+      "propertyType": "house",
+      "facts": [
+        "2 bed",
+        "775 sq ft",
+        "Detached garage"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 350000,
+      "blurb": "Natural wood floors",
+      "tr": "They’ve stripped the floors back to the wood. The house has officially seen the back of beige carpet.",
+      "src": "Hunters, Fishponds",
+      "url": "https://www.hunters.com/properties-for-sale/2-bedrooms-bungalow-in-brook-road-fishponds-bristol-bs16/35105073/",
+      "copyStyle": "bespoke-v1",
+      "mat": "red",
+      "door": "#8C1C13"
+    },
+    {
+      "id": "direct-c08183e9aa63720e",
+      "img": "img/uk/2026-12-18-direct-c08183e9aa63720e-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-18-direct-c08183e9aa63720e-gallery-1.jpg",
+        "img/uk/2026-12-18-direct-c08183e9aa63720e-gallery-2.jpg",
+        "img/uk/2026-12-18-direct-c08183e9aa63720e-gallery-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Headstone, London",
+      "propertyType": "house",
+      "facts": [
+        "3 beds",
+        "2 receptions",
+        "Rear garden"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 585000,
+      "mat": "newred",
+      "door": "#EFEDE6",
+      "blurb": "two spacious reception rooms",
+      "tr": "Two reception rooms. You can have people round while the other room holds all the evidence.",
+      "src": "Winkworth, Harrow",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/headstone-lane-harrow-ha2/HRR250274",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-caf9e7021a41a14f",
+      "img": "img/uk/2026-12-18-direct-caf9e7021a41a14f-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-18-direct-caf9e7021a41a14f-gallery-1.jpg",
+        "img/uk/2026-12-18-direct-caf9e7021a41a14f-gallery-2.jpg",
+        "img/uk/2026-12-18-direct-caf9e7021a41a14f-gallery-3.jpg"
+      ],
+      "title": "6 bed detached house",
+      "area": "Dinas Powys, Vale of Glamorgan",
+      "propertyType": "house",
+      "facts": [
+        "6 bed",
+        "Conservatory",
+        "Raised terrace"
+      ],
+      "ber": "C",
+      "el": "EPC",
+      "ask": 1150000,
+      "blurb": "Conservatory overlooking the rear garden",
+      "tr": "A conservatory for watching the garden in the rain without having to actually go out in it.",
+      "src": "Hern & Crabtree",
+      "url": "https://www.hern-crabtree.co.uk/property/westra-dinas-powys-cf64/herna-006491/1",
+      "copyStyle": "bespoke-v1",
+      "mat": "mixed",
+      "door": "#0B2A4A"
+    },
+    {
+      "id": "direct-c640b7bfeb9100f4",
+      "img": "img/uk/2026-12-18-direct-c640b7bfeb9100f4-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-18-direct-c640b7bfeb9100f4-gallery-1.jpg",
+        "img/uk/2026-12-18-direct-c640b7bfeb9100f4-gallery-2.jpg",
+        "img/uk/2026-12-18-direct-c640b7bfeb9100f4-gallery-3.jpg"
+      ],
+      "title": "2 bed lower-colony flat",
+      "area": "Abbeyhill, Edinburgh",
+      "propertyType": "apartment",
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "Private front garden"
+      ],
+      "ber": "D",
+      "el": "EPC",
+      "ask": 250000,
+      "mat": "red",
+      "door": "#1B3A5C",
+      "blurb": "original floorboards and working shutters",
+      "tr": "Working shutters. For once the lovely period feature doesn’t just stand there looking lovely.",
+      "src": "Ralph Sayer",
+      "url": "https://ralphsayer.com/property/43-waverley-place-abbeyhill-edinburgh-eh7-5sa-300513",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-25c81ab0ecc9de67",
+      "img": "img/uk/2026-12-18-direct-25c81ab0ecc9de67-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-18-direct-25c81ab0ecc9de67-gallery-1.jpg",
+        "img/uk/2026-12-18-direct-25c81ab0ecc9de67-gallery-2.jpg",
+        "img/uk/2026-12-18-direct-25c81ab0ecc9de67-gallery-3.jpg"
+      ],
+      "title": "4 bed detached house",
+      "area": "Dunnington, York",
+      "propertyType": "house",
+      "facts": [
+        "4 bed",
+        "1,684 sq ft",
+        "Garage"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 480000,
+      "blurb": "Separate Living Room & Snug",
+      "tr": "A living room and a snug. Finally, two ways to get out of watching the same telly.",
+      "src": "Hunters, York",
+      "url": "https://www.hunters.com/properties-for-sale/4-bedrooms-house-in-water-lane-dunnington-york-yo19/34975491/",
+      "copyStyle": "bespoke-v1",
+      "mat": "cream",
+      "door": "#8C1C13"
+    },
+    {
+      "id": "direct-f18ea728936c7f72",
+      "img": "img/uk/2026-12-18-direct-f18ea728936c7f72-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-18-direct-f18ea728936c7f72-gallery-1.jpg",
+        "img/uk/2026-12-18-direct-f18ea728936c7f72-gallery-2.jpg",
+        "img/uk/2026-12-18-direct-f18ea728936c7f72-gallery-3.jpg"
+      ],
+      "title": "3 bed top-floor flat",
+      "area": "Blackheath, London",
+      "propertyType": "apartment",
+      "facts": [
+        "3 beds",
+        "Communal garden",
+        "Off-street parking"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 795000,
+      "mat": "white",
+      "door": "#4A2C5A",
+      "blurb": "both double bedrooms feature attractive fireplaces",
+      "tr": "Both double bedrooms have a fireplace. The argument over who gets the room with character has been postponed.",
+      "src": "Winkworth, Blackheath",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/st-johns-park-blackheath-london-se3/BLA260464",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-6094a5b848b19e8f",
+      "img": "img/uk/2026-12-18-direct-6094a5b848b19e8f-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-18-direct-6094a5b848b19e8f-gallery-1.jpg",
+        "img/uk/2026-12-18-direct-6094a5b848b19e8f-gallery-2.jpg",
+        "img/uk/2026-12-18-direct-6094a5b848b19e8f-gallery-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Eggborough, North Yorkshire",
+      "propertyType": "house",
+      "facts": [
+        "3 bed",
+        "Detached garage",
+        "Garden"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 210000,
+      "blurb": "NO ONWARD CHAIN",
+      "tr": "No onward chain. For once the move doesn’t depend on a stranger in a different postcode.",
+      "src": "Hunters, Selby",
+      "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-graysfield-eggborough-goole-dn14/35105548/",
+      "copyStyle": "bespoke-v1",
+      "mat": "newred",
+      "door": "#4A2C5A"
+    }
+  ]
 }
