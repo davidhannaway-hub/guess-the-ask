@@ -1,156 +1,202 @@
 {
- "country": "usc-chicago",
- "date": "2026-12-17",
- "day": 32,
- "v": 3,
- "houses": [
-  {
-   "id": "8046914572",
-   "img": "img/usc-chicago/2026-12-17-8046914572.jpg",
-   "propertyType": "house",
-   "neighborhood": "Portage Park",
-   "title": "3 bed house",
-   "area": "Portage Park, Chicago, IL",
-   "facts": [
-    "2,428 sq ft",
-    "3 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 850000,
-   "mat": "sidingWhite",
-   "door": "#0B2A4A",
-   "blurb": "The FULLY FINISHED LOWER LEVEL offers incredible versatility with an expansive family room and recreation area, a FOURTH BEDROOM, and an…",
-   "tr": "",
-   "src": "Fulton Grace Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5200-W-Eddy-St_Chicago_IL_60641_M80469-14572"
-  },
-  {
-   "id": "7145178763",
-   "img": "img/usc-chicago/2026-12-17-7145178763.jpg",
-   "propertyType": "house",
-   "title": "2 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "2,387 sq ft",
-    "2 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 749900,
-   "mat": "sidingBlue",
-   "door": "#D4A017",
-   "blurb": "New Chicago style.** This classic all-brick Chicago bungalow has been reimagined from the inside out, blending original character with a fresh,…",
-   "tr": "",
-   "src": "Real Broker LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5152-W-Warwick-Ave_Chicago_IL_60641_M71451-78763"
-  },
-  {
-   "id": "7155402226",
-   "img": "img/usc-chicago/2026-12-17-7155402226.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "1,692 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 350000,
-   "mat": "sidingSage",
-   "door": "#8C1C13",
-   "blurb": "",
-   "tr": "",
-   "src": "Realty of America, LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5519-W-Roscoe-St_Chicago_IL_60641_M71554-02226"
-  },
-  {
-   "id": "8858287108",
-   "img": "img/usc-chicago/2026-12-17-8858287108.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "1,100 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 375000,
-   "mat": "sidingYellow",
-   "door": "#1F2A2E",
-   "blurb": "This spacious 3 bedroom ranch on a family-friendly block within top-ranked MOUNT GREENWOOD SCHOOL LIMITS has a remodeled kitchen (2021) with tons…",
-   "tr": "",
-   "src": "First In Realty, Inc. ",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2839-W-102nd-Pl_Chicago_IL_60655_M88582-87108"
-  },
-  {
-   "id": "7345102137",
-   "img": "img/usc-chicago/2026-12-17-7345102137.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "1,700 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 399700,
-   "mat": "sidingGray",
-   "door": "#0B2A4A",
-   "blurb": "Inside, the home is filled with warmth, character, and natural light.",
-   "tr": "",
-   "src": "Keller Williams Preferred Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/10530-S-Leavitt-St_Chicago_IL_60643_M73451-02137"
-  },
-  {
-   "id": "7370832268",
-   "img": "img/usc-chicago/2026-12-17-7370832268.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "3,290 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 650000,
-   "mat": "sidingWhite",
-   "door": "#8C1C13",
-   "blurb": "Step inside to discover newly refinished hardwood floors, fresh trim work, and modern finishes throughout.",
-   "tr": "",
-   "src": "HomeSmart Connect LLC - Arlington Heights",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4256-N-Monitor-Ave_Chicago_IL_60634_M73708-32268"
-  },
-  {
-   "id": "7101542087",
-   "img": "img/usc-chicago/2026-12-17-7101542087.jpg",
-   "propertyType": "house",
-   "title": "5 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "4,724 sq ft",
-    "5 bed",
-    "5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 999999,
-   "mat": "sidingBlue",
-   "door": "#0B2A4A",
-   "blurb": "The kitchen serves as a true work of art, highlighted by one-of-a-kind custom metal artisan cabinetry that blends creativity with functionality…",
-   "tr": "",
-   "src": "Epique Realty Inc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/9924-S-Longwood-Dr_Chicago_IL_60643_M71015-42087"
-  }
- ]
+  "country": "usc-chicago",
+  "day": 32,
+  "date": "2026-12-17",
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "chi-cp-1xh3c9",
+      "img": "img/usc-chicago/2026-12-17-chi-cp-1xh3c9-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-17-chi-cp-1xh3c9-1.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1xh3c9-2.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1xh3c9-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "1-bed corner condo",
+      "area": "Edgewater Beach, Chicago, IL",
+      "neighborhood": "Edgewater Beach",
+      "ask": 220000,
+      "facts": [
+        "989 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/5455-N-Sheridan-Rd-Unit-1615-Chicago-IL-60640/1XH3C9_pid/",
+      "src": "Compass",
+      "blurb": "custom cabinetry with pull-out shelving",
+      "tr": "The shelves pull out. Even the blender you bought in 2019 is back in rotation.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-2frzkl",
+      "img": "img/usc-chicago/2026-12-17-chi-cp-2frzkl-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-17-chi-cp-2frzkl-1.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-2frzkl-2.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-2frzkl-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "1-bed condo",
+      "area": "Avondale, Chicago, IL",
+      "neighborhood": "Avondale",
+      "ask": 315000,
+      "facts": [
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/2915-W-Belmont-Ave-Unit-1B-Chicago-IL-60618/2FRZKL_pid/",
+      "src": "Compass",
+      "blurb": "heated floors and walk in rain shower",
+      "tr": "Heated bathroom floors: your bare feet get a nicer welcome than most houseguests.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1vwig1",
+      "img": "img/usc-chicago/2026-12-17-chi-cp-1vwig1-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-17-chi-cp-1vwig1-1.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1vwig1-2.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1vwig1-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "3-bed vintage condo",
+      "area": "Hyde Park, Chicago, IL",
+      "neighborhood": "Hyde Park",
+      "ask": 385000,
+      "facts": [
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/1359-E-57th-St-Unit-1-Chicago-IL-60637/1VWIG1_pid/",
+      "src": "Compass",
+      "blurb": "a decorative fireplace",
+      "tr": "The fireplace is decorative. All the credit for having a mantel, none of the work of hauling logs.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1xllto",
+      "img": "img/usc-chicago/2026-12-17-chi-cp-1xllto-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-17-chi-cp-1xllto-1.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1xllto-2.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1xllto-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Two-flat",
+      "area": "Jefferson Park, Chicago, IL",
+      "neighborhood": "Jefferson Park",
+      "ask": 670000,
+      "facts": [
+        "6 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/5122-N-Lotus-Ave-Chicago-IL-60630/1XLLTO_pid/",
+      "src": "Compass",
+      "blurb": "live in one unit while generating rental income from the other",
+      "tr": "Live upstairs and collect rent downstairs. At last, a commute to work that’s one flight of stairs.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1w9pj2",
+      "img": "img/usc-chicago/2026-12-17-chi-cp-1w9pj2-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-17-chi-cp-1w9pj2-1.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1w9pj2-2.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1w9pj2-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "5-bed renovated greystone",
+      "area": "Bronzeville, Chicago, IL",
+      "neighborhood": "Bronzeville",
+      "ask": 815000,
+      "facts": [
+        "3,800 sq ft",
+        "5 bed",
+        "3.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/4818-S-Evans-Ave-Chicago-IL-60615/1W9PJ2_pid/",
+      "src": "Compass",
+      "blurb": "additional sleek cabinets for your shoes",
+      "tr": "Separate cabinets for shoes. There goes your excuse for leaving them by the front door.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1x5wg6",
+      "img": "img/usc-chicago/2026-12-17-chi-cp-1x5wg6-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-17-chi-cp-1x5wg6-1.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1x5wg6-2.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1x5wg6-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "4-bed detached home",
+      "area": "Irving Park, Chicago, IL",
+      "neighborhood": "Irving Park",
+      "ask": 1100000,
+      "facts": [
+        "2,111 sq ft",
+        "4 bed",
+        "3.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/3822-N-Drake-Ave-Chicago-IL-60618/1X5WG6_pid/",
+      "src": "Compass",
+      "blurb": "backyard putting green",
+      "tr": "There’s a putting green out back. You can blame the wind for missing a three-footer without leaving home.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1wfsfn",
+      "img": "img/usc-chicago/2026-12-17-chi-cp-1wfsfn-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-17-chi-cp-1wfsfn-1.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1wfsfn-2.jpg",
+        "img/usc-chicago/2026-12-17-chi-cp-1wfsfn-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed high-rise condo with den",
+      "area": "River North, Chicago, IL",
+      "neighborhood": "River North",
+      "ask": 1250000,
+      "facts": [
+        "1,786 sq ft",
+        "2 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/21-E-Huron-St-Unit-2102-Chicago-IL-60611/1WFSFN_pid/",
+      "src": "Compass",
+      "blurb": "a private dog run",
+      "tr": "A private dog run. Your dog makes more use of the building amenities than you do.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

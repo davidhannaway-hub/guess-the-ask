@@ -1,158 +1,205 @@
 {
- "country": "usc-sf",
- "date": "2026-12-17",
- "day": 32,
- "v": 3,
- "houses": [
-  {
-   "id": "2023832619",
-   "img": "img/usc-sf/2026-12-17-2023832619.jpg",
-   "propertyType": "townhouse",
-   "title": "4 bed townhouse",
-   "area": "San Francisco, CA",
-   "facts": [
-    "1,512 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 475000,
-   "mat": "sidingWhite",
-   "door": "#B03A2E",
-   "blurb": "Bright, move-in ready, and full of upsidethis updated 4-bedroom, 2.5-bathroom two-level townhome in the city of San Francisco checks every box for…",
-   "tr": "",
-   "src": "RedFin",
-   "url": "https://www.realtor.com/realestateandhomes-detail/134-Albatross-Ct_San-Francisco_CA_94124_M20238-32619"
-  },
-  {
-   "id": "1409500407",
-   "img": "img/usc-sf/2026-12-17-1409500407.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "1,528 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1495000,
-   "mat": "sidingBlue",
-   "door": "#4A2C5A",
-   "blurb": "A spacious living room is anchored by a charming fireplace, creating a warm and welcoming space for everyday living and entertaining.",
-   "tr": "",
-   "src": "Vanguard Properties, Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2154-41st-Ave_San-Francisco_CA_94116_M14095-00407"
-  },
-  {
-   "id": "2474340597",
-   "img": "img/usc-sf/2026-12-17-2474340597.jpg",
-   "propertyType": "house",
-   "neighborhood": "Silver Terrace",
-   "title": "3 bed house",
-   "area": "Silver Terrace, San Francisco, CA",
-   "facts": [
-    "1,500 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1149000,
-   "mat": "sidingSage",
-   "door": "#D4A017",
-   "blurb": "Located on one of Bayview's most distinctive blocks, 1712 Quesada Avenue offers the character of a 1906 home with the everyday functionality of…",
-   "tr": "",
-   "src": "Serhant California, Inc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1712-Quesada-Ave_San-Francisco_CA_94124_M24743-40597"
-  },
-  {
-   "id": "1018204862",
-   "img": "img/usc-sf/2026-12-17-1018204862.jpg",
-   "propertyType": "house",
-   "neighborhood": "Lower Pacific Heights",
-   "title": "4 bed house",
-   "area": "Lower Pacific Heights, San Francisco, CA",
-   "facts": [
-    "3,360 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 4980000,
-   "mat": "sidingYellow",
-   "door": "#8C1C13",
-   "blurb": "This magnificent Victorian home seamlessly blends historical character with easy livability for today's discerning luxury buyer.",
-   "tr": "",
-   "src": "Coldwell Banker Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1918-Divisadero-St_San-Francisco_CA_94115_M10182-04862"
-  },
-  {
-   "id": "1421689519",
-   "img": "img/usc-sf/2026-12-17-1421689519.jpg",
-   "propertyType": "house",
-   "neighborhood": "Bayview",
-   "title": "3 bed house",
-   "area": "Bayview, San Francisco, CA",
-   "facts": [
-    "1,250 sq ft",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 888988,
-   "mat": "sidingGray",
-   "door": "#4A2C5A",
-   "blurb": "New deck Great opportunity for investors, Tenants pay rent and partial utilities.",
-   "tr": "",
-   "src": "Coldwell Banker Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1534-Palou-Ave_San-Francisco_CA_94124_M14216-89519"
-  },
-  {
-   "id": "1746872134",
-   "img": "img/usc-sf/2026-12-17-1746872134.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "940 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 699000,
-   "mat": "sidingWhite",
-   "door": "#0B2A4A",
-   "blurb": "Lower-level bedroom/bath remodel history.",
-   "tr": "",
-   "src": "eXp Realty of California Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1050-Jamestown-Ave_San-Francisco_CA_94124_M17468-72134"
-  },
-  {
-   "id": "2949868544",
-   "img": "img/usc-sf/2026-12-17-2949868544.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "1,406 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1280000,
-   "mat": "sidingBlue",
-   "door": "#8C1C13",
-   "blurb": "Custom built-ins, a sleek media console, electric decorative fireplace, and integrated speakers lend architectural character and contemporary…",
-   "tr": "",
-   "src": "Sequoia Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/227-Sargent-St_San-Francisco_CA_94132_M29498-68544"
-  }
- ]
+  "country": "usc-sf",
+  "date": "2026-12-17",
+  "day": 32,
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "sf-cp-1r0cm1",
+      "img": "img/usc-sf/2026-12-17-sf-cp-1r0cm1-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-17-sf-cp-1r0cm1-1.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1r0cm1-2.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1r0cm1-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "South Beach, San Francisco, CA",
+      "neighborhood": "South Beach",
+      "ask": 1250000,
+      "facts": [
+        "1,287 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/75-Folsom-St-Unit-801-San-Francisco-CA-94105/1R0CM1_pid/",
+      "src": "Compass",
+      "blurb": "living and dining area with a dry bar",
+      "tr": "There’s a bar in the living area. When people come for drinks, you can finally keep them out of the kitchen.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1r91yj",
+      "img": "img/usc-sf/2026-12-17-sf-cp-1r91yj-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-17-sf-cp-1r91yj-1.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1r91yj-2.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1r91yj-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "3-bed duplex condo",
+      "area": "Noe Valley, San Francisco, CA",
+      "neighborhood": "Noe Valley",
+      "ask": 1695000,
+      "facts": [
+        "1,746 sq ft",
+        "3 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/332-Jersey-St-San-Francisco-CA-94114/1R91YJ_pid/",
+      "src": "Compass",
+      "blurb": "a front deck offering neighborhood vistas and an expansive rear deck",
+      "tr": "There’s a deck on each side upstairs. “I’m out on the deck” now requires a follow-up text.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1p34pt",
+      "img": "img/usc-sf/2026-12-17-sf-cp-1p34pt-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-17-sf-cp-1p34pt-1.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1p34pt-2.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1p34pt-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "1-bed condo",
+      "area": "Nob Hill, San Francisco, CA",
+      "neighborhood": "Nob Hill",
+      "ask": 1079000,
+      "facts": [
+        "834 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1601-Larkin-St-Unit-104-San-Francisco-CA-94109/1P34PT_pid/",
+      "src": "Compass",
+      "blurb": "large peninsula providing superb dining and entertaining opportunities",
+      "tr": "The kitchen counter doubles as the dinner table. Your guests can supervise while you pretend to follow the recipe.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1r0bnf",
+      "img": "img/usc-sf/2026-12-17-sf-cp-1r0bnf-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-17-sf-cp-1r0bnf-1.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1r0bnf-2.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1r0bnf-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Three-unit home",
+      "area": "Marina District, San Francisco, CA",
+      "neighborhood": "Marina District",
+      "ask": 5850000,
+      "facts": [
+        "5,420 sq ft",
+        "6 bed total",
+        "6 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1460-1462-Jefferson-St-San-Francisco-CA-94123/1R0BNF_pid/",
+      "src": "Compass",
+      "blurb": "the building benefits from excellent natural light",
+      "tr": "The building’s detached on one side, which is an unusually practical way to get the sun to pay rent.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1qywpb",
+      "img": "img/usc-sf/2026-12-17-sf-cp-1qywpb-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-17-sf-cp-1qywpb-1.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1qywpb-2.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1qywpb-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "2-bed house with bonus unit",
+      "area": "Ingleside, San Francisco, CA",
+      "neighborhood": "Ingleside",
+      "ask": 1175000,
+      "facts": [
+        "1,110 sq ft listed",
+        "2 bed in main house",
+        "2 bath in main house"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1011-Plymouth-Ave-San-Francisco-CA-94112/1QYWPB_pid/",
+      "src": "Compass",
+      "blurb": "Each unit has its own set of laundry machines",
+      "tr": "Two sets of laundry machines. The only thing you have to share is the excuse for not folding.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1qe8vn",
+      "img": "img/usc-sf/2026-12-17-sf-cp-1qe8vn-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-17-sf-cp-1qe8vn-1.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1qe8vn-2.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1qe8vn-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Van Ness-Civic Center, San Francisco, CA",
+      "neighborhood": "Van Ness-Civic Center",
+      "ask": 1048888,
+      "facts": [
+        "1,500 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1200-Gough-St-Unit-3A-San-Francisco-CA-94109/1QE8VN_pid/",
+      "src": "Compass",
+      "blurb": "motorized shades",
+      "tr": "The shades have a motor. Now you can dramatically shut out the world without leaving the couch.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sf-cp-1p4h0r",
+      "img": "img/usc-sf/2026-12-17-sf-cp-1p4h0r-1.jpg",
+      "imgs": [
+        "img/usc-sf/2026-12-17-sf-cp-1p4h0r-1.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1p4h0r-2.jpg",
+        "img/usc-sf/2026-12-17-sf-cp-1p4h0r-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Four-unit home",
+      "area": "Excelsior, San Francisco, CA",
+      "neighborhood": "Excelsior",
+      "ask": 1550000,
+      "facts": [
+        "3,900 sq ft",
+        "4 units",
+        "4-car garage"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/131-Russia-Ave-San-Francisco-CA-94112/1P4H0R_pid/",
+      "src": "Compass",
+      "blurb": "The four large units sit over a 4 car garage",
+      "tr": "Four apartments over four parking spots. At last, a building where the parking math works out.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
