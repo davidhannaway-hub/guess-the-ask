@@ -1,203 +1,203 @@
 {
  "country": "usc-chicago",
- "date": "2026-12-15",
- "day": 30,
+ "day": 31,
+ "date": "2026-12-16",
  "v": 3,
  "editorialRelease": "reviewed-us-city-v1",
  "houses": [
   {
-   "id": "chi-cp-1wjxbh",
-   "img": "img/usc-chicago/2026-12-15-chi-cp-1wjxbh-1.jpg",
+   "id": "chi-cp-1xtiks",
+   "img": "img/usc-chicago/2026-12-16-chi-cp-1xtiks-1.jpg",
    "imgs": [
-    "img/usc-chicago/2026-12-15-chi-cp-1wjxbh-1.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1wjxbh-2.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1wjxbh-3.jpg"
+    "img/usc-chicago/2026-12-16-chi-cp-1xtiks-1.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-1xtiks-2.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-1xtiks-3.jpg"
    ],
-   "propertyType": "co-op",
-   "title": "2-bed co-op",
-   "area": "Hyde Park, Chicago, IL",
-   "neighborhood": "Hyde Park",
-   "ask": 199000,
+   "propertyType": "condo",
+   "title": "1-bed condo",
+   "area": "Printer's Row, Chicago, IL",
+   "neighborhood": "Printer's Row",
+   "ask": 175000,
    "facts": [
-    "920 sq ft",
+    "947 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/780-S-Federal-St-Unit-210-Chicago-IL-60605/1XTIKS_pid/",
+   "src": "Compass",
+   "blurb": "Massive walk-in closet in entryway",
+   "tr": "The hall closet is massive. You can buy a winter coat without retiring the last one.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-2lguah",
+   "img": "img/usc-chicago/2026-12-16-chi-cp-2lguah-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-16-chi-cp-2lguah-1.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-2lguah-2.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-2lguah-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "Condo with private balcony",
+   "area": "Woodlawn, Chicago, IL",
+   "neighborhood": "Woodlawn",
+   "ask": 314700,
+   "facts": [
+    "3 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/6621-S-Drexel-Ave-Unit-1-Chicago-IL-60637/2LGUAH_pid/",
+   "src": "Compass",
+   "blurb": "spa-style baths with frameless glass showers",
+   "tr": "A frameless shower: all the spa vibes, none of the awkward small talk in a robe.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1weihz",
+   "img": "img/usc-chicago/2026-12-16-chi-cp-1weihz-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-16-chi-cp-1weihz-1.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-1weihz-2.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-1weihz-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed condo",
+   "area": "Lake View East, Chicago, IL",
+   "neighborhood": "Lake View East",
+   "ask": 347000,
+   "facts": [
+    "850 sq ft",
     "2 bed",
     "1 bath"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/5529-S-University-Ave-Unit-4W-Chicago-IL-60637/1WJXBH_pid/",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/754-W-California-Ter-Unit-2-Chicago-IL-60657/1WEIHZ_pid/",
    "src": "Compass",
-   "blurb": "decorative fireplace",
-   "tr": "The fireplace is decorative. All the holiday-card potential, none of the argument about whose turn it is to buy logs.",
+   "blurb": "in-unit laundry",
+   "tr": "The washer’s in the kitchen. You can burn the toast and rescue your whites in one trip.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "chi-cp-1w8uwv",
-   "img": "img/usc-chicago/2026-12-15-chi-cp-1w8uwv-1.jpg",
+   "id": "chi-cp-1uadsp",
+   "img": "img/usc-chicago/2026-12-16-chi-cp-1uadsp-1.jpg",
    "imgs": [
-    "img/usc-chicago/2026-12-15-chi-cp-1w8uwv-1.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1w8uwv-2.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1w8uwv-3.jpg"
-   ],
-   "propertyType": "condo",
-   "title": "3-bed condo",
-   "area": "East Hyde Park, Chicago, IL",
-   "neighborhood": "East Hyde Park",
-   "ask": 245000,
-   "facts": [
-    "1,535 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/5201-S-Cornell-Ave-Unit-4C-Chicago-IL-60615/1W8UWV_pid/",
-   "src": "Compass",
-   "blurb": "basic wireless internet service",
-   "tr": "The building includes basic Wi-Fi. You can spend move-in day arguing over the couch instead of the router.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "chi-cp-1wxra0",
-   "img": "img/usc-chicago/2026-12-15-chi-cp-1wxra0-1.jpg",
-   "imgs": [
-    "img/usc-chicago/2026-12-15-chi-cp-1wxra0-1.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1wxra0-2.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1wxra0-3.jpg"
+    "img/usc-chicago/2026-12-16-chi-cp-1uadsp-1.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-1uadsp-2.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-1uadsp-3.jpg"
    ],
    "propertyType": "house",
-   "title": "5-bed house",
-   "area": "Portage Park, Chicago, IL",
-   "neighborhood": "Portage Park",
-   "ask": 635000,
+   "title": "Brick single-family home",
+   "area": "Bucktown, Chicago, IL",
+   "neighborhood": "Bucktown",
+   "ask": 899000,
    "facts": [
-    "2,050 sq ft",
+    "2,742 sq ft",
     "5 bed",
     "3 bath"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/5708-W-Waveland-Ave-Chicago-IL-60634/1WXRA0_pid/",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/1946-W-Armitage-Ave-Chicago-IL-60622/1UADSP_pid/",
    "src": "Compass",
-   "blurb": "A walk-in pantry gives you a ton of storage for snacks and gadgets",
-   "tr": "The pantry is a walk-in. This is how you end up getting your money’s worth out of a Costco membership.",
+   "blurb": "which at one time in the past was a coach home",
+   "tr": "The garage used to be a coach home. Tell your car it’s been upgraded to the guest suite.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "chi-cp-29y6dd",
-   "img": "img/usc-chicago/2026-12-15-chi-cp-29y6dd-1.jpg",
+   "id": "chi-cp-1vyats",
+   "img": "img/usc-chicago/2026-12-16-chi-cp-1vyats-1.jpg",
    "imgs": [
-    "img/usc-chicago/2026-12-15-chi-cp-29y6dd-1.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-29y6dd-2.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-29y6dd-3.jpg"
+    "img/usc-chicago/2026-12-16-chi-cp-1vyats-1.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-1vyats-2.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-1vyats-3.jpg"
    ],
    "propertyType": "condo",
-   "title": "3-bed condo",
-   "area": "Ukrainian Village, Chicago, IL",
-   "neighborhood": "Ukrainian Village",
-   "ask": 925000,
-   "facts": [
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/2254-W-Chicago-Ave-Unit-2N-Chicago-IL-60622/29Y6DD_pid/",
-   "src": "Compass",
-   "blurb": "over 1,000 SF private rooftop deck",
-   "tr": "The private deck is bigger than some apartments. It’s nice of the listing to include an indoor option, too.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "chi-cp-1weg4m",
-   "img": "img/usc-chicago/2026-12-15-chi-cp-1weg4m-1.jpg",
-   "imgs": [
-    "img/usc-chicago/2026-12-15-chi-cp-1weg4m-1.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1weg4m-2.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1weg4m-3.jpg"
-   ],
-   "propertyType": "multi-family",
-   "title": "Three-flat",
-   "area": "East Ukrainian Village, Chicago, IL",
-   "neighborhood": "East Ukrainian Village",
-   "ask": 1149900,
-   "facts": [
-    "3 units",
-    "8 bed total",
-    "3 bath total"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/1812-W-Erie-St-Chicago-IL-60622/1WEG4M_pid/",
-   "src": "Compass",
-   "blurb": "Each tenant pays their own utilities and internet",
-   "tr": "Everyone pays for their own Wi-Fi. That’s one fewer reason for a three-floor group chat.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "chi-cp-1wvfpu",
-   "img": "img/usc-chicago/2026-12-15-chi-cp-1wvfpu-1.jpg",
-   "imgs": [
-    "img/usc-chicago/2026-12-15-chi-cp-1wvfpu-1.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1wvfpu-2.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1wvfpu-3.jpg"
-   ],
-   "propertyType": "condo",
-   "title": "3-bed condo",
+   "title": "4-bed duplex condo",
    "area": "Lincoln Park, Chicago, IL",
    "neighborhood": "Lincoln Park",
-   "ask": 1199500,
+   "ask": 1099000,
    "facts": [
-    "2,000 sq ft",
-    "3 bed",
-    "2 bath"
+    "2,612 sq ft",
+    "4 bed",
+    "3 bath"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/1750-N-Clybourn-Ave-Unit-402-Chicago-IL-60614/1WVFPU_pid/",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/1867-N-Halsted-St-Unit-1N-Chicago-IL-60614/1VYATS_pid/",
    "src": "Compass",
-   "blurb": "MASSIVE MARBLE BREAKFAST BAR",
-   "tr": "The breakfast bar gets its own billing. It’s marble, so it can absorb the full prestige of a bowl of cereal.",
+   "blurb": "built-in Murphy bed",
+   "tr": "The rec room has a Murphy bed. One tug and game night becomes an overnight stay.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "chi-cp-1t55do",
-   "img": "img/usc-chicago/2026-12-15-chi-cp-1t55do-1.jpg",
+   "id": "chi-cp-26m087",
+   "img": "img/usc-chicago/2026-12-16-chi-cp-26m087-1.jpg",
    "imgs": [
-    "img/usc-chicago/2026-12-15-chi-cp-1t55do-1.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1t55do-2.jpg",
-    "img/usc-chicago/2026-12-15-chi-cp-1t55do-3.jpg"
+    "img/usc-chicago/2026-12-16-chi-cp-26m087-1.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-26m087-2.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-26m087-3.jpg"
    ],
-   "propertyType": "house",
-   "title": "6-bed house",
-   "area": "Ravenswood, Chicago, IL",
-   "neighborhood": "Ravenswood",
-   "ask": 3950000,
+   "propertyType": "townhouse",
+   "title": "4-bed row house",
+   "area": "Lincoln Park, Chicago, IL",
+   "neighborhood": "Lincoln Park",
+   "ask": 2100000,
    "facts": [
-    "5,660 sq ft",
-    "6 bed",
-    "5 bath"
+    "2,930 sq ft",
+    "4 bed",
+    "3.5 bath"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/2163-W-Windsor-Ave-Chicago-IL-60625/1T55DO_pid/",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/2329-N-Cambridge-Ave-Unit-C-Chicago-IL-60614/26M087_pid/",
    "src": "Compass",
-   "blurb": "two washers, two dryers",
-   "tr": "Two washers and two dryers. You can still put off doing laundry, but you’ll have to come up with a better excuse.",
+   "blurb": "a spacious flex room with a wet bar",
+   "tr": "The flex room has a wet bar. Finally, a home office where ‘circle back’ means another round.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1p0bfp",
+   "img": "img/usc-chicago/2026-12-16-chi-cp-1p0bfp-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-16-chi-cp-1p0bfp-1.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-1p0bfp-2.jpg",
+    "img/usc-chicago/2026-12-16-chi-cp-1p0bfp-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "Penthouse condo",
+   "area": "River North, Chicago, IL",
+   "neighborhood": "River North",
+   "ask": 2350000,
+   "facts": [
+    "5,020 sq ft",
+    "3 bed",
+    "4 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/333-W-Hubbard-St-Unit-1006-Chicago-IL-60654/1P0BFP_pid/",
+   "src": "Compass",
+   "blurb": "three dishwashers, four sinks",
+   "tr": "Three dishwashers and four sinks. Whoever says ‘let it soak’ is officially out of excuses.",
    "copyStyle": "bespoke-v1"
   }
  ]

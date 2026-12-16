@@ -1,25 +1,80 @@
 {
  "country": "usc-nyc",
- "day": 30,
- "date": "2026-12-15",
+ "day": 31,
+ "date": "2026-12-16",
  "v": 3,
  "editorialRelease": "reviewed-us-city-v1",
  "houses": [
   {
-   "id": "nyc-cp-20sz7z",
-   "img": "img/usc-nyc/2026-12-15-nyc-cp-20sz7z-1.jpg",
+   "id": "nyc-cp-2kgbu5",
+   "img": "img/usc-nyc/2026-12-16-nyc-cp-2kgbu5-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-15-nyc-cp-20sz7z-1.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-20sz7z-2.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-20sz7z-3.jpg"
+    "img/usc-nyc/2026-12-16-nyc-cp-2kgbu5-1.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-2kgbu5-2.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-2kgbu5-3.jpg"
+   ],
+   "propertyType": "co-op",
+   "title": "Studio co-op",
+   "area": "Jackson Heights, Queens, NY",
+   "neighborhood": "Jackson Heights",
+   "ask": 299000,
+   "facts": [
+    "425 sq ft",
+    "Studio",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/34-41-85th-St-Unit-6D-Queens-NY-11372/2KGBU5_pid/",
+   "src": "Compass",
+   "blurb": "a raised dining nook wraps around three corner windows",
+   "tr": "Three windows around the breakfast table. Even a bowl of cereal gets corner-office light.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-2khvnh",
+   "img": "img/usc-nyc/2026-12-16-nyc-cp-2khvnh-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-16-nyc-cp-2khvnh-1.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-2khvnh-2.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-2khvnh-3.jpg"
+   ],
+   "propertyType": "co-op",
+   "title": "2-bed co-op",
+   "area": "Sunnyside, Queens, NY",
+   "neighborhood": "Sunnyside",
+   "ask": 675000,
+   "facts": [
+    "950 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/45-08-40th-St-Unit-F34-Queens-NY-11104/2KHVNH_pid/",
+   "src": "Compass",
+   "blurb": "a striking exposed brick accent wall",
+   "tr": "The brick wall’s already exposed. One less thing to demolish for your renovation show.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-1n564k",
+   "img": "img/usc-nyc/2026-12-16-nyc-cp-1n564k-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-16-nyc-cp-1n564k-1.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-1n564k-2.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-1n564k-3.jpg"
    ],
    "propertyType": "co-op",
    "title": "1-bed co-op",
-   "area": "Central Riverdale, Bronx, NY",
-   "neighborhood": "Central Riverdale",
-   "ask": 219999,
+   "area": "Upper West Side, Manhattan, NY",
+   "neighborhood": "Upper West Side",
+   "ask": 799000,
    "facts": [
-    "725 sq ft",
     "1 bed",
     "1 bath"
    ],
@@ -27,179 +82,122 @@
    "el": "",
    "mat": "sidingWhite",
    "door": "#294454",
-   "url": "https://www.compass.com/homedetails/3215-Arlington-Ave-Unit-6F-Bronx-NY-10463/20SZ7Z_pid/",
+   "url": "https://www.compass.com/homedetails/215-W-75th-St-Unit-7B-Manhattan-NY-10023/1N564K_pid/",
    "src": "Compass",
-   "blurb": "a Bedroom that can fit a California King Size Bed",
-   "tr": "A California king fits. The alarm clock is on the other coast.",
+   "blurb": "18-foot-long bedroom",
+   "tr": "An 18-foot bedroom: if the alarm’s at the other end, your morning walk is sorted.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "nyc-cp-20aqfp",
-   "img": "img/usc-nyc/2026-12-15-nyc-cp-20aqfp-1.jpg",
+   "id": "nyc-cp-202ma3",
+   "img": "img/usc-nyc/2026-12-16-nyc-cp-202ma3-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-15-nyc-cp-20aqfp-1.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-20aqfp-2.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-20aqfp-3.jpg"
+    "img/usc-nyc/2026-12-16-nyc-cp-202ma3-1.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-202ma3-2.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-202ma3-3.jpg"
    ],
-   "propertyType": "co-op",
-   "title": "2-bed co-op",
-   "area": "Manhattanville, Manhattan, NY",
-   "neighborhood": "Manhattanville",
-   "ask": 335000,
+   "propertyType": "condo",
+   "title": "2-bed corner condo",
+   "area": "South Slope, Brooklyn, NY",
+   "neighborhood": "South Slope",
+   "ask": 1100000,
    "facts": [
+    "800 sq ft",
     "2 bed",
     "1 bath"
    ],
    "ber": "",
    "el": "",
-   "mat": "sidingBlue",
-   "door": "#20434A",
-   "url": "https://www.compass.com/homedetails/416-W-129th-St-Unit-5-Manhattan-NY-10027/20AQFP_pid/",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/362-15th-St-Unit-3F-Brooklyn-NY-11215/202MA3_pid/",
    "src": "Compass",
-   "blurb": "a windowed-eat-in-kitchen",
-   "tr": "The kitchen has a window. Even reheated pizza gets a change of scenery.",
+   "blurb": "a charming bay window",
+   "tr": "The bedroom has a bay window. Finally, a front-row seat for the neighbor’s parallel parking.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "nyc-cp-19d0l1",
-   "img": "img/usc-nyc/2026-12-15-nyc-cp-19d0l1-1.jpg",
+   "id": "nyc-cp-1ox3sz",
+   "img": "img/usc-nyc/2026-12-16-nyc-cp-1ox3sz-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-15-nyc-cp-19d0l1-1.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-19d0l1-2.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-19d0l1-3.jpg"
-   ],
-   "propertyType": "condo",
-   "title": "Studio condo",
-   "area": "Long Island City, Queens, NY",
-   "neighborhood": "Long Island City",
-   "ask": 815000,
-   "facts": [
-    "436 sq ft",
-    "Studio",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingSage",
-   "door": "#534739",
-   "url": "https://www.compass.com/homedetails/45-30-Pearson-St-Unit-18E-Queens-NY-11101/19D0L1_pid/",
-   "src": "Compass",
-   "blurb": "A dishwasher, in-unit washer and dryer",
-   "tr": "In one studio you can wash your dishes, your socks and your hands without walking down a hall.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "nyc-cp-2il3ta",
-   "img": "img/usc-nyc/2026-12-15-nyc-cp-2il3ta-1.jpg",
-   "imgs": [
-    "img/usc-nyc/2026-12-15-nyc-cp-2il3ta-1.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-2il3ta-2.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-2il3ta-3.jpg"
-   ],
-   "propertyType": "condo",
-   "title": "2-bed duplex condo",
-   "area": "Williamsburg, Brooklyn, NY",
-   "neighborhood": "Williamsburg",
-   "ask": 875000,
-   "facts": [
-    "1,241 sq ft",
-    "2 bed",
-    "1.5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingYellow",
-   "door": "#364557",
-   "url": "https://www.compass.com/homedetails/106-Graham-Ave-Unit-1-Brooklyn-NY-11206/2IL3TA_pid/",
-   "src": "Compass",
-   "blurb": "generous lower-level recreation space",
-   "tr": "The downstairs rec room is where your exercise bike can become a coat rack in private.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "nyc-cp-2020rv",
-   "img": "img/usc-nyc/2026-12-15-nyc-cp-2020rv-1.jpg",
-   "imgs": [
-    "img/usc-nyc/2026-12-15-nyc-cp-2020rv-1.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-2020rv-2.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-2020rv-3.jpg"
+    "img/usc-nyc/2026-12-16-nyc-cp-1ox3sz-1.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-1ox3sz-2.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-1ox3sz-3.jpg"
    ],
    "propertyType": "house",
-   "title": "3-bed detached Colonial",
-   "area": "Oakland Gardens, Queens, NY",
-   "neighborhood": "Oakland Gardens",
-   "ask": 1180000,
+   "title": "Detached single-family home",
+   "area": "Bay Ridge, Brooklyn, NY",
+   "neighborhood": "Bay Ridge",
+   "ask": 1995000,
    "facts": [
-    "1,584 sq ft",
-    "3 bed",
-    "3 bath"
+    "2,804 sq ft",
+    "4 bed",
+    "2.5 bath"
    ],
    "ber": "",
    "el": "",
-   "mat": "sidingGray",
-   "door": "#823F3F",
-   "url": "https://www.compass.com/homedetails/61-48-220th-St-Queens-NY-11364/2020RV_pid/",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/159-87th-St-Brooklyn-NY-11209/1OX3SZ_pid/",
    "src": "Compass",
-   "blurb": "spacious third-floor bonus area",
-   "tr": "The bonus room’s on the third floor. That’s far enough away to pretend you didn’t hear “delivery.”",
+   "blurb": "A portable gas fireplace",
+   "tr": "The fireplace is portable. For once, rearranging the living room includes moving the fire.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "nyc-cp-1oxe82",
-   "img": "img/usc-nyc/2026-12-15-nyc-cp-1oxe82-1.jpg",
+   "id": "nyc-cp-20v4jc",
+   "img": "img/usc-nyc/2026-12-16-nyc-cp-20v4jc-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-15-nyc-cp-1oxe82-1.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-1oxe82-2.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-1oxe82-3.jpg"
+    "img/usc-nyc/2026-12-16-nyc-cp-20v4jc-1.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-20v4jc-2.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-20v4jc-3.jpg"
    ],
    "propertyType": "multi-family",
-   "title": "Three-family brownstone",
+   "title": "Three-family townhouse",
    "area": "Bedford-Stuyvesant, Brooklyn, NY",
    "neighborhood": "Bedford-Stuyvesant",
-   "ask": 2550000,
+   "ask": 2250000,
    "facts": [
-    "3,400 sq ft",
-    "3 residences",
-    "7 bed total",
+    "5,550 sq ft",
+    "6 bed",
+    "6.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/913-Lafayette-Ave-Brooklyn-NY-11221/20V4JC_pid/",
+   "src": "Compass",
+   "blurb": "25-Foot-Wide Three-Family Townhouse",
+   "tr": "Twenty-five feet wide. If a friend offers to help you move, make sure they mean all three apartments.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-20h7at",
+   "img": "img/usc-nyc/2026-12-16-nyc-cp-20h7at-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-16-nyc-cp-20h7at-1.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-20h7at-2.jpg",
+    "img/usc-nyc/2026-12-16-nyc-cp-20h7at-3.jpg"
+   ],
+   "propertyType": "townhouse",
+   "title": "Two-family Queen Anne townhouse",
+   "area": "North Slope, Brooklyn, NY",
+   "neighborhood": "North Slope",
+   "ask": 6850000,
+   "facts": [
+    "4,774 sq ft",
+    "7 bed",
     "4.5 bath"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
-   "door": "#4F2527",
-   "url": "https://www.compass.com/homedetails/387-Jefferson-Ave-Brooklyn-NY-11221/1OXE82_pid/",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/872-Carroll-St-Brooklyn-NY-11215/20H7AT_pid/",
    "src": "Compass",
-   "blurb": "a deep and sunny backyard",
-   "tr": "A backyard deep enough for somebody to call dibs on the far end of the cookout.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "nyc-cp-2ktrea",
-   "img": "img/usc-nyc/2026-12-15-nyc-cp-2ktrea-1.jpg",
-   "imgs": [
-    "img/usc-nyc/2026-12-15-nyc-cp-2ktrea-1.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-2ktrea-2.jpg",
-    "img/usc-nyc/2026-12-15-nyc-cp-2ktrea-3.jpg"
-   ],
-   "propertyType": "townhouse",
-   "title": "Four-residence brownstone",
-   "area": "Park Slope, Brooklyn, NY",
-   "neighborhood": "Park Slope",
-   "ask": 5500000,
-   "facts": [
-    "5,377 sq ft",
-    "4 residences",
-    "6 bed total",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingBlue",
-   "door": "#5F4036",
-   "url": "https://www.compass.com/homedetails/498-1st-St-Brooklyn-NY-11215/2KTREA_pid/",
-   "src": "Compass",
-   "blurb": "a magnificent built-in china cabinet",
-   "tr": "The china cabinet’s built in. You bring the dishes that aren’t allowed in the dishwasher.",
+   "blurb": "skylights over the stairwell",
+   "tr": "Skylights over the stairs. Five floors up and the weather still can’t mind its own business.",
    "copyStyle": "bespoke-v1"
   }
  ]
