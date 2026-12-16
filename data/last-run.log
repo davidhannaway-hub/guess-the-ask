@@ -1,27 +1,63 @@
-[23:15:12] ie: today's game already exists, left unchanged
-[23:15:12] ie: tomorrow's game already made
-[23:15:12] ie: day after tomorrow's game already made
-[23:15:12] uk: today's game already exists, left unchanged
-[23:15:12] uk: tomorrow's game already made
-[23:15:12] uk: day after tomorrow's game already made
-[23:15:12] ier: today's game already exists, left unchanged
-[23:15:12] ier: tomorrow's game already made
-[23:15:12] ier: day after tomorrow's game already made
-[23:15:12] ukr: today's game already exists, left unchanged
-[23:15:12] ukr: tomorrow's game already made
-[23:15:12] ukr: day after tomorrow's game already made
-[23:15:12] usc-nyc: today's game already exists, left unchanged
-[23:15:12] usc-nyc: tomorrow's game already made
-[23:15:12] usc-nyc: day after tomorrow's game already made
-[23:15:12] usc-sf: today's game already exists, left unchanged
-[23:15:12] usc-sf: tomorrow's game already made
-[23:15:12] usc-sf: day after tomorrow's game already made
-[23:15:12] usc-chicago: today's game already exists, left unchanged
-[23:15:12] usc-chicago: tomorrow's game already made
-[23:15:12] usc-chicago: day after tomorrow's game already made
-[23:15:12] usc-seattle: today's game already exists, left unchanged
-[23:15:12] usc-seattle: tomorrow's game already made
-[23:15:12] usc-seattle: day after tomorrow's game already made
-[23:15:12] usc-boston: today's game already exists, left unchanged
-[23:15:12] usc-boston: tomorrow's game already made
-[23:15:12] usc-boston: day after tomorrow's game already made
+[00:07:16] ie: today's game was made ahead, now promoted to latest
+[00:07:16] ie: tomorrow's game already made
+[00:07:16] ie: day after tomorrow's game already made
+[00:07:16] uk: today's game was made ahead, now promoted to latest
+[00:07:16] uk: tomorrow's game already made
+[00:07:17] started khadinakbar~rightmove-all-in-one-scraper run 1ey83X5OJGGanTLTE
+[00:07:17] started khadinakbar~rightmove-all-in-one-scraper run acCBzcrBwPQnwcs6s
+[00:07:17] started khadinakbar~rightmove-all-in-one-scraper run aARp7JZ1ivb9EE764
+[00:07:17] started khadinakbar~rightmove-all-in-one-scraper run idLVEL2TsRKuYeJ1i
+[00:07:17] started khadinakbar~rightmove-all-in-one-scraper run Nr4jWxDqSuSpJbPls
+[00:07:58] khadinakbar~rightmove-all-in-one-scraper run acCBzcrBwPQnwcs6s finished: SUCCEEDED
+[00:08:08] khadinakbar~rightmove-all-in-one-scraper run aARp7JZ1ivb9EE764 finished: SUCCEEDED
+[00:08:08] khadinakbar~rightmove-all-in-one-scraper run Nr4jWxDqSuSpJbPls finished: SUCCEEDED
+[00:08:28] khadinakbar~rightmove-all-in-one-scraper run idLVEL2TsRKuYeJ1i finished: SUCCEEDED
+[00:08:28] khadinakbar~rightmove-all-in-one-scraper run 1ey83X5OJGGanTLTE finished: SUCCEEDED
+[00:08:29] uk: 50 rows from Apify
+[00:08:29] uk: 23 usable new listings added to pool
+[00:08:29] uk: what the 50 rows were {"new":23,"bad type flat":7,"bad type apartment":19,"bad type maisonette":1}
+[00:08:29] uk: house types in the pull {"semi-detached":6,"flat":7,"end of terrace":4,"apartment":19,"detached":1,"terraced":8,"penthouse":1,"house":1,"maisonette":1,"duplex":1,"bungalow":1}
+[00:08:30] not the front of the house (0.00) https://media.rightmove.co.uk/property-photo/ccafc08fa/96123846/ccafc08fa718148306f0aeb7b7a62351.jpeg
+[00:08:31] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/838bcc2a7/173480309/838bcc2a7573b75c1068c30859caefde.jpeg
+[00:08:31] 173480309: area district from the map: Teversham
+[00:08:32] not the front of the house (0.14) https://media.rightmove.co.uk/property-photo/a1430772b/93055104/a1430772bebc3fa87898bf5538288ced.jpeg
+[00:08:32] not the front of the house (0.17) https://media.rightmove.co.uk/property-photo/99aa92053/93055104/99aa9205351b270fa6bacedeb49780ce.jpeg
+[00:08:33] not the front of the house (0.04) https://media.rightmove.co.uk/property-photo/4ff34c047/93055104/4ff34c047cfaaba3cfda074ef34d90a7.jpeg
+[00:08:33] not the front of the house (0.10) https://media.rightmove.co.uk/property-photo/b2a264328/93055104/b2a264328e2a8f6ac50a78fba29baa17.jpeg
+[00:08:34] not the front of the house (0.14) https://media.rightmove.co.uk/property-photo/61d2bf179/93055104/61d2bf179e6a276a6312e3e6798cd895.jpeg
+[00:08:34] not the front of the house (0.07) https://media.rightmove.co.uk/property-photo/a14ee039b/93055104/a14ee039be94a8eb4250709bff0dfd60.jpeg
+[00:08:34] not the front of the house (0.22) https://media.rightmove.co.uk/property-photo/75ff04e57/93055104/75ff04e57fcc3e3d9f181fb8a13542f2.jpeg
+[00:08:35] not the front of the house (0.28) https://media.rightmove.co.uk/property-photo/44b65395c/93055104/44b65395c91f2833b19bad7f3b7380a6.jpeg
+[00:08:35] not the front of the house (0.09) https://media.rightmove.co.uk/property-photo/3591b98df/93055104/3591b98dfeab92e2220d579c9ab16093.jpeg
+[00:08:35] not the front of the house (0.09) https://media.rightmove.co.uk/property-photo/636e48e8c/93055104/636e48e8c7bf3292cc8c01203ec137e3.jpeg
+[00:08:35] uk: no outside photo for 93055104 (Butlers & Colonial Wharf, London, SE1), skipped
+[00:08:36] 95305548: area district from the map: Perry Vale
+[00:08:37] uk: game No. 40 for 2026-12-18 written (made ahead), 269 left in pool
+[00:08:37]   St Mawes, Cornwall · 2 bed detached house · 925000 · 
+[00:08:37]   Lisvane, Cardiff · 4 bed detached house · 524995 · 
+[00:08:37]   Teversham, Cambridge · 1 bed end-of-terrace house · 220000 · 
+[00:08:37]   South Queensferry, Edinburgh · 3 bed terraced house · 255000 · 
+[00:08:37]   Dawlish, Devon · 5 bed detached house · 550000 · 
+[00:08:37]   Perry Vale, London · 2 bed terraced house · 450000 · 
+[00:08:37]   Morden, London · 3 bed end-of-terrace house · 525000 · 
+[00:08:37] ier: today's game was made ahead, now promoted to latest
+[00:08:37] ier: tomorrow's game already made
+[00:08:37] ier: day after tomorrow's game already made
+[00:08:37] ukr: today's game was made ahead, now promoted to latest
+[00:08:37] ukr: tomorrow's game already made
+[00:08:37] ukr: day after tomorrow's game already made
+[00:08:37] usc-nyc: today's game already exists, left unchanged
+[00:08:37] usc-nyc: tomorrow's game already made
+[00:08:37] usc-nyc: day after tomorrow's game already made
+[00:08:37] usc-sf: today's game already exists, left unchanged
+[00:08:37] usc-sf: tomorrow's game already made
+[00:08:37] usc-sf: day after tomorrow's game already made
+[00:08:37] usc-chicago: today's game already exists, left unchanged
+[00:08:37] usc-chicago: tomorrow's game already made
+[00:08:37] usc-chicago: day after tomorrow's game already made
+[00:08:37] usc-seattle: today's game already exists, left unchanged
+[00:08:37] usc-seattle: tomorrow's game already made
+[00:08:37] usc-seattle: day after tomorrow's game already made
+[00:08:37] usc-boston: today's game already exists, left unchanged
+[00:08:37] usc-boston: tomorrow's game already made
+[00:08:37] usc-boston: day after tomorrow's game already made
