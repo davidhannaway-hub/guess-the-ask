@@ -1,19 +1,123 @@
 {
  "country": "ier",
- "date": "2026-12-16",
- "day": 32,
+ "date": "2026-12-17",
+ "day": 33,
  "v": 3,
  "houses": [
   {
-   "id": "direct-483722b30c3b046f",
-   "img": "img/ier/2026-12-16-direct-483722b30c3b046f-gallery-1.jpg",
+   "id": "direct-9e3468fca3ffa69b",
+   "img": "img/ier/2026-12-17-direct-9e3468fca3ffa69b-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-16-direct-483722b30c3b046f-gallery-1.jpg",
-    "img/ier/2026-12-16-direct-483722b30c3b046f-gallery-2.jpg",
-    "img/ier/2026-12-16-direct-483722b30c3b046f-gallery-3.jpg"
+    "img/ier/2026-12-17-direct-9e3468fca3ffa69b-gallery-1.jpg",
+    "img/ier/2026-12-17-direct-9e3468fca3ffa69b-gallery-2.jpg",
+    "img/ier/2026-12-17-direct-9e3468fca3ffa69b-gallery-3.jpg"
+   ],
+   "title": "1 bed ground-floor apartment",
+   "area": "York Terrace, Cork City",
+   "facts": [
+    "1 bed",
+    "1 bath",
+    "Ground floor"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 1800,
+   "mat": "pebble",
+   "door": "#D4A017",
+   "blurb": "ground floor apartment",
+   "tr": "The shopping only needs one trip. Unless you forgot the milk.",
+   "src": "Powell Property",
+   "url": "https://www.powellproperty.ie/property/apartment-3-9-york-terrace-t23ax0p-st-lukes-co-cork-2/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-e81d96e156b1b910",
+   "img": "img/ier/2026-12-17-direct-e81d96e156b1b910-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-17-direct-e81d96e156b1b910-gallery-1.jpg",
+    "img/ier/2026-12-17-direct-e81d96e156b1b910-gallery-2.jpg",
+    "img/ier/2026-12-17-direct-e81d96e156b1b910-gallery-3.jpg"
+   ],
+   "title": "3 bed mews house",
+   "area": "Phibsborough, Dublin 7",
+   "facts": [
+    "3 beds",
+    "2 baths",
+    "111 m²"
+   ],
+   "ber": "A2",
+   "el": "BER",
+   "ask": 4000,
+   "mat": "white",
+   "door": "#4A2C5A",
+   "blurb": "Under-floor heating in the bathrooms.",
+   "tr": "The bathroom floor is warm enough that your slippers can finally have a lie-in.",
+   "src": "Owen Reilly",
+   "url": "https://www.owenreilly.ie/property/shandon-mews-shandon-park-phibsborough-dublin-7/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-6407e9e1e84e4991",
+   "img": "img/ier/2026-12-17-direct-6407e9e1e84e4991-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-17-direct-6407e9e1e84e4991-gallery-1.jpg",
+    "img/ier/2026-12-17-direct-6407e9e1e84e4991-gallery-2.jpg",
+    "img/ier/2026-12-17-direct-6407e9e1e84e4991-gallery-3.jpg"
    ],
    "title": "1 bed duplex apartment",
-   "area": "St Luke’s, Cork City",
+   "area": "Princes Street, Cork City",
+   "facts": [
+    "1 bed",
+    "1 bath",
+    "Duplex"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 1900,
+   "mat": "cream",
+   "door": "#0B2A4A",
+   "blurb": "Modern furnishings including reclining sofa",
+   "tr": "The sofa reclines. Doing nothing has two settings now.",
+   "src": "Powell Property",
+   "url": "https://www.powellproperty.ie/property/apt-4-10-princes-street-cork-t12tpa8-cork-city-centre-co-cork/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-b9364e9135c17f03",
+   "img": "img/ier/2026-12-17-direct-b9364e9135c17f03-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-17-direct-b9364e9135c17f03-gallery-1.jpg",
+    "img/ier/2026-12-17-direct-b9364e9135c17f03-gallery-2.jpg",
+    "img/ier/2026-12-17-direct-b9364e9135c17f03-gallery-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "Grand Canal Dock, Dublin 2",
+   "facts": [
+    "2 beds",
+    "2 baths",
+    "77 m²"
+   ],
+   "ber": "B2",
+   "el": "BER",
+   "ask": 2900,
+   "mat": "red",
+   "door": "#D4A017",
+   "blurb": "Unobstructed views over the Liffey",
+   "tr": "Your window has a river view. The weather forecast can take the day off.",
+   "src": "Owen Reilly",
+   "url": "https://www.owenreilly.ie/property/longboat-quay-north-grand-canal-dock-dublin-2-d02-yk25/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-d04fed8b298ad2d1",
+   "img": "img/ier/2026-12-17-direct-d04fed8b298ad2d1-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-17-direct-d04fed8b298ad2d1-gallery-1.jpg",
+    "img/ier/2026-12-17-direct-d04fed8b298ad2d1-gallery-2.jpg",
+    "img/ier/2026-12-17-direct-d04fed8b298ad2d1-gallery-3.jpg"
+   ],
+   "title": "1 bed apartment",
+   "area": "Saint Luke’s Avenue, Cork City",
    "facts": [
     "1 bed",
     "1 bath",
@@ -22,168 +126,64 @@
    "ber": "",
    "el": "BER",
    "ask": 1800,
-   "mat": "pebble",
-   "door": "#D4A017",
-   "blurb": "arranged over two floors",
-   "tr": "The bedroom has its own floor. Your laundry now has a proper commute.",
-   "src": "Powell Property",
-   "url": "https://www.powellproperty.ie/property/5-saint-lukes-avenue-saint-lukes-t23p6k0-st-lukes-co-cork/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-41f09038d05491f0",
-   "img": "img/ier/2026-12-16-direct-41f09038d05491f0-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-16-direct-41f09038d05491f0-gallery-1.jpg",
-    "img/ier/2026-12-16-direct-41f09038d05491f0-gallery-2.jpg",
-    "img/ier/2026-12-16-direct-41f09038d05491f0-gallery-3.jpg"
-   ],
-   "title": "3 bed semi-detached house",
-   "area": "Stillorgan Park, Co. Dublin",
-   "facts": [
-    "3 beds",
-    "2 baths",
-    "98 m²"
-   ],
-   "ber": "C2",
-   "el": "BER",
-   "ask": 3015,
-   "mat": "white",
-   "door": "#4A2C5A",
-   "blurb": "south facing garden",
-   "tr": "There’s a south-facing garden. The first sunny afternoon, someone’s eating dinner outside in a jumper.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/coppinger-glade-stillorgan-park-blackrock-co-dublin-a94-wy65/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-ca2a8028d731c9b9",
-   "img": "img/ier/2026-12-16-direct-ca2a8028d731c9b9-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-16-direct-ca2a8028d731c9b9-gallery-1.jpg",
-    "img/ier/2026-12-16-direct-ca2a8028d731c9b9-gallery-2.jpg",
-    "img/ier/2026-12-16-direct-ca2a8028d731c9b9-gallery-3.jpg"
-   ],
-   "title": "2 bed duplex apartment",
-   "area": "Parkavara, Galway City",
-   "facts": [
-    "2 beds",
-    "2 baths",
-    "Underground parking"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 3000,
-   "mat": "cream",
-   "door": "#0B2A4A",
-   "blurb": "living/dining area upstairs and two double bedrooms and bathrooms downstairs",
-   "tr": "The living room’s upstairs and the bedrooms are down. Your midnight snack now comes with a stair workout.",
-   "src": "Ocean Property Management",
-   "url": "https://oceanpm.ie/property/semple-mill-parkavara-galway/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-641924f334ffb9c0",
-   "img": "img/ier/2026-12-16-direct-641924f334ffb9c0-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-16-direct-641924f334ffb9c0-gallery-1.jpg",
-    "img/ier/2026-12-16-direct-641924f334ffb9c0-gallery-2.jpg",
-    "img/ier/2026-12-16-direct-641924f334ffb9c0-gallery-3.jpg"
-   ],
-   "title": "1 bed end-terrace house",
-   "area": "Dillons Cross, Cork City",
-   "facts": [
-    "1 bed",
-    "1 bath",
-    "End terrace"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 1750,
-   "mat": "red",
-   "door": "#D4A017",
-   "blurb": "1-bedroom, 1-bathroom end-terrace house",
-   "tr": "One bedroom, one shared wall. A great ratio if you’ve ever lived beside a drum kit.",
-   "src": "Powell Property",
-   "url": "https://www.powellproperty.ie/property/1a-marian-ville-alexandra-road-t23k0w4-dillons-cross-co-cork-4/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-9de44aa51f207899",
-   "img": "img/ier/2026-12-16-direct-9de44aa51f207899-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-16-direct-9de44aa51f207899-gallery-1.jpg",
-    "img/ier/2026-12-16-direct-9de44aa51f207899-gallery-2.jpg",
-    "img/ier/2026-12-16-direct-9de44aa51f207899-gallery-3.jpg"
-   ],
-   "title": "1 bed apartment",
-   "area": "Castle Street, Dublin 2",
-   "facts": [
-    "1 bed",
-    "1 bath",
-    "45 m²"
-   ],
-   "ber": "E1",
-   "el": "BER",
-   "ask": 2100,
    "mat": "mixed",
    "door": "#1F2A2E",
-   "blurb": "Spacious terrace.",
-   "tr": "Room on the terrace for a table that doesn’t have to fold up when you stand.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/72-castlegate-castle-street-dublin-2-d02-ef90/",
+   "blurb": "fully furnished one-bedroom apartment",
+   "tr": "No need to make the first date of the tenancy you and a flat-pack wardrobe.",
+   "src": "Powell Property",
+   "url": "https://www.powellproperty.ie/property/4-saint-lukes-avenue-saint-lukes-t23x7x0-st-lukes-co-cork/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-d75d872fa0cbe081",
-   "img": "img/ier/2026-12-16-direct-d75d872fa0cbe081-gallery-1.jpg",
+   "id": "direct-85494a65ffad6747",
+   "img": "img/ier/2026-12-17-direct-85494a65ffad6747-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-16-direct-d75d872fa0cbe081-gallery-1.jpg",
-    "img/ier/2026-12-16-direct-d75d872fa0cbe081-gallery-2.jpg",
-    "img/ier/2026-12-16-direct-d75d872fa0cbe081-gallery-3.jpg"
+    "img/ier/2026-12-17-direct-85494a65ffad6747-gallery-1.jpg",
+    "img/ier/2026-12-17-direct-85494a65ffad6747-gallery-2.jpg",
+    "img/ier/2026-12-17-direct-85494a65ffad6747-gallery-3.jpg"
    ],
-   "title": "1 bed apartment",
-   "area": "Knapp’s Square, Cork City",
+   "title": "3 bed terraced townhouse",
+   "area": "Milltown, Dublin 14",
+   "facts": [
+    "3 beds",
+    "4 baths",
+    "Gated development"
+   ],
+   "ber": "A2",
+   "el": "BER",
+   "ask": 4700,
+   "mat": "white",
+   "door": "#0B2A4A",
+   "blurb": "Three large bedrooms each with en-suite.",
+   "tr": "Three en-suites. There’ll be a family argument about something other than the shower for once.",
+   "src": "Owen Reilly",
+   "url": "https://www.owenreilly.ie/property/chandos-lane-dundrum-road-milltown-dublin-14-d14/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-4be30cdbd89caf0c",
+   "img": "img/ier/2026-12-17-direct-4be30cdbd89caf0c-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-17-direct-4be30cdbd89caf0c-gallery-1.jpg",
+    "img/ier/2026-12-17-direct-4be30cdbd89caf0c-gallery-2.jpg",
+    "img/ier/2026-12-17-direct-4be30cdbd89caf0c-gallery-3.jpg"
+   ],
+   "title": "1 bed penthouse apartment",
+   "area": "Ballinlough, Cork City",
    "facts": [
     "1 bed",
     "1 bath",
-    "Fitted kitchen"
+    "Private balcony"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 1800,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "The layout is practical",
-   "tr": "The kitchen has a door of its own. Your sofa doesn’t have to smell like fried onions.",
-   "src": "Powell Property",
-   "url": "https://www.powellproperty.ie/property/4-camden-court-t23e276-cork-city-centre-co-cork/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-ec3c6898be87e8a5",
-   "img": "img/ier/2026-12-16-direct-ec3c6898be87e8a5-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-16-direct-ec3c6898be87e8a5-gallery-1.jpg",
-    "img/ier/2026-12-16-direct-ec3c6898be87e8a5-gallery-2.jpg",
-    "img/ier/2026-12-16-direct-ec3c6898be87e8a5-gallery-3.jpg"
-   ],
-   "title": "3 bed terraced house",
-   "area": "Grand Canal Street, Dublin 2",
-   "facts": [
-    "3 beds",
-    "2 baths",
-    "125 m²"
-   ],
-   "ber": "C3",
-   "el": "BER",
-   "ask": 3850,
+   "ask": 2100,
    "mat": "pebble",
    "door": "#2E6B4E",
-   "blurb": "Period features including high ceilings.",
-   "tr": "The Christmas tree can keep its top this year.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/albert-place-east-dublin-2/",
+   "blurb": "striking vaulted ceiling",
+   "tr": "A vault without a bank. You’ll still want to save up for a tall Christmas tree.",
+   "src": "Powell Property",
+   "url": "https://www.powellproperty.ie/property/penthouse-apartment-8-thornhill-ballinlough-co-cork/",
    "copyStyle": "bespoke-v1"
   }
  ]

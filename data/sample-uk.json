@@ -1,265 +1,255 @@
 [
  {
-  "id": "96117657",
-  "url": "https://www.rightmove.co.uk/properties/96117657",
+  "id": "94420089",
+  "url": "https://www.rightmove.co.uk/properties/94420089",
   "channel": "BUY",
-  "propertyTitle": "3 bedroom semi-detached house",
-  "displayAddress": "Galloway Drive, Rutherglen, Glasgow, Lanarkshire, G73",
-  "postcode": "G73 4DE",
-  "outcode": "G73",
-  "price": 175000,
+  "propertyTitle": "4 bedroom detached house",
+  "displayAddress": "Bryn Coedlan,\r\nPentrebane Drive,\r\nSt. Fagans,\r\nCardiff,\r\nCF5",
+  "postcode": "CF5 3DR",
+  "outcode": "CF5",
+  "price": 548000,
   "priceCurrency": "GBP",
   "priceFrequency": "FOR_SALE",
-  "priceDisplay": "£175,000",
-  "priceQualifier": "Offers Over",
+  "priceDisplay": "£548,000",
+  "priceQualifier": null,
+  "propertyType": "Detached",
+  "propertySubType": "Detached",
+  "bedrooms": 4,
+  "bathrooms": null,
+  "tenure": null,
+  "sizeSqFt": null,
+  "latitude": 51.49496,
+  "longitude": -3.26181,
+  "listingStatus": "AVAILABLE",
+  "listedDate": "2026-10-28",
+  "listingUpdateReason": "price_reduced",
+  "listingUpdateDate": "2026-10-28T22:23:27Z",
+  "addedOrReduced": "Reduced on 28/10/2026",
+  "availableFrom": null,
+  "soldDate": null,
+  "description": "Schemes available to help you move. Brand new home with photovoltaic solar panels included.\nPlot 257 | The Radleigh | Bryn Coedlan, Cardiff | Barratt Homes.\nDesigned for modern family living, this detached home has a spacious open plan kitchen with French doors to the garden and a separate utility. A welcoming lounge, home office and understairs storage complete the ground floor. Upstairs you'll find an en suite main bedroom, three further doubles and the family bathroom. This home also has a garage and 2 parking spaces.\nPEACE OF MIND WHEN BUYING NEW:\n\nENERGY SAVING technologies included, meaning you could enjoy lower bills.\n\nCOMPREHENSIVE WARRANTY as standard for added reassurance.\n\nNeed help with your mortgage? We can put you in touch with a New Build MORTGAGE BROKER.\n\nRoom Dimensions\n\n1\nBathroom - 2137mm x 1699mm (7'0\" x 5'6\")\nBedroom 1 - 3570mm x 3858mm (11'8\" x 12'7\")\nBedroom 2 - 3423mm x 4335mm (11'2\" x 14'2\")\nBedroom 3 - 2824mm x 3350mm (9'3\" x 10'11\")\nBedroom 4 - 2973mm x 3152mm (9'9\" x 10'4\")\nEnsuite 1 - 1452mm x 2289mm (4'9\" x 7'6\")\n\nG\nKitchen / Dining - 8110mm x 3583mm (26'7\" x 11'9\")\nLounge - 3361mm x 5046mm (11'0\" x 16'6\")\nStudy Downstairs - 2273mm x 2158mm (7'5\" x 7'0\")\nUtility - 1592mm x 1655mm (5'2\" x 5'5\")\nWC - 850mm x 1655mm (2'9\" x 5'5\")",
+  "keyFeatures": [
+   "Photovoltaic solar panels included",
+   "South west facing garden",
+   "Detached home",
+   "Study for home working",
+   "Personalise your new home",
+   "Garage and 2 parking spaces"
+  ],
+  "images": [
+   "https://media.rightmove.co.uk/property-photo/b34d1c4a0/94420089/b34d1c4a0fcd2c5b5cc2a78823a2c734.jpeg",
+   "https://media.rightmove.co.uk/property-photo/5b0b8bac0/94420089/5b0b8bac04542420d8f62c435f4b6831.jpeg",
+   "https://media.rightmove.co.uk/property-photo/039520231/94420089/039520231984f93a264f2c1cb4d3e3a5.jpeg",
+   "https://media.rightmove.co.uk/property-photo/6c9d98603/94420089/6c9d9860347fe6a68aebf0f591622105.jpeg",
+   "https://media.rightmove.co.uk/property-photo/a51bb618b/94420089/a51bb618b602601ef57579a77e3d18c0.jpeg",
+   "https://media.rightmove.co.uk/property-photo/3341fa9a0/94420089/3341fa9a0b2e3efcdc21292764284180.jpeg",
+   "https://media.rightmove.co.uk/property-photo/7c9049e53/94420089/7c9049e53db71eb2783ce3a641d6604d.jpeg",
+   "https://media.rightmove.co.uk/property-photo/5bdf655af/94420089/5bdf655afcacb8d7c584f398ed277f66.jpeg",
+   "https://media.rightmove.co.uk/property-photo/4790e0f0c/94420089/4790e0f0c16ad54636a557d30641df83.jpeg",
+   "https://media.rightmove.co.uk/property-photo/4317398d0/94420089/4317398d09f75828b1f47eb0d12c5926.jpeg"
+  ],
+  "floorplans": [
+   "https://media.rightmove.co.uk/property-floorplan/1a233de4c/94420089/1a233de4c9ad8888a0c4e7791cd64b74.jpeg",
+   "https://media.rightmove.co.uk/property-floorplan/7db436061/94420089/7db43606104d067500c5c8b465cfe21f.jpeg"
+  ],
+  "imageCount": 10,
+  "floorplanCount": 2,
+  "isPremiumListing": true,
+  "isFeaturedListing": true,
+  "isAuction": false,
+  "isNewHome": true,
+  "isStudent": false,
+  "agentName": "Barratt Homes",
+  "agentBranchName": "Bryn Coedlan",
+  "agentBranchUrl": "https://www.rightmove.co.uk/developer/branch/Barratt-Homes/Bryn-Coedlan-90219.html",
+  "agentLogoUrl": null,
+  "agentPhone": "029 2271 6505",
+  "councilTaxIncluded": false,
+  "nearestStations": [
+   {
+    "name": "Fairwater Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 1.2
+   },
+   {
+    "name": "Danescourt Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 1.26
+   },
+   {
+    "name": "Waun-gron Park Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 1.47
+   }
+  ],
+  "brochures": [
+   {
+    "caption": "Brochure for Bryn Coedlan",
+    "url": "https://assets.barratthomes.co.uk/PdfBrochures/DEV003181"
+   }
+  ],
+  "propertyFeatures": {
+   "parking": [
+    "Yes"
+   ],
+   "garden": [
+    "Yes"
+   ]
+  },
+  "isSharedOwnership": false,
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/cf5-3dr.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-for-sale/find.html?locationIdentifier=REGION%5E281&radius=0.0&sortType=6&index=0&minPrice=120000&maxPrice=3500000",
+  "scrapedAt": "2026-12-17T00:07:07.342Z",
+  "daysOnMarket": 50,
+  "priceReduced": true,
+  "dealScore": 91,
+  "dealScoreParts": {
+   "daysOnMarket": 81,
+   "priceDrop": 100
+  },
+  "dealBasis": null,
+  "_search": "Cardiff"
+ },
+ {
+  "id": "96536616",
+  "url": "https://www.rightmove.co.uk/properties/96536616",
+  "channel": "BUY",
+  "propertyTitle": "3 bedroom semi-detached house",
+  "displayAddress": "Heol Swatridge, Cardiff, CF3",
+  "postcode": "CF3 6AP",
+  "outcode": "CF3",
+  "price": 335000,
+  "priceCurrency": "GBP",
+  "priceFrequency": "FOR_SALE",
+  "priceDisplay": "£335,000",
+  "priceQualifier": "Guide Price",
   "propertyType": "Semi-Detached",
   "propertySubType": "Semi-Detached",
   "bedrooms": 3,
-  "bathrooms": 1,
+  "bathrooms": 2,
   "tenure": "FREEHOLD",
   "sizeSqFt": null,
-  "latitude": 55.806661,
-  "longitude": -4.203695,
+  "latitude": 51.536569,
+  "longitude": -3.122504,
   "listingStatus": "AVAILABLE",
-  "listedDate": "2026-12-03T13:07:58Z",
-  "listingUpdateReason": "price_reduced",
-  "listingUpdateDate": "2026-12-15T16:33:17Z",
-  "addedOrReduced": "Reduced yesterday",
-  "availableFrom": "2026-11-30T00:00:00Z",
+  "listedDate": "2026-12-16T17:01:29Z",
+  "listingUpdateReason": "new",
+  "listingUpdateDate": "2026-12-16T17:07:04Z",
+  "addedOrReduced": "Added yesterday",
+  "availableFrom": null,
   "soldDate": null,
-  "description": "A move-in-ready three-bedroom semi with front and rear gardens and far-reaching views from its elevated position.\n\nWith a newly fitted kitchen and bathroom, fresh neutral décor throughout, a full rewire and a new boiler, this home is ready for its next owners to settle in and make it their own.\n\nThe bright lounge has space for a sofa and a dining table, making it easy to use for everything from weeknight meals to having friends over.\n\nThe contemporary kitchen features marble-effect worktops, an integrated oven, hob, washing machine, dishwasher and a glazed door leading out to the rear garden.\n\nOff of the hallway there is a large walk in cupboard allowing ideal storage space suitable to a range requirments.\n\nUpstairs there are three bedrooms, with the smallest equally suited to a single bedroom or a home office. The new bathroom features a bath with a glass screen and a wood-effect vanity unit with built-in storage.\n\nThe outdoor space consists of lawn and established hedging framing the front of the house, with a path running along the side to the rear. The tiered rear garden has a paved patio with room for a table and chairs, and a separate raised lawn bordered by mature greenery. It’s a lovely space to enjoy a coffee outside, add a few planters or make the most of warmer evenings.\n\nFernhill is a residential neighbourhood in Rutherglen, with shops and everyday amenities nearby in Burnside and Rutherglen. Local buses serve the area, and Burnside railway station offers services to Glasgow Central.\n\nNearby Fernbrae Meadows Local Nature Reserve offers over 20 hectares of green space, with walking and cycling paths through wildflower meadows and woodland.\n\nProperty disclosure\nThis property is owned by our sister company. Some photographs have been virtually staged for illustrative purposes only. The furniture shown is not included in the sale.",
+  "description": "Positioned in one of the best spots within St Edeyrns Village, this beautifully presented three-bedroom semi-detached home has been heavily upgraded by the current owners, creating a home that's ready to move straight into without lifting a finger.\n\nThe ground floor has been designed around modern living. The open-plan layout effortlessly connects the living, dining and kitchen spaces, making it somewhere you'll naturally spend time together, whether it's busy weekday mornings or hosting friends and family at the weekend. The kitchen is contemporary, practical and finished to a high standard, with plenty of storage, generous worktop space and room to entertain.\n\nUpstairs, you'll find three well-proportioned bedrooms, including a spacious principal bedroom that provides a calm retreat at the end of the day. The remaining bedrooms offer flexibility for children, guests or anyone working from home.\n\nStep outside and this home really begins to stand apart. The south-west facing garden captures the afternoon and evening sun, making it the perfect place for summer barbecues or simply unwinding as the sun sets. Beyond the garden, you'll enjoy uninterrupted views across woodland and the neighbouring park, creating a level of privacy that's difficult to find within the development. With no properties looking directly back at you, it's a peaceful setting that feels far more secluded than most modern homes.\n\nThe location is equally impressive. Set within the highly sought-after St Edeyrns Village, you're surrounded by green spaces, excellent walking routes and local amenities, while still being within easy reach of Cardiff city centre, the A48 and M4.\n\nFor buyers looking for more than just another three-bedroom home, this is a property that offers quality, privacy and a lifestyle that's difficult to replicate. From the significant investment that's already been made to one of the village's most enviable outlooks, it's a home that needs to be seen in person to be fully appreciated.",
   "keyFeatures": [
-   "Beautifully refurbished three-bedroom semi-detached family home",
-   "Presented in immaculate, walk-in condition",
-   "Brand-new contemporary kitchen with integrated oven, hob, dishwasher and washing machine",
-   "Stylish newly fitted family bathroom",
-   "Fully rewired with brand-new central heating boiler",
-   "Fresh, modern neutral décor throughout",
-   "Bright and spacious lounge with ample dining space",
-   "Attractive front and rear gardens with paved patio area",
-   "Elevated position enjoying impressive far-reaching views",
-   "Ideal for first-time buyers and families, with excellent access to local amenities "
+   "Desired Location",
+   "Open Plan Kitchen / Dining Area",
+   "Modern Town House",
+   "Three Large Bedrooms",
+   "Two Reception Rooms",
+   "Boarded Attic",
+   "Modernised Low Maintenance Garden"
   ],
   "images": [
-   "https://media.rightmove.co.uk/property-photo/5f9c35323/96117657/5f9c353236242420eadbd1b0f6c6c20c.jpeg",
-   "https://media.rightmove.co.uk/property-photo/5532c9c96/96117657/5532c9c96c15be3e16e2b40ef241c016.png",
-   "https://media.rightmove.co.uk/property-photo/a2b5e7022/96117657/a2b5e70224eda13ab6fb0b85dcb71b83.png",
-   "https://media.rightmove.co.uk/property-photo/69ce572a6/96117657/69ce572a6f9b9416a376a9ead5c1648a.png",
-   "https://media.rightmove.co.uk/property-photo/1091af15e/96117657/1091af15e20994f27233c1900960fe97.png",
-   "https://media.rightmove.co.uk/property-photo/49315ed21/96117657/49315ed21483d45e9a20b10c50dad0a9.png",
-   "https://media.rightmove.co.uk/property-photo/d6f43ed3c/96117657/d6f43ed3c2e50aa0b43ccfa4f2320412.png",
-   "https://media.rightmove.co.uk/property-photo/c4b039cb5/96117657/c4b039cb5071a6d7854bcd5344726d62.png",
-   "https://media.rightmove.co.uk/property-photo/9fdd4ce93/96117657/9fdd4ce93d3f4b6a4c7f428f10a38ef2.png",
-   "https://media.rightmove.co.uk/property-photo/9862f110a/96117657/9862f110a48a5ba06ae26633ecaab0e4.jpeg",
-   "https://media.rightmove.co.uk/property-photo/6af658cc6/96117657/6af658cc6dc1934972bc2a6992647ad7.jpeg"
+   "https://media.rightmove.co.uk/property-photo/efdbe5992/96536616/efdbe5992d34e5ca53938e90a854bd9f.jpeg",
+   "https://media.rightmove.co.uk/property-photo/c506229c2/96536616/c506229c20da7321fb048e8dc10d0824.jpeg",
+   "https://media.rightmove.co.uk/property-photo/3ee8e4f4a/96536616/3ee8e4f4a4a8454e483d6c5b2e469e21.jpeg",
+   "https://media.rightmove.co.uk/property-photo/949971ff3/96536616/949971ff3bb01d1fb8762580436a66d5.jpeg",
+   "https://media.rightmove.co.uk/property-photo/b9ba84550/96536616/b9ba845504623520c21a8bb4906426f9.jpeg",
+   "https://media.rightmove.co.uk/property-photo/193421c93/96536616/193421c9302936ae4c893dd90ef6a236.jpeg",
+   "https://media.rightmove.co.uk/property-photo/fd35849a6/96536616/fd35849a65ed7c3668296259108219c9.jpeg",
+   "https://media.rightmove.co.uk/property-photo/0ad3136a1/96536616/0ad3136a1ab8c7a248d82d8fabcfc2ec.jpeg",
+   "https://media.rightmove.co.uk/property-photo/2be5be76f/96536616/2be5be76fe0fd683fc012076fee940f4.jpeg",
+   "https://media.rightmove.co.uk/property-photo/a1674c5b3/96536616/a1674c5b34e9e3917dde8e9df9b1c8da.jpeg",
+   "https://media.rightmove.co.uk/property-photo/ce0688d87/96536616/ce0688d87fc145ec537a12e6340a14f0.jpeg",
+   "https://media.rightmove.co.uk/property-photo/736b78aa0/96536616/736b78aa067eb9c70b23bf34a5a3a7ce.jpeg",
+   "https://media.rightmove.co.uk/property-photo/80406f130/96536616/80406f1306c13cd32475c1ebb30c7998.jpeg",
+   "https://media.rightmove.co.uk/property-photo/512a49db9/96536616/512a49db9c4f5d70779271a4ee661f77.jpeg",
+   "https://media.rightmove.co.uk/property-photo/2adf7329f/96536616/2adf7329f958ef4ddc3aff58b046a866.jpeg",
+   "https://media.rightmove.co.uk/property-photo/bd7370500/96536616/bd73705001eb545510f6d25596aa5a7d.jpeg",
+   "https://media.rightmove.co.uk/property-photo/eb4a50986/96536616/eb4a509864a959800f7fa7d1b063671b.jpeg",
+   "https://media.rightmove.co.uk/property-photo/c52dd3b56/96536616/c52dd3b564eec71d6660c3985a432285.jpeg",
+   "https://media.rightmove.co.uk/property-photo/ff04cb479/96536616/ff04cb4794bb772244122cd22acfe948.jpeg",
+   "https://media.rightmove.co.uk/property-photo/b8a3e508e/96536616/b8a3e508e2994c7dc50874e1c437dbd6.jpeg",
+   "https://media.rightmove.co.uk/property-photo/b3d120616/96536616/b3d1206165253812641e5de23675980b.jpeg",
+   "https://media.rightmove.co.uk/property-photo/c6fc26dad/96536616/c6fc26dad06bdfa12c817fa77ac2644d.jpeg",
+   "https://media.rightmove.co.uk/property-photo/05eefc868/96536616/05eefc8688932cad27943e31fd6ca083.jpeg",
+   "https://media.rightmove.co.uk/property-photo/020158f0d/96536616/020158f0de42383da11043545dcfa60a.jpeg",
+   "https://media.rightmove.co.uk/property-photo/039d66346/96536616/039d66346c5eb7c05ef827a02f21b939.jpeg"
   ],
   "floorplans": [
-   "https://media.rightmove.co.uk/property-floorplan/90abb0467/96117657/90abb046730fa142b04d7ec95be4e344.jpeg"
+   "https://media.rightmove.co.uk/property-floorplan/61a6da40e/96536616/61a6da40ed039234345617059697d676.jpeg"
   ],
-  "imageCount": 11,
+  "imageCount": 25,
   "floorplanCount": 1,
   "isPremiumListing": false,
   "isFeaturedListing": false,
   "isAuction": false,
   "isNewHome": false,
   "isStudent": false,
-  "agentName": "Zing Property Specialists Ltd, Glasgow",
-  "agentBranchName": "Glasgow",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Zing-Property-Specialists-Ltd/Glasgow-256451.html",
+  "agentName": "TAUK, Covering Nationwide",
+  "agentBranchName": "Covering Nationwide",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/TAUK/Covering-Nationwide-230252.html",
   "agentLogoUrl": null,
-  "agentPhone": "01249 911072",
+  "agentPhone": "020 3910 6171",
   "councilTaxIncluded": false,
-  "annualGroundRent": 0,
-  "annualServiceCharge": 0,
-  "leaseYearsRemaining": 0,
   "nearestStations": [
    {
-    "name": "Burnside Station",
+    "name": "Llanishen Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 0.71
+    "distanceMiles": 2.59
    },
    {
-    "name": "Croftfoot Station",
+    "name": "Lisvane & Thornhill Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 1.23
+    "distanceMiles": 2.78
    },
    {
-    "name": "Kirkhill Station",
+    "name": "Heath High Level Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 1.48
-   }
-  ],
-  "propertyFeatures": {
-   "broadband": [
-    "ADSL copper wire"
-   ],
-   "garden": [
-    "Yes"
-   ]
-  },
-  "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/g73-4de.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-for-sale/find.html?locationIdentifier=REGION%5E550&radius=0.0&sortType=6&index=0&minPrice=120000&maxPrice=3500000",
-  "scrapedAt": "2026-12-16T00:07:28.890Z",
-  "daysOnMarket": 12,
-  "priceReduced": true,
-  "dealScore": 55,
-  "dealScoreParts": {
-   "daysOnMarket": 9,
-   "priceDrop": 100
-  },
-  "dealBasis": null,
-  "_search": "Glasgow"
- },
- {
-  "id": "96429756",
-  "url": "https://www.rightmove.co.uk/properties/96429756",
-  "channel": "BUY",
-  "propertyTitle": "3 bedroom flat",
-  "displayAddress": "Clarion Crescent, Knightswood, Glasgow",
-  "postcode": "G13 3LG",
-  "outcode": "G13",
-  "price": 139995,
-  "priceCurrency": "GBP",
-  "priceFrequency": "FOR_SALE",
-  "priceDisplay": "£139,995",
-  "priceQualifier": "Offers Over",
-  "propertyType": "Flat",
-  "propertySubType": "Flat",
-  "bedrooms": 3,
-  "bathrooms": 1,
-  "tenure": "FREEHOLD",
-  "sizeSqFt": null,
-  "latitude": 55.89659,
-  "longitude": -4.36094,
-  "listingStatus": "AVAILABLE",
-  "listedDate": "2026-12-14",
-  "listingUpdateReason": "new",
-  "listingUpdateDate": "2026-12-14T09:48:23Z",
-  "addedOrReduced": "Added on 14/12/2026",
-  "availableFrom": null,
-  "soldDate": null,
-  "description": "EVE Property are delighted to bring to the market this well-presented and generously proportioned three-bedroom upper cottage flat, situated within a popular residential address in Knightswood. Offering excellent accommodation throughout, the property will appeal to a range of buyers, including families, first-time buyers and buy-to-let investors.\n\nThe accommodation is accessed via a small external staircase leading to the front entrance, with a further internal staircase providing access to all apartments.\n\nInternally, the property comprises a welcoming entrance hallway, a spacious lounge featuring an attractive fireplace and access through to the kitchen. The fitted kitchen offers a good range of wall-mounted and floor-standing units, providing ample storage and preparation space.\n\nThere are three generous bedrooms, with the principal bedroom benefiting from an attractive bay window, adding character and natural light. Completing the accommodation is a modern-style shower room, fitted with an easily accessible shower, WC and wash hand basin.\n\nExternally, the property benefits from access to a communal drying green, along with a private garden section, providing valuable outdoor space.\n\nThe property offers excellent room sizes and flexible accommodation, making it an ideal purchase for families seeking additional space. Equally, its popular location and generous layout present an attractive opportunity for buy-to-let investors.\n\nKnightswood is a popular residential area, well placed for a wide range of local amenities, including supermarkets, independent shops, cafés, bars and restaurants. There is an excellent choice of nearby schooling, including local primary schools and Knightswood Secondary School.\n\nFor those who enjoy outdoor pursuits, Knightswood Golf Course, Knightswood BMX Park and the nearby children's play parks and open spaces of Knightswood Park are all within easy reach.\n\nThe area is also particularly convenient for commuting, with excellent road and rail links providing easy access to Glasgow's West End, the City Centre and beyond. The Clyde Tunnel and M8 motorway network are also readily accessible.\n\nEarly viewing is highly recommended to appreciate the size, accommodation and convenient location this property has to offer.",
-  "keyFeatures": [
-   "- Well-presented three-bedroom upper cottage flat",
-   "- Situated within a popular Knightswood address",
-   "- Spacious lounge with feature fireplace",
-   "- Fitted kitchen with wall-mounted and floor-standing units",
-   "- Three generous bedrooms- Shower room with easily accessible shower, WC and wash hand basin",
-   "- Shower room with easily accessible shower, WC and wash hand basin",
-   "- Excellent accommodation for families",
-   "- Close to local shops, supermarkets, cafés, bars and restaurants",
-   "- Well placed for popular local schools, including Knightswood Secondary",
-   "- Early viewing highly recommended"
-  ],
-  "images": [
-   "https://media.rightmove.co.uk/property-photo/d8531424c/96429756/d8531424c0166562997b3074d75134eb.jpeg",
-   "https://media.rightmove.co.uk/property-photo/0d389ba1a/96429756/0d389ba1aadb424c590bbbc54dd46b72.jpeg",
-   "https://media.rightmove.co.uk/property-photo/3ba6cc9e2/96429756/3ba6cc9e2852c15ff073f425082c6df5.jpeg",
-   "https://media.rightmove.co.uk/property-photo/ae01de5d1/96429756/ae01de5d1b13db8a1dcf9e1c5b4f482b.jpeg",
-   "https://media.rightmove.co.uk/property-photo/e00de7962/96429756/e00de796252373e79393b6b49647810e.jpeg",
-   "https://media.rightmove.co.uk/property-photo/83b801607/96429756/83b80160767000a6c2220c780823f660.jpeg",
-   "https://media.rightmove.co.uk/property-photo/16bf09da3/96429756/16bf09da3df3b8876bb2d0d5eaa7f1c8.jpeg",
-   "https://media.rightmove.co.uk/property-photo/cb7e814c4/96429756/cb7e814c409a9cb5704b17e35c57fc69.jpeg",
-   "https://media.rightmove.co.uk/property-photo/414f069dd/96429756/414f069ddaebd1c65a8cff1dedc74f16.jpeg",
-   "https://media.rightmove.co.uk/property-photo/24b24afb6/96429756/24b24afb6fbf23d41f4da3b8ae3da946.jpeg",
-   "https://media.rightmove.co.uk/property-photo/21888357d/96429756/21888357d41638d345b7f95b983cd844.jpeg",
-   "https://media.rightmove.co.uk/property-photo/945950965/96429756/945950965a3e2008aa9fbea2b0028f19.jpeg",
-   "https://media.rightmove.co.uk/property-photo/7b7f34f68/96429756/7b7f34f6801bb5a18890102d6d6f8e71.jpeg",
-   "https://media.rightmove.co.uk/property-photo/c41ad5694/96429756/c41ad5694fb696366d9e136426bfb2bc.jpeg",
-   "https://media.rightmove.co.uk/property-photo/7e870be38/96429756/7e870be385eef92eeb76a887816906ec.jpeg",
-   "https://media.rightmove.co.uk/property-photo/2418f2077/96429756/2418f2077cd803bcc0dcf894258bad1d.jpeg",
-   "https://media.rightmove.co.uk/property-photo/4459394c9/96429756/4459394c98cc7c02fe94b5c1786c1cc6.jpeg",
-   "https://media.rightmove.co.uk/property-photo/0268fabe0/96429756/0268fabe03308db74e7ac05513b07987.jpeg",
-   "https://media.rightmove.co.uk/property-photo/cda4deb3c/96429756/cda4deb3cb76d56d05dbdb36d4acfc32.jpeg",
-   "https://media.rightmove.co.uk/property-photo/6be5e521c/96429756/6be5e521c8d6a924d5933772f7c7cc90.jpeg",
-   "https://media.rightmove.co.uk/property-photo/bae4de9bb/96429756/bae4de9bb21d6755f4d8213aa85e043c.jpeg",
-   "https://media.rightmove.co.uk/property-photo/6713240e0/96429756/6713240e0fd83dc3ec1b07e52604bef0.jpeg",
-   "https://media.rightmove.co.uk/property-photo/5dc6059a1/96429756/5dc6059a1069506e2461846365c844dd.jpeg",
-   "https://media.rightmove.co.uk/property-photo/0468211b3/96429756/0468211b3b9a5195a4ee90dd4e908d0b.jpeg",
-   "https://media.rightmove.co.uk/property-photo/04c9d8469/96429756/04c9d84691e72e27621405091afad0ef.jpeg",
-   "https://media.rightmove.co.uk/property-photo/cf3febd75/96429756/cf3febd7594d1dfcf30e773dac803002.jpeg",
-   "https://media.rightmove.co.uk/property-photo/ae02cae16/96429756/ae02cae160994e5871dd8eac4f9fc2f7.jpeg"
-  ],
-  "floorplans": [
-   "https://media.rightmove.co.uk/property-floorplan/9618f010c/96429756/9618f010cd16293aba35f650de5de71a.png"
-  ],
-  "imageCount": 27,
-  "floorplanCount": 1,
-  "isPremiumListing": false,
-  "isFeaturedListing": true,
-  "isAuction": false,
-  "isNewHome": false,
-  "isStudent": false,
-  "agentName": "EVE Property, Glasgow, Dunbartonshire & Surrounding Areas",
-  "agentBranchName": "Glasgow, Dunbartonshire & Surrounding Areas",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/EVE-Property/Glasgow-Dunbartonshire-and-Surrounding-Areas-75780.html",
-  "agentLogoUrl": null,
-  "agentPhone": "0141 673 4685",
-  "councilTaxIncluded": false,
-  "annualServiceCharge": 0,
-  "nearestStations": [
-   {
-    "name": "Drumchapel Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 0.59
-   },
-   {
-    "name": "Garscadden Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 0.62
-   },
-   {
-    "name": "Scotstounhill Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 0.85
+    "distanceMiles": 2.9
    }
   ],
   "brochures": [
    {
-    "caption": "(S1) 4 Page Lands...",
-    "url": "https://media.rightmove.co.uk/property-brochure/6a1be0377/96429756/6a1be0377485db871a65adfe7a40e140.pdf"
+    "caption": "Brochure 1",
+    "url": "https://app.rexsoftware.com/public/ebrochure/?region=eu_uk_1&listing_id=866713&account_id=3390"
    }
   ],
+  "epcGraphUrls": [
+   "https://media.rightmove.co.uk/property-epc/01a3527cd/96536616/01a3527cd8462e2dac7cad72bdbd8d97.png"
+  ],
   "propertyFeatures": {
-   "heating": [
-    "Gas central"
-   ],
-   "parking": [
-    "On street"
-   ],
    "garden": [
     "Yes"
    ]
   },
   "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/g13-3lg.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-for-sale/find.html?locationIdentifier=REGION%5E550&radius=0.0&sortType=6&index=0&minPrice=120000&maxPrice=3500000",
-  "scrapedAt": "2026-12-16T00:07:29.800Z",
-  "daysOnMarket": 2,
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/cf3-6ap.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-for-sale/find.html?locationIdentifier=REGION%5E281&radius=0.0&sortType=6&index=0&minPrice=120000&maxPrice=3500000",
+  "scrapedAt": "2026-12-17T00:07:06.089Z",
+  "daysOnMarket": 0,
   "priceReduced": false,
-  "areaSoldMedian": 232500,
-  "areaSoldSampleSize": 8,
-  "priceVsAreaSoldPercent": -39.8,
-  "dealScore": 57,
+  "areaSoldMedian": 275000,
+  "areaSoldSampleSize": 14,
+  "priceVsAreaSoldPercent": 21.8,
+  "dealScore": 0,
   "dealScoreParts": {
-   "priceVsSold": 100,
+   "priceVsSold": 0,
    "daysOnMarket": 0,
    "priceDrop": 0
   },
-  "dealBasis": "MEASURED: median of 8 recent sold prices for 3-bed homes in G13.",
-  "_search": "Glasgow"
+  "dealBasis": "MEASURED: median of 14 recent sold prices for 3-bed homes in CF3.",
+  "_search": "Cardiff"
  }
 ]

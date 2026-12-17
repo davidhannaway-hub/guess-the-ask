@@ -1,27 +1,62 @@
-[15:38:59] ie: today's game already exists, left unchanged
-[15:38:59] ie: tomorrow's game already made
-[15:38:59] ie: day after tomorrow's game already made
-[15:38:59] uk: today's game already exists, left unchanged
-[15:38:59] uk: tomorrow's game already made
-[15:38:59] uk: day after tomorrow's game already made
-[15:38:59] ier: today's game already exists, left unchanged
-[15:38:59] ier: tomorrow's game already made
-[15:38:59] ier: day after tomorrow's game already made
-[15:38:59] ukr: today's game already exists, left unchanged
-[15:38:59] ukr: tomorrow's game already made
-[15:38:59] ukr: day after tomorrow's game already made
-[15:38:59] usc-nyc: today's game already exists, left unchanged
-[15:38:59] usc-nyc: tomorrow's game already made
-[15:38:59] usc-nyc: day after tomorrow's game already made
-[15:38:59] usc-sf: today's game already exists, left unchanged
-[15:38:59] usc-sf: tomorrow's game already made
-[15:38:59] usc-sf: day after tomorrow's game already made
-[15:38:59] usc-chicago: today's game already exists, left unchanged
-[15:38:59] usc-chicago: tomorrow's game already made
-[15:38:59] usc-chicago: day after tomorrow's game already made
-[15:38:59] usc-seattle: today's game already exists, left unchanged
-[15:38:59] usc-seattle: tomorrow's game already made
-[15:38:59] usc-seattle: day after tomorrow's game already made
-[15:38:59] usc-boston: today's game already exists, left unchanged
-[15:38:59] usc-boston: tomorrow's game already made
-[15:38:59] usc-boston: day after tomorrow's game already made
+[00:06:57] ie: today's game was made ahead, now promoted to latest
+[00:06:57] ie: tomorrow's game already made
+[00:06:57] ie: day after tomorrow's game already made
+[00:06:57] uk: today's game was made ahead, now promoted to latest
+[00:06:57] uk: tomorrow's game already made
+[00:06:58] started khadinakbar~rightmove-all-in-one-scraper run o8AQXLl4iP0vA27iO
+[00:06:58] started khadinakbar~rightmove-all-in-one-scraper run pzSZkffbMA58YjXrR
+[00:06:58] started khadinakbar~rightmove-all-in-one-scraper run 1lnnLpizzC0lP7KZu
+[00:06:58] started khadinakbar~rightmove-all-in-one-scraper run ALdda1qcNhvjDtGC5
+[00:06:58] started khadinakbar~rightmove-all-in-one-scraper run oZAm8F1dhUlCMtKAd
+[00:07:08] khadinakbar~rightmove-all-in-one-scraper run o8AQXLl4iP0vA27iO finished: SUCCEEDED
+[00:07:29] khadinakbar~rightmove-all-in-one-scraper run 1lnnLpizzC0lP7KZu finished: SUCCEEDED
+[00:07:39] khadinakbar~rightmove-all-in-one-scraper run pzSZkffbMA58YjXrR finished: SUCCEEDED
+[00:07:49] khadinakbar~rightmove-all-in-one-scraper run ALdda1qcNhvjDtGC5 finished: SUCCEEDED
+[00:07:49] khadinakbar~rightmove-all-in-one-scraper run oZAm8F1dhUlCMtKAd finished: SUCCEEDED
+[00:07:49] uk: 35 rows from Apify
+[00:07:49] uk: 19 usable new listings added to pool
+[00:07:49] uk: what the 35 rows were {"new":19,"bad type apartment":10,"bad type ground flat":1,"bad type flat":4,"bad type land":1}
+[00:07:49] uk: house types in the pull {"detached":9,"semi-detached":4,"terraced":5,"apartment":10,"house":1,"ground flat":1,"flat":4,"land":1}
+[00:07:50] not the front of the house (0.06) https://media.rightmove.co.uk/property-photo/6a3d902e9/96540444/6a3d902e98b9a814ec1671a664acfe18.jpeg
+[00:07:51] not the front of the house (0.09) https://media.rightmove.co.uk/property-photo/a9dcb7ca5/96540444/a9dcb7ca59cebb590d9113f8af32537d.jpeg
+[00:07:51] not the front of the house (0.06) https://media.rightmove.co.uk/property-photo/c28df71fd/96540444/c28df71fd79443644571d5931b0e1240.jpeg
+[00:07:51] not the front of the house (0.10) https://media.rightmove.co.uk/property-photo/e3652e7ac/96540444/e3652e7ac7db4f900f643dd6dffde095.jpeg
+[00:07:52] not the front of the house (0.15) https://media.rightmove.co.uk/property-photo/9de10454c/96540444/9de10454c4af6fc4746c7b4fa08ea01a.jpeg
+[00:07:52] not the front of the house (0.05) https://media.rightmove.co.uk/property-photo/072a730bb/96540444/072a730bbb2329eddeec1114a9027689.jpeg
+[00:07:52] not the front of the house (0.02) https://media.rightmove.co.uk/property-photo/c9a9fa970/96540444/c9a9fa970c661ebf714cb74e5a907438.jpeg
+[00:07:53] not the front of the house (0.06) https://media.rightmove.co.uk/property-photo/dd38562cc/96540444/dd38562cc3c65885df42ee3c43873994.jpeg
+[00:07:53] not the front of the house (0.06) https://media.rightmove.co.uk/property-photo/fca24600e/96540444/fca24600eeac7c2f7f18fd31f23e5856.jpeg
+[00:07:53] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/0dae9b69e/96540444/0dae9b69ee7bd0227e2040eb7432003e.jpeg
+[00:07:53] uk: no outside photo for 96540444 (Hankey Place, Southwark, London), skipped
+[00:07:55] 160772708: area district from the map: Clifton Without
+[00:07:55] not the front of the house (0.08) https://media.rightmove.co.uk/property-photo/df39b5b6e/89448249/df39b5b6ee179be15a59684c145e707b.jpeg
+[00:07:56] not the front of the house (0.03) https://media.rightmove.co.uk/property-photo/d21c216d9/89448249/d21c216d943ae497b9dfb1892c0f1238.jpeg
+[00:07:57] uk: game No. 41 for 2026-12-19 written (made ahead), 272 left in pool
+[00:07:57]   Lisvane, Cardiff · 4 bed detached house · 529995 · 
+[00:07:57]   Plymouth, Devon · 2 bed semi-detached house · 279995 · 
+[00:07:57]   Loverose Wy, Aberdeen · 3 bed detached house · 279995 · 
+[00:07:57]   Clifton Without, York · 2 bed semi-detached house · 240000 · 
+[00:07:57]   Fulham, London · 4 bed house · 2950000 · 
+[00:07:57]   Wansfell Holme, Lake District · 3 bed detached house · 1500000 · 
+[00:07:57]   Headington, Oxford · 3 bed detached house · 575000 · 
+[00:07:57] ier: today's game was made ahead, now promoted to latest
+[00:07:57] ier: tomorrow's game already made
+[00:07:57] ier: day after tomorrow's game already made
+[00:07:57] ukr: today's game was made ahead, now promoted to latest
+[00:07:57] ukr: tomorrow's game already made
+[00:07:57] ukr: day after tomorrow's game already made
+[00:07:57] usc-nyc: today's game already exists, left unchanged
+[00:07:57] usc-nyc: tomorrow's game already made
+[00:07:57] usc-nyc: day after tomorrow's game already made
+[00:07:57] usc-sf: today's game already exists, left unchanged
+[00:07:57] usc-sf: tomorrow's game already made
+[00:07:57] usc-sf: day after tomorrow's game already made
+[00:07:57] usc-chicago: today's game already exists, left unchanged
+[00:07:57] usc-chicago: tomorrow's game already made
+[00:07:57] usc-chicago: day after tomorrow's game already made
+[00:07:57] usc-seattle: today's game already exists, left unchanged
+[00:07:57] usc-seattle: tomorrow's game already made
+[00:07:57] usc-seattle: day after tomorrow's game already made
+[00:07:57] usc-boston: today's game already exists, left unchanged
+[00:07:57] usc-boston: tomorrow's game already made
+[00:07:57] usc-boston: day after tomorrow's game already made
