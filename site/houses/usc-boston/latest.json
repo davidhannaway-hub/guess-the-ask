@@ -1,205 +1,205 @@
 {
  "country": "usc-boston",
- "date": "2026-12-16",
- "day": 31,
+ "date": "2026-12-17",
+ "day": 32,
  "v": 3,
  "editorialRelease": "reviewed-us-city-v1",
  "houses": [
   {
-   "id": "bos-cp-1yzxu1",
-   "img": "img/usc-boston/2026-12-16-bos-cp-1yzxu1-1.jpg",
+   "id": "bos-cp-1ze4fu",
+   "img": "img/usc-boston/2026-12-17-bos-cp-1ze4fu-1.jpg",
    "imgs": [
-    "img/usc-boston/2026-12-16-bos-cp-1yzxu1-1.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1yzxu1-2.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1yzxu1-3.jpg"
+    "img/usc-boston/2026-12-17-bos-cp-1ze4fu-1.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-1ze4fu-2.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-1ze4fu-3.jpg"
    ],
-   "title": "3 bed condo",
+   "title": "1 bed condo",
    "propertyType": "condo",
-   "neighborhood": "Allston",
-   "area": "Allston, Boston, MA",
+   "neighborhood": "Ashmont",
+   "area": "Ashmont, Dorchester, Boston, MA",
    "facts": [
-    "1,270 sq ft",
-    "3 bed",
+    "669 sq ft",
+    "1 bed",
     "1 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 499000,
+   "ask": 475000,
    "mat": "sidingWhite",
    "door": "#1F2A2E",
-   "blurb": "a large dedicated pantry room",
-   "tr": "A whole room for the pantry. The Costco haul no longer gets half the kitchen.",
+   "blurb": "sustainable bamboo flooring",
+   "tr": "Bamboo floors. At last, a plant you can keep alive by doing absolutely nothing.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/16-Glenville-Ave-Unit-1-Boston-MA-02134/1YZXU1_pid/"
+   "url": "https://www.compass.com/homedetails/1910-Dorchester-Ave-Unit-602-Boston-MA-02124/1ZE4FU_pid/"
   },
   {
-   "id": "bos-cp-1yb825",
-   "img": "img/usc-boston/2026-12-16-bos-cp-1yb825-1.jpg",
+   "id": "bos-cp-2k3zxt",
+   "img": "img/usc-boston/2026-12-17-bos-cp-2k3zxt-1.jpg",
    "imgs": [
-    "img/usc-boston/2026-12-16-bos-cp-1yb825-1.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1yb825-2.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1yb825-3.jpg"
+    "img/usc-boston/2026-12-17-bos-cp-2k3zxt-1.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-2k3zxt-2.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-2k3zxt-3.jpg"
    ],
    "title": "2 bed condo",
    "propertyType": "condo",
-   "neighborhood": "Roslindale",
-   "area": "Roslindale, Boston, MA",
+   "neighborhood": "Orient Heights",
+   "area": "Orient Heights, East Boston, Boston, MA",
    "facts": [
-    "1,020 sq ft",
+    "1,120 sq ft",
     "2 bed",
-    "1 bath"
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 549000,
+   "ask": 599900,
    "mat": "sidingWhite",
    "door": "#1F2A2E",
-   "blurb": "a garage space + additional driveway spot",
-   "tr": "One car gets the garage; one gets the driveway. You can decide whose windshield deserves to be scraped.",
+   "blurb": "your very own fenced-in private backyard",
+   "tr": "A yard with its own fence. You get to decide whose turn it is to mow it.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/1540-Centre-St-Unit-2-Boston-MA-02131/1YB825_pid/"
+   "url": "https://www.compass.com/homedetails/28-A-Swan-Ave-Unit-1-Boston-MA-02128/2K3ZXT_pid/"
   },
   {
-   "id": "bos-cp-1yii3w",
-   "img": "img/usc-boston/2026-12-16-bos-cp-1yii3w-1.jpg",
+   "id": "bos-cp-1z6wy1",
+   "img": "img/usc-boston/2026-12-17-bos-cp-1z6wy1-1.jpg",
    "imgs": [
-    "img/usc-boston/2026-12-16-bos-cp-1yii3w-1.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1yii3w-2.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1yii3w-3.jpg"
+    "img/usc-boston/2026-12-17-bos-cp-1z6wy1-1.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-1z6wy1-2.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-1z6wy1-3.jpg"
    ],
-   "title": "2 bed townhouse",
-   "propertyType": "townhouse",
-   "neighborhood": "Washington Park",
-   "area": "Washington Park, Roxbury, Boston, MA",
-   "facts": [
-    "1,224 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 575000,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "14-foot cathedral ceilings and skylights",
-   "tr": "Fourteen-foot bedroom ceilings and skylights. The alarm clock has backup from the actual sun.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/2-Akron-Pl-Boston-MA-02119/1YII3W_pid/"
-  },
-  {
-   "id": "bos-cp-1yazcx",
-   "img": "img/usc-boston/2026-12-16-bos-cp-1yazcx-1.jpg",
-   "imgs": [
-    "img/usc-boston/2026-12-16-bos-cp-1yazcx-1.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1yazcx-2.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1yazcx-3.jpg"
-   ],
-   "title": "3 bed condo",
+   "title": "1 bed condo",
    "propertyType": "condo",
-   "neighborhood": "Dorchester Center",
-   "area": "Dorchester Center, Boston, MA",
+   "neighborhood": "Waterfront",
+   "area": "Waterfront, Boston, MA",
    "facts": [
-    "1,665 sq ft",
-    "3 bed",
+    "974 sq ft",
+    "1 bed",
     "1 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 629900,
+   "ask": 852000,
    "mat": "sidingWhite",
    "door": "#1F2A2E",
-   "blurb": "walk-up loft-style primary bedroom",
-   "tr": "The main bedroom is up its own stairs. Going back for your charger counts as a second trip to bed.",
+   "blurb": "A custom wet bar with wine refrigerator",
+   "tr": "The wine gets its own fridge. The leftovers can stop pretending they were ever equals.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/43-Whitfield-St-Unit-3-Boston-MA-02124/1YAZCX_pid/"
+   "url": "https://www.compass.com/homedetails/65-E-India-Row-Unit-26G-Boston-MA-02110/1Z6WY1_pid/"
   },
   {
-   "id": "bos-cp-1zesxp",
-   "img": "img/usc-boston/2026-12-16-bos-cp-1zesxp-1.jpg",
+   "id": "bos-cp-2k9ysh",
+   "img": "img/usc-boston/2026-12-17-bos-cp-2k9ysh-1.jpg",
    "imgs": [
-    "img/usc-boston/2026-12-16-bos-cp-1zesxp-1.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1zesxp-2.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1zesxp-3.jpg"
+    "img/usc-boston/2026-12-17-bos-cp-2k9ysh-1.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-2k9ysh-2.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-2k9ysh-3.jpg"
    ],
-   "title": "4 bed townhouse",
-   "propertyType": "townhouse",
-   "neighborhood": "Telegraph Hill",
-   "area": "Telegraph Hill, South Boston, Boston, MA",
+   "title": "4 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Metropolitan Hill",
+   "area": "Metropolitan Hill, Roslindale, Boston, MA",
    "facts": [
-    "2,384 sq ft",
+    "2,457 sq ft",
     "4 bed",
-    "2.5 bath"
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1899000,
+   "ask": 995999,
    "mat": "sidingWhite",
    "door": "#1F2A2E",
-   "blurb": "side-by-side off-street parking for two cars",
-   "tr": "The two cars park side by side. Nobody needs to move the Subaru so the other one can leave.",
+   "blurb": "oversized one-car garage with separate heat and electricity",
+   "tr": "Even the garage has its own heat. The car is having a better winter than most of us.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/129-I-St-Boston-MA-02127/1ZESXP_pid/"
+   "url": "https://www.compass.com/homedetails/15-Whitford-St-Unit-3-Boston-MA-02131/2K9YSH_pid/"
   },
   {
-   "id": "bos-cp-2g6gkg",
-   "img": "img/usc-boston/2026-12-16-bos-cp-2g6gkg-1.jpg",
+   "id": "bos-cp-1yllr6",
+   "img": "img/usc-boston/2026-12-17-bos-cp-1yllr6-1.jpg",
    "imgs": [
-    "img/usc-boston/2026-12-16-bos-cp-2g6gkg-1.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-2g6gkg-2.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-2g6gkg-3.jpg"
+    "img/usc-boston/2026-12-17-bos-cp-1yllr6-1.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-1yllr6-2.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-1yllr6-3.jpg"
    ],
-   "title": "15 bed 3-family home",
-   "propertyType": "multi-family",
-   "neighborhood": "Fort Hill",
-   "area": "Fort Hill, Roxbury, Boston, MA",
+   "title": "2 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "South End",
+   "area": "South End, Boston, MA",
    "facts": [
-    "5,748 sq ft",
-    "15 bed",
-    "6 bath"
+    "1,480 sq ft",
+    "2 bed",
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 2375000,
+   "ask": 1199000,
    "mat": "sidingWhite",
    "door": "#1F2A2E",
-   "blurb": "the added convenience of in-unit laundry",
-   "tr": "Each apartment has its own laundry. Nobody has to negotiate with the neighbors over a dryer full of someone else’s socks.",
+   "blurb": "Originally designed as artist live/work spaces",
+   "tr": "It was built for artists to live and work in. Your half-finished project finally has an alibi.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/83-85-Highland-St-Boston-MA-02119/2G6GKG_pid/"
+   "url": "https://www.compass.com/homedetails/1200-Washington-St-Unit-416-Boston-MA-02118/1YLLR6_pid/"
   },
   {
-   "id": "bos-cp-1zt7i5",
-   "img": "img/usc-boston/2026-12-16-bos-cp-1zt7i5-1.jpg",
+   "id": "bos-cp-1yxm5s",
+   "img": "img/usc-boston/2026-12-17-bos-cp-1yxm5s-1.jpg",
    "imgs": [
-    "img/usc-boston/2026-12-16-bos-cp-1zt7i5-1.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1zt7i5-2.jpg",
-    "img/usc-boston/2026-12-16-bos-cp-1zt7i5-3.jpg"
+    "img/usc-boston/2026-12-17-bos-cp-1yxm5s-1.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-1yxm5s-2.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-1yxm5s-3.jpg"
+   ],
+   "title": "11 bed 4-family home",
+   "propertyType": "multi-family",
+   "neighborhood": "Savin Hill",
+   "area": "Savin Hill, Boston, MA",
+   "facts": [
+    "4,313 sq ft",
+    "11 bed",
+    "5.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 2300000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "four spacious apartments",
+   "tr": "Four apartments under one roof. The group chat for trash day is going to need a moderator.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/42-Moseley-St-Boston-MA-02125/1YXM5S_pid/"
+  },
+  {
+   "id": "bos-cp-1y70rd",
+   "img": "img/usc-boston/2026-12-17-bos-cp-1y70rd-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-17-bos-cp-1y70rd-1.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-1y70rd-2.jpg",
+    "img/usc-boston/2026-12-17-bos-cp-1y70rd-3.jpg"
    ],
    "title": "3 bed condo",
    "propertyType": "condo",
-   "neighborhood": "Beacon Hill",
-   "area": "Beacon Hill, Boston, MA",
+   "neighborhood": "Back Bay",
+   "area": "Back Bay, Boston, MA",
    "facts": [
-    "1,855 sq ft",
+    "1,841 sq ft",
     "3 bed",
-    "2.5 bath"
+    "3 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 2750000,
+   "ask": 6495000,
    "mat": "sidingWhite",
    "door": "#1F2A2E",
-   "blurb": "a separate laundry room with a wet bar",
-   "tr": "There’s a wet bar in the laundry room. Folding towels is suddenly a much more popular chore.",
+   "blurb": "push-button window treatments",
+   "tr": "One button and the shades come down. No more yanking at a cord and pretending that was the plan.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/47-Hancock-St-Unit-2-Boston-MA-02114/1ZT7I5_pid/"
+   "url": "https://www.compass.com/homedetails/1-Dalton-St-Unit-3902-Boston-MA-02115/1Y70RD_pid/"
   }
  ]
 }
