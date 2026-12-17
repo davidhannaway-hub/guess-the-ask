@@ -1,204 +1,204 @@
 {
  "country": "usc-seattle",
- "date": "2026-12-16",
- "day": 31,
+ "date": "2026-12-17",
+ "day": 32,
  "v": 3,
  "houses": [
   {
-   "id": "sea-cp-1rlpbp",
-   "img": "img/usc-seattle/2026-12-16-sea-cp-1rlpbp-1.jpg",
+   "id": "sea-cp-2iijnj",
+   "img": "img/usc-seattle/2026-12-17-sea-cp-2iijnj-1.jpg",
    "imgs": [
-    "img/usc-seattle/2026-12-16-sea-cp-1rlpbp-1.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-1rlpbp-2.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-1rlpbp-3.jpg"
+    "img/usc-seattle/2026-12-17-sea-cp-2iijnj-1.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-2iijnj-2.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-2iijnj-3.jpg"
    ],
-   "title": "2 bed condo",
+   "title": "2 bed condo cottage",
    "propertyType": "condo",
-   "neighborhood": "West Queen Anne",
-   "area": "West Queen Anne, Seattle, WA",
+   "neighborhood": "Crown Hill",
+   "area": "Crown Hill, Seattle, WA",
    "facts": [
-    "1,113 sq ft",
+    "963 sq ft",
     "2 bed",
+    "1.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 559000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "dedicated parking with EV charging",
+   "tr": "The car gets its own charger. The only cable you’ll still be fighting over is the one by the couch.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/8732-13th-Ave-NW-Seattle-WA-98117/2IIJNJ_pid/"
+  },
+  {
+   "id": "sea-cp-1smah7",
+   "img": "img/usc-seattle/2026-12-17-sea-cp-1smah7-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-17-sea-cp-1smah7-1.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-1smah7-2.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-1smah7-3.jpg"
+   ],
+   "title": "3 bed house",
+   "propertyType": "house",
+   "neighborhood": "Madrona",
+   "area": "Madrona, Seattle, WA",
+   "facts": [
+    "1,705 sq ft",
+    "3 bed",
     "2.25 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 848000,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "polished concrete floors on the main level",
-   "tr": "Polished concrete downstairs. Now when you spill coffee, you only have to mourn the coffee.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/1619-3rd-Ave-W-Seattle-WA-98119/1RLPBP_pid/"
-  },
-  {
-   "id": "sea-cp-1s42hf",
-   "img": "img/usc-seattle/2026-12-16-sea-cp-1s42hf-1.jpg",
-   "imgs": [
-    "img/usc-seattle/2026-12-16-sea-cp-1s42hf-1.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-1s42hf-2.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-1s42hf-3.jpg"
-   ],
-   "title": "2 bed house",
-   "propertyType": "house",
-   "neighborhood": "Leschi",
-   "area": "Leschi, Seattle, WA",
-   "facts": [
-    "1,094 sq ft",
-    "2 bed",
-    "2.5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 697000,
+   "ask": 1069000,
    "mat": "sidingBlue",
    "door": "#6E3434",
-   "blurb": "Two bedrooms each with their own bathroom",
-   "tr": "Two bedrooms, two bathrooms. Go ahead and invite the friend who takes twenty minutes to get ready.",
+   "blurb": "the spectacular oversized rooftop deck",
+   "tr": "The roof deck is big enough for a sunset party. Getting everyone back down before the next shower is your problem.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/908-29th-Ave-S-Seattle-WA-98144/1S42HF_pid/"
+   "url": "https://www.compass.com/homedetails/910-29th-Ave-Seattle-WA-98122/1SMAH7_pid/"
   },
   {
-   "id": "sea-cp-1slc5r",
-   "img": "img/usc-seattle/2026-12-16-sea-cp-1slc5r-1.jpg",
+   "id": "sea-cp-1sfbjx",
+   "img": "img/usc-seattle/2026-12-17-sea-cp-1sfbjx-1.jpg",
    "imgs": [
-    "img/usc-seattle/2026-12-16-sea-cp-1slc5r-1.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-1slc5r-2.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-1slc5r-3.jpg"
+    "img/usc-seattle/2026-12-17-sea-cp-1sfbjx-1.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-1sfbjx-2.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-1sfbjx-3.jpg"
    ],
    "title": "2 bed condo",
    "propertyType": "condo",
    "neighborhood": "First Hill",
    "area": "First Hill, Seattle, WA",
    "facts": [
-    "1,265 sq ft",
+    "1,290 sq ft",
     "2 bed",
     "1.75 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 650000,
+   "ask": 725000,
    "mat": "sidingSage",
    "door": "#34576A",
-   "blurb": "a soaking tub and separate walk-in shower",
-   "tr": "There’s a walk-in shower for weekdays and a soaking tub for canceling your evening plans.",
+   "blurb": "a Murphy bed and adjacent guest bath",
+   "tr": "The spare bed folds into the wall. It’s a guest room just long enough for your guests, then you get your office back.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/1301-Spring-St-Unit-5A-Seattle-WA-98104/1SLC5R_pid/"
+   "url": "https://www.compass.com/homedetails/1301-Spring-St-Unit-8F-Seattle-WA-98104/1SFBJX_pid/"
   },
   {
-   "id": "sea-cp-1rul3e",
-   "img": "img/usc-seattle/2026-12-16-sea-cp-1rul3e-1.jpg",
+   "id": "sea-cp-2gdumf",
+   "img": "img/usc-seattle/2026-12-17-sea-cp-2gdumf-1.jpg",
    "imgs": [
-    "img/usc-seattle/2026-12-16-sea-cp-1rul3e-1.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-1rul3e-2.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-1rul3e-3.jpg"
+    "img/usc-seattle/2026-12-17-sea-cp-2gdumf-1.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-2gdumf-2.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-2gdumf-3.jpg"
    ],
-   "title": "4 bed house",
+   "title": "2 bed house",
    "propertyType": "house",
    "neighborhood": "Southeast Magnolia",
    "area": "Southeast Magnolia, Seattle, WA",
    "facts": [
-    "3,480 sq ft",
-    "4 bed",
-    "3 bath"
+    "1,140 sq ft",
+    "2 bed",
+    "1.75 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1567000,
+   "ask": 799000,
    "mat": "sidingYellow",
    "door": "#335746",
-   "blurb": "a sun-filled loft that doubles as a playroom or fitness space",
-   "tr": "The loft can handle a playroom or a home gym. Either way, the rest of the house gets a break from things you can trip over.",
+   "blurb": "Architectural vaulted ceilings and skylights flood the space with light",
+   "tr": "Skylights are a great way to check if it stopped raining without committing to putting shoes on.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/2568-28th-Ave-W-Seattle-WA-98199/1RUL3E_pid/"
+   "url": "https://www.compass.com/homedetails/2536-C-30th-Ave-W-Seattle-WA-98199/2GDUMF_pid/"
   },
   {
-   "id": "sea-cp-2eykgs",
-   "img": "img/usc-seattle/2026-12-16-sea-cp-2eykgs-1.jpg",
+   "id": "sea-cp-2dauly",
+   "img": "img/usc-seattle/2026-12-17-sea-cp-2dauly-1.jpg",
    "imgs": [
-    "img/usc-seattle/2026-12-16-sea-cp-2eykgs-1.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-2eykgs-2.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-2eykgs-3.jpg"
+    "img/usc-seattle/2026-12-17-sea-cp-2dauly-1.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-2dauly-2.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-2dauly-3.jpg"
    ],
-   "title": "2 bed floating home",
+   "title": "2 bed house",
    "propertyType": "house",
-   "neighborhood": "Portage Bay",
-   "area": "Portage Bay, Seattle, WA",
+   "neighborhood": "Atlantic",
+   "area": "Atlantic, Seattle, WA",
    "facts": [
-    "780 sq ft",
-    "2 bed",
-    "0.75 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 695000,
-   "mat": "sidingGray",
-   "door": "#2F4F4F",
-   "blurb": "a 51' slip on a co-op dock",
-   "tr": "The dock is shared. Your version of the neighbor waving from their driveway is somebody paddling past in a kayak.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/2818-Boyer-Ave-E-Unit-8-Seattle-WA-98102/2EYKGS_pid/"
-  },
-  {
-   "id": "sea-cp-1t3bct",
-   "img": "img/usc-seattle/2026-12-16-sea-cp-1t3bct-1.jpg",
-   "imgs": [
-    "img/usc-seattle/2026-12-16-sea-cp-1t3bct-1.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-1t3bct-2.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-1t3bct-3.jpg"
-   ],
-   "title": "3 bed house",
-   "propertyType": "house",
-   "neighborhood": "Fremont",
-   "area": "Fremont, Seattle, WA",
-   "facts": [
-    "1,725 sq ft",
-    "3 bed",
-    "2.5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1004950,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "oversized doors & fresh interior paint",
-   "tr": "The doors are oversized. You can own a real couch without first learning the geometry of the hallway.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/3812-Whitman-Ave-N-Seattle-WA-98103/1T3BCT_pid/"
-  },
-  {
-   "id": "sea-cp-2kup5z",
-   "img": "img/usc-seattle/2026-12-16-sea-cp-2kup5z-1.jpg",
-   "imgs": [
-    "img/usc-seattle/2026-12-16-sea-cp-2kup5z-1.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-2kup5z-2.jpg",
-    "img/usc-seattle/2026-12-16-sea-cp-2kup5z-3.jpg"
-   ],
-   "title": "2 bed condo cottage",
-   "propertyType": "condo",
-   "neighborhood": "Madison Valley",
-   "area": "Madison Valley, Seattle, WA",
-   "facts": [
-    "1,132 sq ft",
+    "1,580 sq ft",
     "2 bed",
     "2.25 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 759000,
-   "mat": "sidingBlue",
-   "door": "#85392B",
-   "blurb": "Both bedrooms are en-suite",
-   "tr": "Both bedrooms have their own bathroom. A roommate agreement just lost its longest section.",
+   "ask": 729900,
+   "mat": "sidingGray",
+   "door": "#2F4F4F",
+   "blurb": "two-tone lacquer cabinetry with soft-close doors",
+   "tr": "Soft-close cabinets are great until you need someone to hear that you’re annoyed.",
    "copyStyle": "bespoke-v1",
    "src": "Compass",
-   "url": "https://www.compass.com/homedetails/1709-B-Martin-Luther-King-Jr-Way-Seattle-WA-98122/2KUP5Z_pid/"
+   "url": "https://www.compass.com/homedetails/732-26th-Ave-S-Unit-A-Seattle-WA-98144/2DAULY_pid/"
+  },
+  {
+   "id": "sea-cp-1sjrtk",
+   "img": "img/usc-seattle/2026-12-17-sea-cp-1sjrtk-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-17-sea-cp-1sjrtk-1.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-1sjrtk-2.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-1sjrtk-3.jpg"
+   ],
+   "title": "3 bed house",
+   "propertyType": "house",
+   "neighborhood": "Leschi",
+   "area": "Leschi, Seattle, WA",
+   "facts": [
+    "2,721 sq ft",
+    "3 bed",
+    "2.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1550000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "a crow's nest style primary suite",
+   "tr": "It’s called a crow’s nest because you can watch the whole neighborhood without going downstairs to say hi.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/1132-31st-Ave-S-Seattle-WA-98144/1SJRTK_pid/"
+  },
+  {
+   "id": "sea-cp-1sd0lv",
+   "img": "img/usc-seattle/2026-12-17-sea-cp-1sd0lv-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-17-sea-cp-1sd0lv-1.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-1sd0lv-2.jpg",
+    "img/usc-seattle/2026-12-17-sea-cp-1sd0lv-3.jpg"
+   ],
+   "title": "4 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Madison Valley",
+   "area": "Madison Valley, Seattle, WA",
+   "facts": [
+    "2,877 sq ft",
+    "4 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1570000,
+   "mat": "sidingBlue",
+   "door": "#85392B",
+   "blurb": "a solid oak island counter, walk-in pantry & beverage fridge",
+   "tr": "The drinks get their own fridge. Finally, the leftover pizza doesn’t have to negotiate with twelve cans of seltzer.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/1709-Martin-Luther-King-Jr-Way-Seattle-WA-98122/1SD0LV_pid/"
   }
  ],
  "editorialRelease": "reviewed-us-city-v1"
