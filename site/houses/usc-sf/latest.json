@@ -1,205 +1,155 @@
 {
  "country": "usc-sf",
- "date": "2026-12-17",
- "day": 32,
+ "date": "2026-12-18",
+ "day": 33,
  "v": 3,
- "editorialRelease": "reviewed-us-city-v1",
  "houses": [
   {
-   "id": "sf-cp-1r0cm1",
-   "img": "img/usc-sf/2026-12-17-sf-cp-1r0cm1-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-17-sf-cp-1r0cm1-1.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1r0cm1-2.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1r0cm1-3.jpg"
-   ],
-   "propertyType": "condo",
-   "title": "2-bed condo",
-   "area": "South Beach, San Francisco, CA",
-   "neighborhood": "South Beach",
-   "ask": 1250000,
+   "id": "1766932583",
+   "img": "img/usc-sf/2026-12-18-1766932583.jpg",
+   "propertyType": "house",
+   "title": "2 bed house",
+   "area": "San Francisco, CA",
    "facts": [
-    "1,287 sq ft",
+    "1,564 sq ft",
     "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/75-Folsom-St-Unit-801-San-Francisco-CA-94105/1R0CM1_pid/",
-   "src": "Compass",
-   "blurb": "living and dining area with a dry bar",
-   "tr": "There’s a bar in the living area. When people come for drinks, you can finally keep them out of the kitchen.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "sf-cp-1r91yj",
-   "img": "img/usc-sf/2026-12-17-sf-cp-1r91yj-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-17-sf-cp-1r91yj-1.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1r91yj-2.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1r91yj-3.jpg"
-   ],
-   "propertyType": "condo",
-   "title": "3-bed duplex condo",
-   "area": "Noe Valley, San Francisco, CA",
-   "neighborhood": "Noe Valley",
-   "ask": 1695000,
-   "facts": [
-    "1,746 sq ft",
-    "3 bed",
-    "2.5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/332-Jersey-St-San-Francisco-CA-94114/1R91YJ_pid/",
-   "src": "Compass",
-   "blurb": "a front deck offering neighborhood vistas and an expansive rear deck",
-   "tr": "There’s a deck on each side upstairs. “I’m out on the deck” now requires a follow-up text.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "sf-cp-1p34pt",
-   "img": "img/usc-sf/2026-12-17-sf-cp-1p34pt-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-17-sf-cp-1p34pt-1.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1p34pt-2.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1p34pt-3.jpg"
-   ],
-   "propertyType": "condo",
-   "title": "1-bed condo",
-   "area": "Nob Hill, San Francisco, CA",
-   "neighborhood": "Nob Hill",
-   "ask": 1079000,
-   "facts": [
-    "834 sq ft",
-    "1 bed",
     "1 bath"
    ],
    "ber": "",
    "el": "",
+   "ask": 1295000,
    "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/1601-Larkin-St-Unit-104-San-Francisco-CA-94109/1P34PT_pid/",
-   "src": "Compass",
-   "blurb": "large peninsula providing superb dining and entertaining opportunities",
-   "tr": "The kitchen counter doubles as the dinner table. Your guests can supervise while you pretend to follow the recipe.",
-   "copyStyle": "bespoke-v1"
+   "door": "#4A2C5A",
+   "blurb": "A charming breakfast area offers additional space for casual dining or a creative nook.",
+   "tr": "",
+   "src": "Sotheby's International Realty - San Francisco Brokerage",
+   "url": "https://www.realtor.com/realestateandhomes-detail/25-Westgate-Dr_San-Francisco_CA_94127_M17669-32583"
   },
   {
-   "id": "sf-cp-1r0bnf",
-   "img": "img/usc-sf/2026-12-17-sf-cp-1r0bnf-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-17-sf-cp-1r0bnf-1.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1r0bnf-2.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1r0bnf-3.jpg"
-   ],
-   "propertyType": "multi-family",
-   "title": "Three-unit home",
-   "area": "Marina District, San Francisco, CA",
-   "neighborhood": "Marina District",
-   "ask": 5850000,
-   "facts": [
-    "5,420 sq ft",
-    "6 bed total",
-    "6 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/1460-1462-Jefferson-St-San-Francisco-CA-94123/1R0BNF_pid/",
-   "src": "Compass",
-   "blurb": "the building benefits from excellent natural light",
-   "tr": "The building’s detached on one side, which is an unusually practical way to get the sun to pay rent.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "sf-cp-1qywpb",
-   "img": "img/usc-sf/2026-12-17-sf-cp-1qywpb-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-17-sf-cp-1qywpb-1.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1qywpb-2.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1qywpb-3.jpg"
-   ],
+   "id": "2276638475",
+   "img": "img/usc-sf/2026-12-18-2276638475.jpg",
    "propertyType": "house",
-   "title": "2-bed house with bonus unit",
-   "area": "Ingleside, San Francisco, CA",
-   "neighborhood": "Ingleside",
-   "ask": 1175000,
+   "title": "4 bed house",
+   "area": "San Francisco, CA",
    "facts": [
-    "1,110 sq ft listed",
-    "2 bed in main house",
-    "2 bath in main house"
+    "1,940 sq ft",
+    "4 bed",
+    "3 bath"
    ],
    "ber": "",
    "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/1011-Plymouth-Ave-San-Francisco-CA-94112/1QYWPB_pid/",
-   "src": "Compass",
-   "blurb": "Each unit has its own set of laundry machines",
-   "tr": "Two sets of laundry machines. The only thing you have to share is the excuse for not folding.",
-   "copyStyle": "bespoke-v1"
+   "ask": 1998000,
+   "mat": "sidingBlue",
+   "door": "#5B3A2E",
+   "blurb": "Ideally located near Ocean Beach, Golden Gate Park, Lands End, neighborhood cafes, restaurants, and local shops, this exceptional residence offers…",
+   "tr": "",
+   "src": "COMPASS",
+   "url": "https://www.realtor.com/realestateandhomes-detail/570-44th-Ave_San-Francisco_CA_94121_M22766-38475"
   },
   {
-   "id": "sf-cp-1qe8vn",
-   "img": "img/usc-sf/2026-12-17-sf-cp-1qe8vn-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-17-sf-cp-1qe8vn-1.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1qe8vn-2.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1qe8vn-3.jpg"
-   ],
-   "propertyType": "condo",
-   "title": "2-bed condo",
-   "area": "Van Ness-Civic Center, San Francisco, CA",
-   "neighborhood": "Van Ness-Civic Center",
-   "ask": 1048888,
+   "id": "2735660758",
+   "img": "img/usc-sf/2026-12-18-2735660758.jpg",
+   "propertyType": "house",
+   "title": "5 bed house",
+   "area": "San Francisco, CA",
    "facts": [
-    "1,500 sq ft",
+    "1,569 sq ft",
+    "5 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 944999,
+   "mat": "sidingSage",
+   "door": "#5B3A2E",
+   "blurb": "This well-maintained property is currently configured and being used as two separate living areas, offering flexibility for extended family,…",
+   "tr": "",
+   "src": "RUBIO REAL ESTATE",
+   "url": "https://www.realtor.com/realestateandhomes-detail/1115-Palou-Ave_San-Francisco_CA_94124_M27356-60758"
+  },
+  {
+   "id": "2058527211",
+   "img": "img/usc-sf/2026-12-18-2058527211.jpg",
+   "propertyType": "house",
+   "neighborhood": "Bayview",
+   "title": "2 bed house",
+   "area": "Bayview, San Francisco, CA",
+   "facts": [
+    "1,219 sq ft",
     "2 bed",
     "2 bath"
    ],
    "ber": "",
    "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/1200-Gough-St-Unit-3A-San-Francisco-CA-94109/1QE8VN_pid/",
-   "src": "Compass",
-   "blurb": "motorized shades",
-   "tr": "The shades have a motor. Now you can dramatically shut out the world without leaving the couch.",
-   "copyStyle": "bespoke-v1"
+   "ask": 860000,
+   "mat": "sidingYellow",
+   "door": "#EFEDE6",
+   "blurb": "The light-filled living room opens to a front balcony showcasing stunning views of downtown San Francisco and the Bay Bridgea perfect spot to…",
+   "tr": "",
+   "src": "Corcoran Icon Properties",
+   "url": "https://www.realtor.com/realestateandhomes-detail/51-Rebecca-Ln_San-Francisco_CA_94124_M20585-27211"
   },
   {
-   "id": "sf-cp-1p4h0r",
-   "img": "img/usc-sf/2026-12-17-sf-cp-1p4h0r-1.jpg",
-   "imgs": [
-    "img/usc-sf/2026-12-17-sf-cp-1p4h0r-1.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1p4h0r-2.jpg",
-    "img/usc-sf/2026-12-17-sf-cp-1p4h0r-3.jpg"
-   ],
-   "propertyType": "multi-family",
-   "title": "Four-unit home",
-   "area": "Excelsior, San Francisco, CA",
-   "neighborhood": "Excelsior",
-   "ask": 1550000,
+   "id": "1874444795",
+   "img": "img/usc-sf/2026-12-18-1874444795.jpg",
+   "propertyType": "house",
+   "title": "2 bed house",
+   "area": "San Francisco, CA",
    "facts": [
-    "3,900 sq ft",
-    "4 units",
-    "4-car garage"
+    "648 sq ft",
+    "2 bed",
+    "1 bath"
    ],
    "ber": "",
    "el": "",
+   "ask": 246000,
+   "mat": "sidingGray",
+   "door": "#5B3A2E",
+   "blurb": "Seller reserves the right to accept/counter/reject any offer received.",
+   "tr": "",
+   "src": "Nova Real Estate",
+   "url": "https://www.realtor.com/realestateandhomes-detail/380-Dolores-St-Apt-9_San-Francisco_CA_94110_M18744-44795"
+  },
+  {
+   "id": "2101465800",
+   "img": "img/usc-sf/2026-12-18-2101465800.jpg",
+   "propertyType": "house",
+   "title": "3 bed house",
+   "area": "San Francisco, CA",
+   "facts": [
+    "1,500 sq ft",
+    "3 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1295000,
    "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/131-Russia-Ave-San-Francisco-CA-94112/1P4H0R_pid/",
-   "src": "Compass",
-   "blurb": "The four large units sit over a 4 car garage",
-   "tr": "Four apartments over four parking spots. At last, a building where the parking math works out.",
-   "copyStyle": "bespoke-v1"
+   "door": "#1B3A5C",
+   "blurb": "Blending classic architectural character with tasteful contemporary updates, this home offers an exceptional combination of elegance, comfort, and…",
+   "tr": "",
+   "src": "Coldwell Banker Realty",
+   "url": "https://www.realtor.com/realestateandhomes-detail/2170-36th-Ave_San-Francisco_CA_94116_M21014-65800"
+  },
+  {
+   "id": "1660526945",
+   "img": "img/usc-sf/2026-12-18-1660526945.jpg",
+   "propertyType": "house",
+   "title": "House",
+   "area": "San Francisco, CA",
+   "facts": [
+    "2,952 sq ft",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1500000,
+   "mat": "sidingBlue",
+   "door": "#EFEDE6",
+   "blurb": "BIGGER than it looks & Presents a Wonderful OPPORTUNITY for Upgrading / Rebuilding.",
+   "tr": "",
+   "src": "Mrl Group, Inc.",
+   "url": "https://www.realtor.com/realestateandhomes-detail/1278-Thomas-Ave_San-Francisco_CA_94124_M16605-26945"
   }
  ]
 }
