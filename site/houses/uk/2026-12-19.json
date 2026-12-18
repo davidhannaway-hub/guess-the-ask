@@ -1,145 +1,152 @@
 {
- "country": "uk",
- "date": "2026-12-19",
- "day": 41,
- "v": 3,
- "houses": [
-  {
-   "id": "96451809",
-   "img": "img/uk/2026-12-19-96451809.jpg",
-   "title": "4 bed detached house",
-   "area": "Lisvane, Cardiff",
-   "facts": [
-    "1,280 sq ft",
-    "4 bed"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 529995,
-   "mat": "red",
-   "door": "#4A2C5A",
-   "blurb": "This includes deposit protection from exchange of contracts, a two-year builder warranty from legal completion, and then eight years of structural…",
-   "tr": "",
-   "src": "Bellway Homes (Wales)",
-   "url": "https://www.rightmove.co.uk/properties/96451809"
-  },
-  {
-   "id": "96133587",
-   "img": "img/uk/2026-12-19-96133587.jpg",
-   "title": "2 bed semi-detached house",
-   "area": "Plymouth, Devon",
-   "facts": [
-    "778 sq ft",
-    "2 bed"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 279995,
-   "mat": "newred",
-   "door": "#1F2A2E",
-   "blurb": "Perfectly-proportioned, the Cromer has a stylish open plan kitchen/dining/living room with bi-folding doors leading into the garden.",
-   "tr": "",
-   "src": "Charles Church Cornwall",
-   "url": "https://www.rightmove.co.uk/properties/96133587"
-  },
-  {
-   "id": "96155595",
-   "img": "img/uk/2026-12-19-96155595.jpg",
-   "title": "3 bed detached house",
-   "area": "Loverose Wy, Aberdeen",
-   "facts": [
-    "1,106 sq ft",
-    "3 bed"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 279995,
-   "mat": "mixed",
-   "door": "#1F2A2E",
-   "blurb": "There’s a utility room, downstairs WC and en suite bedroom included in the layout.",
-   "tr": "",
-   "src": "Persimmon Homes North Scotland",
-   "url": "https://www.rightmove.co.uk/properties/96155595"
-  },
-  {
-   "id": "160772708",
-   "img": "img/uk/2026-12-19-160772708.jpg",
-   "title": "2 bed semi-detached house",
-   "area": "Clifton Without, York",
-   "facts": [
-    "603 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 240000,
-   "mat": "red",
-   "door": "#EFEDE6",
-   "blurb": "Located in the sought-after residential area of Clifton Moor, to the north of York, this charming two-bedroom semi-detached home is set on a…",
-   "tr": "",
-   "src": "Ashtons Estate Agents, York",
-   "url": "https://www.rightmove.co.uk/properties/160772708"
-  },
-  {
-   "id": "89448249",
-   "img": "img/uk/2026-12-19-89448249.jpg",
-   "title": "4 bed house",
-   "area": "Fulham, London",
-   "facts": [
-    "2,566 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 2950000,
-   "mat": "cream",
-   "door": "#4A2C5A",
-   "blurb": "Combining contemporary architecture with one of southwest London's most established residential settings, this is a rare opportunity to acquire a…",
-   "tr": "",
-   "src": "United Kingdom Sotheby's International Realty, Wimbledon",
-   "url": "https://www.rightmove.co.uk/properties/89448249"
-  },
-  {
-   "id": "89876001",
-   "img": "img/uk/2026-12-19-89876001.jpg",
-   "title": "3 bed detached house",
-   "area": "Wansfell Holme, Lake District",
-   "facts": [
-    "258 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 1500000,
-   "mat": "white",
-   "door": "#4A2C5A",
-   "blurb": "Moving through the ground floor, the charming snug offers a cosy retreat, featuring fabulous engineered oak flooring and a useful storage cupboard.",
-   "tr": "",
-   "src": "Fine & Country, Lakes & North Lancs",
-   "url": "https://www.rightmove.co.uk/properties/89876001"
-  },
-  {
-   "id": "96372738",
-   "img": "img/uk/2026-12-19-96372738.jpg",
-   "title": "3 bed detached house",
-   "area": "Headington, Oxford",
-   "facts": [
-    "1,215 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 575000,
-   "mat": "newred",
-   "door": "#EFEDE6",
-   "blurb": "Sold with no onward chain is this three bedroom family home situated in the popular Barton Park development.",
-   "tr": "",
-   "src": "Chancellors, Headington",
-   "url": "https://www.rightmove.co.uk/properties/96372738"
-  }
- ]
+  "country": "uk",
+  "date": "2026-12-19",
+  "day": 41,
+  "v": 3,
+  "houses": [
+    {
+      "id": "96451809",
+      "img": "img/uk/2026-12-19-96451809.jpg",
+      "title": "4 bed detached house",
+      "area": "Lisvane, Cardiff",
+      "facts": [
+        "1,280 sq ft",
+        "4 bed"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 529995,
+      "mat": "red",
+      "door": "#4A2C5A",
+      "blurb": "",
+      "tr": "Four bedrooms across 1,280 sq ft. The spare room may have to choose between being a gym and being a wardrobe.",
+      "src": "Bellway Homes (Wales)",
+      "url": "https://www.rightmove.co.uk/properties/96451809",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96133587",
+      "img": "img/uk/2026-12-19-96133587.jpg",
+      "title": "2 bed semi-detached house",
+      "area": "Plymouth, Devon",
+      "facts": [
+        "778 sq ft",
+        "2 bed"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 279995,
+      "mat": "newred",
+      "door": "#1F2A2E",
+      "blurb": "bi-folding doors leading into the garden",
+      "tr": "Open the doors and the garden joins the kitchen, weather permitting.",
+      "src": "Charles Church Cornwall",
+      "url": "https://www.rightmove.co.uk/properties/96133587",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96155595",
+      "img": "img/uk/2026-12-19-96155595.jpg",
+      "title": "3 bed detached house",
+      "area": "Loverose Wy, Aberdeen",
+      "facts": [
+        "1,106 sq ft",
+        "3 bed"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 279995,
+      "mat": "mixed",
+      "door": "#1F2A2E",
+      "blurb": "a utility room, downstairs WC and en suite bedroom",
+      "tr": "Even the laundry has its own room. The floor plan is very keen on boundaries.",
+      "src": "Persimmon Homes North Scotland",
+      "url": "https://www.rightmove.co.uk/properties/96155595",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "160772708",
+      "img": "img/uk/2026-12-19-160772708.jpg",
+      "title": "2 bed semi-detached house",
+      "area": "Clifton Without, York",
+      "facts": [
+        "603 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 240000,
+      "mat": "red",
+      "door": "#EFEDE6",
+      "blurb": "",
+      "tr": "Two bedrooms and one bathroom in 603 sq ft. Best to settle who showers first before the alarm goes off.",
+      "src": "Ashtons Estate Agents, York",
+      "url": "https://www.rightmove.co.uk/properties/160772708",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "89448249",
+      "img": "img/uk/2026-12-19-89448249.jpg",
+      "title": "4 bed house",
+      "area": "Fulham, London",
+      "facts": [
+        "2,566 sq ft",
+        "4 bed",
+        "4 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 2950000,
+      "mat": "cream",
+      "door": "#4A2C5A",
+      "blurb": "",
+      "tr": "Four bedrooms, four bathrooms. Nobody gets to use ‘I was waiting for the shower’ as an excuse.",
+      "src": "United Kingdom Sotheby's International Realty, Wimbledon",
+      "url": "https://www.rightmove.co.uk/properties/89448249",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "89876001",
+      "img": "img/uk/2026-12-19-89876001.jpg",
+      "title": "3 bed detached house",
+      "area": "Wansfell Holme, Lake District",
+      "facts": [
+        "258 sq ft",
+        "3 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 1500000,
+      "mat": "white",
+      "door": "#4A2C5A",
+      "blurb": "fabulous engineered oak flooring and a useful storage cupboard",
+      "tr": "The snug comes with somewhere to hide the pile you moved off the sofa.",
+      "src": "Fine & Country, Lakes & North Lancs",
+      "url": "https://www.rightmove.co.uk/properties/89876001",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "96372738",
+      "img": "img/uk/2026-12-19-96372738.jpg",
+      "title": "3 bed detached house",
+      "area": "Headington, Oxford",
+      "facts": [
+        "1,215 sq ft",
+        "3 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 575000,
+      "mat": "newred",
+      "door": "#EFEDE6",
+      "blurb": "",
+      "tr": "Three bedrooms and three bathrooms. For once the guest room doesn’t come with a bathroom rota.",
+      "src": "Chancellors, Headington",
+      "url": "https://www.rightmove.co.uk/properties/96372738",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

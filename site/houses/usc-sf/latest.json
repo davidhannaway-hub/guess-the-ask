@@ -1,155 +1,162 @@
 {
- "country": "usc-sf",
- "date": "2026-12-18",
- "day": 33,
- "v": 3,
- "houses": [
-  {
-   "id": "1766932583",
-   "img": "img/usc-sf/2026-12-18-1766932583.jpg",
-   "propertyType": "house",
-   "title": "2 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "1,564 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1295000,
-   "mat": "sidingWhite",
-   "door": "#4A2C5A",
-   "blurb": "A charming breakfast area offers additional space for casual dining or a creative nook.",
-   "tr": "",
-   "src": "Sotheby's International Realty - San Francisco Brokerage",
-   "url": "https://www.realtor.com/realestateandhomes-detail/25-Westgate-Dr_San-Francisco_CA_94127_M17669-32583"
-  },
-  {
-   "id": "2276638475",
-   "img": "img/usc-sf/2026-12-18-2276638475.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "1,940 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1998000,
-   "mat": "sidingBlue",
-   "door": "#5B3A2E",
-   "blurb": "Ideally located near Ocean Beach, Golden Gate Park, Lands End, neighborhood cafes, restaurants, and local shops, this exceptional residence offers…",
-   "tr": "",
-   "src": "COMPASS",
-   "url": "https://www.realtor.com/realestateandhomes-detail/570-44th-Ave_San-Francisco_CA_94121_M22766-38475"
-  },
-  {
-   "id": "2735660758",
-   "img": "img/usc-sf/2026-12-18-2735660758.jpg",
-   "propertyType": "house",
-   "title": "5 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "1,569 sq ft",
-    "5 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 944999,
-   "mat": "sidingSage",
-   "door": "#5B3A2E",
-   "blurb": "This well-maintained property is currently configured and being used as two separate living areas, offering flexibility for extended family,…",
-   "tr": "",
-   "src": "RUBIO REAL ESTATE",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1115-Palou-Ave_San-Francisco_CA_94124_M27356-60758"
-  },
-  {
-   "id": "2058527211",
-   "img": "img/usc-sf/2026-12-18-2058527211.jpg",
-   "propertyType": "house",
-   "neighborhood": "Bayview",
-   "title": "2 bed house",
-   "area": "Bayview, San Francisco, CA",
-   "facts": [
-    "1,219 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 860000,
-   "mat": "sidingYellow",
-   "door": "#EFEDE6",
-   "blurb": "The light-filled living room opens to a front balcony showcasing stunning views of downtown San Francisco and the Bay Bridgea perfect spot to…",
-   "tr": "",
-   "src": "Corcoran Icon Properties",
-   "url": "https://www.realtor.com/realestateandhomes-detail/51-Rebecca-Ln_San-Francisco_CA_94124_M20585-27211"
-  },
-  {
-   "id": "1874444795",
-   "img": "img/usc-sf/2026-12-18-1874444795.jpg",
-   "propertyType": "house",
-   "title": "2 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "648 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 246000,
-   "mat": "sidingGray",
-   "door": "#5B3A2E",
-   "blurb": "Seller reserves the right to accept/counter/reject any offer received.",
-   "tr": "",
-   "src": "Nova Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/380-Dolores-St-Apt-9_San-Francisco_CA_94110_M18744-44795"
-  },
-  {
-   "id": "2101465800",
-   "img": "img/usc-sf/2026-12-18-2101465800.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "San Francisco, CA",
-   "facts": [
-    "1,500 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1295000,
-   "mat": "sidingWhite",
-   "door": "#1B3A5C",
-   "blurb": "Blending classic architectural character with tasteful contemporary updates, this home offers an exceptional combination of elegance, comfort, and…",
-   "tr": "",
-   "src": "Coldwell Banker Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2170-36th-Ave_San-Francisco_CA_94116_M21014-65800"
-  },
-  {
-   "id": "1660526945",
-   "img": "img/usc-sf/2026-12-18-1660526945.jpg",
-   "propertyType": "house",
-   "title": "House",
-   "area": "San Francisco, CA",
-   "facts": [
-    "2,952 sq ft",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1500000,
-   "mat": "sidingBlue",
-   "door": "#EFEDE6",
-   "blurb": "BIGGER than it looks & Presents a Wonderful OPPORTUNITY for Upgrading / Rebuilding.",
-   "tr": "",
-   "src": "Mrl Group, Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1278-Thomas-Ave_San-Francisco_CA_94124_M16605-26945"
-  }
- ]
+  "country": "usc-sf",
+  "date": "2026-12-18",
+  "day": 33,
+  "v": 3,
+  "houses": [
+    {
+      "id": "1766932583",
+      "img": "img/usc-sf/2026-12-18-1766932583.jpg",
+      "propertyType": "house",
+      "title": "2 bed house",
+      "area": "San Francisco, CA",
+      "facts": [
+        "1,564 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1295000,
+      "mat": "sidingWhite",
+      "door": "#4A2C5A",
+      "blurb": "A charming breakfast area",
+      "tr": "Breakfast gets its own spot, which means the dinner table can keep its pile of mail.",
+      "src": "Sotheby's International Realty - San Francisco Brokerage",
+      "url": "https://www.realtor.com/realestateandhomes-detail/25-Westgate-Dr_San-Francisco_CA_94127_M17669-32583",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "2276638475",
+      "img": "img/usc-sf/2026-12-18-2276638475.jpg",
+      "propertyType": "house",
+      "title": "4 bed house",
+      "area": "San Francisco, CA",
+      "facts": [
+        "1,940 sq ft",
+        "4 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1998000,
+      "mat": "sidingBlue",
+      "door": "#5B3A2E",
+      "blurb": "near Ocean Beach",
+      "tr": "Beach day can be a short outing instead of a whole group-text operation.",
+      "src": "COMPASS",
+      "url": "https://www.realtor.com/realestateandhomes-detail/570-44th-Ave_San-Francisco_CA_94121_M22766-38475",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "2735660758",
+      "img": "img/usc-sf/2026-12-18-2735660758.jpg",
+      "propertyType": "house",
+      "title": "5 bed house",
+      "area": "San Francisco, CA",
+      "facts": [
+        "1,569 sq ft",
+        "5 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 944999,
+      "mat": "sidingSage",
+      "door": "#5B3A2E",
+      "blurb": "two separate living areas",
+      "tr": "Two living areas: nobody has to negotiate over the remote.",
+      "src": "RUBIO REAL ESTATE",
+      "url": "https://www.realtor.com/realestateandhomes-detail/1115-Palou-Ave_San-Francisco_CA_94124_M27356-60758",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "2058527211",
+      "img": "img/usc-sf/2026-12-18-2058527211.jpg",
+      "propertyType": "house",
+      "neighborhood": "Bayview",
+      "title": "2 bed house",
+      "area": "Bayview, San Francisco, CA",
+      "facts": [
+        "1,219 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 860000,
+      "mat": "sidingYellow",
+      "door": "#EFEDE6",
+      "blurb": "a front balcony",
+      "tr": "The balcony gets skyline and bridge views. Your phone’s camera roll is about to become very predictable.",
+      "src": "Corcoran Icon Properties",
+      "url": "https://www.realtor.com/realestateandhomes-detail/51-Rebecca-Ln_San-Francisco_CA_94124_M20585-27211",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "1874444795",
+      "img": "img/usc-sf/2026-12-18-1874444795.jpg",
+      "propertyType": "house",
+      "title": "2 bed house",
+      "area": "San Francisco, CA",
+      "facts": [
+        "648 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 246000,
+      "mat": "sidingGray",
+      "door": "#5B3A2E",
+      "blurb": "",
+      "tr": "Two bedrooms in 648 square feet. Every piece of furniture has to pass an audition.",
+      "src": "Nova Real Estate",
+      "url": "https://www.realtor.com/realestateandhomes-detail/380-Dolores-St-Apt-9_San-Francisco_CA_94110_M18744-44795",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "2101465800",
+      "img": "img/usc-sf/2026-12-18-2101465800.jpg",
+      "propertyType": "house",
+      "title": "3 bed house",
+      "area": "San Francisco, CA",
+      "facts": [
+        "1,500 sq ft",
+        "3 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1295000,
+      "mat": "sidingWhite",
+      "door": "#1B3A5C",
+      "blurb": "tasteful contemporary updates",
+      "tr": "‘Tasteful’ is doing the work of an entire Pinterest board here.",
+      "src": "Coldwell Banker Realty",
+      "url": "https://www.realtor.com/realestateandhomes-detail/2170-36th-Ave_San-Francisco_CA_94116_M21014-65800",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "1660526945",
+      "img": "img/usc-sf/2026-12-18-1660526945.jpg",
+      "propertyType": "house",
+      "title": "House",
+      "area": "San Francisco, CA",
+      "facts": [
+        "2,952 sq ft",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1500000,
+      "mat": "sidingBlue",
+      "door": "#EFEDE6",
+      "blurb": "OPPORTUNITY for Upgrading / Rebuilding",
+      "tr": "The listing is already making a case for a standing date with your contractor.",
+      "src": "Mrl Group, Inc.",
+      "url": "https://www.realtor.com/realestateandhomes-detail/1278-Thomas-Ave_San-Francisco_CA_94124_M16605-26945",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
