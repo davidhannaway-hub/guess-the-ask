@@ -5,148 +5,191 @@
   "v": 3,
   "houses": [
     {
-      "id": "96451809",
-      "img": "img/uk/2026-12-19-96451809.jpg",
-      "title": "4 bed detached house",
-      "area": "Lisvane, Cardiff",
+      "id": "direct-a5dfbab252f6c605",
+      "img": "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-1.jpg",
+        "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-2.jpg",
+        "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-3.jpg"
+      ],
+      "title": "6 bed Edwardian house",
+      "area": "Dulwich Village, London",
+      "propertyType": "house",
       "facts": [
-        "1,280 sq ft",
-        "4 bed"
+        "6 beds",
+        "2 baths",
+        "2 receptions"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 529995,
+      "ask": 1700000,
+      "blurb": "Original fireplaces throughout the property",
+      "tr": "Fireplaces all over the house. You may need to pick a favourite mantelpiece before you buy the picture frames.",
+      "src": "Winkworth, Dulwich",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/woodwarde-road-dulwich-village-london-se22/DUL260335",
+      "copyStyle": "bespoke-v1",
       "mat": "red",
-      "door": "#4A2C5A",
-      "blurb": "",
-      "tr": "Four bedrooms across 1,280 sq ft. The spare room may have to choose between being a gym and being a wardrobe.",
-      "src": "Bellway Homes (Wales)",
-      "url": "https://www.rightmove.co.uk/properties/96451809",
-      "copyStyle": "bespoke-v1"
+      "door": "#4A2C5A"
     },
     {
-      "id": "96133587",
-      "img": "img/uk/2026-12-19-96133587.jpg",
-      "title": "2 bed semi-detached house",
-      "area": "Plymouth, Devon",
+      "id": "uk-ret-per260127",
+      "img": "img/uk/2026-12-19-uk-ret-per260127-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-19-uk-ret-per260127-gallery-1.jpg",
+        "img/uk/2026-12-19-uk-ret-per260127-gallery-2.jpg",
+        "img/uk/2026-12-19-uk-ret-per260127-gallery-3.jpg"
+      ],
+      "title": "2 bed flat",
+      "area": "West End, Edinburgh",
       "facts": [
-        "778 sq ft",
-        "2 bed"
+        "2 bedrooms",
+        "2 bathrooms",
+        "1,022 sq ft"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 279995,
+      "ask": 450000,
       "mat": "newred",
       "door": "#1F2A2E",
-      "blurb": "bi-folding doors leading into the garden",
-      "tr": "Open the doors and the garden joins the kitchen, weather permitting.",
-      "src": "Charles Church Cornwall",
-      "url": "https://www.rightmove.co.uk/properties/96133587",
+      "blurb": "large windows flood the space with natural light",
+      "tr": "The lounge gets enough daylight to make the big light feel a bit redundant.",
+      "src": "Rettie",
+      "url": "https://www.rettie.co.uk/property-sale/per260127",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "96155595",
-      "img": "img/uk/2026-12-19-96155595.jpg",
-      "title": "3 bed detached house",
-      "area": "Loverose Wy, Aberdeen",
+      "id": "direct-4f272c47791eb4bc",
+      "img": "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-1.jpg",
+        "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-2.jpg",
+        "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-3.jpg"
+      ],
+      "title": "4 bed detached house",
+      "area": "Quarry Bank, West Midlands",
+      "propertyType": "house",
       "facts": [
-        "1,106 sq ft",
-        "3 bed"
+        "4 beds",
+        "Detached garage",
+        "South-facing garden"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 279995,
+      "ask": 375000,
+      "blurb": "a carport and a detached garage with overhead storage",
+      "tr": "The car gets a carport. The garage can carry on serving as a museum of half-finished projects.",
+      "src": "Hunters, Stourbridge",
+      "url": "https://www.hunters.com/properties-for-sale/4-bedrooms-house-in-patina-close-quarry-bank-dy5-2de-dy5/35105472/",
+      "copyStyle": "bespoke-v1",
       "mat": "mixed",
-      "door": "#1F2A2E",
-      "blurb": "a utility room, downstairs WC and en suite bedroom",
-      "tr": "Even the laundry has its own room. The floor plan is very keen on boundaries.",
-      "src": "Persimmon Homes North Scotland",
-      "url": "https://www.rightmove.co.uk/properties/96155595",
-      "copyStyle": "bespoke-v1"
+      "door": "#1F2A2E"
     },
     {
-      "id": "160772708",
-      "img": "img/uk/2026-12-19-160772708.jpg",
-      "title": "2 bed semi-detached house",
-      "area": "Clifton Without, York",
+      "id": "direct-6e56b25a963f56c2",
+      "img": "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-1.jpg",
+        "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-2.jpg",
+        "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Harrow Weald, London",
+      "propertyType": "house",
       "facts": [
-        "603 sq ft",
-        "2 bed",
-        "1 bath"
+        "3 beds",
+        "Separate dining room",
+        "Private garden"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 240000,
+      "ask": 550000,
+      "blurb": "a casement door providing direct access to the patio",
+      "tr": "From the dining room straight to the patio. Moving lunch outside is no longer a removal job.",
+      "src": "Winkworth, Harrow",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/weald-lane-harrow-ha3/HRR230024",
+      "copyStyle": "bespoke-v1",
       "mat": "red",
-      "door": "#EFEDE6",
-      "blurb": "",
-      "tr": "Two bedrooms and one bathroom in 603 sq ft. Best to settle who showers first before the alarm goes off.",
-      "src": "Ashtons Estate Agents, York",
-      "url": "https://www.rightmove.co.uk/properties/160772708",
-      "copyStyle": "bespoke-v1"
+      "door": "#EFEDE6"
     },
     {
-      "id": "89448249",
-      "img": "img/uk/2026-12-19-89448249.jpg",
-      "title": "4 bed house",
-      "area": "Fulham, London",
+      "id": "direct-cb71c7c5a0111c2d",
+      "img": "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-1.jpg",
+        "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-2.jpg",
+        "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-3.jpg"
+      ],
+      "title": "Four-apartment detached property",
+      "area": "Penarth, Vale of Glamorgan",
+      "propertyType": "multi-family",
       "facts": [
-        "2,566 sq ft",
-        "4 bed",
-        "4 bath"
+        "4 self-contained apartments",
+        "3 floors",
+        "Lift"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 2950000,
+      "ask": 2800000,
       "mat": "cream",
       "door": "#4A2C5A",
-      "blurb": "",
-      "tr": "Four bedrooms, four bathrooms. Nobody gets to use ‘I was waiting for the shower’ as an excuse.",
-      "src": "United Kingdom Sotheby's International Realty, Wimbledon",
-      "url": "https://www.rightmove.co.uk/properties/89448249",
+      "blurb": "Lift serving all floors",
+      "tr": "The good news: nobody has to help you carry a sofa up the stairs. The bad news: you can’t use the stairs as an excuse to leave it behind.",
+      "src": "Hern & Crabtree",
+      "url": "https://www.hern-crabtree.co.uk/property/marine-parade-penarth-cf64/herna-006157/1",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "89876001",
-      "img": "img/uk/2026-12-19-89876001.jpg",
-      "title": "3 bed detached house",
-      "area": "Wansfell Holme, Lake District",
+      "id": "direct-0cb78925307308d4",
+      "img": "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-1.jpg",
+        "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-2.jpg",
+        "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-3.jpg"
+      ],
+      "title": "3 bed Victorian terrace",
+      "area": "Knowle, Bristol",
+      "propertyType": "house",
       "facts": [
-        "258 sq ft",
-        "3 bed",
-        "3 bath"
+        "3 beds",
+        "2 receptions",
+        "Front and rear gardens"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 1500000,
+      "ask": 650000,
+      "blurb": "Rear Access via Lane",
+      "tr": "A back gate onto the lane, so the compost and the dinner guests don’t have to use the same entrance.",
+      "src": "Hunters, Knowle",
+      "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-woodbridge-road-bristol-bs4/34897084/",
+      "copyStyle": "bespoke-v1",
       "mat": "white",
-      "door": "#4A2C5A",
-      "blurb": "fabulous engineered oak flooring and a useful storage cupboard",
-      "tr": "The snug comes with somewhere to hide the pile you moved off the sofa.",
-      "src": "Fine & Country, Lakes & North Lancs",
-      "url": "https://www.rightmove.co.uk/properties/89876001",
-      "copyStyle": "bespoke-v1"
+      "door": "#4A2C5A"
     },
     {
-      "id": "96372738",
-      "img": "img/uk/2026-12-19-96372738.jpg",
-      "title": "3 bed detached house",
-      "area": "Headington, Oxford",
+      "id": "direct-b109bbf40387939b",
+      "img": "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-1.jpg",
+        "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-2.jpg",
+        "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-3.jpg"
+      ],
+      "title": "3 bed house",
+      "area": "Goodramgate, York",
       "facts": [
-        "1,215 sq ft",
         "3 bed",
-        "3 bath"
+        "Integral garage",
+        "Private patio"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 575000,
+      "ask": 375000,
+      "blurb": "Integral Garage Providing Rare Secure City Centre Parking",
+      "tr": "An integral garage in the middle of York. Your car gets a better parking spot than anyone coming to visit.",
+      "src": "Hunters",
+      "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-goodramgate-york-yo1/34974998/",
+      "copyStyle": "bespoke-v1",
       "mat": "newred",
-      "door": "#EFEDE6",
-      "blurb": "",
-      "tr": "Three bedrooms and three bathrooms. For once the guest room doesn’t come with a bathroom rota.",
-      "src": "Chancellors, Headington",
-      "url": "https://www.rightmove.co.uk/properties/96372738",
-      "copyStyle": "bespoke-v1"
+      "door": "#EFEDE6"
     }
   ]
 }
