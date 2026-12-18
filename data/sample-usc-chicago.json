@@ -1,206 +1,304 @@
 [
  {
-  "property_id": "8726499542",
-  "listing_id": "3004197100",
+  "property_id": "8454160034",
+  "listing_id": "3004639481",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/5402-S-Drexel-Ave_Chicago_IL_60615_M87264-99542",
-  "list_price": 620000,
-  "list_date": "2026-12-07T01:04:21Z",
-  "days_on_market": 9,
-  "photo_count": 1,
-  "address_line": "5402 S Drexel Ave",
+  "href": "https://www.realtor.com/realestateandhomes-detail/4940-S-Ellis-Ave_Chicago_IL_60615_M84541-60034",
+  "list_price": 1425000,
+  "last_sold_price": 800000,
+  "last_sold_date": "2025-10-07",
+  "list_date": "2026-12-18T04:51:06Z",
+  "days_on_market": 0,
+  "photo_count": 52,
+  "address_line": "4940 S Ellis Ave",
   "address_city": "Chicago",
   "address_state": "Illinois",
   "address_state_code": "IL",
   "address_postal_code": "60615",
-  "address_lat": 41.796655,
-  "address_lon": -87.604244,
+  "address_lat": 41.804743,
+  "address_lon": -87.602027,
   "county_name": "Cook",
   "county_fips": "17031",
-  "beds": 4,
-  "baths": 2,
+  "beds": 7,
+  "baths": 4,
   "baths_full": 2,
-  "baths_consolidated": "2",
-  "sqft": 3000,
-  "year_built": 1903,
-  "garage": 1,
+  "baths_half": 2,
+  "baths_consolidated": "2.5+",
+  "sqft": 5100,
+  "year_built": 1888,
+  "garage": 2,
   "property_type": "single_family",
   "source_name": "MRED",
   "source_type": "mls",
-  "source_listing_id": "12820908",
-  "primary_agent_name": "Joyce Gibson",
-  "primary_agent_email": "",
-  "primary_agent_phone": "(773) 768-9071",
-  "primary_office_name": "J.A. Gibson & Associates, Ltd.",
+  "source_listing_id": "12769710",
+  "primary_agent_name": "Ronak Shah",
+  "primary_agent_email": "ronakshah@kw.com",
+  "primary_agent_phone": "6308905600",
+  "primary_office_name": "Listhomeflatfee.Com Inc.",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Joyce Gibson",
-    "email": "",
-    "fulfillment_id": "1191366",
+    "name": "Ronak Shah",
+    "email": "ronakshah@kw.com",
+    "fulfillment_id": "4090690",
     "office": {
-     "name": "J.A. Gibson & Associates, Ltd."
+     "name": "Listhomeflatfee.Com Inc."
     },
     "phones": [
      {
-      "number": "(773) 768-9071",
-      "type": "Home"
+      "number": "6308905600",
+      "type": "Mobile"
      }
     ]
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/f3c57e4058f0c77f811b0970f4af2953l-m306953575s.jpg"
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1275446823s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1690403602s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2459566491s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3606746673s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3572771952s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3499772239s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4008992903s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4206322418s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1151581787s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3837171041s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2040452902s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4210918880s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3105113132s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1767928468s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1829043375s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1330391002s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1004879453s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4264395362s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3288736919s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2362224640s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4250485745s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m92211388s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1564712111s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2113311985s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2416499263s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3850137822s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1744698579s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2604974822s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4189778675s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2235280353s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1655480633s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m862149742s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1921998161s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m945205546s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3128804215s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4088721074s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1700020808s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2899636694s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2099653645s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m623944040s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m232291367s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3805155835s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3374877336s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3049253580s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3945640074s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2625296281s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3131377500s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3439899818s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1471851283s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2050995949s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m830359264s.jpg",
+   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1287094946s.jpg"
   ],
-  "scraped_at": "2026-12-16T11:49:11Z",
-  "price_per_sqft": 207,
+  "scraped_at": "2026-12-18T07:18:50Z",
+  "price_per_sqft": 279,
   "address_country": "USA",
-  "neighborhoods": "Hyde Park, South Side, Hyde Park Kenwood Historic District",
-  "stories": 2,
-  "description_text": "Surprise! And you thought the best of Hyde Park had passed you by. This is Hyde Park at its best at a price you'll love. For more than fifty years one family took loving care of this grand lady. This Home has all the original wood, cabinets and mirrors that make Hyde park town homes classic. There is a new kitchen and some enhancements that don't disturb the original character or elegance of the home. These town homes give you space and luxury. It needs some updates. This is an estate sale. The family would love to transfer the home to someone who will love it as they have and create memories. Come take a look, see if this is what you've been waiting for. This grand lady is seeking someone who will love and care for her for years to come. Is that you?",
+  "neighborhoods": "Kenwood, South Side, Hyde Park Kenwood Historic District",
+  "stories": 3,
+  "description_text": "Set in the heart of the prestigious Historic Kenwood District, this extraordinary residence is surrounded by one of Chicago's finest collections of architectural styles, including Richardsonian Romanesque, Italianate, Colonial Revival, Queen Anne, and Prairie School. The Kenwood neighborhood has long been home to many of Chicago's most prominent residents, including lumber merchant Martin Ryerson, meatpacking pioneer Gustavus Swift, Sears Roebuck executive Julius Rosenwald, former heavyweight champion of the world Muhammad Ali, and currently, the home President Obama and family. Designed by renowned architects Horatio Wilson and Oliver Marble, this magnificent three-story Romanesque Revival limestone row house was built in 1888 and offers approximately 5,000 square feet of elegant living space, with all the historic character and original modern comfort.",
   "tags": [
+   "community_outdoor_space",
+   "community_park",
+   "community_tennis_court",
    "dining_room",
-   "disability_features",
+   "dishwasher",
    "family_room",
+   "fireplace",
    "hardwood_floors",
+   "laundry_room",
+   "recreation_facilities",
+   "community_swimming_pool",
    "basement",
    "two_or_more_stories",
    "garage_1_or_more",
-   "updated_kitchen",
-   "fixer_upper"
+   "garage_2_or_more",
+   "den"
   ],
   "details": [
    {
+    "category": "Appliances",
+    "text": [
+     "Double Oven",
+     "Range",
+     "Dishwasher",
+     "Refrigerator",
+     "Disposal",
+     "Stainless Steel Appliance(s)",
+     "Laundry Features: Main Level, Gas Dryer Hookup",
+     "Washer Dryer Hookup: Yes"
+    ]
+   },
+   {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 4",
-     "Bedrooms Possible: 4",
-     "Primary Bedroom Dimensions: 16' x 15'",
-     "Bedroom 2 Dimensions: 8' x 12'",
-     "Bedroom 3 Dimensions: 11' x 9'",
-     "Bedroom 4 Dimensions: 12' x 11'",
+     "Bedrooms: 7",
+     "Bedrooms Possible: 7",
+     "Primary Bedroom Dimensions: 19' x 16'",
+     "Bedroom 2 Dimensions: 11' x 16'",
+     "Bedroom 3 Dimensions: 11' x 16'",
+     "Bedroom 4 Dimensions: 19' x 16'",
+     "Bedroom 5 Dimensions: 11' x 16'",
+     "Bedroom 6 Dimensions: 11' x 16'",
+     "Bedroom 7 Dimensions: 11' x 16'",
      "Primary Bedroom Level: Second",
      "Bedroom 2 Level: Second",
      "Bedroom 3 Level: Second",
-     "Bedroom 4 Level: Second"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 8",
-     "Mud Room",
-     "Basement Features: Unfinished, Full, Walk-Out Access",
-     "Family Room Dimensions: 11' x 15'",
-     "Living Room Dimensions: 11' x 14'",
-     "Mud Room Dimensions: 6' x 7'",
-     "Basement Sqft: 0",
-     "Family Room Level: Main",
-     "Living Room Level: Main",
-     "Mud Room Level: Main"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 2",
-     "Full Bathrooms: 2"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Heating Features: Gas"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Dimensions: 15' x 12'",
-     "Dining Room Level: Main",
-     "Kitchen Dimensions: 12' x 15'",
-     "Kitchen Level: Main"
+     "Bedroom 4 Level: Third",
+     "Bedroom 5 Level: Second",
+     "Bedroom 6 Level: Second",
+     "Bedroom 7 Level: Second"
     ]
    },
    {
     "category": "Interior Features",
     "text": [
+     "In-Law Floorplan",
+     "Built-in Features",
      "Flooring: Hardwood"
     ]
    },
    {
-    "category": "Garage and Parking",
+    "category": "Other Rooms",
     "text": [
-     "Garage Spaces: 1",
-     "Parking Features: Yes, Detached, Garage",
-     "Parking Total: 1"
+     "Total Rooms: 11",
+     "Bedroom 5",
+     "Bedroom 6",
+     "Bedroom 7",
+     "Laundry Dimensions: 7' x 6'",
+     "Laundry Level: Main",
+     "Basement Features: Finished, Partial",
+     "Family Room Dimensions: 14' x 16'",
+     "Living Room Dimensions: 11' x 19'",
+     "Basement Sqft: 1400",
+     "Family Room Level: Main",
+     "Living Room Level: Main"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 4",
+     "Full Bathrooms: 2",
+     "1/2 Bathrooms: 2"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Fireplace Features: Wood Burning",
+     "Heating Features: Gas, Radiator(s)",
+     "Number of Fireplaces: 5"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Room Dimensions: 13' x 19'",
+     "Dining Room Level: Main",
+     "Kitchen Dimensions: 13' x 16'",
+     "Kitchen Level: Main"
     ]
    },
    {
     "category": "Land Info",
     "text": [
-     "Lot Size Dimensions: 25x125"
+     "Additional Parcels: No",
+     "Lot Size Dimensions: 21 x 150"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Garage Spaces: 2",
+     "Parking Features: Garage Door Opener, Yes, Garage Owned, Detached, Garage",
+     "Parking Total: 2"
     ]
    },
    {
     "category": "School Information",
     "text": [
+     "Elementary School: Reavis Elementary School Math &",
      "Elementary School District: 299",
+     "High School: Kenwood Academy High School",
      "High School District: 299",
+     "Middle School: Murray Elementary School Languag",
      "School District: 299",
      "Middle or Junior School District: 299"
     ]
    },
    {
+    "category": "Amenities and Community Features",
+    "text": [
+     "Community Features: Park, Pool, Tennis Court(s), Lake, Curbs, Sidewalks, Street Lights, Street Paved"
+    ]
+   },
+   {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 9457",
+     "Annual Tax Amount: 17293",
      "Source Listing Status: Active",
      "County: Cook",
-     "Directions: North or South on Cottage Grove, then turn East on 54th street, then left on Drexel",
+     "Directions: Lake Shore Dr to 47th St, west to Ellis Ave, south to 4940 S Ellis Ave.",
      "Tax Year: 2025",
      "Ownership: Fee Simple",
      "Source Property Type: Residential",
      "Area: CHI - Hyde Park",
      "Source Neighborhood: CHI - Hyde Park",
-     "Parcel Number: 20113260200000",
+     "Parcel Number: 20111100200000",
      "Township: Hyde Park",
      "Property Subtype: Detached Single"
     ]
    },
    {
+    "category": "Utilities",
+    "text": [
+     "Electric: Circuit Breakers",
+     "Sewer: Public Sewer",
+     "Water Source: Public"
+    ]
+   },
+   {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 3000",
-     "Year Built: 1903",
-     "Construction Materials: Stone",
-     "Habitable Residence: Yes",
+     "Total Square Feet Living: 5100",
+     "Year Built: 1888",
+     "BelowGradeFinishedArea: 1400",
+     "Construction Materials: Brick, Glass, Limestone",
      "Living Area Source: Estimated",
      "Property Age: 100",
-     "Levels or Stories: 2 Stories",
-     "Total Area Sqft: 3000",
+     "Roof: Asphalt, Rubber, Slate",
+     "Levels or Stories: 3 Stories",
+     "Total Area Sqft: 5100",
      "Architectural Style: Greystone"
     ]
    },
    {
     "category": "Accessibility Features",
     "text": [
-     "Accessibility  Features: Stair Lift",
-     "Disabled Access: Yes"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Sewer: Public Sewer",
-     "Water Source: Lake Michigan"
+     "Disabled Access: No"
     ]
    }
   ],
-  "mortgage_monthly_payment": 4497,
+  "mortgage_monthly_payment": 9982,
   "assigned_schools": [
    {
-    "name": "Kozminski Elementary Community Academy",
+    "name": "Reavis Elementary Math & Sci Spec School",
     "distance_in_miles": 0.2,
     "education_levels": [
      "elementary",
@@ -218,400 +316,7 @@
      "7",
      "8"
     ],
-    "rating": 4
-   },
-   {
-    "name": "Kenwood Academy High School",
-    "distance_in_miles": 0.9,
-    "education_levels": [
-     "middle",
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 7
-   },
-   {
-    "name": "St. Thomas the Apostle Elementary School",
-    "distance_in_miles": 0.4,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": null
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-12-07",
-    "event_name": "Listed",
-    "price": 620000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-12-02",
-    "event_name": "Listing removed",
-    "price": 650000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-10-03",
-    "event_name": "Listed",
-    "price": 650000,
-    "source_name": "MRED"
-   }
-  ],
-  "local_flood_score": 1,
-  "local_flood_severity": "minimal",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 3,
-  "local_heat_severity": "Moderate",
-  "local_wind_score": 2,
-  "local_wind_severity": "Minor",
-  "local_air_score": 4,
-  "local_air_severity": "Moderate",
-  "_search": "Hyde Park, Chicago, IL"
- },
- {
-  "property_id": "7183796458",
-  "listing_id": "3002513058",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/5468-S-Woodlawn-Ave-Apt-2E_Chicago_IL_60615_M71837-96458",
-  "list_price": 174900,
-  "list_date": "2026-10-26T22:34:33Z",
-  "days_on_market": 50,
-  "photo_count": 28,
-  "address_line": "5468 S Woodlawn Ave Apt 2E",
-  "address_city": "Chicago",
-  "address_state": "Illinois",
-  "address_state_code": "IL",
-  "address_postal_code": "60615",
-  "address_lat": 41.796013,
-  "address_lon": -87.597214,
-  "county_name": "Cook",
-  "county_fips": "17031",
-  "beds": 1,
-  "baths": 1,
-  "baths_full": 1,
-  "baths_consolidated": "1",
-  "sqft": 900,
-  "year_built": 1916,
-  "property_type": "single_family",
-  "source_name": "MRED",
-  "source_type": "mls",
-  "source_listing_id": "12794709",
-  "primary_agent_name": "Mario Bilotas",
-  "primary_agent_email": "mario@fourdaughtersrealestate.com",
-  "primary_agent_phone": "8478864663",
-  "primary_office_name": "FOUR DAUGHTERS REAL ESTATE",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Mario Bilotas",
-    "email": "mario@fourdaughtersrealestate.com",
-    "fulfillment_id": "597130",
-    "office": {
-     "name": "FOUR DAUGHTERS REAL ESTATE"
-    },
-    "phones": [
-     {
-      "number": "8478864663",
-      "type": "Home Office"
-     },
-     {
-      "number": "8479105022",
-      "type": "Mobile"
-     },
-     {
-      "number": "8478864663",
-      "type": "Office"
-     },
-     {
-      "number": "8476202571",
-      "type": "Fax"
-     }
-    ]
-   },
-   {
-    "type": "co_seller",
-    "name": "Szymon Bilotas",
-    "email": "szymon@fourdaughtersrealestate.com",
-    "fulfillment_id": "0",
-    "office": {
-     "name": "FOUR DAUGHTERS REAL ESTATE"
-    },
-    "phones": [
-     {
-      "number": "8478864663",
-      "type": "Office"
-     }
-    ]
-   }
-  ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m2756671268s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m2803287516s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m3026317251s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m1269215488s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m3256452115s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m1822214566s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m2100209007s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m2921587325s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m3575344304s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m821418586s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m3492303577s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m1294976541s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m3250933341s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m3633928989s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m1102441886s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m3522864990s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m4095965995s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m1734107658s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m1574091417s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m1019915341s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m3785730307s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m995354346s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m2245528542s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m2828678990s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m2358622179s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m2682035205s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m2243084492s.jpg",
-   "http://ap.rdcpix.com/3661bfe3c5de000fdcd5bc4aadc694b9l-m17246154s.jpg"
-  ],
-  "is_contingent": true,
-  "scraped_at": "2026-12-16T11:49:12Z",
-  "price_per_sqft": 194,
-  "address_unit": "Apt 2E",
-  "address_country": "USA",
-  "neighborhoods": "Hyde Park Kenwood Historic District, South Side, Hyde Park",
-  "description_text": "LOCATION! LOCATION! WALK TO THE UNIVERSITY OF CHICAGO CAMPUSES, RESTAURANTS AND NIGHTLIFE, TRADER JOE'S, METRA, BUS STOP OR THE BEACH. NESTLED IN HYDE PARK-KENWOOD HISTORIC DISTRICT, THIS SPACIOUS 1 BED 1 BATH 2ND FLOOR UNIT HAS BEEN REMODELED FROM TOP TO BOTTOM (2026), OFFERING AN ALL NEW KITCHEN WITH STAINLESS STEEL APPLIANCES, QUARTZ COUNTERS, BEAUTIFUL HARDWOOD FLOORS, TABLE SPACE AND VOLUME CEILINGS THROUGHOUT THE ENTIRE UNIT. ENJOY A BRIGHT LIVING ROOM AND FORMAL DINING ROOM WITH VINTAGE BUILT-INS, OVERLOOKING THE QUIET COURTYARD. LOVE THE LITTLE NOOK - OFFICE WITH EXPOSED BRICK OFF THE DINING ROOM TOO. 1 LARGE BEDROOM WITH LOTS OF CLOSET SPACE AND AN UPDATED FULL BATH. LOTS OF CLOSET SPACE IN THE UNIT. NICE QUIET BUILDING WITH SECURE ENTRY AND AMENITIES ALL AROUND. ENJOY THE PRIVATE BALCONY/BACK PORCH OVERLOOKING THE BACK PATIO. PETS ALLOWED. A PLEASURE TO SHOW. STRONG RESERVES: $286,376.15 RESERVE ACCT /$115,820.99 OPERATING ACCT. ***NO SPECIALS ***CORPORATE ESTATE SALE. SOLD AS-IS. SUBJECT TO THE EXECUTION OF THE AS-IS TRUST RIDER (SEE ADDITIONAL INFO TAB) AND CO-OP BOARD APPROVAL.",
-  "tags": [
-   "community_park",
-   "community_security_features",
-   "dining_room",
-   "dishwasher",
-   "family_room",
-   "fireplace",
-   "hardwood_floors",
-   "pets_allowed",
-   "recreation_facilities",
-   "updated_kitchen",
-   "exposed_brick",
-   "beach",
-   "balcony",
-   "porch",
-   "office",
-   "patio"
-  ],
-  "details": [
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 1",
-     "Bedrooms Possible: 1",
-     "Primary Bedroom Dimensions: 12' x 11'"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 5",
-     "Sitting Room",
-     "Foyer",
-     "Sitting Room Dimensions: 11' x 5'",
-     "Entry Foyer Dimensions: 12' x 5'",
-     "Living Room Dimensions: 16' x 12'"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 1",
-     "Full Bathrooms: 1"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "High Ceilings",
-     "Historic/Period Mlwk",
-     "Separate Dining Room",
-     "Flooring: Hardwood, Carpet"
-    ]
-   },
-   {
-    "category": "Appliances",
-    "text": [
-     "Range",
-     "Dishwasher",
-     "Refrigerator",
-     "Laundry Features: Common Area"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Cooling Features: Window Unit(s)",
-     "Fireplace Features: Decorative",
-     "Heating Features: Radiant, Radiator(s)",
-     "Number of Fireplaces: 1"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Dimensions: 16' x 12'",
-     "Kitchen Dimensions: 13' x 11'"
-    ]
-   },
-   {
-    "category": "Exterior and Lot Features",
-    "text": [
-     "Balcony"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Additional Parcels: No",
-     "Lot Description: Common Grounds",
-     "Lot Size Dimensions: COMMON"
-    ]
-   },
-   {
-    "category": "Homeowners Association",
-    "text": [
-     "Association: Yes",
-     "Association Amenities: Bike Room/Bike Trails, Coin Laundry, Storage, On Site Manager/Engineer, Security Door Lock(s), Public Bus, Picnic Area",
-     "Association Fee: 676",
-     "Association Fee Frequency: Monthly",
-     "Association Fee Includes: Heat, Water, Gas, Insurance, Exterior Maintenance, Lawn Care, Scavenger, Snow Removal",
-     "Calculated Total Monthly Association Fees: 676",
-     "Pets Allowed: Cats OK, Dogs OK",
-     "Cats Allowed: Yes",
-     "Dogs Allowed: Yes"
-    ]
-   },
-   {
-    "category": "School Information",
-    "text": [
-     "Elementary School: Ray Elementary School",
-     "Elementary School District: 299",
-     "High School: Kenwood Academy High School",
-     "High School District: 299",
-     "Middle School: Ray Elementary School",
-     "School District: 299",
-     "Middle or Junior School District: 299"
-    ]
-   },
-   {
-    "category": "Amenities and Community Features",
-    "text": [
-     "Bike Room/Bike Trails",
-     "Coin Laundry",
-     "Storage",
-     "On Site Manager/Engineer",
-     "Security Door Lock(s)",
-     "Public Bus",
-     "Picnic Area"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Source Listing Status: Active Under Contract",
-     "County: Cook",
-     "Directions: 55TH W OF SOUTH LAKE SHORE DRIVE TO WOODLAWN, N TO BUILDING",
-     "Tax Year: 2025",
-     "Ownership: Co-op",
-     "Source Property Type: Residential",
-     "Area: CHI - Hyde Park",
-     "Source Neighborhood: CHI - Hyde Park",
-     "Parcel Number: 20113310190000",
-     "Township: Hyde Park",
-     "Management Company: Prairie Shore",
-     "Property Subtype: Attached Single"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 900",
-     "Year Built: 1916",
-     "Construction Materials: Brick",
-     "Entry Level: 2",
-     "Habitable Residence: Yes",
-     "Living Area Source: Estimated",
-     "Property Age: 100",
-     "Building Total Stories: 4",
-     "Structure Type: Mid Rise (4-6 Stories)",
-     "Total Area Sqft: 900"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Sewer: Public Sewer",
-     "Cable Available",
-     "Water Source: Public"
-    ]
-   },
-   {
-    "category": "Accessibility Features",
-    "text": [
-     "Disabled Access: No"
-    ]
-   },
-   {
-    "category": "Home Features",
-    "text": [
-     "Other Equipment: Ceiling Fan(s)"
-    ]
-   }
-  ],
-  "hoa_fee": 676,
-  "mortgage_monthly_payment": 1980,
-  "assigned_schools": [
-   {
-    "name": "Ray Elementary School",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 5
+    "rating": 3
    },
    {
     "name": "Kenwood Academy High School",
@@ -632,7 +337,378 @@
     "rating": 7
    },
    {
-    "name": "St. Thomas the Apostle Elementary School",
+    "name": "Chicago Free School",
+    "distance_in_miles": 0.2,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "rating": null
+   },
+   {
+    "name": "City Elementary",
+    "distance_in_miles": 0.2,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": null
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-12-18",
+    "event_name": "Listed",
+    "price": 1425000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2025-10-07",
+    "event_name": "Sold",
+    "price": 800000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "1992-04-09",
+    "event_name": "Sold",
+    "price": 225000,
+    "source_name": "Public Record"
+   }
+  ],
+  "local_flood_score": 1,
+  "local_flood_severity": "minimal",
+  "local_fire_score": 1,
+  "local_fire_severity": "Minimal",
+  "local_heat_score": 3,
+  "local_heat_severity": "Moderate",
+  "local_wind_score": 2,
+  "local_wind_severity": "Minor",
+  "local_air_score": 4,
+  "local_air_severity": "Moderate",
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 808300,
+    "estimate_high": 953200,
+    "estimate_low": 663500,
+    "date": "2026-12-07"
+   },
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 827591,
+    "estimate_high": 976557,
+    "estimate_low": 678624,
+    "date": "2026-12-09"
+   },
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 600000,
+    "estimate_high": 714000,
+    "estimate_low": 486000,
+    "date": "2026-12-04"
+   }
+  ],
+  "_search": "Chicago, IL"
+ },
+ {
+  "property_id": "8284523538",
+  "listing_id": "3004639430",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/6040-S-Laflin-St_Chicago_IL_60636_M82845-23538",
+  "list_price": 190000,
+  "list_date": "2026-12-18T04:40:52Z",
+  "days_on_market": 0,
+  "photo_count": 9,
+  "address_line": "6040 S Laflin St",
+  "address_city": "Chicago",
+  "address_state": "Illinois",
+  "address_state_code": "IL",
+  "address_postal_code": "60636",
+  "address_lat": 41.783799,
+  "address_lon": -87.662251,
+  "county_name": "Cook",
+  "county_fips": "17031",
+  "beds": 5,
+  "baths": 2,
+  "baths_full": 2,
+  "baths_consolidated": "2",
+  "sqft": 1300,
+  "year_built": 1905,
+  "garage": 1,
+  "property_type": "single_family",
+  "source_name": "MRED",
+  "source_type": "mls",
+  "source_listing_id": "12827506",
+  "primary_agent_name": "Aleta Outerbridge",
+  "primary_agent_email": "aleta.outerbridge@remax.net",
+  "primary_agent_phone": "6302352897",
+  "primary_office_name": "Remax Professionals Select",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Aleta Outerbridge",
+    "email": "aleta.outerbridge@remax.net",
+    "fulfillment_id": "520894",
+    "office": {
+     "name": "Remax Professionals Select"
+    },
+    "phones": [
+     {
+      "number": "6302352897",
+      "type": "Office"
+     },
+     {
+      "number": "6302352897",
+      "type": "Mobile"
+     }
+    ]
+   }
+  ],
+  "photo_urls": [
+   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m88567620s.jpg",
+   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m1786212686s.jpg",
+   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m1979819213s.jpg",
+   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m3069028466s.jpg",
+   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m3765900051s.jpg",
+   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m1315818232s.jpg",
+   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m1381822326s.jpg",
+   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m1790349503s.jpg",
+   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m4012262691s.jpg"
+  ],
+  "scraped_at": "2026-12-18T07:18:51Z",
+  "price_per_sqft": 146,
+  "address_country": "USA",
+  "neighborhoods": "West Englewood, Southwest Side",
+  "stories": 2,
+  "description_text": "THIS 5BR/2BTH 2 STORY IS A LOT OF HOUSE FOR THE MONEY. FORMAL LIVING ROOM AND DINING ROOM WITH HANDSOME HARDWOOD FLOORS AND LARGE EAT-IN KITCHEN WITH NEW COUNTER TOP AND CERAMIC TILE FLOORING BOTH BATHS HAVE BEEN UPDATED AND THE BASEMENT HAS BEEN PARTIALLY FINISHED. DON'T MISS THIS ONE. NEEDS SOME TLC BEING SOLD \"AS IS\"",
+  "tags": [
+   "community_outdoor_space",
+   "dining_room",
+   "family_room",
+   "hardwood_floors",
+   "basement",
+   "two_or_more_stories",
+   "garage_1_or_more",
+   "fixer_upper"
+  ],
+  "details": [
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 5",
+     "Bedrooms Possible: 5",
+     "Primary Bedroom Dimensions: 20' x 12'",
+     "Bedroom 2 Dimensions: 10' x 9'",
+     "Bedroom 3 Dimensions: 15' x 14'",
+     "Bedroom 4 Dimensions: 12' x 10'",
+     "Bedroom 5 Dimensions: 10' x 10'",
+     "Primary Bedroom Level: Main",
+     "Bedroom 2 Level: Main",
+     "Bedroom 3 Level: Second",
+     "Bedroom 4 Level: Second",
+     "Bedroom 5 Level: Second"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "1st Floor Full Bath",
+     "Flooring: Hardwood"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 8",
+     "Bedroom 5",
+     "Basement Features: Partially Finished, Full",
+     "Living Room Dimensions: 14' x 12'",
+     "Living Room Level: Main"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 2",
+     "Full Bathrooms: 2"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Cooling Features: Wall Unit(s)",
+     "Heating Features: Gas"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Room Dimensions: 14' x 12'",
+     "Dining Room Level: Main",
+     "Kitchen Dimensions: 14' x 10'",
+     "Kitchen Level: Main"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Additional Parcels: No",
+     "Lot Size Dimensions: 25X110"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Patio And Porch Features: Porch",
+     "Porch: Yes"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Garage Spaces: 1",
+     "Parking Features: Off Alley, Yes, Garage Owned, Detached, Garage",
+     "Parking Total: 2"
+    ]
+   },
+   {
+    "category": "School Information",
+    "text": [
+     "Elementary School District: 299",
+     "High School District: 299",
+     "School District: 299",
+     "Middle or Junior School District: 299"
+    ]
+   },
+   {
+    "category": "Amenities and Community Features",
+    "text": [
+     "Community Features: Curbs, Sidewalks, Street Paved"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Annual Tax Amount: 5200",
+     "Source Listing Status: Active",
+     "County: Cook",
+     "Directions: ASHLAND AVE SOUTH TO 61ST E, LAFLIN NORTH TO HOME",
+     "Tax Year: 2025",
+     "Ownership: Fee Simple",
+     "Source Property Type: Residential",
+     "Area: CHI - West Englewood",
+     "Source Neighborhood: CHI - West Englewood",
+     "Parcel Number: 20173090080000",
+     "Township: Lake",
+     "Property Subtype: Detached Single"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 1300",
+     "Year Built: 1905",
+     "Construction Materials: Aluminum Siding",
+     "Foundation Details: Concrete Perimeter",
+     "Living Area Source: Estimated",
+     "Property Age: 100",
+     "Roof: Asphalt",
+     "Levels or Stories: 2 Stories",
+     "Total Area Sqft: 1300",
+     "Architectural Style: Traditional"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Sewer: Public Sewer",
+     "Water Source: Lake Michigan"
+    ]
+   },
+   {
+    "category": "Accessibility Features",
+    "text": [
+     "Disabled Access: No"
+    ]
+   },
+   {
+    "category": "Home Features",
+    "text": [
+     "Other Equipment: Ceiling Fan(s)"
+    ]
+   }
+  ],
+  "mortgage_monthly_payment": 1572,
+  "assigned_schools": [
+   {
+    "name": "Langford A Elementary School",
+    "distance_in_miles": 0.3,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 3
+   },
+   {
+    "name": "Englewood STEM High School",
+    "distance_in_miles": 1.6,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 1
+   },
+   {
+    "name": "Academy Of St Benedict The African",
     "distance_in_miles": 0,
     "education_levels": [
      "elementary",
@@ -655,38 +731,128 @@
   ],
   "property_history": [
    {
-    "date": "2026-10-26",
+    "date": "2026-12-18",
     "event_name": "Listed",
-    "price": 174900,
+    "price": 190000,
     "source_name": "MRED"
    },
    {
-    "date": "2026-10-26",
+    "date": "2026-12-14",
+    "event_name": "Listed for rent",
+    "price": 2000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2026-12-08",
     "event_name": "Listing removed",
-    "price": 184900,
+    "price": 2000,
     "source_name": "MRED"
    },
    {
-    "date": "2026-08-28",
+    "date": "2026-12-04",
+    "event_name": "Listed for rent",
+    "price": 2000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2024-08-15",
+    "event_name": "Listing removed",
+    "price": 2000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2024-07-22",
+    "event_name": "Relisted",
+    "price": 2000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2024-06-05",
+    "event_name": "Listing removed",
+    "price": 0,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2024-03-28",
+    "event_name": "Listed for rent",
+    "price": 2000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2024-03-19",
+    "event_name": "Listing removed",
+    "price": 2000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2024-03-01",
+    "event_name": "Listed for rent",
+    "price": 2000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2020-03-11",
+    "event_name": "Listing removed",
+    "price": 1450,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2019-08-10",
+    "event_name": "Listing removed",
+    "price": 1400,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2018-12-17",
+    "event_name": "Listing removed",
+    "price": 1500,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2018-08-05",
+    "event_name": "Listing removed",
+    "price": 1400,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2018-01-04",
+    "event_name": "Listed for rent",
+    "price": 1500,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2015-10-05",
+    "event_name": "Listing removed",
+    "price": 1868,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2015-09-15",
+    "event_name": "Listing removed",
+    "price": 1500,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2015-07-13",
+    "event_name": "Listed for rent",
+    "price": 1500,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2014-01-23",
+    "event_name": "Listing removed",
+    "price": 69900,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2013-11-29",
     "event_name": "Listed",
-    "price": 184900,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2007-07-31",
-    "event_name": "Sold",
-    "price": 150000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2007-02-28",
-    "event_name": "Listed",
-    "price": 155000,
+    "price": 69900,
     "source_name": "MRED"
    }
   ],
-  "local_flood_score": 3,
-  "local_flood_severity": "moderate",
+  "local_flood_score": 6,
+  "local_flood_severity": "major",
   "local_fire_score": 1,
   "local_fire_severity": "Minimal",
   "local_heat_score": 3,
@@ -695,18 +861,6 @@
   "local_wind_severity": "Minor",
   "local_air_score": 4,
   "local_air_severity": "Moderate",
-  "estimates_current": [
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 220000,
-    "estimate_high": 261800,
-    "estimate_low": 178200,
-    "date": "2026-12-04"
-   }
-  ],
-  "_search": "Hyde Park, Chicago, IL"
+  "_search": "Chicago, IL"
  }
 ]
