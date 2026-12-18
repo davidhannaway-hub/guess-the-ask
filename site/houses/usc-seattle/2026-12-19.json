@@ -1,158 +1,205 @@
 {
- "country": "usc-seattle",
- "date": "2026-12-19",
- "day": 34,
- "v": 3,
- "houses": [
-  {
-   "id": "2961291487",
-   "img": "img/usc-seattle/2026-12-19-2961291487.jpg",
-   "propertyType": "house",
-   "title": "2 bed house",
-   "area": "Seattle, WA",
-   "facts": [
-    "1,570 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1024950,
-   "mat": "sidingWhite",
-   "door": "#8C1C13",
-   "blurb": "Welcome to this sophisticated bungalow nestled in the highly sought-after neighborhood of Tangletown.",
-   "tr": "",
-   "src": "RSVP Brokers ERA",
-   "url": "https://www.realtor.com/realestateandhomes-detail/136-NE-52nd-St_Seattle_WA_98105_M29612-91487"
-  },
-  {
-   "id": "2055396840",
-   "img": "img/usc-seattle/2026-12-19-2055396840.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Seattle, WA",
-   "facts": [
-    "1,190 sq ft",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 639000,
-   "mat": "sidingBlue",
-   "door": "#1B3A5C",
-   "blurb": "Welcoming living room is anchored by a wood-burning fireplace and built-in shelving flows seamlessly into the dining area, creating a comfortable…",
-   "tr": "",
-   "src": "Windermere Real Estate Gh Llc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/332-NE-50th-St_Seattle_WA_98105_M20553-96840"
-  },
-  {
-   "id": "2411798165",
-   "img": "img/usc-seattle/2026-12-19-2411798165.jpg",
-   "propertyType": "house",
-   "neighborhood": "Beacon Hill",
-   "title": "3 bed house",
-   "area": "Beacon Hill, Seattle, WA",
-   "facts": [
-    "900 sq ft",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 599950,
-   "mat": "sidingSage",
-   "door": "#1B3A5C",
-   "blurb": "Don't miss this rare opportunity to unlock the potential of this corner-lot property in Seattle's desirable North Beacon Hill neighborhood!",
-   "tr": "",
-   "src": "John L. Scott - Renton",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3325-16th-Ave-S_Seattle_WA_98144_M24117-98165"
-  },
-  {
-   "id": "2599223110",
-   "img": "img/usc-seattle/2026-12-19-2599223110.jpg",
-   "propertyType": "house",
-   "neighborhood": "Beacon Hill",
-   "title": "2 bed house",
-   "area": "Beacon Hill, Seattle, WA",
-   "facts": [
-    "4,283 sq ft",
-    "2 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 2695000,
-   "mat": "sidingYellow",
-   "door": "#B03A2E",
-   "blurb": "Unique opportunity to live on the second floor of your very own neighborhood commercial building just a stone throw from Beacon Hill light rail…",
-   "tr": "",
-   "src": "John L. Scott - Des Moines",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3015-Beacon-Ave-S_Seattle_WA_98144_M25992-23110"
-  },
-  {
-   "id": "2191095252",
-   "img": "img/usc-seattle/2026-12-19-2191095252.jpg",
-   "propertyType": "house",
-   "title": "2 bed house",
-   "area": "Seattle, WA",
-   "facts": [
-    "1,780 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 775000,
-   "mat": "sidingGray",
-   "door": "#1F2A2E",
-   "blurb": "Loved for generations, this original Sears Craftsman offers a rare opportunity in sought-after Wallingford.",
-   "tr": "",
-   "src": "Agency One NS",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3831-Bagley-Ave-N_Seattle_WA_98103_M21910-95252"
-  },
-  {
-   "id": "2004742795",
-   "img": "img/usc-seattle/2026-12-19-2004742795.jpg",
-   "propertyType": "house",
-   "neighborhood": "Queen Anne",
-   "title": "4 bed house",
-   "area": "Queen Anne, Seattle, WA",
-   "facts": [
-    "3,500 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1185000,
-   "mat": "sidingWhite",
-   "door": "#EFEDE6",
-   "blurb": "A special combination of character, modern updates and versatile living spaces in one of Queen Anne's most desirable locations.",
-   "tr": "",
-   "src": "Windermere RE Mercer Island",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1512-6th-Ave-W_Seattle_WA_98119_M20047-42795"
-  },
-  {
-   "id": "1880293623",
-   "img": "img/usc-seattle/2026-12-19-1880293623.jpg",
-   "propertyType": "house",
-   "title": "6 bed house",
-   "area": "Seattle, WA",
-   "facts": [
-    "1,460 sq ft",
-    "6 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 811000,
-   "mat": "sidingBlue",
-   "door": "#2E6B4E",
-   "blurb": "The main kitchen has stainless steel appliances, white cabinetry, and an adjacent dining area.",
-   "tr": "",
-   "src": "Opendoor Brokerage, LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4545-5th-Ave-NE_Seattle_WA_98105_M18802-93623"
-  }
- ]
+  "country": "usc-seattle",
+  "date": "2026-12-19",
+  "day": 34,
+  "v": 3,
+  "houses": [
+    {
+      "id": "sea-cp-1rvym5",
+      "img": "img/usc-seattle/2026-12-19-sea-cp-1rvym5-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-19-sea-cp-1rvym5-1.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1rvym5-2.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1rvym5-3.jpg"
+      ],
+      "title": "1 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Gatewood",
+      "area": "Gatewood, Seattle, WA",
+      "facts": [
+        "522 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 265950,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "the bedroom is quietly tucked in the back",
+      "tr": "A bedroom at the back means sleeping in doesn’t depend on what the delivery driver is listening to.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/7106-California-Ave-SW-Unit-101-Seattle-WA-98136/1RVYM5_pid/"
+    },
+    {
+      "id": "sea-cp-1smz1h",
+      "img": "img/usc-seattle/2026-12-19-sea-cp-1smz1h-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-19-sea-cp-1smz1h-1.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1smz1h-2.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1smz1h-3.jpg"
+      ],
+      "title": "3 bed townhouse",
+      "propertyType": "townhouse",
+      "neighborhood": "North Beacon Hill",
+      "area": "North Beacon Hill, Seattle, WA",
+      "facts": [
+        "1,225 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 624000,
+      "mat": "sidingBlue",
+      "door": "#6E3434",
+      "blurb": "the top-floor bedroom provides flexible living space with direct access to a rooftop deck",
+      "tr": "The bedroom opens to the roof. You can step out to see if it’s raining and be back under the covers in ten seconds.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/1906-S-State-St-Seattle-WA-98144/1SMZ1H_pid/"
+    },
+    {
+      "id": "sea-cp-1sdkn8",
+      "img": "img/usc-seattle/2026-12-19-sea-cp-1sdkn8-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-19-sea-cp-1sdkn8-1.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1sdkn8-2.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1sdkn8-3.jpg"
+      ],
+      "title": "2 bed condo cottage",
+      "propertyType": "condo",
+      "neighborhood": "Highland Park",
+      "area": "Highland Park, Seattle, WA",
+      "facts": [
+        "708 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 500000,
+      "mat": "sidingSage",
+      "door": "#34576A",
+      "blurb": "an efficient floor plan make every square foot count",
+      "tr": "No long hallway to heat. If you forget your coffee in the kitchen, it won't get cold on the walk back.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/8150-13th-Ave-SW-Seattle-WA-98106/1SDKN8_pid/"
+    },
+    {
+      "id": "sea-cp-1s6jf6",
+      "img": "img/usc-seattle/2026-12-19-sea-cp-1s6jf6-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-19-sea-cp-1s6jf6-1.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1s6jf6-2.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1s6jf6-3.jpg"
+      ],
+      "title": "4 bed house",
+      "propertyType": "house",
+      "neighborhood": "Maple Leaf",
+      "area": "Maple Leaf, Seattle, WA",
+      "facts": [
+        "2,840 sq ft",
+        "4 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1400000,
+      "mat": "sidingYellow",
+      "door": "#335746",
+      "blurb": "dedicated movie room with an adjoining bonus space",
+      "tr": "A dedicated movie room means 'pick something' can be a whole event, complete with its own room.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/1220-NE-104th-St-Seattle-WA-98125/1S6JF6_pid/"
+    },
+    {
+      "id": "sea-cp-1sven9",
+      "img": "img/usc-seattle/2026-12-19-sea-cp-1sven9-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-19-sea-cp-1sven9-1.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1sven9-2.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1sven9-3.jpg"
+      ],
+      "title": "3 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Fairmount Park",
+      "area": "Fairmount Park, Seattle, WA",
+      "facts": [
+        "1,860 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 875000,
+      "mat": "sidingGray",
+      "door": "#2F4F4F",
+      "blurb": "a five-piece bath featuring a jetted tub",
+      "tr": "That tub has jets. If anyone asks, you’re not avoiding the dishes. You’re testing the plumbing.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/3112-SW-Avalon-Way-Unit-501-Seattle-WA-98126/1SVEN9_pid/"
+    },
+    {
+      "id": "sea-cp-1s172c",
+      "img": "img/usc-seattle/2026-12-19-sea-cp-1s172c-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-19-sea-cp-1s172c-1.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1s172c-2.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-1s172c-3.jpg"
+      ],
+      "title": "2 bed house",
+      "propertyType": "house",
+      "neighborhood": "Haller Lake",
+      "area": "Haller Lake, Seattle, WA",
+      "facts": [
+        "1,590 sq ft",
+        "2 bed",
+        "1.75 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 765000,
+      "mat": "sidingWhite",
+      "door": "#1F2A2E",
+      "blurb": "the upstairs loft offers flexible space for a home office",
+      "tr": "Take your video calls in the loft. You won't have to explain why it sounds like someone’s loading a dishwasher behind you.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/10530-Ashworth-Ave-N-Seattle-WA-98133/1S172C_pid/"
+    },
+    {
+      "id": "sea-cp-2h8zdn",
+      "img": "img/usc-seattle/2026-12-19-sea-cp-2h8zdn-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-19-sea-cp-2h8zdn-1.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-2h8zdn-2.jpg",
+        "img/usc-seattle/2026-12-19-sea-cp-2h8zdn-3.jpg"
+      ],
+      "title": "3 bed townhouse",
+      "propertyType": "townhouse",
+      "neighborhood": "Atlantic",
+      "area": "Atlantic, Seattle, WA",
+      "facts": [
+        "1,760 sq ft",
+        "3 bed",
+        "1.75 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 774000,
+      "mat": "sidingBlue",
+      "door": "#85392B",
+      "blurb": "accessed independently of the bedroom",
+      "tr": "Your friends can get to the rooftop without seeing where you dumped the laundry before they arrived.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/705-20th-Pl-S-Unit-A-Seattle-WA-98144/2H8ZDN_pid/"
+    }
+  ],
+  "editorialRelease": "reviewed-us-city-v1"
 }

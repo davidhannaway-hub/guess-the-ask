@@ -1,162 +1,203 @@
 {
- "country": "usc-nyc",
- "date": "2026-12-19",
- "day": 34,
- "v": 3,
- "houses": [
-  {
-   "id": "3682982105",
-   "img": "img/usc-nyc/2026-12-19-3682982105.jpg",
-   "propertyType": "house",
-   "neighborhood": "Flatlands",
-   "title": "2 bed house",
-   "area": "Flatlands, Brooklyn, NY",
-   "facts": [
-    "868 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 645000,
-   "mat": "sidingWhite",
-   "door": "#EFEDE6",
-   "blurb": "The formal living room offers a welcoming space to entertain, while the fully finished basement provides extra room for recreation or everyday use.",
-   "tr": "",
-   "src": "PARAGON REAL ESTATE",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1565-E-49th-St_Brooklyn_NY_11234_M36829-82105"
-  },
-  {
-   "id": "3012104314",
-   "img": "img/usc-nyc/2026-12-19-3012104314.jpg",
-   "propertyType": "house",
-   "neighborhood": "New Dorp",
-   "title": "4 bed house",
-   "area": "New Dorp, Staten Island, NY",
-   "facts": [
-    "1,860 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 998000,
-   "mat": "sidingBlue",
-   "door": "#2E6B4E",
-   "blurb": "Welcome to 338 Edison Street, a beautifully updated home offering comfort, space, and convenience in one of Staten Island's most sought-after…",
-   "tr": "",
-   "src": "Reliance Realty One",
-   "url": "https://www.realtor.com/realestateandhomes-detail/338-Edison-St_Staten-Island_NY_10306_M30121-04314"
-  },
-  {
-   "id": "4980678429",
-   "img": "img/usc-nyc/2026-12-19-4980678429.jpg",
-   "propertyType": "house",
-   "neighborhood": "Briarwood",
-   "title": "4 bed house",
-   "area": "Briarwood, Queens, NY",
-   "facts": [
-    "1,120 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 899000,
-   "mat": "sidingSage",
-   "door": "#8C1C13",
-   "blurb": "The home features four well-proportioned bedrooms and 212 baths across a thoughtfully designed layout.",
-   "tr": "",
-   "src": "Nest Seekers International, Midtown",
-   "url": "https://www.realtor.com/realestateandhomes-detail/14742-Hoover-Ave_Jamaica_NY_11435_M49806-78429"
-  },
-  {
-   "id": "3129662618",
-   "img": "img/usc-nyc/2026-12-19-3129662618.jpg",
-   "propertyType": "house",
-   "neighborhood": "Westerleigh",
-   "title": "3 bed house",
-   "area": "Westerleigh, Staten Island, NY",
-   "facts": [
-    "1,472 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 624999,
-   "mat": "sidingYellow",
-   "door": "#5B3A2E",
-   "blurb": "Enjoy the convenience of a private driveway, detached garage, fenced backyard and leased solar panels offering potential energy savings.",
-   "tr": "",
-   "src": "Bhuiyan Properties LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/35-Burnside-Ave_Staten-Island_NY_10302_M31296-62618"
-  },
-  {
-   "id": "4812610251",
-   "img": "img/usc-nyc/2026-12-19-4812610251.jpg",
-   "propertyType": "house",
-   "neighborhood": "West Brighton",
-   "title": "2 bed house",
-   "area": "West Brighton, Staten Island, NY",
-   "facts": [
-    "768 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 779000,
-   "mat": "sidingGray",
-   "door": "#0B2A4A",
-   "blurb": "The full unfinished basement spans the entire footprint of the home and features high ceilings with no overhead obstructions, making it an ideal…",
-   "tr": "",
-   "src": "Tom Crimmins Realty, Ltd.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/427-Pelton-Ave_Staten-Island_NY_10310_M48126-10251"
-  },
-  {
-   "id": "3435413229",
-   "img": "img/usc-nyc/2026-12-19-3435413229.jpg",
-   "propertyType": "house",
-   "neighborhood": "Prince’s Bay",
-   "title": "3 bed house",
-   "area": "Prince’s Bay, Staten Island, NY",
-   "facts": [
-    "1,424 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 969000,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "A garage and a private driveway take care of the cars, and gas hot water baseboard heat keeps the whole house comfortable through the winter.",
-   "tr": "",
-   "src": "Real Broker NY LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/30-Princewood-Ave_Staten-Island_NY_10309_M34354-13229"
-  },
-  {
-   "id": "3987262531",
-   "img": "img/usc-nyc/2026-12-19-3987262531.jpg",
-   "propertyType": "house",
-   "neighborhood": "New Brighton",
-   "title": "4 bed house",
-   "area": "New Brighton, Staten Island, NY",
-   "facts": [
-    "1,752 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 585000,
-   "mat": "sidingBlue",
-   "door": "#1F2A2E",
-   "blurb": "Charming and spacious two-story single family home offering character, versatility, and an abundance of living space.",
-   "tr": "",
-   "src": "DiTommaso Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/101-Hendricks-Ave_Staten-Island_NY_10301_M39872-62531"
-  }
- ]
+  "country": "usc-nyc",
+  "day": 34,
+  "date": "2026-12-19",
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "nyc-cp-213nmm",
+      "img": "img/usc-nyc/2026-12-19-nyc-cp-213nmm-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-19-nyc-cp-213nmm-1.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-213nmm-2.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-213nmm-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "1-bed co-op",
+      "area": "Spuyten Duyvil, Bronx, NY",
+      "neighborhood": "Spuyten Duyvil",
+      "ask": 211999,
+      "facts": [
+        "800 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/555-Kappock-St-Unit-6F-Bronx-NY-10463/213NMM_pid/",
+      "src": "Compass",
+      "blurb": "tons of closets throughout the apartment",
+      "tr": "Your winter coat can finally stop living on the back of a chair.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20vjms",
+      "img": "img/usc-nyc/2026-12-19-nyc-cp-20vjms-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-19-nyc-cp-20vjms-1.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-20vjms-2.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-20vjms-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "1-bed co-op",
+      "area": "Park Slope, Brooklyn, NY",
+      "neighborhood": "Park Slope",
+      "ask": 625000,
+      "facts": [
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingBlue",
+      "door": "#20434A",
+      "url": "https://www.compass.com/homedetails/527-8th-St-Unit-3C-Brooklyn-NY-11215/20VJMS_pid/",
+      "src": "Compass",
+      "blurb": "accessible by just two flights of stairs",
+      "tr": "“Just” is doing a lot of work when you’re carrying a case of seltzer.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20646a",
+      "img": "img/usc-nyc/2026-12-19-nyc-cp-20646a-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-19-nyc-cp-20646a-1.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-20646a-2.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-20646a-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed waterfront loft condo",
+      "area": "Williamsburg, Brooklyn, NY",
+      "neighborhood": "Williamsburg",
+      "ask": 1850000,
+      "facts": [
+        "1,078 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingSage",
+      "door": "#534739",
+      "url": "https://www.compass.com/homedetails/184-Kent-Ave-Unit-B301-Brooklyn-NY-11249/20646A_pid/",
+      "src": "Compass",
+      "blurb": "three oversized windows facing the Williamsburg Bridge and the East River",
+      "tr": "The bridge counts as dinner entertainment, even if nobody thought to make a reservation.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20bmpw",
+      "img": "img/usc-nyc/2026-12-19-nyc-cp-20bmpw-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-19-nyc-cp-20bmpw-1.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-20bmpw-2.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-20bmpw-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Three-residence brownstone",
+      "area": "Harlem, Manhattan, NY",
+      "neighborhood": "Harlem",
+      "ask": 3100000,
+      "facts": [
+        "5,070 sq ft",
+        "5 bed total",
+        "4 bath",
+        "3 residences"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingYellow",
+      "door": "#364557",
+      "url": "https://www.compass.com/homedetails/151-W-120th-St-Manhattan-NY-10027/20BMPW_pid/",
+      "src": "Compass",
+      "blurb": "A vintage claw-foot tub",
+      "tr": "A tub with feet. It’s already dressed better than most people at Sunday brunch.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-207cqb",
+      "img": "img/usc-nyc/2026-12-19-nyc-cp-207cqb-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-19-nyc-cp-207cqb-1.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-207cqb-2.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-207cqb-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "2-bed co-op",
+      "area": "Jackson Heights, Queens, NY",
+      "neighborhood": "Jackson Heights",
+      "ask": 400000,
+      "facts": [
+        "865 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingGray",
+      "door": "#823F3F",
+      "url": "https://www.compass.com/homedetails/37-27-86th-St-Unit-4G-Queens-NY-11372/207CQB_pid/",
+      "src": "Compass",
+      "blurb": "a wall of mirrored sliding doors",
+      "tr": "The hall closet has mirrored doors. You can check whether you’re dressed for the weather and grab a warmer coat without moving.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20egb9",
+      "img": "img/usc-nyc/2026-12-19-nyc-cp-20egb9-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-19-nyc-cp-20egb9-1.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-20egb9-2.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-20egb9-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "3-bed co-op",
+      "area": "Hamilton Heights, Manhattan, NY",
+      "neighborhood": "Hamilton Heights",
+      "ask": 900000,
+      "facts": [
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#4F2527",
+      "url": "https://www.compass.com/homedetails/345-W-145th-St-Unit-11A3-Manhattan-NY-10032/20EGB9_pid/",
+      "src": "Compass",
+      "blurb": "nine south- and west-facing windows",
+      "tr": "Nine windows. Someone in this apartment is about to become insufferable about how well their houseplants are doing.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20rmb6",
+      "img": "img/usc-nyc/2026-12-19-nyc-cp-20rmb6-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-19-nyc-cp-20rmb6-1.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-20rmb6-2.jpg",
+        "img/usc-nyc/2026-12-19-nyc-cp-20rmb6-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "Top-floor 2-bed co-op",
+      "area": "Jackson Heights, Queens, NY",
+      "neighborhood": "Jackson Heights",
+      "ask": 535000,
+      "facts": [
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingBlue",
+      "door": "#5F4036",
+      "url": "https://www.compass.com/homedetails/35-21-80th-St-Unit-52-Queens-NY-11372/20RMB6_pid/",
+      "src": "Compass",
+      "blurb": "Folding French doors separate it from the first bedroom",
+      "tr": "The French doors fold away. You can have an open house or end the conversation without leaving the room.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
