@@ -1,184 +1,189 @@
 {
  "country": "ie",
- "date": "2026-12-17",
- "day": 39,
+ "date": "2026-12-18",
+ "day": 40,
  "v": 3,
  "houses": [
   {
-   "id": "direct-2397b42c4576b94c",
-   "img": "img/ie/2026-12-17/direct-2397b42c4576b94c-1.jpg",
+   "id": "direct-77559fadec530317",
+   "img": "img/ie/2026-12-18/direct-77559fadec530317-1.jpg",
    "imgs": [
-    "img/ie/2026-12-17/direct-2397b42c4576b94c-1.jpg",
-    "img/ie/2026-12-17/direct-2397b42c4576b94c-2.jpg",
-    "img/ie/2026-12-17/direct-2397b42c4576b94c-3.jpg"
+    "img/ie/2026-12-18/direct-77559fadec530317-1.jpg",
+    "img/ie/2026-12-18/direct-77559fadec530317-2.jpg",
+    "img/ie/2026-12-18/direct-77559fadec530317-3.jpg"
    ],
-   "title": "4-bed detached house",
-   "area": "Hayestown, Co. Meath",
+   "title": "2-bed mid-terrace house",
+   "area": "Wexford Town, Co. Wexford",
    "facts": [
-    "160 m²",
-    "4 bed"
+    "2 beds",
+    "2 baths",
+    "104 m²"
    ],
-   "ber": "C",
+   "ber": "E2",
    "el": "BER",
-   "ask": 499000,
+   "ask": 200000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "attractive red-brick window surrounds",
-   "tr": "The windows have their own brick frames, like the house already picked what to put on the walls.",
-   "src": "Raymond Potterton",
-   "url": "https://raymondpotterton.com/property/hayestown-navan-co-meath-c15-v6r9/",
+   "blurb": "Superb panoramic views across Wexford Harbour",
+   "tr": "The harbour view’s already done. Save your renovation budget for everything this side of the glass.",
+   "src": "Kehoe & Associates",
+   "url": "https://kehoeproperty.com/property/3-fishers-row-wexford/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-e350379293bdcddd",
-   "img": "img/ie/2026-12-17/direct-e350379293bdcddd-1.jpg",
+   "id": "direct-fab2e0c0c933eeff",
+   "img": "img/ie/2026-12-18/direct-fab2e0c0c933eeff-1.jpg",
    "imgs": [
-    "img/ie/2026-12-17/direct-e350379293bdcddd-1.jpg",
-    "img/ie/2026-12-17/direct-e350379293bdcddd-2.jpg",
-    "img/ie/2026-12-17/direct-e350379293bdcddd-3.jpg"
+    "img/ie/2026-12-18/direct-fab2e0c0c933eeff-1.jpg",
+    "img/ie/2026-12-18/direct-fab2e0c0c933eeff-2.jpg",
+    "img/ie/2026-12-18/direct-fab2e0c0c933eeff-3.jpg"
    ],
-   "title": "2-bed bungalow",
-   "area": "Newcastle West, Co. Limerick",
+   "title": "3-bed end-of-terrace house",
+   "area": "Ratoath, Co. Meath",
    "facts": [
-    "2 bed",
-    "1 bath"
+    "3 beds",
+    "3 baths",
+    "158 m²"
    ],
-   "ber": "",
-   "el": "BER",
-   "ask": 172000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "a 15m2 steel tech shed as well as a range of smaller sheds",
-   "tr": "There's a shed for your tools and smaller sheds for the tools you don't want the main shed to know about.",
-   "src": "O’Donovan & Associates",
-   "url": "https://odonovan.ie/property/1-the-cottages-bothar-bui-newcastlewest/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-0a204aaafa602a21",
-   "img": "img/ie/2026-12-17/direct-0a204aaafa602a21-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-17/direct-0a204aaafa602a21-1.jpg",
-    "img/ie/2026-12-17/direct-0a204aaafa602a21-2.jpg",
-    "img/ie/2026-12-17/direct-0a204aaafa602a21-3.jpg"
-   ],
-   "title": "1-bed terraced bungalow",
-   "area": "Portobello, Dublin 8",
-   "facts": [
-    "32 m²",
-    "1 bed",
-    "1 bath"
-   ],
-   "ber": "G",
-   "el": "BER",
-   "ask": 250000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "The attic is accessed via the kitchen.",
-   "tr": "The kitchen doubles as departures for the Christmas decorations.",
-   "src": "Brock Delappe",
-   "url": "https://www.brockdelappe.ie/listings/11-harty-place-portobello/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-fea7234d326e73ff",
-   "img": "img/ie/2026-12-17/direct-fea7234d326e73ff-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-17/direct-fea7234d326e73ff-1.jpg",
-    "img/ie/2026-12-17/direct-fea7234d326e73ff-2.jpg",
-    "img/ie/2026-12-17/direct-fea7234d326e73ff-3.jpg"
-   ],
-   "title": "6-bed detached bungalow",
-   "area": "Ballaghaderreen, Co. Roscommon",
-   "facts": [
-    "167 m²",
-    "6 bed",
-    "2 bath"
-   ],
-   "ber": "E1",
-   "el": "BER",
-   "ask": 295000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "apple and cherry trees, blackcurrants, raspberries and logan berries",
-   "tr": "You can pop out for a handful of berries and come back with enough to start making jam.",
-   "src": "Bradley Homes",
-   "url": "https://www.bradleyhomes.ie/property/tullaghan-rock-ballaghaderreen-co-roscommon-f45-ht63/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-8a01eaf5fbddc9d5",
-   "img": "img/ie/2026-12-17/direct-8a01eaf5fbddc9d5-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-17/direct-8a01eaf5fbddc9d5-1.jpg",
-    "img/ie/2026-12-17/direct-8a01eaf5fbddc9d5-2.jpg",
-    "img/ie/2026-12-17/direct-8a01eaf5fbddc9d5-3.jpg"
-   ],
-   "title": "4-bed semi-detached house",
-   "area": "Carrigaline, Co. Cork",
-   "facts": [
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 470000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "outlook over a large open green space",
-   "tr": "You get to look out over a whole field of grass without having to mow it.",
-   "src": "Dennehy Auctioneers",
-   "url": "https://dennehyauctioneers.ie/properties/16-heatherfield-carrigaline-co-cork-p43d815/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-d3f2f3d1e6bf158e",
-   "img": "img/ie/2026-12-17/direct-d3f2f3d1e6bf158e-1.jpg",
-   "imgs": [
-    "img/ie/2026-12-17/direct-d3f2f3d1e6bf158e-1.jpg",
-    "img/ie/2026-12-17/direct-d3f2f3d1e6bf158e-2.jpg",
-    "img/ie/2026-12-17/direct-d3f2f3d1e6bf158e-3.jpg"
-   ],
-   "title": "5-bed detached house",
-   "area": "Kinvara, Co. Galway",
-   "facts": [
-    "220 m²",
-    "5 bed"
-   ],
-   "ber": "D",
+   "ber": "B",
    "el": "BER",
    "ask": 475000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "a detached garage with electricity and w.c.",
-   "tr": "The garage has power and a loo. Once you head out to fix something, nobody’s seeing you till dinner.",
-   "src": "Farrell Auctioneers",
-   "url": "https://colmfarrell.com/property/ballybuck-north-kinvara-co-galway-h91-kvoh/",
+   "blurb": "a vaulted ceiling with several Velux windows",
+   "tr": "The kitchen has so many skylights that the weather can supervise dinner.",
+   "src": "Gordon Hughes Estate Agents",
+   "url": "https://ghproperty.com/property/96-somerville-ratoath-co-meath-a85-f386/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-c2482b6e1c864b82",
-   "img": "img/ie/2026-12-17/direct-c2482b6e1c864b82-1.jpg",
+   "id": "direct-89ded87865ce60d8",
+   "img": "img/ie/2026-12-18/direct-89ded87865ce60d8-1.jpg",
    "imgs": [
-    "img/ie/2026-12-17/direct-c2482b6e1c864b82-1.jpg",
-    "img/ie/2026-12-17/direct-c2482b6e1c864b82-2.jpg",
-    "img/ie/2026-12-17/direct-c2482b6e1c864b82-3.jpg"
+    "img/ie/2026-12-18/direct-89ded87865ce60d8-1.jpg",
+    "img/ie/2026-12-18/direct-89ded87865ce60d8-2.jpg",
+    "img/ie/2026-12-18/direct-89ded87865ce60d8-3.jpg"
    ],
-   "title": "5-bed converted church",
-   "area": "Drumany, Co. Donegal",
+   "title": "3-bed semi-detached house",
+   "area": "Clonakilty, Co. Cork",
    "facts": [
-    "5 bed",
-    "4 bath"
+    "3 beds",
+    "2 baths",
+    "83 m²"
    ],
-   "ber": "",
+   "ber": "D1",
    "el": "BER",
-   "ask": 595000,
+   "ask": 285000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "original pointed-arch windows",
-   "tr": "Those pointed windows are lovely until you try to buy curtains off the peg.",
-   "src": "Rainey Estate Agents",
-   "url": "https://raineyproperty.ie/property/a-rare-opportunity-to-acquire-a-truly-unique-home-antiqua-iglesia-a-beautifully-converted-19th-century-church/",
+   "blurb": "an elevated west facing patio & yard",
+   "tr": "The patio faces west. Even the picnic table gets to knock off early for the evening sun.",
+   "src": "Martin Kelleher Property",
+   "url": "https://martinkelleher.ie/property/14-stonewood-clonakilty-co-cork-p85-h767/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-c3e70033f8d6dea8",
+   "img": "img/ie/2026-12-18/direct-c3e70033f8d6dea8-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-18/direct-c3e70033f8d6dea8-1.jpg",
+    "img/ie/2026-12-18/direct-c3e70033f8d6dea8-2.jpg",
+    "img/ie/2026-12-18/direct-c3e70033f8d6dea8-3.jpg"
+   ],
+   "title": "6-bed semi-detached house",
+   "area": "Salthill, Co. Galway",
+   "facts": [
+    "6 beds",
+    "5 baths",
+    "162 m²"
+   ],
+   "ber": "C3",
+   "el": "BER",
+   "ask": 695000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "four bedrooms ensuite",
+   "tr": "Four bedrooms have their own shower. You’ll have to find a different reason to bang on the door.",
+   "src": "Colleran Auctioneers",
+   "url": "https://collerans.com/property/11-whitestrand-road-salthill-galway-h91-hf60/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-8d83d0838813d5e4",
+   "img": "img/ie/2026-12-18/direct-8d83d0838813d5e4-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-18/direct-8d83d0838813d5e4-1.jpg",
+    "img/ie/2026-12-18/direct-8d83d0838813d5e4-2.jpg",
+    "img/ie/2026-12-18/direct-8d83d0838813d5e4-3.jpg"
+   ],
+   "title": "3-bed duplex apartment",
+   "area": "Blessington, Co. Wicklow",
+   "facts": [
+    "3 beds",
+    "2 baths",
+    "95 m²"
+   ],
+   "ber": "B3",
+   "el": "BER",
+   "ask": 305000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "sliding doors to the rear private balcony area",
+   "tr": "The living room slides straight out to the balcony. The sofa can keep watching the telly while you catch the last of the sun.",
+   "src": "Nugent Auctioneers",
+   "url": "https://nugents.ie/home/38-woodleigh-way-blessington-co-wicklow-w91-dy76/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-bd1c36d0eced018c",
+   "img": "img/ie/2026-12-18/direct-bd1c36d0eced018c-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-18/direct-bd1c36d0eced018c-1.jpg",
+    "img/ie/2026-12-18/direct-bd1c36d0eced018c-2.jpg",
+    "img/ie/2026-12-18/direct-bd1c36d0eced018c-3.jpg"
+   ],
+   "title": "4-bed semi-detached house",
+   "area": "Clonmel, Co. Tipperary",
+   "facts": [
+    "4 beds",
+    "2 baths",
+    "95 m²"
+   ],
+   "ber": "G",
+   "el": "BER",
+   "ask": 240000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "The rear garden is fully enclosed and benefits from a gated entrance at the rear.",
+   "tr": "There’s a gate to the back garden. The wheelie bin has a side career as a getaway driver.",
+   "src": "PF Quirke & Co",
+   "url": "https://pfq.ie/property/16-davitt-avenue-clonmel-e91-d721/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-68edbc58e6ba321c",
+   "img": "img/ie/2026-12-18/direct-68edbc58e6ba321c-1.jpg",
+   "imgs": [
+    "img/ie/2026-12-18/direct-68edbc58e6ba321c-1.jpg",
+    "img/ie/2026-12-18/direct-68edbc58e6ba321c-2.jpg",
+    "img/ie/2026-12-18/direct-68edbc58e6ba321c-3.jpg"
+   ],
+   "title": "2-bed mid-terrace house",
+   "area": "Navan, Co. Meath",
+   "facts": [
+    "2 beds",
+    "2 baths",
+    "93 m²"
+   ],
+   "ber": "B2",
+   "el": "BER",
+   "ask": 295000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "bath containing two showers",
+   "tr": "Two showers over the same bath. At last, someone has found a way to make the shower argument more complicated.",
+   "src": "Smith Harrington",
+   "url": "https://www.smithharrington.ie/residential/1021-106-bru-na-habhainn-slane-road-navan-meath-c15n9yd",
    "copyStyle": "bespoke-v1"
   }
  ]

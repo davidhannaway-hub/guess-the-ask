@@ -1,189 +1,189 @@
 {
  "country": "ier",
- "date": "2026-12-17",
- "day": 33,
+ "date": "2026-12-18",
+ "day": 34,
  "v": 3,
  "houses": [
   {
-   "id": "direct-9e3468fca3ffa69b",
-   "img": "img/ier/2026-12-17-direct-9e3468fca3ffa69b-gallery-1.jpg",
+   "id": "direct-f4f7f05aa45bdcdd",
+   "img": "img/ier/2026-12-18-direct-f4f7f05aa45bdcdd-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-17-direct-9e3468fca3ffa69b-gallery-1.jpg",
-    "img/ier/2026-12-17-direct-9e3468fca3ffa69b-gallery-2.jpg",
-    "img/ier/2026-12-17-direct-9e3468fca3ffa69b-gallery-3.jpg"
+    "img/ier/2026-12-18-direct-f4f7f05aa45bdcdd-gallery-1.jpg",
+    "img/ier/2026-12-18-direct-f4f7f05aa45bdcdd-gallery-2.jpg",
+    "img/ier/2026-12-18-direct-f4f7f05aa45bdcdd-gallery-3.jpg"
    ],
-   "title": "1 bed ground-floor apartment",
-   "area": "York Terrace, Cork City",
+   "title": "Studio apartment",
+   "area": "North Circular Road, Dublin 7",
    "facts": [
-    "1 bed",
-    "1 bath",
-    "Ground floor"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 1800,
-   "mat": "pebble",
-   "door": "#D4A017",
-   "blurb": "ground floor apartment",
-   "tr": "The shopping only needs one trip. Unless you forgot the milk.",
-   "src": "Powell Property",
-   "url": "https://www.powellproperty.ie/property/apartment-3-9-york-terrace-t23ax0p-st-lukes-co-cork-2/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-e81d96e156b1b910",
-   "img": "img/ier/2026-12-17-direct-e81d96e156b1b910-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-17-direct-e81d96e156b1b910-gallery-1.jpg",
-    "img/ier/2026-12-17-direct-e81d96e156b1b910-gallery-2.jpg",
-    "img/ier/2026-12-17-direct-e81d96e156b1b910-gallery-3.jpg"
-   ],
-   "title": "3 bed mews house",
-   "area": "Phibsborough, Dublin 7",
-   "facts": [
-    "3 beds",
-    "2 baths",
-    "111 m²"
-   ],
-   "ber": "A2",
-   "el": "BER",
-   "ask": 4000,
-   "mat": "white",
-   "door": "#4A2C5A",
-   "blurb": "Under-floor heating in the bathrooms.",
-   "tr": "The bathroom floor is warm enough that your slippers can finally have a lie-in.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/shandon-mews-shandon-park-phibsborough-dublin-7/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-6407e9e1e84e4991",
-   "img": "img/ier/2026-12-17-direct-6407e9e1e84e4991-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-17-direct-6407e9e1e84e4991-gallery-1.jpg",
-    "img/ier/2026-12-17-direct-6407e9e1e84e4991-gallery-2.jpg",
-    "img/ier/2026-12-17-direct-6407e9e1e84e4991-gallery-3.jpg"
-   ],
-   "title": "1 bed duplex apartment",
-   "area": "Princes Street, Cork City",
-   "facts": [
-    "1 bed",
-    "1 bath",
-    "Duplex"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 1900,
-   "mat": "cream",
-   "door": "#0B2A4A",
-   "blurb": "Modern furnishings including reclining sofa",
-   "tr": "The sofa reclines. Doing nothing has two settings now.",
-   "src": "Powell Property",
-   "url": "https://www.powellproperty.ie/property/apt-4-10-princes-street-cork-t12tpa8-cork-city-centre-co-cork/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-b9364e9135c17f03",
-   "img": "img/ier/2026-12-17-direct-b9364e9135c17f03-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-17-direct-b9364e9135c17f03-gallery-1.jpg",
-    "img/ier/2026-12-17-direct-b9364e9135c17f03-gallery-2.jpg",
-    "img/ier/2026-12-17-direct-b9364e9135c17f03-gallery-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Grand Canal Dock, Dublin 2",
-   "facts": [
-    "2 beds",
-    "2 baths",
-    "77 m²"
-   ],
-   "ber": "B2",
-   "el": "BER",
-   "ask": 2900,
-   "mat": "red",
-   "door": "#D4A017",
-   "blurb": "Unobstructed views over the Liffey",
-   "tr": "Your window has a river view. The weather forecast can take the day off.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/longboat-quay-north-grand-canal-dock-dublin-2-d02-yk25/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-d04fed8b298ad2d1",
-   "img": "img/ier/2026-12-17-direct-d04fed8b298ad2d1-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-17-direct-d04fed8b298ad2d1-gallery-1.jpg",
-    "img/ier/2026-12-17-direct-d04fed8b298ad2d1-gallery-2.jpg",
-    "img/ier/2026-12-17-direct-d04fed8b298ad2d1-gallery-3.jpg"
-   ],
-   "title": "1 bed apartment",
-   "area": "Saint Luke’s Avenue, Cork City",
-   "facts": [
-    "1 bed",
+    "Studio",
     "1 bath",
     "Furnished"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 1800,
-   "mat": "mixed",
-   "door": "#1F2A2E",
-   "blurb": "fully furnished one-bedroom apartment",
-   "tr": "No need to make the first date of the tenancy you and a flat-pack wardrobe.",
-   "src": "Powell Property",
-   "url": "https://www.powellproperty.ie/property/4-saint-lukes-avenue-saint-lukes-t23x7x0-st-lukes-co-cork/",
+   "ask": 1350,
+   "mat": "pebble",
+   "door": "#D4A017",
+   "blurb": "open‑plan living area and kitchen",
+   "tr": "You can keep an eye on the toast without pausing the telly.",
+   "src": "Ray Cooke Lettings",
+   "url": "https://raycooke.ie/properties/north-circular-road-phibsborough-dublin-7/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-85494a65ffad6747",
-   "img": "img/ier/2026-12-17-direct-85494a65ffad6747-gallery-1.jpg",
+   "id": "direct-779dfafdec31e8da",
+   "img": "img/ier/2026-12-18-direct-779dfafdec31e8da-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-17-direct-85494a65ffad6747-gallery-1.jpg",
-    "img/ier/2026-12-17-direct-85494a65ffad6747-gallery-2.jpg",
-    "img/ier/2026-12-17-direct-85494a65ffad6747-gallery-3.jpg"
+    "img/ier/2026-12-18-direct-779dfafdec31e8da-gallery-1.jpg",
+    "img/ier/2026-12-18-direct-779dfafdec31e8da-gallery-2.jpg",
+    "img/ier/2026-12-18-direct-779dfafdec31e8da-gallery-3.jpg"
    ],
-   "title": "3 bed terraced townhouse",
-   "area": "Milltown, Dublin 14",
+   "title": "5 bed end-terrace house",
+   "area": "Rathgar, Dublin 6",
    "facts": [
-    "3 beds",
+    "5 beds",
     "4 baths",
-    "Gated development"
-   ],
-   "ber": "A2",
-   "el": "BER",
-   "ask": 4700,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "Three large bedrooms each with en-suite.",
-   "tr": "Three en-suites. There’ll be a family argument about something other than the shower for once.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/chandos-lane-dundrum-road-milltown-dublin-14-d14/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-4be30cdbd89caf0c",
-   "img": "img/ier/2026-12-17-direct-4be30cdbd89caf0c-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-17-direct-4be30cdbd89caf0c-gallery-1.jpg",
-    "img/ier/2026-12-17-direct-4be30cdbd89caf0c-gallery-2.jpg",
-    "img/ier/2026-12-17-direct-4be30cdbd89caf0c-gallery-3.jpg"
-   ],
-   "title": "1 bed penthouse apartment",
-   "area": "Ballinlough, Cork City",
-   "facts": [
-    "1 bed",
-    "1 bath",
-    "Private balcony"
+    "220 m²"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 2100,
+   "ask": 7000,
+   "mat": "white",
+   "door": "#4A2C5A",
+   "blurb": "Bespoke fitted wardrobes in all bedrooms.",
+   "tr": "Five fitted wardrobes. The chair you usually throw your clothes on can go back to being a chair.",
+   "src": "Owen Reilly",
+   "url": "https://www.owenreilly.ie/property/fairfield-park-rathgar-dublin-6-d06-k4h1/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-ade28deca03b68b5",
+   "img": "img/ier/2026-12-18-direct-ade28deca03b68b5-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-18-direct-ade28deca03b68b5-gallery-1.jpg",
+    "img/ier/2026-12-18-direct-ade28deca03b68b5-gallery-2.jpg",
+    "img/ier/2026-12-18-direct-ade28deca03b68b5-gallery-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "Rathcoole, Co. Dublin",
+   "facts": [
+    "2 beds",
+    "2 baths",
+    "Two balconies"
+   ],
+   "ber": "D",
+   "el": "BER",
+   "ask": 2200,
+   "mat": "cream",
+   "door": "#0B2A4A",
+   "blurb": "both a front balcony and a private rear balcony",
+   "tr": "Two balconies. If the neighbour waves, you can quietly switch sides.",
+   "src": "Ray Cooke Lettings",
+   "url": "https://raycooke.ie/properties/eaton-terrace-rathcoole-co-dublin/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-dc920e154a7a5f0e",
+   "img": "img/ier/2026-12-18-direct-dc920e154a7a5f0e-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-18-direct-dc920e154a7a5f0e-gallery-1.jpg",
+    "img/ier/2026-12-18-direct-dc920e154a7a5f0e-gallery-2.jpg",
+    "img/ier/2026-12-18-direct-dc920e154a7a5f0e-gallery-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "Ringsend, Dublin 4",
+   "facts": [
+    "2 beds",
+    "1 bath",
+    "63 m²"
+   ],
+   "ber": "C1",
+   "el": "BER",
+   "ask": 2600,
+   "mat": "red",
+   "door": "#D4A017",
+   "blurb": "a private south facing balcony with views of the River Dodder and the Aviva",
+   "tr": "You can see the Aviva from the balcony. It sounds cheaper than a season ticket until you see the rent.",
+   "src": "Owen Reilly",
+   "url": "https://www.owenreilly.ie/property/fitzwilliam-quay-ringsend-dublin-4-d04-xf78/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-70bf6ade124a9bb0",
+   "img": "img/ier/2026-12-18-direct-70bf6ade124a9bb0-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-18-direct-70bf6ade124a9bb0-gallery-1.jpg",
+    "img/ier/2026-12-18-direct-70bf6ade124a9bb0-gallery-2.jpg",
+    "img/ier/2026-12-18-direct-70bf6ade124a9bb0-gallery-3.jpg"
+   ],
+   "title": "5 bed house",
+   "area": "Rathcoole, Dublin",
+   "facts": [
+    "5 beds",
+    "1 bath",
+    "Two living rooms"
+   ],
+   "ber": "D",
+   "el": "BER",
+   "ask": 3250,
+   "mat": "mixed",
+   "door": "#1F2A2E",
+   "blurb": "an additional smaller living room",
+   "tr": "A second sitting room for whoever loses the argument over what’s on telly.",
+   "src": "Ray Cooke Lettings",
+   "url": "https://raycooke.ie/properties/coolamber-drive-rathcoole-co-dublin-2/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-90ead410eae5b84a",
+   "img": "img/ier/2026-12-18-direct-90ead410eae5b84a-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-18-direct-90ead410eae5b84a-gallery-1.jpg",
+    "img/ier/2026-12-18-direct-90ead410eae5b84a-gallery-2.jpg",
+    "img/ier/2026-12-18-direct-90ead410eae5b84a-gallery-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "Windmill Lane, Dublin 2",
+   "facts": [
+    "2 beds",
+    "1 bath",
+    "60 m²"
+   ],
+   "ber": "D2",
+   "el": "BER",
+   "ask": 2600,
+   "mat": "white",
+   "door": "#0B2A4A",
+   "blurb": "Bike shed underground.",
+   "tr": "The bike sleeps downstairs. You’ll no longer have to shimmy past it to answer the door.",
+   "src": "Owen Reilly",
+   "url": "https://www.owenreilly.ie/property/67-windmill-lane-apartments-sir-john-rogersons-quay-dublin-2-d02-hn15/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-e451a97a1a6e11ff",
+   "img": "img/ier/2026-12-18-direct-e451a97a1a6e11ff-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-18-direct-e451a97a1a6e11ff-gallery-1.jpg",
+    "img/ier/2026-12-18-direct-e451a97a1a6e11ff-gallery-2.jpg",
+    "img/ier/2026-12-18-direct-e451a97a1a6e11ff-gallery-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "Forbes Street, Dublin 2",
+   "facts": [
+    "2 beds",
+    "2 baths",
+    "68 m²"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 2750,
    "mat": "pebble",
    "door": "#2E6B4E",
-   "blurb": "striking vaulted ceiling",
-   "tr": "A vault without a bank. You’ll still want to save up for a tall Christmas tree.",
-   "src": "Powell Property",
-   "url": "https://www.powellproperty.ie/property/penthouse-apartment-8-thornhill-ballinlough-co-cork/",
+   "blurb": "a generous terrace off the two bedrooms",
+   "tr": "Two bedrooms open onto one terrace. At last, a way to ask whose turn the bins are without crossing the hall.",
+   "src": "Owen Reilly",
+   "url": "https://www.owenreilly.ie/property/forbes-quay-forbes-street-dublin-2-d02-x520/",
    "copyStyle": "bespoke-v1"
   }
  ]
