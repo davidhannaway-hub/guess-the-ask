@@ -1,169 +1,205 @@
 {
-  "country": "usc-boston",
-  "date": "2026-12-18",
-  "day": 33,
-  "v": 3,
-  "houses": [
-    {
-      "id": "3064412887",
-      "img": "img/usc-boston/2026-12-18-3064412887.jpg",
-      "propertyType": "house",
-      "neighborhood": "Dorchester",
-      "title": "4 bed house",
-      "area": "Dorchester, Boston, MA",
-      "facts": [
-        "1,768 sq ft",
-        "4 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 844444,
-      "mat": "sidingWhite",
-      "door": "#2E6B4E",
-      "blurb": "Move-in ready",
-      "tr": "You can spend your first Saturday unpacking instead of picking paint chips under fluorescent lights.",
-      "src": "Town Hall Realty, Inc.",
-      "url": "https://www.realtor.com/realestateandhomes-detail/26-Longfellow-St_Boston_MA_02122_M30644-12887",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "4249846249",
-      "img": "img/usc-boston/2026-12-18-4249846249.jpg",
-      "propertyType": "house",
-      "neighborhood": "Roslindale",
-      "title": "3 bed house",
-      "area": "Roslindale, Boston, MA",
-      "facts": [
-        "1,296 sq ft",
-        "3 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 649000,
-      "mat": "sidingBlue",
-      "door": "#8C1C13",
-      "blurb": "",
-      "tr": "Three bedrooms in 1,296 square feet. Everyone can have a door to close without needing a map to find them.",
-      "src": "Insight Realty Group, Inc.",
-      "url": "https://www.realtor.com/realestateandhomes-detail/318-West-St_Boston_MA_02136_M42498-46249",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "4870494073",
-      "img": "img/usc-boston/2026-12-18-4870494073.jpg",
-      "propertyType": "house",
-      "neighborhood": "Roxbury",
-      "title": "3 bed house",
-      "area": "Roxbury, Boston, MA",
-      "facts": [
-        "1,906 sq ft",
-        "3 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 875000,
-      "mat": "sidingSage",
-      "door": "#B03A2E",
-      "blurb": "fixer-upper's dream",
-      "tr": "The dream starts with a tape measure and a very honest conversation about weekends.",
-      "src": "Stony Brook & Lennox Realty Advisors",
-      "url": "https://www.realtor.com/realestateandhomes-detail/26-Linwood-Sq_Boston_MA_02119_M48704-94073",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "4181388713",
-      "img": "img/usc-boston/2026-12-18-4181388713.jpg",
-      "propertyType": "house",
-      "neighborhood": "Hyde Park",
-      "title": "5 bed house",
-      "area": "Hyde Park, Boston, MA",
-      "facts": [
-        "3,295 sq ft",
-        "5 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 599900,
-      "mat": "sidingYellow",
-      "door": "#D4A017",
-      "blurb": "a gracious wraparound porch",
-      "tr": "One porch, multiple angles from which to pretend you weren’t watching the neighbors.",
-      "src": "COMPASS",
-      "url": "https://www.realtor.com/realestateandhomes-detail/281-Fairmount-Ave_Boston_MA_02136_M41813-88713",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "4724084409",
-      "img": "img/usc-boston/2026-12-18-4724084409.jpg",
-      "propertyType": "house",
-      "neighborhood": "Mattapan",
-      "title": "3 bed house",
-      "area": "Mattapan, Boston, MA",
-      "facts": [
-        "1,288 sq ft",
-        "3 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 351500,
-      "mat": "sidingGray",
-      "door": "#D4A017",
-      "blurb": "large shed for extra storage",
-      "tr": "The shed is where the snow shovel goes to enjoy an unusually long offseason.",
-      "src": "Foundation Brokerage Group",
-      "url": "https://www.realtor.com/realestateandhomes-detail/11-French-St_Mattapan_MA_02126_M47240-84409",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "4845952264",
-      "img": "img/usc-boston/2026-12-18-4845952264.jpg",
-      "propertyType": "house",
-      "neighborhood": "Jamaica Plain",
-      "title": "3 bed house",
-      "area": "Jamaica Plain, Boston, MA",
-      "facts": [
-        "1,150 sq ft",
-        "3 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 825000,
-      "mat": "sidingWhite",
-      "door": "#8C1C13",
-      "blurb": "Completely rebuilt",
-      "tr": "A rebuild means you get the fresh start without having to manage the group chat with the contractors.",
-      "src": "Lexwin Realty",
-      "url": "https://www.realtor.com/realestateandhomes-detail/41-Haverford-St_Boston_MA_02130_M48459-52264",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "3067796752",
-      "img": "img/usc-boston/2026-12-18-3067796752.jpg",
-      "propertyType": "house",
-      "neighborhood": "West Roxbury",
-      "title": "3 bed house",
-      "area": "West Roxbury, Boston, MA",
-      "facts": [
-        "1,764 sq ft",
-        "3 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 980000,
-      "mat": "sidingBlue",
-      "door": "#4A2C5A",
-      "blurb": "The eat-in kitchen flows into the formal dining room",
-      "tr": "You can eat ten feet apart and still disagree on whether dinner was formal.",
-      "src": "William Raveis Real Estate - Brookline",
-      "url": "https://www.realtor.com/realestateandhomes-detail/168-Russett-Rd_Boston_MA_02132_M30677-96752",
-      "copyStyle": "bespoke-v1"
-    }
-  ]
+ "country": "usc-boston",
+ "date": "2026-12-19",
+ "day": 34,
+ "v": 3,
+ "editorialRelease": "reviewed-us-city-v1",
+ "houses": [
+  {
+   "id": "bos-cp-1yc9kq",
+   "img": "img/usc-boston/2026-12-19-bos-cp-1yc9kq-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-19-bos-cp-1yc9kq-1.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-1yc9kq-2.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-1yc9kq-3.jpg"
+   ],
+   "title": "2 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Jones Hill",
+   "area": "Jones Hill, Boston, MA",
+   "facts": [
+    "819 sq ft",
+    "2 beds",
+    "1 baths"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 429000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "newly renovated kitchen and bath",
+   "tr": "Two rooms you don’t have to redo. Leave the tape measure at home.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/16-Everett-Ave-Unit-1C-Boston-MA-02125/1YC9KQ_pid/"
+  },
+  {
+   "id": "bos-cp-1yj8wc",
+   "img": "img/usc-boston/2026-12-19-bos-cp-1yj8wc-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-19-bos-cp-1yj8wc-1.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-1yj8wc-2.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-1yj8wc-3.jpg"
+   ],
+   "title": "3 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Washington Park",
+   "area": "Washington Park, Boston, MA",
+   "facts": [
+    "1,050 sq ft",
+    "3 beds",
+    "1 baths"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 494900,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "a built-in china cabinet",
+   "tr": "At last, somewhere to put the good plates that isn’t the box they moved in with.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/30-Harold-St-Unit-2-Boston-MA-02119/1YJ8WC_pid/"
+  },
+  {
+   "id": "bos-cp-2k0u96",
+   "img": "img/usc-boston/2026-12-19-bos-cp-2k0u96-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-19-bos-cp-2k0u96-1.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-2k0u96-2.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-2k0u96-3.jpg"
+   ],
+   "title": "2 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Jeffries Point",
+   "area": "Jeffries Point, Boston, MA",
+   "facts": [
+    "1,006 sq ft",
+    "2 beds",
+    "1.5 baths"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 799900,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "the private outdoor space directly off the living room",
+   "tr": "Dinner can move outside without anyone having to balance a plate on the stairs.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/46-Everett-St-Unit-PH2-Boston-MA-02128/2K0U96_pid/"
+  },
+  {
+   "id": "bos-cp-28hs7b",
+   "img": "img/usc-boston/2026-12-19-bos-cp-28hs7b-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-19-bos-cp-28hs7b-1.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-28hs7b-2.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-28hs7b-3.jpg"
+   ],
+   "title": "3 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Forest Hills",
+   "area": "Forest Hills, Boston, MA",
+   "facts": [
+    "1,406 sq ft",
+    "3 beds",
+    "2.5 baths"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 790500,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "a private deck extends the home outdoors",
+   "tr": "The deck is right off the living room. When the grill’s ready, you won’t have to yell down the stairs.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/16-Yale-Ter-Unit-1-Boston-MA-02130/28HS7B_pid/"
+  },
+  {
+   "id": "bos-cp-2kway2",
+   "img": "img/usc-boston/2026-12-19-bos-cp-2kway2-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-19-bos-cp-2kway2-1.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-2kway2-2.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-2kway2-3.jpg"
+   ],
+   "title": "2 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "South End",
+   "area": "South End, Boston, MA",
+   "facts": [
+    "867 sq ft",
+    "2 beds",
+    "1.5 baths"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 1225000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "PH605 is a 2 bed with a PRIVATE deck!",
+   "tr": "The caps lock is fair. A private deck means nobody else gets to decide when the chairs come out.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/1395-Washington-St-Unit-605-Boston-MA-02118/2KWAY2_pid/"
+  },
+  {
+   "id": "bos-cp-1yaxv5",
+   "img": "img/usc-boston/2026-12-19-bos-cp-1yaxv5-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-19-bos-cp-1yaxv5-1.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-1yaxv5-2.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-1yaxv5-3.jpg"
+   ],
+   "title": "3 bed condo",
+   "propertyType": "condo",
+   "neighborhood": "Back Bay",
+   "area": "Back Bay, Boston, MA",
+   "facts": [
+    "2,420 sq ft",
+    "3 beds",
+    "3 baths"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 4995000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "All bedrooms have their own Nest thermostat for heating and cooling.",
+   "tr": "Three bedrooms, three thermostats. For once the person who’s always cold doesn’t have to win a vote.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/1-Charles-St-S-Unit-PH2C-Boston-MA-02116/1YAXV5_pid/"
+  },
+  {
+   "id": "bos-cp-1yq29s",
+   "img": "img/usc-boston/2026-12-19-bos-cp-1yq29s-1.jpg",
+   "imgs": [
+    "img/usc-boston/2026-12-19-bos-cp-1yq29s-1.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-1yq29s-2.jpg",
+    "img/usc-boston/2026-12-19-bos-cp-1yq29s-3.jpg"
+   ],
+   "title": "3 bed co-op",
+   "propertyType": "co-op",
+   "neighborhood": "Beacon Hill",
+   "area": "Beacon Hill, Boston, MA",
+   "facts": [
+    "3,000 sq ft",
+    "3 beds",
+    "2.5 baths"
+   ],
+   "ber": "",
+   "el": "",
+   "ask": 6750000,
+   "mat": "sidingWhite",
+   "door": "#1F2A2E",
+   "blurb": "an expansive 3,000 square feet of single-level living",
+   "tr": "Three thousand square feet and not one flight of stairs between you and the kettle.",
+   "copyStyle": "bespoke-v1",
+   "src": "Compass",
+   "url": "https://www.compass.com/homedetails/62-Beacon-St-Unit-3-Boston-MA-02108/1YQ29S_pid/"
+  }
+ ]
 }
