@@ -1,161 +1,203 @@
 {
- "country": "usc-nyc",
- "date": "2026-12-20",
- "day": 35,
- "v": 3,
- "houses": [
-  {
-   "id": "3316755870",
-   "img": "img/usc-nyc/2026-12-20-3316755870.jpg",
-   "propertyType": "townhouse",
-   "neighborhood": "Fort Greene",
-   "title": "5 bed townhouse",
-   "area": "Fort Greene, Brooklyn, NY",
-   "facts": [
-    "3,080 sq ft",
-    "5 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 2800000,
-   "mat": "sidingWhite",
-   "door": "#4A2C5A",
-   "blurb": "Discover a rare opportunity to own a piece of Brooklyn history at 392 Adelphi Street, a handsome brick townhouse tucked within the coveted Fort…",
-   "tr": "",
-   "src": "Anthony T Crews Real Estate - Anthony T Crews Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/392-Adelphi-St_Brooklyn_NY_11238_M33167-55870"
-  },
-  {
-   "id": "3978726704",
-   "img": "img/usc-nyc/2026-12-20-3978726704.jpg",
-   "propertyType": "house",
-   "neighborhood": "Briarwood",
-   "title": "3 bed house",
-   "area": "Briarwood, Queens, NY",
-   "facts": [
-    "1,540 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1069000,
-   "mat": "sidingBlue",
-   "door": "#D4A017",
-   "blurb": "Situated on a tree-lined residential block in Briarwood, this renovated all-brick single-family home features three bedrooms, two full bathrooms…",
-   "tr": "",
-   "src": "Gateway Homes Realty Inc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/14314-85th-Dr_Jamaica_NY_11435_M39787-26704"
-  },
-  {
-   "id": "3418444781",
-   "img": "img/usc-nyc/2026-12-20-3418444781.jpg",
-   "propertyType": "house",
-   "neighborhood": "Great Kills",
-   "title": "3 bed house",
-   "area": "Great Kills, Staten Island, NY",
-   "facts": [
-    "1,396 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1500000,
-   "mat": "sidingSage",
-   "door": "#1F2A2E",
-   "blurb": "Properties with this zoning, this location and this kind of upside rarely come along.",
-   "tr": "",
-   "src": "Berkshire Hathaway HomeServices Cangiano Estates",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3888-Amboy-Rd_Staten-Island_NY_10308_M34184-44781"
-  },
-  {
-   "id": "4493277870",
-   "img": "img/usc-nyc/2026-12-20-4493277870.jpg",
-   "propertyType": "townhouse",
-   "neighborhood": "Forest Hills",
-   "title": "5 bed townhouse",
-   "area": "Forest Hills, Queens, NY",
-   "facts": [
-    "5 bed",
-    "5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 3288000,
-   "mat": "sidingYellow",
-   "door": "#B03A2E",
-   "blurb": "Chef's kitchen, playroon, sun lit den, formal living room, custom mudroom, 2nd floor laundry and everything else you could want in a home.",
-   "tr": "",
-   "src": "Daniel Gale Sotheby's International Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/216-Greenway-S_Forest-Hills_NY_11375_M44932-77870"
-  },
-  {
-   "id": "4206972929",
-   "img": "img/usc-nyc/2026-12-20-4206972929.jpg",
-   "propertyType": "house",
-   "neighborhood": "Sunset Park",
-   "title": "2 bed house",
-   "area": "Sunset Park, Brooklyn, NY",
-   "facts": [
-    "979 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1600000,
-   "mat": "sidingGray",
-   "door": "#D4A017",
-   "blurb": "Community driveway in rear with a 2 car garage.",
-   "tr": "",
-   "src": "Venezia Realty Group LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/753-49th-St_Brooklyn_NY_11220_M42069-72929"
-  },
-  {
-   "id": "3334670792",
-   "img": "img/usc-nyc/2026-12-20-3334670792.jpg",
-   "propertyType": "house",
-   "neighborhood": "Ozone Park",
-   "title": "3 bed house",
-   "area": "Ozone Park, Queens, NY",
-   "facts": [
-    "1,248 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 749999,
-   "mat": "sidingWhite",
-   "door": "#D4A017",
-   "blurb": "Combining modern updates, abundant natural light, and a thoughtfully arranged floor plan, this charming Ozone Park residence presents a wonderful…",
-   "tr": "",
-   "src": "OverSouth LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/10618-86th-St_Ozone-Park_NY_11417_M33346-70792"
-  },
-  {
-   "id": "9837766807",
-   "img": "img/usc-nyc/2026-12-20-9837766807.jpg",
-   "propertyType": "house",
-   "neighborhood": "Cambria Heights",
-   "title": "3 bed house",
-   "area": "Cambria Heights, Queens, NY",
-   "facts": [
-    "1,342 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 889000,
-   "mat": "sidingBlue",
-   "door": "#D4A017",
-   "blurb": "Additional features include a living and dining area, a full finished basement with a separate outside entrance, and ample recreational space.",
-   "tr": "",
-   "src": "Best American Homes Inc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/11669-233rd-Cambria-Hts_Cambria-Heights_NY_11411_M98377-66807"
-  }
- ]
+  "country": "usc-nyc",
+  "day": 35,
+  "date": "2026-12-20",
+  "v": 3,
+  "editorialRelease": "reviewed-us-city-v1",
+  "houses": [
+    {
+      "id": "nyc-cp-20un84",
+      "img": "img/usc-nyc/2026-12-20-nyc-cp-20un84-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-20-nyc-cp-20un84-1.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20un84-2.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20un84-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "1-bed co-op",
+      "area": "Jackson Heights, Queens, NY",
+      "neighborhood": "Jackson Heights",
+      "ask": 320000,
+      "facts": [
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/35-31-85th-St-Unit-2C-Queens-NY-11372/20UN84_pid/",
+      "src": "Compass",
+      "blurb": "large, private screened terrace",
+      "tr": "The terrace is screened. The mosquitoes didn’t make it past the co-op board.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20a4mh",
+      "img": "img/usc-nyc/2026-12-20-nyc-cp-20a4mh-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-20-nyc-cp-20a4mh-1.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20a4mh-2.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20a4mh-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "1-bed condo",
+      "area": "Bushwick, Brooklyn, NY",
+      "neighborhood": "Bushwick",
+      "ask": 499000,
+      "facts": [
+        "624 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/40-Schaefer-St-Unit-3A-Brooklyn-NY-11207/20A4MH_pid/",
+      "src": "Compass",
+      "blurb": "just two units per floor",
+      "tr": "Only two apartments per floor. If a package shows up at the wrong door, the investigation’ll be short.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20wkbg",
+      "img": "img/usc-nyc/2026-12-20-nyc-cp-20wkbg-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-20-nyc-cp-20wkbg-1.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20wkbg-2.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20wkbg-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "Alcove studio co-op",
+      "area": "Upper West Side, Manhattan, NY",
+      "neighborhood": "Upper West Side",
+      "ask": 550000,
+      "facts": [
+        "0.5 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/160-West-End-Ave-Unit-23C-Manhattan-NY-10023/20WKBG_pid/",
+      "src": "Compass",
+      "blurb": "a separate, enclosed kitchen with a dishwasher",
+      "tr": "An actual door on the kitchen. You can have guests over while the dishes are still negotiating with the sink.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-204ujk",
+      "img": "img/usc-nyc/2026-12-20-nyc-cp-204ujk-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-20-nyc-cp-204ujk-1.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-204ujk-2.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-204ujk-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "1-bed duplex co-op",
+      "area": "Lower East Side, Manhattan, NY",
+      "neighborhood": "Lower East Side",
+      "ask": 649000,
+      "facts": [
+        "750 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/118-Suffolk-St-Unit-1B-Manhattan-NY-10002/204UJK_pid/",
+      "src": "Compass",
+      "blurb": "a custom 10-foot Elfa closet system",
+      "tr": "Ten feet of closet. Your coat collection just signed a long-term lease.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20ku3i",
+      "img": "img/usc-nyc/2026-12-20-nyc-cp-20ku3i-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-20-nyc-cp-20ku3i-1.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20ku3i-2.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20ku3i-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "Detached brick two-family home",
+      "area": "Bay Ridge, Brooklyn, NY",
+      "neighborhood": "Bay Ridge",
+      "ask": 1650000,
+      "facts": [
+        "2,503 sq ft",
+        "3 bed",
+        "2.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/119-86th-St-Brooklyn-NY-11209/20KU3I_pid/",
+      "src": "Compass",
+      "blurb": "an elevated terrace overlooking the backyard",
+      "tr": "The terrace looks over the backyard. You can supervise the grill from management level.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20u53u",
+      "img": "img/usc-nyc/2026-12-20-nyc-cp-20u53u-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-20-nyc-cp-20u53u-1.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20u53u-2.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20u53u-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "Four-family brick house",
+      "area": "Bay Ridge, Brooklyn, NY",
+      "neighborhood": "Bay Ridge",
+      "ask": 1800000,
+      "facts": [
+        "2,458 sq ft",
+        "6 bed",
+        "4 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/316-84th-St-Brooklyn-NY-11209/20U53U_pid/",
+      "src": "Compass",
+      "blurb": "a top-floor apartment complete with its own private balcony",
+      "tr": "The top-floor apartment gets its own balcony. That’s where you go to lose a game of ‘who can smell the barbecue first?’",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20mkyg",
+      "img": "img/usc-nyc/2026-12-20-nyc-cp-20mkyg-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2026-12-20-nyc-cp-20mkyg-1.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20mkyg-2.jpg",
+        "img/usc-nyc/2026-12-20-nyc-cp-20mkyg-3.jpg"
+      ],
+      "propertyType": "townhouse",
+      "title": "1852 brownstone",
+      "area": "Boerum Hill, Brooklyn, NY",
+      "neighborhood": "Boerum Hill",
+      "ask": 3750000,
+      "facts": [
+        "3,780 sq ft",
+        "5 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#294454",
+      "url": "https://www.compass.com/homedetails/217-Dean-St-Brooklyn-NY-11217/20MKYG_pid/",
+      "src": "Compass",
+      "blurb": "two original fireplace mantels",
+      "tr": "Two original mantels. There was already a backup spot for the holiday photo in 1852.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
