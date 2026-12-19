@@ -1,165 +1,203 @@
 {
-  "country": "usc-chicago",
-  "date": "2026-12-18",
-  "day": 33,
-  "v": 3,
-  "houses": [
-    {
-      "id": "7208641257",
-      "img": "img/usc-chicago/2026-12-18-7208641257.jpg",
-      "propertyType": "house",
-      "title": "3 bed house",
-      "area": "Chicago, IL",
-      "facts": [
-        "1,316 sq ft",
-        "3 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 449900,
-      "mat": "sidingWhite",
-      "door": "#1B3A5C",
-      "blurb": "",
-      "tr": "Three bathrooms in 1,316 square feet. This floor plan took the bathroom vote very seriously.",
-      "src": "Patrick J. Murphy",
-      "url": "https://www.realtor.com/realestateandhomes-detail/10030-S-Fairfield-Ave_Chicago_IL_60655_M72086-41257",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "7142534624",
-      "img": "img/usc-chicago/2026-12-18-7142534624.jpg",
-      "propertyType": "house",
-      "title": "3 bed house",
-      "area": "Chicago, IL",
-      "facts": [
-        "2,643 sq ft",
-        "3 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 735000,
-      "mat": "sidingBlue",
-      "door": "#0B2A4A",
-      "blurb": "",
-      "tr": "At 2,643 square feet, losing your keys can count as getting your steps in.",
-      "src": "COMPASS",
-      "url": "https://www.realtor.com/realestateandhomes-detail/10516-S-Seeley-Ave_Chicago_IL_60643_M71425-34624",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "7567731842",
-      "img": "img/usc-chicago/2026-12-18-7567731842.jpg",
-      "propertyType": "townhouse",
-      "title": "4 bed townhouse",
-      "area": "Chicago, IL",
-      "facts": [
-        "2,700 sq ft",
-        "4 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 585000,
-      "mat": "sidingSage",
-      "door": "#B03A2E",
-      "blurb": "can be enjoyed from both the dining area & living room",
-      "tr": "One fireplace, two rooms of people claiming they picked the good seat.",
-      "src": "Berkshire Hathaway HomeServices Chicago - Michigan Avenue Office",
-      "url": "https://www.realtor.com/realestateandhomes-detail/5400-S-Hyde-Park-Blvd-Apt-1C_Chicago_IL_60615_M75677-31842",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "8776845830",
-      "img": "img/usc-chicago/2026-12-18-8776845830.jpg",
-      "propertyType": "townhouse",
-      "neighborhood": "Hyde Park",
-      "title": "3 bed townhouse",
-      "area": "Hyde Park, Chicago, IL",
-      "facts": [
-        "1,750 sq ft",
-        "3 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 725000,
-      "mat": "sidingYellow",
-      "door": "#EFEDE6",
-      "blurb": "",
-      "tr": "At 1,750 square feet spread through a townhouse, the thing you left upstairs will stay upstairs until you really need it.",
-      "src": "@properties Christie's International Real Estate",
-      "url": "https://www.realtor.com/realestateandhomes-detail/5430-S-Ellis-Ave_Chicago_IL_60615_M87768-45830",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "8788882729",
-      "img": "img/usc-chicago/2026-12-18-8788882729.jpg",
-      "propertyType": "townhouse",
-      "neighborhood": "Hyde Park",
-      "title": "3 bed townhouse",
-      "area": "Hyde Park, Chicago, IL",
-      "facts": [
-        "1,543 sq ft",
-        "3 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 598000,
-      "mat": "sidingGray",
-      "door": "#0B2A4A",
-      "blurb": "directly across from University of Chicago Stagg Field",
-      "tr": "There’s a field across the street, so your walk can start with one very easy direction.",
-      "src": "Abs Property Consulting",
-      "url": "https://www.realtor.com/realestateandhomes-detail/934-E-55th-St_Chicago_IL_60615_M87888-82729",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "7124048974",
-      "img": "img/usc-chicago/2026-12-18-7124048974.jpg",
-      "propertyType": "house",
-      "neighborhood": "Portage Park",
-      "title": "4 bed house",
-      "area": "Portage Park, Chicago, IL",
-      "facts": [
-        "2,849 sq ft",
-        "4 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 599900,
-      "mat": "sidingWhite",
-      "door": "#1B3A5C",
-      "blurb": "Classic Chicago bungalow character",
-      "tr": "It’s got the familiar bungalow shape; the 2,849 square feet are the part you don’t see coming.",
-      "src": "Baird & Warner Edgebrook",
-      "url": "https://www.realtor.com/realestateandhomes-detail/5416-W-Berenice-Ave_Chicago_IL_60641_M71240-48974",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "7183796458",
-      "img": "img/usc-chicago/2026-12-18-7183796458.jpg",
-      "propertyType": "house",
-      "title": "1 bed house",
-      "area": "Chicago, IL",
-      "facts": [
-        "900 sq ft",
-        "1 bed",
-        "1 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 174900,
-      "mat": "sidingBlue",
-      "door": "#1F2A2E",
-      "blurb": "",
-      "tr": "One bedroom and 900 square feet. Your desk and your dinner table don’t have to be the same piece of furniture.",
-      "src": "FOUR DAUGHTERS REAL ESTATE",
-      "url": "https://www.realtor.com/realestateandhomes-detail/5468-S-Woodlawn-Ave-Apt-2E_Chicago_IL_60615_M71837-96458",
-      "copyStyle": "bespoke-v1"
-    }
-  ]
+ "country": "usc-chicago",
+ "day": 34,
+ "date": "2026-12-19",
+ "v": 3,
+ "editorialRelease": "reviewed-us-city-v1",
+ "houses": [
+  {
+   "id": "chi-cp-1w7qbm",
+   "img": "img/usc-chicago/2026-12-19-chi-cp-1w7qbm-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-19-chi-cp-1w7qbm-1.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1w7qbm-2.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1w7qbm-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed loft-style condo",
+   "area": "Little Italy, Chicago, IL",
+   "neighborhood": "Little Italy",
+   "ask": 299900,
+   "facts": [
+    "1,100 sq ft",
+    "2 bed",
+    "1.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/811-S-Lytle-St-Unit-110-Chicago-IL-60607/1W7QBM_pid/",
+   "src": "Compass",
+   "blurb": "a private double balcony",
+   "tr": "A double balcony. You can have breakfast outside and still have somewhere to put the laundry.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1xxl5p",
+   "img": "img/usc-chicago/2026-12-19-chi-cp-1xxl5p-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-19-chi-cp-1xxl5p-1.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1xxl5p-2.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1xxl5p-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed condo",
+   "area": "Old Town, Chicago, IL",
+   "neighborhood": "Old Town",
+   "ask": 549900,
+   "facts": [
+    "1,600 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/1512-N-Sedgwick-St-Unit-2-Chicago-IL-60610/1XXL5P_pid/",
+   "src": "Compass",
+   "blurb": "a charming Juliet balcony",
+   "tr": "A Juliet balcony: great for a dramatic entrance. Less great for a patio set.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1wccyw",
+   "img": "img/usc-chicago/2026-12-19-chi-cp-1wccyw-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-19-chi-cp-1wccyw-1.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1wccyw-2.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1wccyw-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed penthouse condo",
+   "area": "River North, Chicago, IL",
+   "neighborhood": "River North",
+   "ask": 650000,
+   "facts": [
+    "1,630 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/333-W-Hubbard-St-Unit-801-Chicago-IL-60654/1WCCYW_pid/",
+   "src": "Compass",
+   "blurb": "motorized window treatments",
+   "tr": "Motorized shades. You can pretend you’re up before sunrise by pressing a button at noon.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1vn001",
+   "img": "img/usc-chicago/2026-12-19-chi-cp-1vn001-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-19-chi-cp-1vn001-1.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1vn001-2.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1vn001-3.jpg"
+   ],
+   "propertyType": "multi-family",
+   "title": "Brick two-flat",
+   "area": "Albany Park, Chicago, IL",
+   "neighborhood": "Albany Park",
+   "ask": 699000,
+   "facts": [
+    "2,414 sq ft",
+    "6 bed",
+    "5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/5116-N-Avers-Ave-Chicago-IL-60625/1VN001_pid/",
+   "src": "Compass",
+   "blurb": "Enclosed back porches",
+   "tr": "Enclosed back porches. Sit out back all winter and call it getting fresh air.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1xaue3",
+   "img": "img/usc-chicago/2026-12-19-chi-cp-1xaue3-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-19-chi-cp-1xaue3-1.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1xaue3-2.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1xaue3-3.jpg"
+   ],
+   "propertyType": "multi-family",
+   "title": "Two-flat with heated garage",
+   "area": "Wicker Park, Chicago, IL",
+   "neighborhood": "Wicker Park",
+   "ask": 850000,
+   "facts": [
+    "3 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/1309-N-Leavitt-St-Chicago-IL-60622/1XAUE3_pid/",
+   "src": "Compass",
+   "blurb": "a separate full-height basement below it",
+   "tr": "Even the garage has a basement. The bikes can finally get their own floor.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1w868x",
+   "img": "img/usc-chicago/2026-12-19-chi-cp-1w868x-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-19-chi-cp-1w868x-1.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1w868x-2.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1w868x-3.jpg"
+   ],
+   "propertyType": "multi-family",
+   "title": "Three-flat",
+   "area": "Bronzeville, Chicago, IL",
+   "neighborhood": "Bronzeville",
+   "ask": 1225000,
+   "facts": [
+    "9 bed",
+    "6 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/4314-S-Evans-Ave-Chicago-IL-60653/1W868X_pid/",
+   "src": "Compass",
+   "blurb": "fireplaces in each unit",
+   "tr": "A fireplace in each unit. Nobody has to text upstairs to ask for a little ambiance.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1wmnz9",
+   "img": "img/usc-chicago/2026-12-19-chi-cp-1wmnz9-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-19-chi-cp-1wmnz9-1.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1wmnz9-2.jpg",
+    "img/usc-chicago/2026-12-19-chi-cp-1wmnz9-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "4-bed duplex penthouse",
+   "area": "West Loop, Chicago, IL",
+   "neighborhood": "West Loop",
+   "ask": 1899000,
+   "facts": [
+    "3,157 sq ft",
+    "4 bed",
+    "3.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/305-S-Racine-Ave-Unit-PHD-Chicago-IL-60607/1WMNZ9_pid/",
+   "src": "Compass",
+   "blurb": "a private in-unit elevator",
+   "tr": "A private elevator. You can skip leg day without admitting you skipped leg day.",
+   "copyStyle": "bespoke-v1"
+  }
+ ]
 }
