@@ -5,150 +5,194 @@
   "v": 3,
   "houses": [
     {
-      "id": "96570984",
-      "img": "img/uk/2026-12-20-96570984.jpg",
-      "title": "5 bed detached house",
-      "area": "Ashford, Kent",
+      "id": "direct-b9eec5746f91592a",
+      "img": "img/uk/2026-12-20-direct-b9eec5746f91592a-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-20-direct-b9eec5746f91592a-gallery-1.jpg",
+        "img/uk/2026-12-20-direct-b9eec5746f91592a-gallery-2.jpg",
+        "img/uk/2026-12-20-direct-b9eec5746f91592a-gallery-3.jpg"
+      ],
+      "title": "3 bed house",
+      "area": "Streatham Wells, London",
+      "propertyType": "house",
       "facts": [
-        "4,585 sq ft",
-        "5 bed",
-        "3 bath"
+        "3 beds",
+        "1 bath",
+        "2 receptions"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 1950000,
+      "ask": 650000,
+      "blurb": "the rear garden is laid to paving",
+      "tr": "The garden is laid to paving. Your lawnmower can finally pursue other interests.",
+      "src": "Winkworth, Streatham",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/leigh-orchard-close-london-sw16/sth260464",
+      "copyStyle": "bespoke-v1",
       "mat": "red",
-      "door": "#4A2C5A",
-      "blurb": "uninterrupted views over surrounding countryside",
-      "tr": "The view does the hosting. You just have to remember to put the drinks out.",
-      "src": "Strutt & Parker, Canterbury",
-      "url": "https://www.rightmove.co.uk/properties/96570984",
-      "copyStyle": "bespoke-v1"
+      "door": "#4A2C5A"
     },
     {
-      "id": "96478455",
-      "img": "img/uk/2026-12-20-96478455.jpg",
-      "title": "3 bed cottage",
-      "area": "High Bentham, Yorkshire Dales",
-      "facts": [
-        "990 sq ft",
-        "3 bed",
-        "1 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 200000,
-      "mat": "newred",
-      "door": "#B03A2E",
-      "blurb": "light and airy accommodation laid over two floors",
-      "tr": "‘Light and airy’ is estate-agent shorthand for not reaching for the light switch at lunchtime.",
-      "src": "Neil Wright Associates, High Bentham",
-      "url": "https://www.rightmove.co.uk/properties/96478455",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "96567687",
-      "img": "img/uk/2026-12-20-96567687.jpg",
+      "id": "direct-efe6bda2effb6659",
       "title": "3 bed semi-detached house",
-      "area": "Llanedeyrn, Cardiff",
-      "facts": [
-        "926 sq ft",
-        "3 bed",
-        "1 bath"
+      "propertyType": "house",
+      "area": "Nether Blainslie, Scottish Borders",
+      "ask": 285000,
+      "img": "img/uk/2026-12-20-direct-efe6bda2effb6659-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-20-direct-efe6bda2effb6659-gallery-1.jpg",
+        "img/uk/2026-12-20-direct-efe6bda2effb6659-gallery-2.jpg",
+        "img/uk/2026-12-20-direct-efe6bda2effb6659-gallery-3.jpg"
       ],
-      "ber": "",
+      "facts": [
+        "3 beds",
+        "1 bath",
+        "Separate study"
+      ],
+      "ber": "E",
       "el": "EPC",
-      "ask": 230000,
-      "mat": "mixed",
-      "door": "#D4A017",
-      "blurb": "",
-      "tr": "A three-bed semi at 926 sq ft. ‘I’ll be in the other wing’ is going to sound a bit grand.",
-      "src": "Hern & Crabtree, Heath",
-      "url": "https://www.rightmove.co.uk/properties/96567687",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "Multi-fuel stove with a stone hearth",
+      "tr": "The stove takes more than one fuel. The best seat in the room still only takes one person.",
+      "src": "Ralph Sayer",
+      "url": "https://ralphsayer.com/property/the-cartshed-nether-blainslie-selkirkshire-td1-2pr-287478",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "96119244",
-      "img": "img/uk/2026-12-20-96119244.jpg",
-      "title": "6 bed detached house",
-      "area": "Woodingdean, Brighton",
-      "facts": [
-        "2,260 sq ft",
-        "6 bed",
-        "2 bath"
+      "id": "direct-9649f6f09267b0f4",
+      "img": "img/uk/2026-12-20-direct-9649f6f09267b0f4-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-20-direct-9649f6f09267b0f4-gallery-1.jpg",
+        "img/uk/2026-12-20-direct-9649f6f09267b0f4-gallery-2.jpg",
+        "img/uk/2026-12-20-direct-9649f6f09267b0f4-gallery-3.jpg"
       ],
-      "ber": "",
+      "title": "1 bed ground-floor flat",
+      "area": "Winchester, Hampshire",
+      "propertyType": "apartment",
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "Share of freehold"
+      ],
+      "ber": "D",
       "el": "EPC",
-      "ask": 429500,
+      "ask": 199995,
+      "blurb": "the building was originally used as a school",
+      "tr": "It used to be a school. Now the only person who can send you to your room is you.",
+      "src": "Winkworth, Winchester",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/city-road-winchester-hampshire-so23/WIN240433",
+      "copyStyle": "bespoke-v1",
       "mat": "red",
-      "door": "#1B3A5C",
-      "blurb": "",
-      "tr": "Six bedrooms is enough to host Christmas and still forget which room you put the coats in.",
-      "src": "Homewise, South East",
-      "url": "https://www.rightmove.co.uk/properties/96119244",
-      "copyStyle": "bespoke-v1"
+      "door": "#4A2C5A"
     },
     {
-      "id": "96565692",
-      "img": "img/uk/2026-12-20-96565692.jpg",
-      "title": "4 bed detached house",
-      "area": "Hunstanton, Norfolk",
+      "id": "direct-2833476405851259",
+      "img": "img/uk/2026-12-20-direct-2833476405851259-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-20-direct-2833476405851259-gallery-1.jpg",
+        "img/uk/2026-12-20-direct-2833476405851259-gallery-2.jpg",
+        "img/uk/2026-12-20-direct-2833476405851259-gallery-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "South Acton, London",
+      "propertyType": "apartment",
       "facts": [
-        "1,438 sq ft",
-        "4 bed",
-        "2 bath"
+        "2 beds",
+        "1,041 sq ft",
+        "Private balcony"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 475000,
-      "mat": "cream",
-      "door": "#EFEDE6",
-      "blurb": "",
-      "tr": "A four-bed detached house: your karaoke now has one fewer wall to negotiate with the neighbours.",
-      "src": "Lovell",
-      "url": "https://www.rightmove.co.uk/properties/96565692",
-      "copyStyle": "bespoke-v1"
+      "ask": 590000,
+      "blurb": "sliding doors provide direct access to the private balcony",
+      "tr": "The balcony is right off the living room. Going out for one has never involved less walking.",
+      "src": "Winkworth, Ealing & Acton",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/bollo-bridge-road-london-w3/eal260220",
+      "copyStyle": "bespoke-v1",
+      "mat": "red",
+      "door": "#4A2C5A"
     },
     {
-      "id": "92529891",
-      "img": "img/uk/2026-12-20-92529891.jpg",
-      "title": "4 bed terraced house",
-      "area": "Clapton, London",
+      "id": "direct-39d8384f6adc57a0",
+      "title": "2 bed terraced house",
+      "propertyType": "townhouse",
+      "area": "Cardiff Bay, Wales",
+      "ask": 250000,
+      "img": "img/uk/2026-12-20-direct-39d8384f6adc57a0-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-20-direct-39d8384f6adc57a0-gallery-1.jpg",
+        "img/uk/2026-12-20-direct-39d8384f6adc57a0-gallery-2.jpg",
+        "img/uk/2026-12-20-direct-39d8384f6adc57a0-gallery-3.jpg"
+      ],
       "facts": [
-        "4 bed",
-        "2 bath"
+        "2 beds",
+        "1 bath",
+        "River views"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 1100000,
-      "mat": "white",
-      "door": "#B03A2E",
-      "blurb": "this substantial Four-bedroom mid-terrace Victorian home offers a large garden",
-      "tr": "The garden is large enough for ‘I’ll just nip out and mow it’ to become an afternoon.",
-      "src": "Winkworth, Hackney",
-      "url": "https://www.rightmove.co.uk/properties/92529891",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "double bay fronted windows",
+      "tr": "There’s a bay window upstairs and downstairs, so claiming the good window seat doesn’t have to be a family dispute.",
+      "src": "MGY",
+      "url": "https://www.mgy.co.uk/properties/2-bedroom-house-on-clarence-embankment-cardiff-cf10-5gr-7ca5704b-5793-4bdd-917d-011b9bf64618/",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "147785186",
-      "img": "img/uk/2026-12-20-147785186.jpg",
-      "title": "3 bed terraced house",
-      "area": "Ipswich, Suffolk",
+      "id": "direct-4494ef066d62b18b",
+      "img": "img/uk/2026-12-20-direct-4494ef066d62b18b-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-20-direct-4494ef066d62b18b-gallery-1.jpg",
+        "img/uk/2026-12-20-direct-4494ef066d62b18b-gallery-2.jpg",
+        "img/uk/2026-12-20-direct-4494ef066d62b18b-gallery-3.jpg"
+      ],
+      "title": "4 bed semi-detached house",
+      "area": "Hallen, South Gloucestershire",
+      "propertyType": "house",
       "facts": [
-        "775 sq ft",
-        "3 bed",
-        "1 bath"
+        "4 beds",
+        "2 baths",
+        "3 receptions"
       ],
       "ber": "",
       "el": "EPC",
-      "ask": 165000,
-      "mat": "newred",
-      "door": "#D4A017",
-      "blurb": "if vacant possession were required, this would be from August 2027",
-      "tr": "This one comes with a calendar reminder before it comes with an empty front room.",
-      "src": "Home From Home, Ipswich",
-      "url": "https://www.rightmove.co.uk/properties/147785186",
-      "copyStyle": "bespoke-v1"
+      "ask": 480000,
+      "blurb": "a cabin that’s perfect for home working",
+      "tr": "A cabin for home working. The commute is across the lawn, and you still get to slam the office door.",
+      "src": "Ocean, Westbury-on-Trym",
+      "url": "https://www.oceanhome.co.uk/properties/sales/188084/",
+      "copyStyle": "bespoke-v1",
+      "mat": "red",
+      "door": "#4A2C5A"
+    },
+    {
+      "id": "direct-30317bfe325c7922",
+      "img": "img/uk/2026-12-20-direct-30317bfe325c7922-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-20-direct-30317bfe325c7922-gallery-1.jpg",
+        "img/uk/2026-12-20-direct-30317bfe325c7922-gallery-2.jpg",
+        "img/uk/2026-12-20-direct-30317bfe325c7922-gallery-3.jpg"
+      ],
+      "title": "4 bed Georgian townhouse",
+      "area": "York, North Yorkshire",
+      "propertyType": "townhouse",
+      "facts": [
+        "4 beds",
+        "3 baths",
+        "3 receptions",
+        "Grade II listed"
+      ],
+      "ber": "D",
+      "el": "EPC",
+      "ask": 1250000,
+      "blurb": "tiered formal front garden",
+      "tr": "The front garden has tiers. Even bringing the bins back feels like making an entrance.",
+      "src": "Ashtons, York",
+      "url": "https://www.ashtonsnet.com/property-details/34745384/york/york/mount-terrace",
+      "copyStyle": "bespoke-v1",
+      "mat": "red",
+      "door": "#4A2C5A"
     }
   ]
 }
