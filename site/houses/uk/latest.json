@@ -1,197 +1,195 @@
 {
  "country": "uk",
- "date": "2026-12-18",
- "day": 40,
+ "date": "2026-12-19",
+ "day": 41,
  "v": 3,
  "houses": [
   {
-   "id": "direct-ec9070ffbc7928af",
-   "img": "img/uk/2026-12-18-direct-ec9070ffbc7928af-gallery-1.jpg",
+   "id": "direct-a5dfbab252f6c605",
+   "img": "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-18-direct-ec9070ffbc7928af-gallery-1.jpg",
-    "img/uk/2026-12-18-direct-ec9070ffbc7928af-gallery-2.jpg",
-    "img/uk/2026-12-18-direct-ec9070ffbc7928af-gallery-3.jpg"
+    "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-1.jpg",
+    "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-2.jpg",
+    "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-3.jpg"
    ],
-   "title": "2 bed bungalow",
-   "area": "Fishponds, Bristol",
+   "title": "6 bed Edwardian house",
+   "area": "Dulwich Village, London",
    "propertyType": "house",
    "facts": [
-    "2 bed",
-    "775 sq ft",
-    "Detached garage"
+    "6 beds",
+    "2 baths",
+    "2 receptions"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 350000,
-   "blurb": "Natural wood floors",
-   "tr": "They’ve stripped the floors back to the wood. The house has officially seen the back of beige carpet.",
-   "src": "Hunters, Fishponds",
-   "url": "https://www.hunters.com/properties-for-sale/2-bedrooms-bungalow-in-brook-road-fishponds-bristol-bs16/35105073/",
+   "ask": 1700000,
+   "blurb": "Original fireplaces throughout the property",
+   "tr": "Fireplaces all over the house. You may need to pick a favourite mantelpiece before you buy the picture frames.",
+   "src": "Winkworth, Dulwich",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/woodwarde-road-dulwich-village-london-se22/DUL260335",
    "copyStyle": "bespoke-v1",
    "mat": "red",
-   "door": "#8C1C13"
+   "door": "#4A2C5A"
   },
   {
-   "id": "direct-c08183e9aa63720e",
-   "img": "img/uk/2026-12-18-direct-c08183e9aa63720e-gallery-1.jpg",
+   "id": "uk-ret-per260127",
+   "img": "img/uk/2026-12-19-uk-ret-per260127-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-18-direct-c08183e9aa63720e-gallery-1.jpg",
-    "img/uk/2026-12-18-direct-c08183e9aa63720e-gallery-2.jpg",
-    "img/uk/2026-12-18-direct-c08183e9aa63720e-gallery-3.jpg"
+    "img/uk/2026-12-19-uk-ret-per260127-gallery-1.jpg",
+    "img/uk/2026-12-19-uk-ret-per260127-gallery-2.jpg",
+    "img/uk/2026-12-19-uk-ret-per260127-gallery-3.jpg"
+   ],
+   "title": "2 bed flat",
+   "area": "West End, Edinburgh",
+   "facts": [
+    "2 bedrooms",
+    "2 bathrooms",
+    "1,022 sq ft"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 450000,
+   "mat": "newred",
+   "door": "#1F2A2E",
+   "blurb": "large windows flood the space with natural light",
+   "tr": "The lounge gets enough daylight to make the big light feel a bit redundant.",
+   "src": "Rettie",
+   "url": "https://www.rettie.co.uk/property-sale/per260127",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-4f272c47791eb4bc",
+   "img": "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-1.jpg",
+    "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-2.jpg",
+    "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-3.jpg"
+   ],
+   "title": "4 bed detached house",
+   "area": "Quarry Bank, West Midlands",
+   "propertyType": "house",
+   "facts": [
+    "4 beds",
+    "Detached garage",
+    "South-facing garden"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 375000,
+   "blurb": "a carport and a detached garage with overhead storage",
+   "tr": "The car gets a carport. The garage can carry on serving as a museum of half-finished projects.",
+   "src": "Hunters, Stourbridge",
+   "url": "https://www.hunters.com/properties-for-sale/4-bedrooms-house-in-patina-close-quarry-bank-dy5-2de-dy5/35105472/",
+   "copyStyle": "bespoke-v1",
+   "mat": "mixed",
+   "door": "#1F2A2E"
+  },
+  {
+   "id": "direct-6e56b25a963f56c2",
+   "img": "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-1.jpg",
+    "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-2.jpg",
+    "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-3.jpg"
    ],
    "title": "3 bed semi-detached house",
-   "area": "Headstone, London",
+   "area": "Harrow Weald, London",
+   "propertyType": "house",
+   "facts": [
+    "3 beds",
+    "Separate dining room",
+    "Private garden"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 550000,
+   "blurb": "a casement door providing direct access to the patio",
+   "tr": "From the dining room straight to the patio. Moving lunch outside is no longer a removal job.",
+   "src": "Winkworth, Harrow",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/weald-lane-harrow-ha3/HRR230024",
+   "copyStyle": "bespoke-v1",
+   "mat": "red",
+   "door": "#EFEDE6"
+  },
+  {
+   "id": "direct-cb71c7c5a0111c2d",
+   "img": "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-1.jpg",
+    "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-2.jpg",
+    "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-3.jpg"
+   ],
+   "title": "Four-apartment detached property",
+   "area": "Penarth, Vale of Glamorgan",
+   "propertyType": "multi-family",
+   "facts": [
+    "4 self-contained apartments",
+    "3 floors",
+    "Lift"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 2800000,
+   "mat": "cream",
+   "door": "#4A2C5A",
+   "blurb": "Lift serving all floors",
+   "tr": "The good news: nobody has to help you carry a sofa up the stairs. The bad news: you can’t use the stairs as an excuse to leave it behind.",
+   "src": "Hern & Crabtree",
+   "url": "https://www.hern-crabtree.co.uk/property/marine-parade-penarth-cf64/herna-006157/1",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-0cb78925307308d4",
+   "img": "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-1.jpg",
+    "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-2.jpg",
+    "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-3.jpg"
+   ],
+   "title": "3 bed Victorian terrace",
+   "area": "Knowle, Bristol",
    "propertyType": "house",
    "facts": [
     "3 beds",
     "2 receptions",
-    "Rear garden"
+    "Front and rear gardens"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 585000,
-   "mat": "newred",
-   "door": "#EFEDE6",
-   "blurb": "two spacious reception rooms",
-   "tr": "Two reception rooms. You can have people round while the other room holds all the evidence.",
-   "src": "Winkworth, Harrow",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/headstone-lane-harrow-ha2/HRR250274",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-caf9e7021a41a14f",
-   "img": "img/uk/2026-12-18-direct-caf9e7021a41a14f-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-18-direct-caf9e7021a41a14f-gallery-1.jpg",
-    "img/uk/2026-12-18-direct-caf9e7021a41a14f-gallery-2.jpg",
-    "img/uk/2026-12-18-direct-caf9e7021a41a14f-gallery-3.jpg"
-   ],
-   "title": "6 bed detached house",
-   "area": "Dinas Powys, Vale of Glamorgan",
-   "propertyType": "house",
-   "facts": [
-    "6 bed",
-    "Conservatory",
-    "Raised terrace"
-   ],
-   "ber": "C",
-   "el": "EPC",
-   "ask": 1150000,
-   "blurb": "Conservatory overlooking the rear garden",
-   "tr": "A conservatory for watching the garden in the rain without having to actually go out in it.",
-   "src": "Hern & Crabtree",
-   "url": "https://www.hern-crabtree.co.uk/property/westra-dinas-powys-cf64/herna-006491/1",
+   "ask": 650000,
+   "blurb": "Rear Access via Lane",
+   "tr": "A back gate onto the lane, so the compost and the dinner guests don’t have to use the same entrance.",
+   "src": "Hunters, Knowle",
+   "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-woodbridge-road-bristol-bs4/34897084/",
    "copyStyle": "bespoke-v1",
-   "mat": "mixed",
-   "door": "#0B2A4A"
-  },
-  {
-   "id": "direct-c640b7bfeb9100f4",
-   "img": "img/uk/2026-12-18-direct-c640b7bfeb9100f4-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-18-direct-c640b7bfeb9100f4-gallery-1.jpg",
-    "img/uk/2026-12-18-direct-c640b7bfeb9100f4-gallery-2.jpg",
-    "img/uk/2026-12-18-direct-c640b7bfeb9100f4-gallery-3.jpg"
-   ],
-   "title": "2 bed lower-colony flat",
-   "area": "Abbeyhill, Edinburgh",
-   "propertyType": "apartment",
-   "facts": [
-    "2 beds",
-    "2 baths",
-    "Private front garden"
-   ],
-   "ber": "D",
-   "el": "EPC",
-   "ask": 250000,
-   "mat": "red",
-   "door": "#1B3A5C",
-   "blurb": "original floorboards and working shutters",
-   "tr": "Working shutters. For once the lovely period feature doesn’t just stand there looking lovely.",
-   "src": "Ralph Sayer",
-   "url": "https://ralphsayer.com/property/43-waverley-place-abbeyhill-edinburgh-eh7-5sa-300513",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-25c81ab0ecc9de67",
-   "img": "img/uk/2026-12-18-direct-25c81ab0ecc9de67-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-18-direct-25c81ab0ecc9de67-gallery-1.jpg",
-    "img/uk/2026-12-18-direct-25c81ab0ecc9de67-gallery-2.jpg",
-    "img/uk/2026-12-18-direct-25c81ab0ecc9de67-gallery-3.jpg"
-   ],
-   "title": "4 bed detached house",
-   "area": "Dunnington, York",
-   "propertyType": "house",
-   "facts": [
-    "4 bed",
-    "1,684 sq ft",
-    "Garage"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 480000,
-   "blurb": "Separate Living Room & Snug",
-   "tr": "A living room and a snug. Finally, two ways to get out of watching the same telly.",
-   "src": "Hunters, York",
-   "url": "https://www.hunters.com/properties-for-sale/4-bedrooms-house-in-water-lane-dunnington-york-yo19/34975491/",
-   "copyStyle": "bespoke-v1",
-   "mat": "cream",
-   "door": "#8C1C13"
-  },
-  {
-   "id": "direct-f18ea728936c7f72",
-   "img": "img/uk/2026-12-18-direct-f18ea728936c7f72-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-18-direct-f18ea728936c7f72-gallery-1.jpg",
-    "img/uk/2026-12-18-direct-f18ea728936c7f72-gallery-2.jpg",
-    "img/uk/2026-12-18-direct-f18ea728936c7f72-gallery-3.jpg"
-   ],
-   "title": "3 bed top-floor flat",
-   "area": "Blackheath, London",
-   "propertyType": "apartment",
-   "facts": [
-    "3 beds",
-    "Communal garden",
-    "Off-street parking"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 795000,
    "mat": "white",
-   "door": "#4A2C5A",
-   "blurb": "both double bedrooms feature attractive fireplaces",
-   "tr": "Both double bedrooms have a fireplace. The argument over who gets the room with character has been postponed.",
-   "src": "Winkworth, Blackheath",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/st-johns-park-blackheath-london-se3/BLA260464",
-   "copyStyle": "bespoke-v1"
+   "door": "#4A2C5A"
   },
   {
-   "id": "direct-6094a5b848b19e8f",
-   "img": "img/uk/2026-12-18-direct-6094a5b848b19e8f-gallery-1.jpg",
+   "id": "direct-b109bbf40387939b",
+   "img": "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-18-direct-6094a5b848b19e8f-gallery-1.jpg",
-    "img/uk/2026-12-18-direct-6094a5b848b19e8f-gallery-2.jpg",
-    "img/uk/2026-12-18-direct-6094a5b848b19e8f-gallery-3.jpg"
+    "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-1.jpg",
+    "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-2.jpg",
+    "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-3.jpg"
    ],
-   "title": "3 bed semi-detached house",
-   "area": "Eggborough, North Yorkshire",
-   "propertyType": "house",
+   "title": "3 bed house",
+   "area": "Goodramgate, York",
    "facts": [
     "3 bed",
-    "Detached garage",
-    "Garden"
+    "Integral garage",
+    "Private patio"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 210000,
-   "blurb": "NO ONWARD CHAIN",
-   "tr": "No onward chain. For once the move doesn’t depend on a stranger in a different postcode.",
-   "src": "Hunters, Selby",
-   "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-graysfield-eggborough-goole-dn14/35105548/",
+   "ask": 375000,
+   "blurb": "Integral Garage Providing Rare Secure City Centre Parking",
+   "tr": "An integral garage in the middle of York. Your car gets a better parking spot than anyone coming to visit.",
+   "src": "Hunters",
+   "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-goodramgate-york-yo1/34974998/",
    "copyStyle": "bespoke-v1",
    "mat": "newred",
-   "door": "#4A2C5A"
+   "door": "#EFEDE6"
   }
  ]
 }

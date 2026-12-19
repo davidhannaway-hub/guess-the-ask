@@ -1,189 +1,189 @@
 {
  "country": "ier",
- "date": "2026-12-18",
- "day": 34,
+ "date": "2026-12-19",
+ "day": 35,
  "v": 3,
  "houses": [
   {
-   "id": "direct-f4f7f05aa45bdcdd",
-   "img": "img/ier/2026-12-18-direct-f4f7f05aa45bdcdd-gallery-1.jpg",
+   "id": "direct-6d0818a50f86bb9f",
+   "img": "img/ier/2026-12-19-direct-6d0818a50f86bb9f-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-18-direct-f4f7f05aa45bdcdd-gallery-1.jpg",
-    "img/ier/2026-12-18-direct-f4f7f05aa45bdcdd-gallery-2.jpg",
-    "img/ier/2026-12-18-direct-f4f7f05aa45bdcdd-gallery-3.jpg"
+    "img/ier/2026-12-19-direct-6d0818a50f86bb9f-gallery-1.jpg",
+    "img/ier/2026-12-19-direct-6d0818a50f86bb9f-gallery-2.jpg",
+    "img/ier/2026-12-19-direct-6d0818a50f86bb9f-gallery-3.jpg"
    ],
-   "title": "Studio apartment",
-   "area": "North Circular Road, Dublin 7",
+   "title": "3 bed terraced house",
+   "area": "O’Brien Street, Waterford City",
    "facts": [
-    "Studio",
+    "3 beds",
     "1 bath",
-    "Furnished"
+    "Paved rear yard"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 1350,
+   "ask": 1500,
    "mat": "pebble",
    "door": "#D4A017",
-   "blurb": "open‑plan living area and kitchen",
-   "tr": "You can keep an eye on the toast without pausing the telly.",
-   "src": "Ray Cooke Lettings",
-   "url": "https://raycooke.ie/properties/north-circular-road-phibsborough-dublin-7/",
+   "blurb": "There is a paved yard to the rear.",
+   "tr": "A paved yard. Your lawnmower has finally been made redundant.",
+   "src": "Liberty Blue",
+   "url": "https://libertyblue.ie/properties-for-letting/3-bedrooms-terraced-house-in-21-o-brien-street-waterford-x91/766687-3242/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-779dfafdec31e8da",
-   "img": "img/ier/2026-12-18-direct-779dfafdec31e8da-gallery-1.jpg",
+   "id": "direct-210ea283d42159ff",
+   "img": "img/ier/2026-12-19-direct-210ea283d42159ff-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-18-direct-779dfafdec31e8da-gallery-1.jpg",
-    "img/ier/2026-12-18-direct-779dfafdec31e8da-gallery-2.jpg",
-    "img/ier/2026-12-18-direct-779dfafdec31e8da-gallery-3.jpg"
+    "img/ier/2026-12-19-direct-210ea283d42159ff-gallery-1.jpg",
+    "img/ier/2026-12-19-direct-210ea283d42159ff-gallery-2.jpg",
+    "img/ier/2026-12-19-direct-210ea283d42159ff-gallery-3.jpg"
    ],
-   "title": "5 bed end-terrace house",
-   "area": "Rathgar, Dublin 6",
+   "title": "2 bed apartment",
+   "area": "Douglas, Cork",
    "facts": [
-    "5 beds",
-    "4 baths",
-    "220 m²"
+    "2 beds",
+    "1 bath",
+    "New development"
    ],
-   "ber": "",
+   "ber": "A",
    "el": "BER",
-   "ask": 7000,
+   "ask": 2300,
    "mat": "white",
    "door": "#4A2C5A",
-   "blurb": "Bespoke fitted wardrobes in all bedrooms.",
-   "tr": "Five fitted wardrobes. The chair you usually throw your clothes on can go back to being a chair.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/fairfield-park-rathgar-dublin-6-d06-k4h1/",
+   "blurb": "A-rated BER energy rating",
+   "tr": "It’s A-rated. The thermostat might finally get a night off.",
+   "src": "Powell Property",
+   "url": "https://www.powellproperty.ie/property/apartment-3-the-merchant-t12xk7h-douglas-co-cork-3/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-ade28deca03b68b5",
-   "img": "img/ier/2026-12-18-direct-ade28deca03b68b5-gallery-1.jpg",
+   "id": "direct-ab3f5fbf50348586",
+   "img": "img/ier/2026-12-19-direct-ab3f5fbf50348586-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-18-direct-ade28deca03b68b5-gallery-1.jpg",
-    "img/ier/2026-12-18-direct-ade28deca03b68b5-gallery-2.jpg",
-    "img/ier/2026-12-18-direct-ade28deca03b68b5-gallery-3.jpg"
+    "img/ier/2026-12-19-direct-ab3f5fbf50348586-gallery-1.jpg",
+    "img/ier/2026-12-19-direct-ab3f5fbf50348586-gallery-2.jpg",
+    "img/ier/2026-12-19-direct-ab3f5fbf50348586-gallery-3.jpg"
    ],
-   "title": "2 bed apartment",
-   "area": "Rathcoole, Co. Dublin",
+   "title": "1 bed apartment",
+   "area": "Blackrock, Co. Dublin",
    "facts": [
-    "2 beds",
-    "2 baths",
-    "Two balconies"
+    "1 bed",
+    "48 m²",
+    "West-facing balcony"
    ],
-   "ber": "D",
+   "ber": "A2",
    "el": "BER",
-   "ask": 2200,
+   "ask": 2575,
    "mat": "cream",
    "door": "#0B2A4A",
-   "blurb": "both a front balcony and a private rear balcony",
-   "tr": "Two balconies. If the neighbour waves, you can quietly switch sides.",
-   "src": "Ray Cooke Lettings",
-   "url": "https://raycooke.ie/properties/eaton-terrace-rathcoole-co-dublin/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-dc920e154a7a5f0e",
-   "img": "img/ier/2026-12-18-direct-dc920e154a7a5f0e-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-18-direct-dc920e154a7a5f0e-gallery-1.jpg",
-    "img/ier/2026-12-18-direct-dc920e154a7a5f0e-gallery-2.jpg",
-    "img/ier/2026-12-18-direct-dc920e154a7a5f0e-gallery-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Ringsend, Dublin 4",
-   "facts": [
-    "2 beds",
-    "1 bath",
-    "63 m²"
-   ],
-   "ber": "C1",
-   "el": "BER",
-   "ask": 2600,
-   "mat": "red",
-   "door": "#D4A017",
-   "blurb": "a private south facing balcony with views of the River Dodder and the Aviva",
-   "tr": "You can see the Aviva from the balcony. It sounds cheaper than a season ticket until you see the rent.",
+   "blurb": "West facing balcony.",
+   "tr": "The balcony gets the evening sun. You’ll be checking the weather app at half four instead of half seven.",
    "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/fitzwilliam-quay-ringsend-dublin-4-d04-xf78/",
+   "url": "https://www.owenreilly.ie/property/apt-20-rockpoint-newtown-avenue-blackrock-county-dublin/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-70bf6ade124a9bb0",
-   "img": "img/ier/2026-12-18-direct-70bf6ade124a9bb0-gallery-1.jpg",
+   "id": "direct-26ca14ee4471ee04",
+   "img": "img/ier/2026-12-19-direct-26ca14ee4471ee04-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-18-direct-70bf6ade124a9bb0-gallery-1.jpg",
-    "img/ier/2026-12-18-direct-70bf6ade124a9bb0-gallery-2.jpg",
-    "img/ier/2026-12-18-direct-70bf6ade124a9bb0-gallery-3.jpg"
+    "img/ier/2026-12-19-direct-26ca14ee4471ee04-gallery-1.jpg",
+    "img/ier/2026-12-19-direct-26ca14ee4471ee04-gallery-2.jpg",
+    "img/ier/2026-12-19-direct-26ca14ee4471ee04-gallery-3.jpg"
    ],
-   "title": "5 bed house",
-   "area": "Rathcoole, Dublin",
+   "title": "3 bed house",
+   "area": "Newtown, Waterford City",
    "facts": [
-    "5 beds",
+    "3 beds",
     "1 bath",
-    "Two living rooms"
-   ],
-   "ber": "D",
-   "el": "BER",
-   "ask": 3250,
-   "mat": "mixed",
-   "door": "#1F2A2E",
-   "blurb": "an additional smaller living room",
-   "tr": "A second sitting room for whoever loses the argument over what’s on telly.",
-   "src": "Ray Cooke Lettings",
-   "url": "https://raycooke.ie/properties/coolamber-drive-rathcoole-co-dublin-2/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-90ead410eae5b84a",
-   "img": "img/ier/2026-12-18-direct-90ead410eae5b84a-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-18-direct-90ead410eae5b84a-gallery-1.jpg",
-    "img/ier/2026-12-18-direct-90ead410eae5b84a-gallery-2.jpg",
-    "img/ier/2026-12-18-direct-90ead410eae5b84a-gallery-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Windmill Lane, Dublin 2",
-   "facts": [
-    "2 beds",
-    "1 bath",
-    "60 m²"
-   ],
-   "ber": "D2",
-   "el": "BER",
-   "ask": 2600,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "Bike shed underground.",
-   "tr": "The bike sleeps downstairs. You’ll no longer have to shimmy past it to answer the door.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/67-windmill-lane-apartments-sir-john-rogersons-quay-dublin-2-d02-hn15/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-e451a97a1a6e11ff",
-   "img": "img/ier/2026-12-18-direct-e451a97a1a6e11ff-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-18-direct-e451a97a1a6e11ff-gallery-1.jpg",
-    "img/ier/2026-12-18-direct-e451a97a1a6e11ff-gallery-2.jpg",
-    "img/ier/2026-12-18-direct-e451a97a1a6e11ff-gallery-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Forbes Street, Dublin 2",
-   "facts": [
-    "2 beds",
-    "2 baths",
-    "68 m²"
+    "Feature fireplace"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 2750,
+   "ask": 1950,
+   "mat": "red",
+   "door": "#D4A017",
+   "blurb": "decorative ceiling coving, elegant wall panelling",
+   "tr": "The walls and ceiling have both dressed for dinner. No pressure.",
+   "src": "Liberty Blue",
+   "url": "https://libertyblue.ie/properties-for-letting/3-bedrooms-semi-detached-house-in-6-percy-terrace-lower-newtown-waterford-x91/766687-4637/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-08502e76b16b8399",
+   "img": "img/ier/2026-12-19-direct-08502e76b16b8399-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-19-direct-08502e76b16b8399-gallery-1.jpg",
+    "img/ier/2026-12-19-direct-08502e76b16b8399-gallery-2.jpg",
+    "img/ier/2026-12-19-direct-08502e76b16b8399-gallery-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "Smithfield, Dublin 7",
+   "facts": [
+    "2 beds",
+    "63 m²",
+    "Communal roof terrace"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 2700,
+   "mat": "mixed",
+   "door": "#1F2A2E",
+   "blurb": "Hot press offering additional storage.",
+   "tr": "The hot press fits more than towels. It might even swallow the fitted sheet you gave up folding.",
+   "src": "Owen Reilly",
+   "url": "https://www.owenreilly.ie/property/smithfield-village-dublin-7-d07-y004/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-9819aa5b9b9cca83",
+   "img": "img/ier/2026-12-19-direct-9819aa5b9b9cca83-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-19-direct-9819aa5b9b9cca83-gallery-1.jpg",
+    "img/ier/2026-12-19-direct-9819aa5b9b9cca83-gallery-2.jpg",
+    "img/ier/2026-12-19-direct-9819aa5b9b9cca83-gallery-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "Waterford City, Waterford",
+   "facts": [
+    "2 beds",
+    "1 bath",
+    "Gated parking"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 1625,
+   "mat": "white",
+   "door": "#0B2A4A",
+   "blurb": "has ample space for a workstation",
+   "tr": "The living room has room for a desk. The kitchen table can go back to being a kitchen table.",
+   "src": "Liberty Blue",
+   "url": "https://libertyblue.ie/properties-for-letting/2-bedrooms-apartment-in-4-strawberry-hill-waterford-waterford-x91/766687-3208/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-89b7e380526087bc",
+   "img": "img/ier/2026-12-19-direct-89b7e380526087bc-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-19-direct-89b7e380526087bc-gallery-1.jpg",
+    "img/ier/2026-12-19-direct-89b7e380526087bc-gallery-2.jpg",
+    "img/ier/2026-12-19-direct-89b7e380526087bc-gallery-3.jpg"
+   ],
+   "title": "3 bed house",
+   "area": "Ballsbridge, Dublin 4",
+   "facts": [
+    "3 beds",
+    "2 baths",
+    "122 m²"
+   ],
+   "ber": "D1",
+   "el": "BER",
+   "ask": 4000,
    "mat": "pebble",
    "door": "#2E6B4E",
-   "blurb": "a generous terrace off the two bedrooms",
-   "tr": "Two bedrooms open onto one terrace. At last, a way to ask whose turn the bins are without crossing the hall.",
+   "blurb": "a generous rear garden enjoying a convenient side access",
+   "tr": "There’s a side gate to the back garden. If it’s raining, the dog can skip the grand tour of the carpet.",
    "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/forbes-quay-forbes-street-dublin-2-d02-x520/",
+   "url": "https://www.owenreilly.ie/property/merrion-village-ballsbridge-dublin-4-d04-e3v2/",
    "copyStyle": "bespoke-v1"
   }
  ]
