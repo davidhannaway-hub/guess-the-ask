@@ -1,159 +1,166 @@
 {
- "country": "usc-boston",
- "date": "2026-12-22",
- "day": 37,
- "v": 3,
- "houses": [
-  {
-   "id": "3021851910",
-   "img": "img/usc-boston/2026-12-22-3021851910.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "2,650 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 969000,
-   "mat": "sidingWhite",
-   "door": "#5B3A2E",
-   "blurb": "Located literally right around the corner from the Ashmont T Station, this move-in ready home offers unbeatable convenience with easy access to…",
-   "tr": "",
-   "src": "Redfin Corp.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/156-Ashmont-St_Boston_MA_02124_M30218-51910"
-  },
-  {
-   "id": "4710661669",
-   "img": "img/usc-boston/2026-12-22-4710661669.jpg",
-   "propertyType": "house",
-   "neighborhood": "West Roxbury",
-   "title": "2 bed house",
-   "area": "West Roxbury, Boston, MA",
-   "facts": [
-    "1,796 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 899000,
-   "mat": "sidingBlue",
-   "door": "#EFEDE6",
-   "blurb": "Bring your vision to reality with this oversized lot.",
-   "tr": "",
-   "src": "Treon Realty Group",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1240-Vfw-Pkwy_West-Roxbury_MA_02132_M47106-61669"
-  },
-  {
-   "id": "3805453033",
-   "img": "img/usc-boston/2026-12-22-3805453033.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "1,128 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 699900,
-   "mat": "sidingSage",
-   "door": "#1B3A5C",
-   "blurb": "it's a strong, solid home, nestled in a sought-after part of West Roxbury.",
-   "tr": "",
-   "src": "Vogt Realty Group",
-   "url": "https://www.realtor.com/realestateandhomes-detail/14-Centre-Ln_Boston_MA_02132_M38054-53033"
-  },
-  {
-   "id": "4934600941",
-   "img": "img/usc-boston/2026-12-22-4934600941.jpg",
-   "propertyType": "house",
-   "neighborhood": "Dorchester",
-   "title": "5 bed house",
-   "area": "Dorchester, Boston, MA",
-   "facts": [
-    "2,500 sq ft",
-    "5 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 960000,
-   "mat": "sidingYellow",
-   "door": "#1B3A5C",
-   "blurb": "This property is located in the much sought after Ashmont area of Dorchester.",
-   "tr": "",
-   "src": "Realty Unlimited",
-   "url": "https://www.realtor.com/realestateandhomes-detail/58-Bailey-St_Dorchester_MA_02124_M49346-00941"
-  },
-  {
-   "id": "4761254298",
-   "img": "img/usc-boston/2026-12-22-4761254298.jpg",
-   "propertyType": "house",
-   "neighborhood": "Mattapan",
-   "title": "4 bed house",
-   "area": "Mattapan, Boston, MA",
-   "facts": [
-    "1,142 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 549900,
-   "mat": "sidingGray",
-   "door": "#5B3A2E",
-   "blurb": "This residence encompasses four bedrooms, offering versatile arrangements for various needs, complemented by two full bathrooms and an additional…",
-   "tr": "",
-   "src": "Jeff Mcdowell Realty Llc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/23-Maryknoll-St_Mattapan_MA_02126_M47612-54298"
-  },
-  {
-   "id": "4377082846",
-   "img": "img/usc-boston/2026-12-22-4377082846.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "1,435 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 750000,
-   "mat": "sidingWhite",
-   "door": "#B03A2E",
-   "blurb": "Sun-filled living and dining rooms include built-ins for added character and function.",
-   "tr": "",
-   "src": "William Raveis Real Estate - Brookline",
-   "url": "https://www.realtor.com/realestateandhomes-detail/67-Running-Brook-Rd_West-Roxbury_MA_02132_M43770-82846"
-  },
-  {
-   "id": "3294917141",
-   "img": "img/usc-boston/2026-12-22-3294917141.jpg",
-   "propertyType": "house",
-   "neighborhood": "Jamaica Plain",
-   "title": "4 bed house",
-   "area": "Jamaica Plain, Boston, MA",
-   "facts": [
-    "3,200 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 2195000,
-   "mat": "sidingBlue",
-   "door": "#1F2A2E",
-   "blurb": "Located in Jamaica Plain, one of the city's most sought after communities, offering the perfect blend of city convenience and suburban comfort.",
-   "tr": "",
-   "src": "Insight Realty Group, Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/2-Brownson-Ter_Jamaica-Plain_MA_02130_M32949-17141"
-  }
- ]
+  "country": "usc-boston",
+  "date": "2026-12-22",
+  "day": 37,
+  "v": 3,
+  "houses": [
+    {
+      "id": "3021851910",
+      "img": "img/usc-boston/2026-12-22-3021851910.jpg",
+      "propertyType": "house",
+      "title": "4 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "2,650 sq ft",
+        "4 bed",
+        "4 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 969000,
+      "mat": "sidingWhite",
+      "door": "#5B3A2E",
+      "blurb": "right around the corner from the Ashmont T Station",
+      "tr": "The T's close enough that leaving the house counts as most of your transit plan.",
+      "src": "Redfin Corp.",
+      "url": "https://www.realtor.com/realestateandhomes-detail/156-Ashmont-St_Boston_MA_02124_M30218-51910",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4710661669",
+      "img": "img/usc-boston/2026-12-22-4710661669.jpg",
+      "propertyType": "house",
+      "neighborhood": "West Roxbury",
+      "title": "2 bed house",
+      "area": "West Roxbury, Boston, MA",
+      "facts": [
+        "1,796 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 899000,
+      "mat": "sidingBlue",
+      "door": "#EFEDE6",
+      "blurb": "Bring your vision to reality with this oversized lot",
+      "tr": "The package includes the big lot. The vision, notably, is not included.",
+      "src": "Treon Realty Group",
+      "url": "https://www.realtor.com/realestateandhomes-detail/1240-Vfw-Pkwy_West-Roxbury_MA_02132_M47106-61669",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "3805453033",
+      "img": "img/usc-boston/2026-12-22-3805453033.jpg",
+      "propertyType": "house",
+      "title": "3 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "1,128 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 699900,
+      "mat": "sidingSage",
+      "door": "#1B3A5C",
+      "blurb": "",
+      "tr": "Three beds in 1,128 square feet. The robot vacuum is going to know everyone by name.",
+      "src": "Vogt Realty Group",
+      "url": "https://www.realtor.com/realestateandhomes-detail/14-Centre-Ln_Boston_MA_02132_M38054-53033",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4934600941",
+      "img": "img/usc-boston/2026-12-22-4934600941.jpg",
+      "propertyType": "house",
+      "neighborhood": "Dorchester",
+      "title": "5 bed house",
+      "area": "Dorchester, Boston, MA",
+      "facts": [
+        "2,500 sq ft",
+        "5 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 960000,
+      "mat": "sidingYellow",
+      "door": "#1B3A5C",
+      "blurb": "",
+      "tr": "Five bedrooms. Even after hosting the relatives, you've got a shot at keeping one room to yourself.",
+      "src": "Realty Unlimited",
+      "url": "https://www.realtor.com/realestateandhomes-detail/58-Bailey-St_Dorchester_MA_02124_M49346-00941",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4761254298",
+      "img": "img/usc-boston/2026-12-22-4761254298.jpg",
+      "propertyType": "house",
+      "neighborhood": "Mattapan",
+      "title": "4 bed house",
+      "area": "Mattapan, Boston, MA",
+      "facts": [
+        "1,142 sq ft",
+        "4 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 549900,
+      "mat": "sidingGray",
+      "door": "#5B3A2E",
+      "blurb": "four bedrooms, offering versatile arrangements",
+      "tr": "Four bedrooms gives you options beyond calling the kitchen table a home office.",
+      "src": "Jeff Mcdowell Realty Llc",
+      "url": "https://www.realtor.com/realestateandhomes-detail/23-Maryknoll-St_Mattapan_MA_02126_M47612-54298",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4377082846",
+      "img": "img/usc-boston/2026-12-22-4377082846.jpg",
+      "propertyType": "house",
+      "title": "3 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "1,435 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 750000,
+      "mat": "sidingWhite",
+      "door": "#B03A2E",
+      "blurb": "living and dining rooms include built-ins",
+      "tr": "The shelves came with the house. Your books can move straight in without an awkward furniture-assembly phase.",
+      "src": "William Raveis Real Estate - Brookline",
+      "url": "https://www.realtor.com/realestateandhomes-detail/67-Running-Brook-Rd_West-Roxbury_MA_02132_M43770-82846",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "3294917141",
+      "img": "img/usc-boston/2026-12-22-3294917141.jpg",
+      "propertyType": "house",
+      "neighborhood": "Jamaica Plain",
+      "title": "4 bed house",
+      "area": "Jamaica Plain, Boston, MA",
+      "facts": [
+        "3,200 sq ft",
+        "4 bed",
+        "4 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 2195000,
+      "mat": "sidingBlue",
+      "door": "#1F2A2E",
+      "blurb": "",
+      "tr": "At 3,200 square feet, yelling “dinner’s ready” counts as a homespun intercom system.",
+      "src": "Insight Realty Group, Inc.",
+      "url": "https://www.realtor.com/realestateandhomes-detail/2-Brownson-Ter_Jamaica-Plain_MA_02130_M32949-17141",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

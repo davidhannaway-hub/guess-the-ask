@@ -1,161 +1,168 @@
 {
- "country": "usc-nyc",
- "date": "2026-12-22",
- "day": 37,
- "v": 3,
- "houses": [
-  {
-   "id": "3969009586",
-   "img": "img/usc-nyc/2026-12-22-3969009586.jpg",
-   "propertyType": "house",
-   "neighborhood": "Flatlands",
-   "title": "4 bed house",
-   "area": "Flatlands, Brooklyn, NY",
-   "facts": [
-    "2,099 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 699999,
-   "mat": "sidingWhite",
-   "door": "#EFEDE6",
-   "blurb": "In need of updating, this home presents an exciting opportunity to restore its original charm while creating a fabulous residence tailored to your…",
-   "tr": "",
-   "src": "RE MAX Real Estate Professionals",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3706-Avenue-I_Brooklyn_NY_11210_M39690-09586"
-  },
-  {
-   "id": "3274129989",
-   "img": "img/usc-nyc/2026-12-22-3274129989.jpg",
-   "propertyType": "house",
-   "neighborhood": "Laurelton",
-   "title": "3 bed house",
-   "area": "Laurelton, Queens, NY",
-   "facts": [
-    "1,473 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 799000,
-   "mat": "sidingBlue",
-   "door": "#1F2A2E",
-   "blurb": "Offering 3 bedrooms, 2 full bathrooms, a full finished basement, and parking for 3 cars.",
-   "tr": "",
-   "src": "Century 21 Parisi Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/13008-230th-St_Springfield-Gardens_NY_11413_M32741-29989"
-  },
-  {
-   "id": "3512778732",
-   "img": "img/usc-nyc/2026-12-22-3512778732.jpg",
-   "propertyType": "house",
-   "neighborhood": "Kew Gardens Hills",
-   "title": "3 bed house",
-   "area": "Kew Gardens Hills, Queens, NY",
-   "facts": [
-    "1,296 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 975000,
-   "mat": "sidingSage",
-   "door": "#8C1C13",
-   "blurb": "Located in the heart of Kew Gardens Hills, this renovated attached single-family home sits on an 18' * 100' lot and features three bedrooms, one…",
-   "tr": "",
-   "src": "Gateway Homes Realty Inc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/14047-69th-Rd_Flushing_NY_11367_M35127-78732"
-  },
-  {
-   "id": "4076462676",
-   "img": "img/usc-nyc/2026-12-22-4076462676.jpg",
-   "propertyType": "house",
-   "neighborhood": "Fresh Meadows",
-   "title": "4 bed house",
-   "area": "Fresh Meadows, Queens, NY",
-   "facts": [
-    "1,376 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1148000,
-   "mat": "sidingYellow",
-   "door": "#EFEDE6",
-   "blurb": "The basement is fully finished.",
-   "tr": "",
-   "src": "Douglas Elliman Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5028-Utopia-Pkwy_Fresh-Meadows_NY_11365_M40764-62676"
-  },
-  {
-   "id": "9567178781",
-   "img": "img/usc-nyc/2026-12-22-9567178781.jpg",
-   "propertyType": "house",
-   "neighborhood": "Saint Albans",
-   "title": "5 bed house",
-   "area": "Saint Albans, Queens, NY",
-   "facts": [
-    "2,443 sq ft",
-    "5 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1199999,
-   "mat": "sidingGray",
-   "door": "#4A2C5A",
-   "blurb": "A renovated unique Mini Mansion Sitting On a 60 X 100 , Fire Place, Florida Room, Home Office, Hardwood Floors Throughout, 2 Car Detached Garage,…",
-   "tr": "",
-   "src": "Myles Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/10957-196th-St_Saint-Albans_NY_11412_M95671-78781"
-  },
-  {
-   "id": "3889278995",
-   "img": "img/usc-nyc/2026-12-22-3889278995.jpg",
-   "propertyType": "house",
-   "neighborhood": "Jamaica",
-   "title": "5 bed house",
-   "area": "Jamaica, Queens, NY",
-   "facts": [
-    "3,222 sq ft",
-    "5 bed",
-    "6 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 3500000,
-   "mat": "sidingWhite",
-   "door": "#D4A017",
-   "blurb": "A glass-enclosed sunroom and powder room complete the first floor.",
-   "tr": "",
-   "src": "Gateway Homes Realty Inc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/18639-Midland-Pkwy_Jamaica_NY_11432_M38892-78995"
-  },
-  {
-   "id": "3870020727",
-   "img": "img/usc-nyc/2026-12-22-3870020727.jpg",
-   "propertyType": "townhouse",
-   "neighborhood": "Forest Hills",
-   "title": "3 bed townhouse",
-   "area": "Forest Hills, Queens, NY",
-   "facts": [
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1788000,
-   "mat": "sidingBlue",
-   "door": "#B03A2E",
-   "blurb": "ARCHITECTURAL & STRUCTURAL ENHANCEMENTS Architect-designed, permitted 10-foot extension of the first floor and basement.",
-   "tr": "",
-   "src": "Daniel Gale Sotheby's International Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/6843-Nansen-St_Forest-Hills_NY_11375_M38700-20727"
-  }
- ]
+  "country": "usc-nyc",
+  "date": "2026-12-22",
+  "day": 37,
+  "v": 3,
+  "houses": [
+    {
+      "id": "3969009586",
+      "img": "img/usc-nyc/2026-12-22-3969009586.jpg",
+      "propertyType": "house",
+      "neighborhood": "Flatlands",
+      "title": "4 bed house",
+      "area": "Flatlands, Brooklyn, NY",
+      "facts": [
+        "2,099 sq ft",
+        "4 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 699999,
+      "mat": "sidingWhite",
+      "door": "#EFEDE6",
+      "blurb": "In need of updating",
+      "tr": "This is the kind of place where “before” is the easy photo to take.",
+      "src": "RE MAX Real Estate Professionals",
+      "url": "https://www.realtor.com/realestateandhomes-detail/3706-Avenue-I_Brooklyn_NY_11210_M39690-09586",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "3274129989",
+      "img": "img/usc-nyc/2026-12-22-3274129989.jpg",
+      "propertyType": "house",
+      "neighborhood": "Laurelton",
+      "title": "3 bed house",
+      "area": "Laurelton, Queens, NY",
+      "facts": [
+        "1,473 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 799000,
+      "mat": "sidingBlue",
+      "door": "#1F2A2E",
+      "blurb": "parking for 3 cars",
+      "tr": "Room for three cars. You can invite people over without sending parking instructions first.",
+      "src": "Century 21 Parisi Realty",
+      "url": "https://www.realtor.com/realestateandhomes-detail/13008-230th-St_Springfield-Gardens_NY_11413_M32741-29989",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "3512778732",
+      "img": "img/usc-nyc/2026-12-22-3512778732.jpg",
+      "propertyType": "house",
+      "neighborhood": "Kew Gardens Hills",
+      "title": "3 bed house",
+      "area": "Kew Gardens Hills, Queens, NY",
+      "facts": [
+        "1,296 sq ft",
+        "3 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 975000,
+      "mat": "sidingSage",
+      "door": "#8C1C13",
+      "blurb": "18' * 100' lot",
+      "tr": "Eighteen feet wide, a hundred feet deep. That lot’s built for someone who’s always wanted a very long game of catch.",
+      "src": "Gateway Homes Realty Inc",
+      "url": "https://www.realtor.com/realestateandhomes-detail/14047-69th-Rd_Flushing_NY_11367_M35127-78732",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4076462676",
+      "img": "img/usc-nyc/2026-12-22-4076462676.jpg",
+      "propertyType": "house",
+      "neighborhood": "Fresh Meadows",
+      "title": "4 bed house",
+      "area": "Fresh Meadows, Queens, NY",
+      "facts": [
+        "1,376 sq ft",
+        "4 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1148000,
+      "mat": "sidingYellow",
+      "door": "#EFEDE6",
+      "blurb": "The basement is fully finished.",
+      "tr": "The basement’s already finished. No need to pretend the exposed pipes are part of the look.",
+      "src": "Douglas Elliman Real Estate",
+      "url": "https://www.realtor.com/realestateandhomes-detail/5028-Utopia-Pkwy_Fresh-Meadows_NY_11365_M40764-62676",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "9567178781",
+      "img": "img/usc-nyc/2026-12-22-9567178781.jpg",
+      "propertyType": "house",
+      "neighborhood": "Saint Albans",
+      "title": "5 bed house",
+      "area": "Saint Albans, Queens, NY",
+      "facts": [
+        "2,443 sq ft",
+        "5 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1199999,
+      "mat": "sidingGray",
+      "door": "#4A2C5A",
+      "blurb": "Florida Room, Home Office",
+      "tr": "A Florida room and a home office. Very handy when you need to commute straight from work to vacation.",
+      "src": "Myles Realty",
+      "url": "https://www.realtor.com/realestateandhomes-detail/10957-196th-St_Saint-Albans_NY_11412_M95671-78781",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "3889278995",
+      "img": "img/usc-nyc/2026-12-22-3889278995.jpg",
+      "propertyType": "house",
+      "neighborhood": "Jamaica",
+      "title": "5 bed house",
+      "area": "Jamaica, Queens, NY",
+      "facts": [
+        "3,222 sq ft",
+        "5 bed",
+        "6 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 3500000,
+      "mat": "sidingWhite",
+      "door": "#D4A017",
+      "blurb": "A glass-enclosed sunroom",
+      "tr": "A sunroom behind glass. Sit outside in spirit without committing to the temperature.",
+      "src": "Gateway Homes Realty Inc",
+      "url": "https://www.realtor.com/realestateandhomes-detail/18639-Midland-Pkwy_Jamaica_NY_11432_M38892-78995",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "3870020727",
+      "img": "img/usc-nyc/2026-12-22-3870020727.jpg",
+      "propertyType": "townhouse",
+      "neighborhood": "Forest Hills",
+      "title": "3 bed townhouse",
+      "area": "Forest Hills, Queens, NY",
+      "facts": [
+        "3 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1788000,
+      "mat": "sidingBlue",
+      "door": "#B03A2E",
+      "blurb": "permitted 10-foot extension",
+      "tr": "Ten extra feet, with permits. Even the tape measure has a paper trail.",
+      "src": "Daniel Gale Sotheby's International Realty",
+      "url": "https://www.realtor.com/realestateandhomes-detail/6843-Nansen-St_Forest-Hills_NY_11375_M38700-20727",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

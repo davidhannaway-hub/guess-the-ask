@@ -1,158 +1,165 @@
 {
- "country": "usc-seattle",
- "date": "2026-12-22",
- "day": 37,
- "v": 3,
- "houses": [
-  {
-   "id": "2010802286",
-   "img": "img/usc-seattle/2026-12-22-2010802286.jpg",
-   "propertyType": "house",
-   "neighborhood": "Beacon Hill",
-   "title": "4 bed house",
-   "area": "Beacon Hill, Seattle, WA",
-   "facts": [
-    "1,440 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 599950,
-   "mat": "sidingWhite",
-   "door": "#4A2C5A",
-   "blurb": "This property offers exciting potential for builders, developers, and investors looking to capitalize on Seattle's evolving housing landscape.",
-   "tr": "",
-   "src": "Metro Seattle Properties",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3700-S-Holly-St_Seattle_WA_98118_M20108-02286"
-  },
-  {
-   "id": "2407198894",
-   "img": "img/usc-seattle/2026-12-22-2407198894.jpg",
-   "propertyType": "house",
-   "title": "2 bed house",
-   "area": "Seattle, WA",
-   "facts": [
-    "1,009 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 995000,
-   "mat": "sidingBlue",
-   "door": "#1F2A2E",
-   "blurb": "Set on an elevated corner at the end of a quiet lane, 3951 Evanston Ave N is an artful single-level bungalow with strong southern exposure,…",
-   "tr": "",
-   "src": "WRE Seattle-Eastlake",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3951-Evanston-Ave-N_Seattle_WA_98103_M24071-98894"
-  },
-  {
-   "id": "1906245240",
-   "img": "img/usc-seattle/2026-12-22-1906245240.jpg",
-   "propertyType": "house",
-   "neighborhood": "Wallingford",
-   "title": "3 bed house",
-   "area": "Wallingford, Seattle, WA",
-   "facts": [
-    "1,350 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 750000,
-   "mat": "sidingSage",
-   "door": "#1F2A2E",
-   "blurb": "Rare opportunity in the heart of Wallingford, just minutes from Lake Union.",
-   "tr": "",
-   "src": "Windermere Real Estate/East",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3633-Whitman-Ave-N_Seattle_WA_98103_M19062-45240"
-  },
-  {
-   "id": "1859096302",
-   "img": "img/usc-seattle/2026-12-22-1859096302.jpg",
-   "propertyType": "house",
-   "title": "2 bed house",
-   "area": "Seattle, WA",
-   "facts": [
-    "1,290 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 750000,
-   "mat": "sidingYellow",
-   "door": "#4A2C5A",
-   "blurb": "THIS LOCATION IS EVERYTHING!} Tucked into one of Seattle's most sought-after neighborhoods, this classic Fremont Craftsman is full of character…",
-   "tr": "",
-   "src": "RE/MAX Elite",
-   "url": "https://www.realtor.com/realestateandhomes-detail/126-N-Bowdoin-Pl_Seattle_WA_98103_M18590-96302"
-  },
-  {
-   "id": "9366825660",
-   "img": "img/usc-seattle/2026-12-22-9366825660.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Seattle, WA",
-   "facts": [
-    "1,526 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1250000,
-   "mat": "sidingGray",
-   "door": "#4A2C5A",
-   "blurb": "A fresh, modernized home combining the ease and efficiency of the new with the character and charm of the old.",
-   "tr": "",
-   "src": "John L. Scott, Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4416-6th-Ave-NW_Seattle_WA_98107_M93668-25660"
-  },
-  {
-   "id": "2313737009",
-   "img": "img/usc-seattle/2026-12-22-2313737009.jpg",
-   "propertyType": "townhouse",
-   "neighborhood": "Fremont",
-   "title": "2 bed townhouse",
-   "area": "Fremont, Seattle, WA",
-   "facts": [
-    "1,230 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 688000,
-   "mat": "sidingWhite",
-   "door": "#5B3A2E",
-   "blurb": "This low-maintenance home is move-in ready with no HOA.",
-   "tr": "",
-   "src": "Coldwell Banker Bain of Capitol Hill",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3924-Linden-Ave-N_Seattle_WA_98103_M23137-37009"
-  },
-  {
-   "id": "1232819637",
-   "img": "img/usc-seattle/2026-12-22-1232819637.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Seattle, WA",
-   "facts": [
-    "1,640 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1350000,
-   "mat": "sidingBlue",
-   "door": "#5B3A2E",
-   "blurb": "New 11'x5' shed, carpet, & paint, + Minisplit for heating & cooling for year-round comfort!",
-   "tr": "",
-   "src": "BHHS Signature Properties",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4211-Whitman-Ave-N_Seattle_WA_98103_M12328-19637"
-  }
- ]
+  "country": "usc-seattle",
+  "date": "2026-12-22",
+  "day": 37,
+  "v": 3,
+  "houses": [
+    {
+      "id": "2010802286",
+      "img": "img/usc-seattle/2026-12-22-2010802286.jpg",
+      "propertyType": "house",
+      "neighborhood": "Beacon Hill",
+      "title": "4 bed house",
+      "area": "Beacon Hill, Seattle, WA",
+      "facts": [
+        "1,440 sq ft",
+        "4 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 599950,
+      "mat": "sidingWhite",
+      "door": "#4A2C5A",
+      "blurb": "exciting potential for builders, developers, and investors",
+      "tr": "When the agent names three kinds of buyers and none are moving in, bring a tape measure.",
+      "src": "Metro Seattle Properties",
+      "url": "https://www.realtor.com/realestateandhomes-detail/3700-S-Holly-St_Seattle_WA_98118_M20108-02286",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "2407198894",
+      "img": "img/usc-seattle/2026-12-22-2407198894.jpg",
+      "propertyType": "house",
+      "title": "2 bed house",
+      "area": "Seattle, WA",
+      "facts": [
+        "1,009 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 995000,
+      "mat": "sidingBlue",
+      "door": "#1F2A2E",
+      "blurb": "strong southern exposure",
+      "tr": "The plants on the south side will think you've finally started taking their needs seriously.",
+      "src": "WRE Seattle-Eastlake",
+      "url": "https://www.realtor.com/realestateandhomes-detail/3951-Evanston-Ave-N_Seattle_WA_98103_M24071-98894",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "1906245240",
+      "img": "img/usc-seattle/2026-12-22-1906245240.jpg",
+      "propertyType": "house",
+      "neighborhood": "Wallingford",
+      "title": "3 bed house",
+      "area": "Wallingford, Seattle, WA",
+      "facts": [
+        "1,350 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 750000,
+      "mat": "sidingSage",
+      "door": "#1F2A2E",
+      "blurb": "just minutes from Lake Union",
+      "tr": "When the lake's that close, a walk after dinner doesn't need a planning committee.",
+      "src": "Windermere Real Estate/East",
+      "url": "https://www.realtor.com/realestateandhomes-detail/3633-Whitman-Ave-N_Seattle_WA_98103_M19062-45240",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "1859096302",
+      "img": "img/usc-seattle/2026-12-22-1859096302.jpg",
+      "propertyType": "house",
+      "title": "2 bed house",
+      "area": "Seattle, WA",
+      "facts": [
+        "1,290 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 750000,
+      "mat": "sidingYellow",
+      "door": "#4A2C5A",
+      "blurb": "Craftsman is full of character",
+      "tr": "A Craftsman that makes buying matching furniture feel like trying too hard.",
+      "src": "RE/MAX Elite",
+      "url": "https://www.realtor.com/realestateandhomes-detail/126-N-Bowdoin-Pl_Seattle_WA_98103_M18590-96302",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "9366825660",
+      "img": "img/usc-seattle/2026-12-22-9366825660.jpg",
+      "propertyType": "house",
+      "title": "3 bed house",
+      "area": "Seattle, WA",
+      "facts": [
+        "1,526 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1250000,
+      "mat": "sidingGray",
+      "door": "#4A2C5A",
+      "blurb": "the ease and efficiency of the new with the character and charm of the old",
+      "tr": "You can say you love old houses without making every weekend about owning one.",
+      "src": "John L. Scott, Inc.",
+      "url": "https://www.realtor.com/realestateandhomes-detail/4416-6th-Ave-NW_Seattle_WA_98107_M93668-25660",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "2313737009",
+      "img": "img/usc-seattle/2026-12-22-2313737009.jpg",
+      "propertyType": "townhouse",
+      "neighborhood": "Fremont",
+      "title": "2 bed townhouse",
+      "area": "Fremont, Seattle, WA",
+      "facts": [
+        "1,230 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 688000,
+      "mat": "sidingWhite",
+      "door": "#5B3A2E",
+      "blurb": "move-in ready with no HOA",
+      "tr": "Put the welcome mat down. There isn't a committee to debate the font.",
+      "src": "Coldwell Banker Bain of Capitol Hill",
+      "url": "https://www.realtor.com/realestateandhomes-detail/3924-Linden-Ave-N_Seattle_WA_98103_M23137-37009",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "1232819637",
+      "img": "img/usc-seattle/2026-12-22-1232819637.jpg",
+      "propertyType": "house",
+      "title": "4 bed house",
+      "area": "Seattle, WA",
+      "facts": [
+        "1,640 sq ft",
+        "4 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1350000,
+      "mat": "sidingBlue",
+      "door": "#5B3A2E",
+      "blurb": "New 11'x5' shed",
+      "tr": "Eleven feet of shed. Now you can walk past the rake without it hitting you in the face.",
+      "src": "BHHS Signature Properties",
+      "url": "https://www.realtor.com/realestateandhomes-detail/4211-Whitman-Ave-N_Seattle_WA_98103_M12328-19637",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

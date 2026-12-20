@@ -1,158 +1,165 @@
 {
- "country": "usc-boston",
- "date": "2026-12-20",
- "day": 35,
- "v": 3,
- "houses": [
-  {
-   "id": "4020372541",
-   "img": "img/usc-boston/2026-12-20-4020372541.jpg",
-   "propertyType": "house",
-   "title": "5 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "2,302 sq ft",
-    "5 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1250000,
-   "mat": "sidingWhite",
-   "door": "#D4A017",
-   "blurb": "A meticulously kept 1927 Arts & Crafts-style Bungalow in Dorchester's coveted Carruth area - this is the kind of house neighbors slow down to admire.",
-   "tr": "",
-   "src": "COMPASS",
-   "url": "https://www.realtor.com/realestateandhomes-detail/52-Elmer-Rd_Boston_MA_02124_M40203-72541"
-  },
-  {
-   "id": "3177755464",
-   "img": "img/usc-boston/2026-12-20-3177755464.jpg",
-   "propertyType": "house",
-   "neighborhood": "Roslindale",
-   "title": "3 bed house",
-   "area": "Roslindale, Boston, MA",
-   "facts": [
-    "1,886 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1100000,
-   "mat": "sidingBlue",
-   "door": "#EFEDE6",
-   "blurb": "This existing colonial and adjoining lot in desirable Roslindale neighborhood with plans for multi-unit development in hand.",
-   "tr": "",
-   "src": "Coldwell Banker Realty - Waltham",
-   "url": "https://www.realtor.com/realestateandhomes-detail/32-Grew-Ave_Boston_MA_02131_M31777-55464"
-  },
-  {
-   "id": "9986721546",
-   "img": "img/usc-boston/2026-12-20-9986721546.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "1,250 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 675000,
-   "mat": "sidingSage",
-   "door": "#EFEDE6",
-   "blurb": "Heated garage parking & private roof deck with gas, water & power can be a rooftop retreat!",
-   "tr": "",
-   "src": "Insight Realty Group, Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/112-Armandine-St-3_Boston_MA_02124_M99867-21546"
-  },
-  {
-   "id": "3289625620",
-   "img": "img/usc-boston/2026-12-20-3289625620.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "1,812 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 745000,
-   "mat": "sidingYellow",
-   "door": "#D4A017",
-   "blurb": "To truly appreciate the unique character and potential of this residence, we encourage a personal viewing.",
-   "tr": "",
-   "src": "Bohio Realty LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/34-Ridlon-Rd_Boston_MA_02136_M32896-25620"
-  },
-  {
-   "id": "4322075809",
-   "img": "img/usc-boston/2026-12-20-4322075809.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "2,116 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 769000,
-   "mat": "sidingGray",
-   "door": "#5B3A2E",
-   "blurb": "Newer heatpump, new roof and siding make this truly move-in ready.",
-   "tr": "",
-   "src": "Keller Williams Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/10-Kardon-Rd_Boston_MA_02136_M43220-75809"
-  },
-  {
-   "id": "4842531318",
-   "img": "img/usc-boston/2026-12-20-4842531318.jpg",
-   "propertyType": "house",
-   "neighborhood": "Mattapan",
-   "title": "3 bed house",
-   "area": "Mattapan, Boston, MA",
-   "facts": [
-    "1,275 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 564999,
-   "mat": "sidingWhite",
-   "door": "#EFEDE6",
-   "blurb": "We invite you to experience the refined character and strategic location of this Boston residence.",
-   "tr": "",
-   "src": "RE/MAX Real Estate Center",
-   "url": "https://www.realtor.com/realestateandhomes-detail/62-Colorado-St_Boston_MA_02126_M48425-31318"
-  },
-  {
-   "id": "3060499963",
-   "img": "img/usc-boston/2026-12-20-3060499963.jpg",
-   "propertyType": "house",
-   "neighborhood": "Dorchester",
-   "title": "5 bed house",
-   "area": "Dorchester, Boston, MA",
-   "facts": [
-    "2,127 sq ft",
-    "5 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 920000,
-   "mat": "sidingBlue",
-   "door": "#4A2C5A",
-   "blurb": "Whether you're looking to continue its use as a high-yield rental or restore it to a more traditional single-family layout, this property offers…",
-   "tr": "",
-   "src": "Berkshire Hathaway Home Services Commonwealth Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/113-Dakota-St_Dorchester-Center_MA_02124_M30604-99963"
-  }
- ]
+  "country": "usc-boston",
+  "date": "2026-12-20",
+  "day": 35,
+  "v": 3,
+  "houses": [
+    {
+      "id": "4020372541",
+      "img": "img/usc-boston/2026-12-20-4020372541.jpg",
+      "propertyType": "house",
+      "title": "5 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "2,302 sq ft",
+        "5 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1250000,
+      "mat": "sidingWhite",
+      "door": "#D4A017",
+      "blurb": "the kind of house neighbors slow down to admire",
+      "tr": "Your porch-sitting comes with a speed-control benefit for the whole block.",
+      "src": "COMPASS",
+      "url": "https://www.realtor.com/realestateandhomes-detail/52-Elmer-Rd_Boston_MA_02124_M40203-72541",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "3177755464",
+      "img": "img/usc-boston/2026-12-20-3177755464.jpg",
+      "propertyType": "house",
+      "neighborhood": "Roslindale",
+      "title": "3 bed house",
+      "area": "Roslindale, Boston, MA",
+      "facts": [
+        "1,886 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1100000,
+      "mat": "sidingBlue",
+      "door": "#EFEDE6",
+      "blurb": "plans for multi-unit development in hand",
+      "tr": "The plans already exist. Your napkin sketch can retire with dignity.",
+      "src": "Coldwell Banker Realty - Waltham",
+      "url": "https://www.realtor.com/realestateandhomes-detail/32-Grew-Ave_Boston_MA_02131_M31777-55464",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "9986721546",
+      "img": "img/usc-boston/2026-12-20-9986721546.jpg",
+      "propertyType": "house",
+      "title": "3 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "1,250 sq ft",
+        "3 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 675000,
+      "mat": "sidingSage",
+      "door": "#EFEDE6",
+      "blurb": "private roof deck with gas, water & power",
+      "tr": "Gas, water, and power upstairs. The cookout doesn't need an extension cord hanging out a window.",
+      "src": "Insight Realty Group, Inc.",
+      "url": "https://www.realtor.com/realestateandhomes-detail/112-Armandine-St-3_Boston_MA_02124_M99867-21546",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "3289625620",
+      "img": "img/usc-boston/2026-12-20-3289625620.jpg",
+      "propertyType": "house",
+      "title": "4 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "1,812 sq ft",
+        "4 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 745000,
+      "mat": "sidingYellow",
+      "door": "#D4A017",
+      "blurb": "",
+      "tr": "Four bedrooms. The smallest is about to be advertised to your family as a dedicated wrapping station.",
+      "src": "Bohio Realty LLC",
+      "url": "https://www.realtor.com/realestateandhomes-detail/34-Ridlon-Rd_Boston_MA_02136_M32896-25620",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4322075809",
+      "img": "img/usc-boston/2026-12-20-4322075809.jpg",
+      "propertyType": "house",
+      "title": "3 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "2,116 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 769000,
+      "mat": "sidingGray",
+      "door": "#5B3A2E",
+      "blurb": "new roof and siding",
+      "tr": "Two of the least fun things to shop for are already off the list.",
+      "src": "Keller Williams Realty",
+      "url": "https://www.realtor.com/realestateandhomes-detail/10-Kardon-Rd_Boston_MA_02136_M43220-75809",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4842531318",
+      "img": "img/usc-boston/2026-12-20-4842531318.jpg",
+      "propertyType": "house",
+      "neighborhood": "Mattapan",
+      "title": "3 bed house",
+      "area": "Mattapan, Boston, MA",
+      "facts": [
+        "1,275 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 564999,
+      "mat": "sidingWhite",
+      "door": "#EFEDE6",
+      "blurb": "",
+      "tr": "Three bedrooms: one for you, one for guests, and one that can finally get the desk out of the living room.",
+      "src": "RE/MAX Real Estate Center",
+      "url": "https://www.realtor.com/realestateandhomes-detail/62-Colorado-St_Boston_MA_02126_M48425-31318",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "3060499963",
+      "img": "img/usc-boston/2026-12-20-3060499963.jpg",
+      "propertyType": "house",
+      "neighborhood": "Dorchester",
+      "title": "5 bed house",
+      "area": "Dorchester, Boston, MA",
+      "facts": [
+        "2,127 sq ft",
+        "5 bed",
+        "4 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 920000,
+      "mat": "sidingBlue",
+      "door": "#4A2C5A",
+      "blurb": "restore it to a more traditional single-family layout",
+      "tr": "The listing is giving you a choice: keep the rental setup or make the whole place one household again.",
+      "src": "Berkshire Hathaway Home Services Commonwealth Real Estate",
+      "url": "https://www.realtor.com/realestateandhomes-detail/113-Dakota-St_Dorchester-Center_MA_02124_M30604-99963",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

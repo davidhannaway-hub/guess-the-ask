@@ -1,158 +1,165 @@
 {
- "country": "usc-boston",
- "date": "2026-12-21",
- "day": 36,
- "v": 3,
- "houses": [
-  {
-   "id": "3032449959",
-   "img": "img/usc-boston/2026-12-21-3032449959.jpg",
-   "propertyType": "house",
-   "title": "2 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "1,556 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 499999,
-   "mat": "sidingWhite",
-   "door": "#D4A017",
-   "blurb": "Prime equity-building opportunity in the sought-after Georgetown neighborhood near Dedham!",
-   "tr": "",
-   "src": "Messina Realty Collective Llc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/86-Thompson-St_Boston_MA_02136_M30324-49959"
-  },
-  {
-   "id": "4089584323",
-   "img": "img/usc-boston/2026-12-21-4089584323.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "1,814 sq ft",
-    "4 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 699000,
-   "mat": "sidingBlue",
-   "door": "#EFEDE6",
-   "blurb": "Don't miss this opportunity to own a home with charm, space, and great potential!",
-   "tr": "",
-   "src": "Rosario Real Estate Llc",
-   "url": "https://www.realtor.com/realestateandhomes-detail/63-West-St_Boston_MA_02136_M40895-84323"
-  },
-  {
-   "id": "4734866861",
-   "img": "img/usc-boston/2026-12-21-4734866861.jpg",
-   "propertyType": "house",
-   "neighborhood": "Dorchester",
-   "title": "4 bed house",
-   "area": "Dorchester, Boston, MA",
-   "facts": [
-    "2,000 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 959000,
-   "mat": "sidingSage",
-   "door": "#1F2A2E",
-   "blurb": "The designer kitchen showcases two-tone cabinetry, Taj Mahal quartzite countertops, a statement island, brass-toned fixtures and stainless steel…",
-   "tr": "",
-   "src": "The Whitman Group - Luxury Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4-Wainwright-St_Boston_MA_02124_M47348-66861"
-  },
-  {
-   "id": "3571722265",
-   "img": "img/usc-boston/2026-12-21-3571722265.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "1,944 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 950000,
-   "mat": "sidingYellow",
-   "door": "#5B3A2E",
-   "blurb": "Additional highlights include central air, a direct-entry one-car garage, and four additional parking spaces - a rare find in Brighton!",
-   "tr": "",
-   "src": "Hammond Residential Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/12-Platt-Rd_Boston_MA_02135_M35717-22265"
-  },
-  {
-   "id": "4253144545",
-   "img": "img/usc-boston/2026-12-21-4253144545.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Boston, MA",
-   "facts": [
-    "1,383 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 629000,
-   "mat": "sidingGray",
-   "door": "#1B3A5C",
-   "blurb": "This home boast many updates including a young roof with PPA solar, renovated kitchen and baths, vinyl replacement windows, vinyl siding and…",
-   "tr": "",
-   "src": "Donahue Real Estate Co.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/56-Austin-St_Boston_MA_02136_M42531-44545"
-  },
-  {
-   "id": "4013012961",
-   "img": "img/usc-boston/2026-12-21-4013012961.jpg",
-   "propertyType": "house",
-   "neighborhood": "Jamaica Plain",
-   "title": "3 bed house",
-   "area": "Jamaica Plain, Boston, MA",
-   "facts": [
-    "2,708 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1450000,
-   "mat": "sidingWhite",
-   "door": "#B03A2E",
-   "blurb": "A truly special opportunity to enjoy generous living space, exceptional amenities, and a remarkable outdoor setting in one of Boston's most…",
-   "tr": "",
-   "src": "Coldwell Banker Realty - Milton",
-   "url": "https://www.realtor.com/realestateandhomes-detail/58-Union-Ave_Boston_MA_02130_M40130-12961"
-  },
-  {
-   "id": "4226637087",
-   "img": "img/usc-boston/2026-12-21-4226637087.jpg",
-   "propertyType": "house",
-   "neighborhood": "Mattapan",
-   "title": "2 bed house",
-   "area": "Mattapan, Boston, MA",
-   "facts": [
-    "1,152 sq ft",
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 469000,
-   "mat": "sidingBlue",
-   "door": "#8C1C13",
-   "blurb": "There is also a full, unfinished walkout basement with great ceiling height that can be finished for additional living space.",
-   "tr": "",
-   "src": "Coldwell Banker Realty - Milton",
-   "url": "https://www.realtor.com/realestateandhomes-detail/242-Itasca-St_Boston_MA_02126_M42266-37087"
-  }
- ]
+  "country": "usc-boston",
+  "date": "2026-12-21",
+  "day": 36,
+  "v": 3,
+  "houses": [
+    {
+      "id": "3032449959",
+      "img": "img/usc-boston/2026-12-21-3032449959.jpg",
+      "propertyType": "house",
+      "title": "2 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "1,556 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 499999,
+      "mat": "sidingWhite",
+      "door": "#D4A017",
+      "blurb": "",
+      "tr": "Two bedrooms in 1,556 square feet. For once the big decision isn’t where the second bed fits.",
+      "src": "Messina Realty Collective Llc",
+      "url": "https://www.realtor.com/realestateandhomes-detail/86-Thompson-St_Boston_MA_02136_M30324-49959",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4089584323",
+      "img": "img/usc-boston/2026-12-21-4089584323.jpg",
+      "propertyType": "house",
+      "title": "4 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "1,814 sq ft",
+        "4 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 699000,
+      "mat": "sidingBlue",
+      "door": "#EFEDE6",
+      "blurb": "",
+      "tr": "Four bedrooms and one bath. The shower schedule is going to need a sign-up sheet.",
+      "src": "Rosario Real Estate Llc",
+      "url": "https://www.realtor.com/realestateandhomes-detail/63-West-St_Boston_MA_02136_M40895-84323",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4734866861",
+      "img": "img/usc-boston/2026-12-21-4734866861.jpg",
+      "propertyType": "house",
+      "neighborhood": "Dorchester",
+      "title": "4 bed house",
+      "area": "Dorchester, Boston, MA",
+      "facts": [
+        "2,000 sq ft",
+        "4 bed",
+        "4 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 959000,
+      "mat": "sidingSage",
+      "door": "#1F2A2E",
+      "blurb": "Taj Mahal quartzite countertops",
+      "tr": "Between the quartzite and the brass, even a bag of takeout is going to look dressed up.",
+      "src": "The Whitman Group - Luxury Real Estate",
+      "url": "https://www.realtor.com/realestateandhomes-detail/4-Wainwright-St_Boston_MA_02124_M47348-66861",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "3571722265",
+      "img": "img/usc-boston/2026-12-21-3571722265.jpg",
+      "propertyType": "house",
+      "title": "4 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "1,944 sq ft",
+        "4 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 950000,
+      "mat": "sidingYellow",
+      "door": "#5B3A2E",
+      "blurb": "four additional parking spaces",
+      "tr": "Four extra spaces means dinner guests can stop texting 'where can I park?' from the car.",
+      "src": "Hammond Residential Real Estate",
+      "url": "https://www.realtor.com/realestateandhomes-detail/12-Platt-Rd_Boston_MA_02135_M35717-22265",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4253144545",
+      "img": "img/usc-boston/2026-12-21-4253144545.jpg",
+      "propertyType": "house",
+      "title": "3 bed house",
+      "area": "Boston, MA",
+      "facts": [
+        "1,383 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 629000,
+      "mat": "sidingGray",
+      "door": "#1B3A5C",
+      "blurb": "vinyl replacement windows",
+      "tr": "Newer windows: less chance your curtains are doing an impression of a weather report.",
+      "src": "Donahue Real Estate Co.",
+      "url": "https://www.realtor.com/realestateandhomes-detail/56-Austin-St_Boston_MA_02136_M42531-44545",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4013012961",
+      "img": "img/usc-boston/2026-12-21-4013012961.jpg",
+      "propertyType": "house",
+      "neighborhood": "Jamaica Plain",
+      "title": "3 bed house",
+      "area": "Jamaica Plain, Boston, MA",
+      "facts": [
+        "2,708 sq ft",
+        "3 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1450000,
+      "mat": "sidingWhite",
+      "door": "#B03A2E",
+      "blurb": "",
+      "tr": "At 2,708 square feet, you'll be able to leave a room mid-argument with plenty of hallway left to cool off.",
+      "src": "Coldwell Banker Realty - Milton",
+      "url": "https://www.realtor.com/realestateandhomes-detail/58-Union-Ave_Boston_MA_02130_M40130-12961",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "4226637087",
+      "img": "img/usc-boston/2026-12-21-4226637087.jpg",
+      "propertyType": "house",
+      "neighborhood": "Mattapan",
+      "title": "2 bed house",
+      "area": "Mattapan, Boston, MA",
+      "facts": [
+        "1,152 sq ft",
+        "2 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 469000,
+      "mat": "sidingBlue",
+      "door": "#8C1C13",
+      "blurb": "full, unfinished walkout basement",
+      "tr": "The walkout makes getting a couch downstairs the easy part. Finishing the basement is the plot.",
+      "src": "Coldwell Banker Realty - Milton",
+      "url": "https://www.realtor.com/realestateandhomes-detail/242-Itasca-St_Boston_MA_02126_M42266-37087",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

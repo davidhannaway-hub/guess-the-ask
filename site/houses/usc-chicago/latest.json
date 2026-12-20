@@ -1,161 +1,168 @@
 {
- "country": "usc-chicago",
- "date": "2026-12-20",
- "day": 35,
- "v": 3,
- "houses": [
-  {
-   "id": "7883901541",
-   "img": "img/usc-chicago/2026-12-20-7883901541.jpg",
-   "propertyType": "house",
-   "neighborhood": "Portage Park",
-   "title": "5 bed house",
-   "area": "Portage Park, Chicago, IL",
-   "facts": [
-    "2,035 sq ft",
-    "5 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 439900,
-   "mat": "sidingWhite",
-   "door": "#EFEDE6",
-   "blurb": "Large two story bungalow in hot Portage Park.",
-   "tr": "",
-   "src": "Remax Premier",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4847-W-Newport-Ave_Chicago_IL_60641_M78839-01541"
-  },
-  {
-   "id": "7630181003",
-   "img": "img/usc-chicago/2026-12-20-7630181003.jpg",
-   "propertyType": "house",
-   "neighborhood": "Hyde Park",
-   "title": "3 bed house",
-   "area": "Hyde Park, Chicago, IL",
-   "facts": [
-    "3 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 915000,
-   "mat": "sidingBlue",
-   "door": "#4A2C5A",
-   "blurb": "A rare opportunity to own a quintessential vintage rowhome in the heart of historic Hyde Park-where timeless architecture and thoughtful modern…",
-   "tr": "",
-   "src": "Jameson Sotheby's International Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5403-S-Greenwood-Ave_Chicago_IL_60615_M76301-81003"
-  },
-  {
-   "id": "8830474670",
-   "img": "img/usc-chicago/2026-12-20-8830474670.jpg",
-   "propertyType": "house",
-   "neighborhood": "South Chicago",
-   "title": "3 bed house",
-   "area": "South Chicago, Chicago, IL",
-   "facts": [
-    "1,638 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 200000,
-   "mat": "sidingSage",
-   "door": "#5B3A2E",
-   "blurb": "The functional layout provides spacious living areas, comfortable bedrooms, and plenty of room for a growing family to create memories of their own.",
-   "tr": "",
-   "src": "Pearson Realty Group",
-   "url": "https://www.realtor.com/realestateandhomes-detail/8353-S-Paxton-Ave_Chicago_IL_60617_M88304-74670"
-  },
-  {
-   "id": "8454160034",
-   "img": "img/usc-chicago/2026-12-20-8454160034.jpg",
-   "propertyType": "house",
-   "neighborhood": "Kenwood",
-   "title": "7 bed house",
-   "area": "Kenwood, Chicago, IL",
-   "facts": [
-    "5,100 sq ft",
-    "7 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1425000,
-   "mat": "sidingYellow",
-   "door": "#EFEDE6",
-   "blurb": "",
-   "tr": "",
-   "src": "Listhomeflatfee.Com Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4940-S-Ellis-Ave_Chicago_IL_60615_M84541-60034"
-  },
-  {
-   "id": "8110172640",
-   "img": "img/usc-chicago/2026-12-20-8110172640.jpg",
-   "propertyType": "house",
-   "neighborhood": "South Shore",
-   "title": "4 bed house",
-   "area": "South Shore, Chicago, IL",
-   "facts": [
-    "1,650 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 189000,
-   "mat": "sidingGray",
-   "door": "#EFEDE6",
-   "blurb": "",
-   "tr": "",
-   "src": "Top Care Realty LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/7428-S-Yates-Blvd_Chicago_IL_60649_M81101-72640"
-  },
-  {
-   "id": "7679572379",
-   "img": "img/usc-chicago/2026-12-20-7679572379.jpg",
-   "propertyType": "house",
-   "neighborhood": "Norwood Park",
-   "title": "2 bed house",
-   "area": "Norwood Park, Chicago, IL",
-   "facts": [
-    "801 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 424500,
-   "mat": "sidingWhite",
-   "door": "#2E6B4E",
-   "blurb": "Dry full unfinished basement with flood control, half bath, high ceiling, laundry, plenty of storage or easily finish & add more rooms.",
-   "tr": "",
-   "src": "HomeSmart Connect LLC- Edison Parl",
-   "url": "https://www.realtor.com/realestateandhomes-detail/7532-W-Everell-Ave_Chicago_IL_60631_M76795-72379"
-  },
-  {
-   "id": "8758576407",
-   "img": "img/usc-chicago/2026-12-20-8758576407.jpg",
-   "propertyType": "townhouse",
-   "neighborhood": "Bridgeport",
-   "title": "3 bed townhouse",
-   "area": "Bridgeport, Chicago, IL",
-   "facts": [
-    "1,530 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 499000,
-   "mat": "sidingBlue",
-   "door": "#B03A2E",
-   "blurb": "This spacious home features 5 bedrooms and 2.5 bathrooms, hardwood flooring throughout, and freshly painted interiors.",
-   "tr": "",
-   "src": "Century 21 Realty Associates",
-   "url": "https://www.realtor.com/realestateandhomes-detail/423-W-29th-St_Chicago_IL_60616_M87585-76407"
-  }
- ]
+  "country": "usc-chicago",
+  "date": "2026-12-20",
+  "day": 35,
+  "v": 3,
+  "houses": [
+    {
+      "id": "7883901541",
+      "img": "img/usc-chicago/2026-12-20-7883901541.jpg",
+      "propertyType": "house",
+      "neighborhood": "Portage Park",
+      "title": "5 bed house",
+      "area": "Portage Park, Chicago, IL",
+      "facts": [
+        "2,035 sq ft",
+        "5 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 439900,
+      "mat": "sidingWhite",
+      "door": "#EFEDE6",
+      "blurb": "Large two story bungalow",
+      "tr": "A bungalow with a second story. Even the house wanted a little more headroom.",
+      "src": "Remax Premier",
+      "url": "https://www.realtor.com/realestateandhomes-detail/4847-W-Newport-Ave_Chicago_IL_60641_M78839-01541",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "7630181003",
+      "img": "img/usc-chicago/2026-12-20-7630181003.jpg",
+      "propertyType": "house",
+      "neighborhood": "Hyde Park",
+      "title": "3 bed house",
+      "area": "Hyde Park, Chicago, IL",
+      "facts": [
+        "3 bed",
+        "4 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 915000,
+      "mat": "sidingBlue",
+      "door": "#4A2C5A",
+      "blurb": "quintessential vintage rowhome",
+      "tr": "A vintage rowhome with four baths. Keep the old-house charm, lose the line for the shower.",
+      "src": "Jameson Sotheby's International Realty",
+      "url": "https://www.realtor.com/realestateandhomes-detail/5403-S-Greenwood-Ave_Chicago_IL_60615_M76301-81003",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "8830474670",
+      "img": "img/usc-chicago/2026-12-20-8830474670.jpg",
+      "propertyType": "house",
+      "neighborhood": "South Chicago",
+      "title": "3 bed house",
+      "area": "South Chicago, Chicago, IL",
+      "facts": [
+        "1,638 sq ft",
+        "3 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 200000,
+      "mat": "sidingSage",
+      "door": "#5B3A2E",
+      "blurb": "spacious living areas",
+      "tr": "Three bedrooms, three baths. The house has finally found a ratio the kids can’t argue about.",
+      "src": "Pearson Realty Group",
+      "url": "https://www.realtor.com/realestateandhomes-detail/8353-S-Paxton-Ave_Chicago_IL_60617_M88304-74670",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "8454160034",
+      "img": "img/usc-chicago/2026-12-20-8454160034.jpg",
+      "propertyType": "house",
+      "neighborhood": "Kenwood",
+      "title": "7 bed house",
+      "area": "Kenwood, Chicago, IL",
+      "facts": [
+        "5,100 sq ft",
+        "7 bed",
+        "4 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1425000,
+      "mat": "sidingYellow",
+      "door": "#EFEDE6",
+      "blurb": "",
+      "tr": "Seven bedrooms. You’ll want a group text just to find out who’s home.",
+      "src": "Listhomeflatfee.Com Inc.",
+      "url": "https://www.realtor.com/realestateandhomes-detail/4940-S-Ellis-Ave_Chicago_IL_60615_M84541-60034",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "8110172640",
+      "img": "img/usc-chicago/2026-12-20-8110172640.jpg",
+      "propertyType": "house",
+      "neighborhood": "South Shore",
+      "title": "4 bed house",
+      "area": "South Shore, Chicago, IL",
+      "facts": [
+        "1,650 sq ft",
+        "4 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 189000,
+      "mat": "sidingGray",
+      "door": "#EFEDE6",
+      "blurb": "",
+      "tr": "Four bedrooms in 1,650 square feet. One of them can be an office until somebody’s in-laws show up.",
+      "src": "Top Care Realty LLC",
+      "url": "https://www.realtor.com/realestateandhomes-detail/7428-S-Yates-Blvd_Chicago_IL_60649_M81101-72640",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "7679572379",
+      "img": "img/usc-chicago/2026-12-20-7679572379.jpg",
+      "propertyType": "house",
+      "neighborhood": "Norwood Park",
+      "title": "2 bed house",
+      "area": "Norwood Park, Chicago, IL",
+      "facts": [
+        "801 sq ft",
+        "2 bed",
+        "2 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 424500,
+      "mat": "sidingWhite",
+      "door": "#2E6B4E",
+      "blurb": "Dry full unfinished basement with flood control",
+      "tr": "They put “dry” before “full.” Anyone who’s owned a basement knows why.",
+      "src": "HomeSmart Connect LLC- Edison Parl",
+      "url": "https://www.realtor.com/realestateandhomes-detail/7532-W-Everell-Ave_Chicago_IL_60631_M76795-72379",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "8758576407",
+      "img": "img/usc-chicago/2026-12-20-8758576407.jpg",
+      "propertyType": "townhouse",
+      "neighborhood": "Bridgeport",
+      "title": "3 bed townhouse",
+      "area": "Bridgeport, Chicago, IL",
+      "facts": [
+        "1,530 sq ft",
+        "3 bed",
+        "3 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 499000,
+      "mat": "sidingBlue",
+      "door": "#B03A2E",
+      "blurb": "freshly painted interiors",
+      "tr": "New paint means you get to put the first thumbprint on the light switch.",
+      "src": "Century 21 Realty Associates",
+      "url": "https://www.realtor.com/realestateandhomes-detail/423-W-29th-St_Chicago_IL_60616_M87585-76407",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
