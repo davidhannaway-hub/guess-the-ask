@@ -1,163 +1,65 @@
 [
  {
-  "property_id": "1982130591",
-  "listing_id": "3004086897",
+  "property_id": "1232819637",
+  "listing_id": "3004175458",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/1543-15th-Ave-S_Seattle_WA_98144_M19821-30591",
-  "list_price": 935000,
-  "last_sold_price": 435000,
-  "last_sold_date": "2013-08-21",
-  "list_date": "2026-12-02T19:52:24Z",
-  "days_on_market": 5,
-  "photo_count": 38,
-  "address_line": "1543 15th Ave S",
+  "href": "https://www.realtor.com/realestateandhomes-detail/4211-Whitman-Ave-N_Seattle_WA_98103_M12328-19637",
+  "list_price": 1350000,
+  "price_per_sqft": 823,
+  "last_sold_price": 945000,
+  "last_sold_date": "2021-05-13",
+  "days_on_market": 15,
+  "list_date": "2026-12-05T08:20:53.000000Z",
+  "photo_count": 40,
+  "address_line": "4211 Whitman Ave N",
+  "city": "Seattle",
   "address_city": "Seattle",
   "address_state": "Washington",
   "address_state_code": "WA",
-  "address_postal_code": "98144",
-  "address_lat": 47.588634,
-  "address_lon": -122.314118,
+  "address_postal_code": "98103",
+  "address_country": "USA",
+  "address_lat": 47.658075,
+  "address_lon": -122.346112,
   "county_name": "King",
   "county_fips": "53033",
-  "beds": 6,
-  "baths": 4,
-  "baths_full": 4,
-  "baths_consolidated": "4",
-  "sqft": 2490,
-  "lot_sqft": 5001,
-  "year_built": 1905,
+  "neighborhoods": "Motor Line, North Central, Fremont",
+  "beds": 4,
+  "baths": 3,
+  "baths_full": 1,
+  "baths_half": 1,
+  "baths_consolidated": "2.5",
+  "sqft": 1640,
+  "lot_sqft": 1359,
+  "stories": 2,
+  "year_built": 2014,
   "property_type": "single_family",
-  "source_name": "NWMLS",
-  "source_type": "mls",
-  "source_listing_id": "2607364",
-  "primary_agent_name": "Kevin Lam",
-  "primary_agent_email": "kevin.lam@compass.com",
-  "primary_agent_phone": "3479895267",
-  "primary_office_name": "COMPASS",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Kevin Lam",
-    "email": "kevin.lam@compass.com",
-    "fulfillment_id": "4281241",
-    "office": {
-     "name": "COMPASS"
-    },
-    "phones": [
-     {
-      "number": "3479895267",
-      "type": "Mobile"
-     }
-    ]
-   },
-   {
-    "type": "co_seller",
-    "name": "Tan Pham",
-    "email": "",
-    "fulfillment_id": "4841331",
-    "office": {
-     "name": "COMPASS"
-    },
-    "phones": null
-   }
-  ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m1768101226s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m3248494297s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m1065158732s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m1389284901s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m576519257s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m3988805225s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m3027110163s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m556393707s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m41879305s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m83752966s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m1883025407s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m523035551s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m2561474319s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m165279359s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m1457816625s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m2517452002s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m956876341s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m1589430265s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m3649888367s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m465366673s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m4222878805s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m163601308s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m3563078787s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m1441020332s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m131644712s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m2102089478s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m3672657132s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m2645804338s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m694551594s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m2568910666s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m1874008596s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m4028901706s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m1382653792s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m3842608430s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m2871190444s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m2513785509s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m449996689s.jpg",
-   "http://ap.rdcpix.com/53d6b355f90a6be7a589231e16409c2el-m3966662815s.jpg"
-  ],
-  "scraped_at": "2026-12-08T11:17:31Z",
-  "price_per_sqft": 376,
-  "address_country": "USA",
-  "neighborhoods": "Beacon Hill, North Beacon Hill",
-  "stories": 1,
-  "description_text": "Perched on a sunny corner lot in sought-after North Beacon Hill, this classic 1905 legal duplex blends early-century character with modern comfort and territorial views, just minutes from downtown Seattle. A true standout, the property features two oversized units that live large and feel more like homes than apartments, each offering 3 bedrooms and 2 full baths. Both units were taken down to the studs and rebuilt with updated plumbing and electrical, individual gas forced-air furnaces, vinyl windows, and engineered hardwood floors. The kitchens shine with slab granite counters and stainless appliances, while the baths showcase porcelain tile and each unit enjoys its own utility room. Recent updates include a new roof (2024), fresh exterior paint (2025), and new interior paint in the downstairs unit, so the next owner can move in or lease up with confidence. Outside, enjoy a fully fenced yard and deck, four off-street parking spaces, and a detached one-car garage, a rare find this close to the city. Ideal for an owner-occupant seeking a savvy \"house hack\" or an investor looking to maximize rents, this property delivers flexibility and upside. Minutes to Beacon Hill Light Rail, I-5, and I-90. A rare opportunity to own a well-located duplex with space, style, and strong income potential. This is one you don't want to miss.",
+  "description_text": "Right in the sweet spot of Wallingford, this standout detached home brings together modern design, great natural light, & the rare bonus of a private, fully fenced yard. Oversized windows brighten the open-concept interiors, where gas FP, bamboo floors & thoughtfully selected finishes set the tone. The stylish kitchen pairs warm natural wood cabinetry, stunning backsplash, & high-end fixtures, flowing effortlessly into the dining & living spaces. Sliding doors open to a spacious patio & fenced in yard all the way around the home, made for summer dinners, weekend hangs, & easy indoor-outdoor living. Upstairs, the primary suite is your own private escape, with exception light, a sleek bath, & an impressively spacious walk-in closet. Additional bedrooms flex easily as guest rooms, creative spaces, or a home office, while stylish bath & a dedicated laundry room add everyday convenience. The standout? A private deck off the primary suite with sweeping city, lake & Mt. Rainier views, an ideal retreat for morning coffee or sunset unwinding. Walk to neighborhood favorites including Tuta Bella, Paseo, Molly Moons, grab coffee or walk to nearby parks for a little fresh air. Gas Works Park, Green Lake, and Woodland Park Zoo are all just moments away. A fresh take on city living in one of Seattle's most loved neighborhoods, where great design and an effortlessly connected lifestyle come together. New 11'x5' shed, carpet, & paint, + Minisplit for heating & cooling for year-round comfort!",
   "tags": [
+   "city_view",
    "community_outdoor_space",
-   "corner_lot",
    "dining_room",
    "dishwasher",
-   "family_room",
-   "forced_air",
+   "fireplace",
    "hardwood_floors",
+   "hill_or_mountain_view",
+   "lake_view",
    "laundry_room",
    "view",
    "washer_dryer",
-   "single_story",
-   "garage_1_or_more",
+   "water_view",
+   "two_or_more_stories",
    "fenced_yard",
-   "new_roof",
+   "mount_rainier_view",
    "views",
-   "den",
-   "game_room"
+   "lake",
+   "open_concept",
+   "walk_in_closet",
+   "home_office",
+   "office",
+   "patio",
+   "park"
   ],
   "details": [
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 6",
-     "Bedrooms On Main Level: 3",
-     "Bedrooms On Lower Level: 3",
-     "Bedroom 1 Level: Main",
-     "Bedroom 2 Level: Main",
-     "Bedroom 3 Level: Main",
-     "Bedroom 4 Level: Lower",
-     "Bedroom 5 Level: Lower",
-     "Bedroom 6 Level: Lower"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 4",
-     "Full Bathrooms: 4",
-     "Bathrooms On Main Level: 2",
-     "Full Bathrooms On Main Level: 2",
-     "Full Bathrooms On Lower Level: 2"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "2nd Kitchen, 2nd Primary BR, Bath Off Primary, Dbl Pane/Storm Window",
-     "Flooring: Hardwood"
-    ]
-   },
    {
     "category": "Appliances",
     "text": [
@@ -171,26 +73,58 @@
     ]
    },
    {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 4",
+     "Bedrooms On Upper Level: 4",
+     "Primary Bedroom Level: Third",
+     "Bedroom 1 Level: Second",
+     "Bedroom 2 Level: Second",
+     "Bedroom 3 Level: Second"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Bath Off Primary, Dbl Pane/Storm Window, Dining Room, Fireplace, Vaulted Ceiling(s), Walk-In Closet(s), Water Heater",
+     "Flooring: Bamboo/Cork, Ceramic Tile, Wall to Wall Carpet"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 2.25",
+     "Full Bathrooms: 1",
+     "1/2 Bathrooms: 1",
+     "3/4 Bathrooms: 1",
+     "Bathrooms On Main Level: 1",
+     "Half Bathrooms On Main Level: 1",
+     "Three Quarter Bathrooms On Upper Level: 1",
+     "Full Bathrooms On Upper Level: 1"
+    ]
+   },
+   {
     "category": "Other Rooms",
     "text": [
-     "Approved Accessory Level: Lower",
-     "Bathroom - Full Level: Main",
-     "Bathroom - Full Level: Lower",
+     "Bathroom - Full Level: Second",
+     "Bathroom - Half Level: Main",
+     "Bathroom - Three Quarter Level: Third",
      "Entry Level: Main",
-     "Kitchen Without Eating Space Level: Main",
-     "Utility Room Level: Lower",
-     "Basement Features: Daylight",
-     "Family Room Level: Main",
+     "Kitchen With Eating Space Level: Main",
+     "Utility Room Level: Second",
      "Living Room Level: Main"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
-     "Heating Features: Forced Air",
+     "Cooling Features: Ductless",
+     "Fireplace Features: Gas",
+     "Heating Features: Ductless",
      "Heating Fuel: Electric,Natural Gas",
      "Heating: Yes",
-     "Number of Fireplaces: 0"
+     "Number of Fireplaces: 1",
+     "Water Heaters: Tankless"
     ]
    },
    {
@@ -202,12 +136,14 @@
    {
     "category": "Exterior and Lot Features",
     "text": [
-     "Cable TV",
      "Deck",
+     "Dog Run",
      "Fenced-Fully",
      "Gas Available",
      "High Speed Internet",
+     "Outbuildings",
      "Patio",
+     "Rooftop Deck",
      "Patio: Yes",
      "Deck: Yes"
     ]
@@ -216,26 +152,24 @@
     "category": "Land Info",
     "text": [
      "Land Lease: No",
-     "Lot Description: Corner Lot, Paved, Sidewalk",
-     "Lot Size Acres: 0.1148",
-     "Topography: Level, Partial Slope",
-     "Lot Size Square Feet: 5000"
+     "Lot Description: Paved, Sidewalk",
+     "Lot Size Acres: 0.0312",
+     "Lot Size Dimensions: 35'x40'",
+     "Lot Size Square Feet: 1357",
+     "Vegetation: Garden Space"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
-     "Covered Spaces: 1",
-     "Open Parking: No",
-     "Parking Features: Driveway Parking, Garage-Detached, Off Street",
-     "Parking Total: 3",
-     "Garage Sqft: 200"
+     "Covered Spaces: 0",
+     "Open Parking: No"
     ]
    },
    {
     "category": "Home Features",
     "text": [
-     "View: Territorial",
+     "View: City, Lake, Mountains",
      "Security Features: Fully Fenced"
     ]
    },
@@ -249,51 +183,54 @@
    {
     "category": "School Information",
     "text": [
-     "Elementary School: Beacon Hill",
-     "High School: Franklin High",
+     "Elementary School: Bf Day",
+     "High School: Lincoln High",
      "High School District: Seattle",
-     "Middle School: Mercer Mid",
+     "Middle School: Hamilton Mid",
      "School District: Seattle"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 2069",
+     "Annual Tax Amount: 8819",
      "Source Listing Status: Active",
      "County: King",
-     "Directions: From I-5, exit 163 to S. Columbian Way, L on Spokane St, L on 15th Ave S. From Chinatown/International District, S. on 12th Ave S., continue to 15th Ave. S. Property on 15th Ave & S Massachusetts St.",
+     "Directions: Head south on East Green Lake Way N, Continue onto Green Lake Way, Slight left onto Woodland Park Ave N, Turn right onto N 42nd St,Turn right onto Whitman Ave N, Walk up concrete steps to gate 4211.",
      "Tax Year: 2026",
      "Source Property Type: Single Family Residence",
      "Inclusions: Dishwasher(s), Dryer(s), Garbage Disposal, Microwave(s), Refrigerator(s), Stove(s)/Range(s), Washer(s)",
-     "Area: 385 - SODO/Beacon Hill",
-     "List Development Name: N Beacon Hill",
-     "Source Neighborhood: N Beacon Hill",
-     "Parcel Number: 7548300120",
-     "Postal Code Plus 4: 3559",
-     "Subdivision: N Beacon Hill"
+     "Area: 705 - Ballard/Greenlake",
+     "List Development Name: Wallingford",
+     "Source Neighborhood: Wallingford",
+     "Parcel Number: 5694500451",
+     "Subdivision: Wallingford",
+     "Zoning: LR2 (M)"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 2490",
-     "Year Built: 1905",
-     "Building Area Total: 2490",
+     "Total Square Feet Living: 1640",
+     "Year Built: 2014",
+     "Building Area Total: 1640",
      "Building Area Units: Square Feet",
-     "Construction Materials: Wood, Wood",
+     "Construction Materials: Cement Planked, Wood, Wood Products, Cement Planked, Wood, Wood Products",
      "Direction Faces: East",
      "Entry Location: Main",
      "Foundation Details: Poured Concrete",
-     "Levels: One",
-     "Property Age: 121",
-     "Roof: Composition",
-     "Levels or Stories: One",
+     "Levels: Multi/Split",
+     "Property Age: 12",
+     "Property Condition: Very Good",
+     "Roof: Flat",
+     "Levels or Stories: Multi/Split",
      "Structure Type: House",
-     "House Style: 1 Story w/Bsmnt.",
-     "Total Area Sqft: 2490",
+     "House Style: Multi Level",
+     "Total Area Sqft: 1640",
      "Elevation Units: Feet",
-     "Year Built Effective: 2012"
+     "Year Built Effective: 2014",
+     "Vaulted Ceiling: Yes",
+     "Architectural Style: Modern"
     ]
    },
    {
@@ -305,12 +242,35 @@
     ]
    }
   ],
+  "source_name": "NWMLS",
+  "source_type": "mls",
+  "source_listing_id": "2607483",
+  "primary_agent_name": "Heather K. Rogers",
+  "primary_agent_phone": "2063654700",
+  "primary_office_name": "BHHS Signature Properties",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Heather K. Rogers",
+    "email": null,
+    "fulfillment_id": "0",
+    "office": {
+     "name": "BHHS Signature Properties"
+    },
+    "phones": [
+     {
+      "number": "2063654700",
+      "type": "Office"
+     }
+    ]
+   }
+  ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 5412,
+  "mortgage_monthly_payment": 8290,
   "assigned_schools": [
    {
-    "name": "Beacon Hill International School",
-    "distance_in_miles": 0.2,
+    "name": "B F Day Elementary School",
+    "distance_in_miles": 0.3,
     "education_levels": [
      "elementary"
     ],
@@ -323,11 +283,11 @@
      "4",
      "5"
     ],
-    "rating": 7
+    "rating": 9
    },
    {
-    "name": "Franklin High School",
-    "distance_in_miles": 1.3,
+    "name": "Lincoln High School",
+    "distance_in_miles": 0.3,
     "education_levels": [
      "high"
     ],
@@ -338,11 +298,11 @@
      "11",
      "12"
     ],
-    "rating": 4
+    "rating": 10
    },
    {
-    "name": "Mercer Middle School",
-    "distance_in_miles": 1.7,
+    "name": "Hamilton International Middle School",
+    "distance_in_miles": 0.4,
     "education_levels": [
      "middle"
     ],
@@ -355,98 +315,53 @@
     "rating": 8
    },
    {
-    "name": "Lake Washington Girls Middle School",
-    "distance_in_miles": 0.6,
+    "name": "Kapka Cooperative School",
+    "distance_in_miles": 0.5,
     "education_levels": [
-     "middle"
+     "elementary"
     ],
     "funding_type": "private",
     "grades": [
-     "6",
-     "7",
-     "8"
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
     ],
     "rating": null
    }
   ],
   "property_history": [
    {
-    "date": "2026-12-04",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-12-04",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-12-04",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-12-02",
+    "date": "2026-12-05",
     "event_name": "Listed",
-    "price": 935000,
+    "price": 1350000,
     "source_name": "NWMLS"
    },
    {
-    "date": "2026-12-02",
-    "event_name": "Listed",
-    "price": 935000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-12-02",
-    "event_name": "Listed",
-    "price": 935000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-10-16",
-    "event_name": "Listed",
-    "price": 985000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-10-15",
-    "event_name": "Listed",
-    "price": 985000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2013-08-21",
+    "date": "2021-05-13",
     "event_name": "Sold",
-    "price": 435000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "2013-05-14",
-    "event_name": "Listing removed",
-    "price": 499950,
+    "price": 945000,
     "source_name": "NWMLS"
    },
    {
-    "date": "2013-03-05",
+    "date": "2021-04-08",
     "event_name": "Listed",
-    "price": 499950,
+    "price": 945000,
     "source_name": "NWMLS"
    },
    {
-    "date": "2008-05-07",
+    "date": "2014-10-06",
     "event_name": "Sold",
-    "price": 330000,
-    "source_name": "Public Record"
+    "price": 600000,
+    "source_name": "NWMLS"
    },
    {
-    "date": "1979-10-29",
-    "event_name": "Sold",
-    "price": 41500,
-    "source_name": "Public Record"
+    "date": "2014-09-11",
+    "event_name": "Listed",
+    "price": 599950,
+    "source_name": "NWMLS"
    }
   ],
   "local_flood_score": 1,
@@ -462,181 +377,154 @@
   "estimates_current": [
    {
     "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 967520,
-    "estimate_high": 1257776,
-    "estimate_low": 677264,
-    "date": "2026-12-02"
-   },
-   {
-    "source": {
      "name": "Cotality™",
      "type": "corelogic"
     },
-    "estimate": 944700,
-    "estimate_high": 1025100,
-    "estimate_low": 864200,
-    "date": "2026-11-09"
+    "estimate": 1308100,
+    "estimate_high": 1392500,
+    "estimate_low": 1223700,
+    "date": "2026-12-07"
+   },
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 1334045,
+    "estimate_high": 1387406,
+    "estimate_low": 1280683,
+    "date": "2026-12-16"
    },
    {
     "source": {
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 975000,
-    "estimate_high": 1004300,
-    "estimate_low": 945800,
-    "date": "2026-12-04"
-   }
-  ],
-  "_search": "Beacon Hill, Seattle, WA"
- },
- {
-  "property_id": "2336735110",
-  "listing_id": "3003856781",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/8442-34th-Ave-S_Seattle_WA_98118_M23367-35110",
-  "list_price": 770000,
-  "last_sold_price": 65000,
-  "last_sold_date": "1988-12-30",
-  "list_date": "2026-11-23T00:04:04Z",
-  "days_on_market": 15,
-  "photo_count": 40,
-  "address_line": "8442 34th Ave S",
-  "address_city": "Seattle",
-  "address_state": "Washington",
-  "address_state_code": "WA",
-  "address_postal_code": "98118",
-  "address_lat": 47.526616,
-  "address_lon": -122.289005,
-  "county_name": "King",
-  "county_fips": "53033",
-  "beds": 3,
-  "baths": 2,
-  "baths_full": 1,
-  "baths_half": 1,
-  "baths_consolidated": "1.5",
-  "sqft": 1840,
-  "lot_sqft": 10520,
-  "year_built": 1929,
-  "property_type": "single_family",
-  "source_name": "NWMLS",
-  "source_type": "mls",
-  "source_listing_id": "2605448",
-  "primary_agent_name": "DAVID ZAGAR",
-  "primary_agent_email": "davezagar@realtor.com",
-  "primary_agent_phone": "(206) 799-2873",
-  "primary_office_name": "Skyline Properties, Inc.",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "DAVID ZAGAR",
-    "email": "davezagar@realtor.com",
-    "fulfillment_id": "2594431",
-    "office": {
-     "name": "Skyline Properties, Inc."
-    },
-    "phones": [
-     {
-      "number": "(206) 799-2873",
-      "type": "Office"
-     }
-    ]
+    "estimate": 898000,
+    "estimate_high": 951900,
+    "estimate_low": 844100,
+    "date": "2026-12-09"
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m3394390901s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1571348824s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1310337065s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m2728709045s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m3565327079s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m294936025s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1126956826s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m799846144s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m2541779388s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m2503197106s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m657123810s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1416061446s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1198420350s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m3671609885s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m2971525813s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m688164570s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1926010052s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1650463760s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1009065448s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m2447353574s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m2344391621s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1271618590s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m3857007866s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1134775508s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m3335070279s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m4164442764s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m2465870561s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1443166170s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m3583442851s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m793240247s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1972105930s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m165640658s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m53007097s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m3637954223s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m3164787013s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m3435811689s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1514592676s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m3997265559s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m4201564971s.jpg",
-   "http://ap.rdcpix.com/488f01b8431063821889c5cdfeadfc96l-m1085535935s.jpg"
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1472147549s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m742473704s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1221856601s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2318098927s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m385950457s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2934818241s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1140285198s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1446828288s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2450031472s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m35255343s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m14286230s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2913166327s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2585294999s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m3448877222s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m117677443s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m4076022958s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m253245979s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2057764033s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1019566268s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2192587200s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m3189753118s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2460265026s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2865603142s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m3185844660s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1837625983s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m185347891s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m417957483s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m3606792267s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1185845551s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m380789897s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1657223846s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1151207597s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m45156901s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2232140609s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2546397299s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m204396231s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1358364869s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m347917368s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1703948584s.jpg",
+   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m3875368731s.jpg"
   ],
-  "scraped_at": "2026-12-08T11:17:32Z",
-  "price_per_sqft": 418,
+  "scraped_at": "2026-12-20T09:28:38Z",
+  "_search": "Fremont, Seattle, WA"
+ },
+ {
+  "property_id": "1859096302",
+  "listing_id": "3003802465",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/126-N-Bowdoin-Pl_Seattle_WA_98103_M18590-96302",
+  "list_price": 750000,
+  "price_per_sqft": 581,
+  "last_sold_price": 14500,
+  "last_sold_date": "1980-10-20",
+  "days_on_market": 30,
+  "list_date": "2026-11-20T08:22:39.000000Z",
+  "photo_count": 40,
+  "address_line": "126 N Bowdoin Pl",
+  "city": "Seattle",
+  "address_city": "Seattle",
+  "address_state": "Washington",
+  "address_state_code": "WA",
+  "address_postal_code": "98103",
   "address_country": "USA",
-  "neighborhoods": "Beacon Hill, South Beacon Hill",
-  "stories": 2,
-  "description_text": "Craftsmen/ mechanics/ garage lovers: this is a rare opportunity to own a home with HUGE 830 sf garage, conveniently located on Beacon Hill, just 1/2 block off Beacon Ave, accessed off a dead-end alley. Undeveloped 34th Ave S provides western boundary which offers great access potential for future developments. House and adjacent lot to south can be purchased either together or separately. This listing is for house and extra lot together. The home is very dated but functional and has been much loved for 38 years by one owner and offers pleasing peek views of Cascades from kitchen and upstairs windows. Electric service, supply pipes and windows updated, but most other things date back to a different era. 3rd bedroom upstairs per KCR contains 1/2 bath, closet in hall. Low clearance basement houses furnace, laundry and woodstove, but great for storage or puttering around. Wonderful one of a kind detached garage with 9' ceilings, doors at both ends, could house 4 cars, side by side in tandem, or shop and storage - a contractor or handyman's treat! Motion detecting lights and cameras provide added security. Investigate the many possibilities for ADU or DADU afforded by HB1110. Property to west owned by Seattle DPR - it appears down the road the use may be for a park, but buyer to investigate to own satisfaction.",
+  "address_lat": 47.655084,
+  "address_lon": -122.355938,
+  "county_name": "King",
+  "county_fips": "53033",
+  "neighborhoods": "North Central, Fremont",
+  "beds": 2,
+  "baths": 2,
+  "baths_full": 1,
+  "baths_consolidated": "2",
+  "sqft": 1290,
+  "lot_sqft": 5502,
+  "stories": 1,
+  "year_built": 1919,
+  "property_type": "single_family",
+  "description_text": "{THIS LOCATION IS EVERYTHING!} Tucked into one of Seattle's most sought-after neighborhoods, this classic Fremont Craftsman is full of character and ready for its next chapter. Original architectural details, a beautiful fireplace, and an incredible fully enclosed sunroom showcase the charm that makes these older homes so special. The backyard offers additional outdoor space with plenty of room for creative ideas. This is a fixer with an opportunity to restore its original beauty while adding your own personal touches and modern updates. Just moments from the heart of Fremont, enjoy an eclectic mix of local restaurants, breweries, coffee shops, boutiques, parks, and neighborhood favorites. With nearby public transit and convenient access to downtown Seattle, Ballard, and the University District, it's easy to enjoy everything the city has to offer. Whether you're an investor looking for your next project or a buyer with a vision for transforming a home into something truly special, this property deserves a closer look. Bring your contractor, explore the possibilities, and imagine what a little creativity and thoughtful renovation could accomplish. Opportunities to make a classic Craftsman your own in a location like this don't come along every day!",
   "tags": [
-   "dining_room",
+   "community_outdoor_space",
+   "den_or_office",
+   "fireplace",
    "forced_air",
-   "hill_or_mountain_view",
    "laundry_room",
-   "rv_or_boat_parking",
    "view",
    "washer_dryer",
-   "two_or_more_stories",
+   "single_story",
    "garage_1_or_more",
-   "basement",
-   "high_ceiling",
-   "rental_property",
-   "views"
+   "park",
+   "shopping",
+   "fixer_upper"
   ],
   "details": [
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 3",
-     "Bedrooms On Main Level: 1",
-     "Bedrooms On Upper Level: 2",
+     "Bedrooms: 2",
+     "Bedrooms On Main Level: 2",
      "Primary Bedroom Level: Main",
-     "Bedroom 1 Level: Second",
-     "Bedroom 2 Level: Second"
+     "Bedroom 1 Level: Main"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 1.5",
+     "Total Bathrooms: 1.75",
      "Full Bathrooms: 1",
-     "1/2 Bathrooms: 1",
+     "3/4 Bathrooms: 1",
      "Bathrooms On Main Level: 1",
      "Full Bathrooms On Main Level: 1",
-     "Half Bathrooms On Upper Level: 1"
+     "Three Quarter Bathrooms On Lower Level: 1"
     ]
    },
    {
     "category": "Interior Features",
     "text": [
-     "Dbl Pane/Storm Window, Water Heater",
-     "Flooring: Ceramic Tile, Softwood, Vinyl, Wall to Wall Carpet"
+     "Fireplace, French Doors, Walk-In Closet(s)",
+     "Flooring: Concrete, Vinyl Plank"
     ]
    },
    {
@@ -652,11 +540,13 @@
     "category": "Other Rooms",
     "text": [
      "Bathroom - Full Level: Main",
-     "Bathroom - Half Level: Second",
+     "Bathroom - Three Quarter Level: Lower",
+     "Den/Office Level: Lower",
      "Entry Level: Main",
+     "Extra Fin Room Level: Main",
      "Kitchen With Eating Space Level: Main",
      "Utility Room Level: Lower",
-     "Basement Features: Unfinished",
+     "Basement Features: Daylight",
      "Living Room Level: Main"
     ]
    },
@@ -665,53 +555,46 @@
     "text": [
      "Fireplace Features: Wood Burning",
      "Heating Features: Forced Air",
-     "Heating Fuel: Oil",
+     "Heating Fuel: Oil,Wood",
      "Heating: Yes",
-     "Number of Fireplaces: 0",
-     "Water Heaters: Electric"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Level: Main"
+     "Number of Fireplaces: 1"
     ]
    },
    {
     "category": "Exterior and Lot Features",
     "text": [
-     "Fenced-Fully",
-     "RV Parking",
-     "Shop"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Additional Parcels Description: 167340-0080",
-     "Land Lease: No",
-     "Lot Description: Adjacent to Public Land, Alley, Dead End Street, Dirt Road",
-     "Lot Size Acres: 0.2415",
-     "Lot Size Dimensions: 80 x 130",
-     "Topography: Level, Partial Slope",
-     "Lot Size Square Feet: 10520"
+     "Fenced-Partially",
+     "Gas Available",
+     "Patio",
+     "Patio: Yes"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
-     "Covered Spaces: 3",
+     "Attached Garage: Yes",
+     "Covered Spaces: 1",
      "Open Parking: No",
-     "Parking Features: Driveway Parking, Garage-Detached, Off Street, RV Parking",
-     "Parking Total: 5",
-     "Garage Sqft: 830"
+     "Parking Features: Driveway Parking, Garage-Attached, Off Street",
+     "Parking Total: 1",
+     "Garage Sqft: 200"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Land Lease: No",
+     "Lot Description: Curbs, Paved, Sidewalk",
+     "Lot Size Acres: 0.1263",
+     "Topography: Sloped, Terraces",
+     "Lot Size Square Feet: 5500"
     ]
    },
    {
     "category": "Home Features",
     "text": [
-     "View: Mountains",
-     "Security Features: Fully Fenced"
+     "View: Territorial",
+     "Security Features: Partially Fenced"
     ]
    },
    {
@@ -724,72 +607,110 @@
    {
     "category": "School Information",
     "text": [
-     "Elementary School: Seattle Public Sch",
-     "High School: Seattle Public Sch",
+     "Elementary School: Buyer To Verify",
+     "High School: Buyer To Verify",
      "High School District: Seattle",
-     "Middle School: Seattle Public Sch",
+     "Middle School: Buyer To Verify",
      "School District: Seattle"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 10280",
+     "Annual Tax Amount: 9812",
      "Source Listing Status: Active",
      "County: King",
-     "Directions: From Beacon Ave turn W on Cloverdale, then right at alley; home is 3rd house on the left. Park behind garage, enter thru gate on SE corner of garage.",
-     "Tax Year: 2025",
+     "Directions: GPS Works Great!",
+     "Tax Year: 2026",
      "Source Property Type: Single Family Residence",
-     "Inclusions: Dryer(s), Leased Equipment, Refrigerator(s), Stove(s)/Range(s), Washer(s)",
-     "Area: 385 - SODO/Beacon Hill",
-     "List Development Name: Beacon Hill",
-     "Source Neighborhood: Beacon Hill",
-     "Parcel Number: 1673400085",
-     "Subdivision: Beacon Hill",
-     "Zoning: NR3"
+     "Inclusions: Dryer(s), Refrigerator(s), Stove(s)/Range(s), Washer(s)",
+     "Area: 705 - Ballard/Greenlake",
+     "List Development Name: Fremont",
+     "Source Neighborhood: Fremont",
+     "Parcel Number: 1324300470",
+     "Subdivision: Fremont"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 1120",
-     "Year Built: 1929",
-     "Building Area Total: 1840",
+     "Total Square Feet Living: 880",
+     "Year Built: 1919",
+     "Building Area Total: 1290",
      "Building Area Units: Square Feet",
-     "Building Exterior Type: Standard Frame",
-     "Building Name: CC Coleman's Unrec",
-     "Construction Materials: Metal/Vinyl, Wood, Metal/Vinyl, Wood",
-     "Direction Faces: East",
+     "Construction Materials: Wood, Wood",
+     "Direction Faces: South",
      "Entry Location: Main",
      "Foundation Details: Poured Concrete",
-     "Levels: One And One Half",
-     "Property Age: 97",
-     "Property Condition: Fair",
+     "Levels: One",
+     "Property Age: 107",
      "Roof: Composition",
-     "Levels or Stories: One And One Half",
+     "Levels or Stories: One",
      "Structure Type: House",
-     "House Style: 1 1/2 Stry w/Bsmt",
-     "Total Area Sqft: 1120",
-     "Total Unfinished Area: 720",
-     "Elevation Units: Feet",
-     "Architectural Style: Tudor"
+     "House Style: 1 Story w/Bsmnt.",
+     "Total Area Sqft: 880",
+     "Total Unfinished Area: 410",
+     "Elevation Units: Feet"
     ]
    },
    {
     "category": "Utilities",
     "text": [
-     "Power Production Type: Oil",
-     "Sewer: Sewer Connected",
+     "Power Production Type: Oil, Wood",
+     "Sewer: Available, Sewer Connected",
      "Water Source: Public"
     ]
    }
   ],
+  "source_name": "NWMLS",
+  "source_type": "mls",
+  "source_listing_id": "2601349",
+  "primary_agent_name": "Nikki Ramsey",
+  "primary_agent_email": "Nikki@L47homes.com",
+  "primary_agent_phone": "4255778241",
+  "primary_office_name": "RE/MAX Elite",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Nikki Ramsey",
+    "email": "Nikki@L47homes.com",
+    "fulfillment_id": "100491033",
+    "office": {
+     "name": "RE/MAX Elite"
+    },
+    "phones": [
+     {
+      "number": "4255778241",
+      "type": "Mobile"
+     },
+     {
+      "number": "3608633940",
+      "type": "Office"
+     }
+    ]
+   },
+   {
+    "type": "co_seller",
+    "name": "Ryan Ramsey",
+    "email": null,
+    "fulfillment_id": "100649170",
+    "office": {
+     "name": "RE/MAX Elite"
+    },
+    "phones": [
+     {
+      "number": "(360) 863-3940",
+      "type": "BUSINESS_PHONE"
+     }
+    ]
+   }
+  ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 5172,
+  "mortgage_monthly_payment": 5015,
   "assigned_schools": [
    {
-    "name": "Van Asselt Elementary School",
-    "distance_in_miles": 0.2,
+    "name": "B F Day Elementary School",
+    "distance_in_miles": 0.3,
     "education_levels": [
      "elementary"
     ],
@@ -802,11 +723,11 @@
      "4",
      "5"
     ],
-    "rating": 5
+    "rating": 9
    },
    {
-    "name": "Rainier Beach High School",
-    "distance_in_miles": 1.1,
+    "name": "Lincoln High School",
+    "distance_in_miles": 0.8,
     "education_levels": [
      "high"
     ],
@@ -817,11 +738,11 @@
      "11",
      "12"
     ],
-    "rating": 2
+    "rating": 10
    },
    {
-    "name": "Mercer Middle School",
-    "distance_in_miles": 2.8,
+    "name": "Hamilton International Middle School",
+    "distance_in_miles": 0.8,
     "education_levels": [
      "middle"
     ],
@@ -834,45 +755,33 @@
     "rating": 8
    },
    {
-    "name": "Seattle Urban Academy",
-    "distance_in_miles": 0.8,
+    "name": "Pacific Crest Schools",
+    "distance_in_miles": 0.5,
     "education_levels": [
-     "high"
+     "elementary",
+     "middle"
     ],
     "funding_type": "private",
     "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
     ],
     "rating": null
    }
   ],
   "property_history": [
    {
-    "date": "2026-11-23",
+    "date": "2026-11-20",
     "event_name": "Listed",
-    "price": 525000,
+    "price": 750000,
     "source_name": "NWMLS"
-   },
-   {
-    "date": "2026-11-23",
-    "event_name": "Listed",
-    "price": 770000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "1988-12-30",
-    "event_name": "Sold",
-    "price": 65000,
-    "source_name": "Public Record"
-   },
-   {
-    "date": "1978-11-14",
-    "event_name": "Sold",
-    "price": 28500,
-    "source_name": "Public Record"
    }
   ],
   "local_flood_score": 1,
@@ -888,35 +797,78 @@
   "estimates_current": [
    {
     "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 533965,
-    "estimate_high": 560663,
-    "estimate_low": 507266,
-    "date": "2026-12-02"
-   },
-   {
-    "source": {
      "name": "Cotality™",
      "type": "corelogic"
     },
-    "estimate": 493600,
-    "estimate_high": 551700,
-    "estimate_low": 435400,
-    "date": "2026-11-09"
+    "estimate": 747300,
+    "estimate_high": 840500,
+    "estimate_low": 654000,
+    "date": "2026-12-07"
    },
    {
     "source": {
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 539000,
-    "estimate_high": 582100,
-    "estimate_low": 495900,
-    "date": "2026-12-04"
+    "estimate": 742000,
+    "estimate_high": 875600,
+    "estimate_low": 608400,
+    "date": "2026-12-09"
+   },
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 755281,
+    "estimate_high": 808150,
+    "estimate_low": 702411,
+    "date": "2026-12-16"
    }
   ],
-  "_search": "Beacon Hill, Seattle, WA"
+  "photo_urls": [
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3287843105s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3156325995s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2706821555s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3516737008s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m913562503s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3532417350s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2570122686s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2561626228s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m4140168212s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1591672577s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3337740504s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1129579852s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m552340995s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2087275376s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2768542512s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m224343210s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2487347492s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1491154159s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1718874293s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2864449432s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2274162726s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3600761943s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2140838899s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2134437600s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1129382742s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m103046431s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3574763768s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2318854126s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m934682499s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2333108129s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m754466356s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2260020220s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3847695160s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1801329172s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3241441958s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m474111800s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1062971562s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2297108901s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3755088555s.jpg",
+   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1107971593s.jpg"
+  ],
+  "scraped_at": "2026-12-20T09:28:38Z",
+  "_search": "Fremont, Seattle, WA"
  }
 ]
