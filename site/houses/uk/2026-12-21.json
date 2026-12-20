@@ -5,149 +5,185 @@
   "v": 3,
   "houses": [
     {
-      "id": "161394674",
-      "img": "img/uk/2026-12-21-161394674.jpg",
-      "title": "3 bed detached house",
-      "area": "St Ederyns Village, Cardiff",
+      "id": "direct-00dabb2ad6f89105",
+      "img": "img/uk/2026-12-21-direct-00dabb2ad6f89105-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-21-direct-00dabb2ad6f89105-gallery-1.jpg",
+        "img/uk/2026-12-21-direct-00dabb2ad6f89105-gallery-2.jpg",
+        "img/uk/2026-12-21-direct-00dabb2ad6f89105-gallery-3.jpg"
+      ],
+      "title": "2 bed end-terraced house",
+      "area": "Cardiff Bay, Wales",
       "facts": [
-        "938 sq ft",
-        "3 bed",
-        "2 bath"
+        "2 beds",
+        "1 bath",
+        "End terrace"
       ],
       "ber": "",
-      "el": "EPC",
-      "ask": 340000,
-      "mat": "red",
+      "el": "",
+      "ask": 259950,
+      "mat": "brickSand",
       "door": "#1F2A2E",
-      "blurb": "natural light from its bay window",
-      "tr": "The bay window is where your houseplants will start fighting for territory.",
-      "src": "TAUK, Covering Nationwide",
-      "url": "https://www.rightmove.co.uk/properties/161394674",
+      "blurb": "within walking distance of Mermaid Quay",
+      "tr": "Mermaid Quay is within walking distance. The difficult bit is getting past the restaurants without stopping.",
+      "src": "MGY",
+      "url": "https://www.mgy.co.uk/properties/2-bedroom-house-on-hunter-street-cardiff-cf10-5gx-4b56711d-71ca-48f2-a206-bb577246be8b/",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "92103243",
-      "img": "img/uk/2026-12-21-92103243.jpg",
-      "title": "3 bed house",
-      "area": "Reardon Path, London",
+      "id": "direct-36519f69cbd63883",
+      "img": "img/uk/2026-12-21-direct-36519f69cbd63883-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-21-direct-36519f69cbd63883-gallery-1.jpg",
+        "img/uk/2026-12-21-direct-36519f69cbd63883-gallery-2.jpg",
+        "img/uk/2026-12-21-direct-36519f69cbd63883-gallery-3.jpg"
+      ],
+      "title": "4 bed house",
+      "area": "Norbury, London",
       "facts": [
-        "1,690 sq ft",
-        "3 bed",
-        "2 bath"
+        "4 beds",
+        "2 baths",
+        "2,558 sq ft"
       ],
       "ber": "",
-      "el": "EPC",
-      "ask": 1395000,
-      "mat": "newred",
-      "door": "#1B3A5C",
-      "blurb": "original warehouse features",
-      "tr": "It’s kept its warehouse features, but nobody’s asking you to sign for a pallet.",
-      "src": "Savills, Wapping",
-      "url": "https://www.rightmove.co.uk/properties/92103243",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "96569832",
-      "img": "img/uk/2026-12-21-96569832.jpg",
-      "title": "3 bed house",
-      "area": "Edmunds, Suffolk",
-      "facts": [
-        "883 sq ft",
-        "3 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 360000,
-      "mat": "mixed",
-      "door": "#1B3A5C",
-      "blurb": "",
-      "tr": "Three bedrooms, so the laundry chair can finally have a room of its own.",
-      "src": "Hopkins Homes",
-      "url": "https://www.rightmove.co.uk/properties/96569832",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "90459192",
-      "img": "img/uk/2026-12-21-90459192.jpg",
-      "title": "5 bed detached house",
-      "area": "Park Royal, London",
-      "facts": [
-        "7,230 sq ft",
-        "5 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
+      "el": "",
       "ask": 1100000,
-      "mat": "red",
-      "door": "#1B3A5C",
-      "blurb": "comprehensive refurbishment project",
-      "tr": "The phrase you want to hear on a renovation show, not from a builder who charges by the day.",
-      "src": "Yopa, East Anglia & London",
-      "url": "https://www.rightmove.co.uk/properties/90459192",
+      "mat": "brickSand",
+      "door": "#1F2A2E",
+      "blurb": "drawing room extends over 36 feet",
+      "tr": "A 36-foot drawing room. You can say “come in” and still have time to put the kettle on before they reach you.",
+      "src": "Winkworth Streatham",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/norbury-hill-london-sw16/STH260324",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "96554793",
-      "img": "img/uk/2026-12-21-96554793.jpg",
-      "title": "2 bed villa",
-      "area": "Abbeyhill, Edinburgh",
+      "id": "direct-fa0b69779b4aa253",
+      "img": "img/uk/2026-12-21-direct-fa0b69779b4aa253-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-21-direct-fa0b69779b4aa253-gallery-1.jpg",
+        "img/uk/2026-12-21-direct-fa0b69779b4aa253-gallery-2.jpg",
+        "img/uk/2026-12-21-direct-fa0b69779b4aa253-gallery-3.jpg"
+      ],
+      "title": "3 bed detached house",
+      "area": "Kelvindale, Glasgow, Scotland",
       "facts": [
-        "581 sq ft",
-        "2 bed",
-        "2 bath"
+        "3 beds",
+        "1 bath",
+        "Fixed price"
       ],
       "ber": "",
-      "el": "EPC",
-      "ask": 250000,
-      "mat": "cream",
-      "door": "#EFEDE6",
-      "blurb": "‘bijou’ bathroom",
-      "tr": "Bijou is estate-agent French for “mind your elbows”.",
-      "src": "Ralph Sayer, Edinburgh",
-      "url": "https://www.rightmove.co.uk/properties/96554793",
+      "el": "",
+      "ask": 400000,
+      "mat": "brickSand",
+      "door": "#1F2A2E",
+      "blurb": "working coal fire",
+      "tr": "A real coal fire. Getting cosy comes with a short shift as a Victorian fireman.",
+      "src": "Pacitti Jones",
+      "url": "https://pacittijones.co.uk/property/detached-24/",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "96570690",
-      "img": "img/uk/2026-12-21-96570690.jpg",
+      "id": "direct-ab238bc6873304a9",
+      "img": "img/uk/2026-12-21-direct-ab238bc6873304a9-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-21-direct-ab238bc6873304a9-gallery-1.jpg",
+        "img/uk/2026-12-21-direct-ab238bc6873304a9-gallery-2.jpg",
+        "img/uk/2026-12-21-direct-ab238bc6873304a9-gallery-3.jpg"
+      ],
+      "title": "6 bed townhouse",
+      "area": "Clifton, York",
+      "facts": [
+        "6 beds",
+        "Grade II listed",
+        "Freehold"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 1750000,
+      "mat": "brickSand",
+      "door": "#1F2A2E",
+      "blurb": "three car garage",
+      "tr": "The garage fits three cars, or two cars and a very persuasive case for more bikes.",
+      "src": "Ashtons York",
+      "url": "https://www.ashtonsnet.com/property-details/34949908/yorkshire/york/clifton-1",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-a8c5e6f09283efb6",
+      "img": "img/uk/2026-12-21-direct-a8c5e6f09283efb6-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-21-direct-a8c5e6f09283efb6-gallery-1.jpg",
+        "img/uk/2026-12-21-direct-a8c5e6f09283efb6-gallery-2.jpg",
+        "img/uk/2026-12-21-direct-a8c5e6f09283efb6-gallery-3.jpg"
+      ],
+      "title": "2 bed flat",
+      "area": "Exeter Quay, Devon",
+      "facts": [
+        "2 beds",
+        "Grade II listed mill",
+        "Leasehold"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 270000,
+      "mat": "brickSand",
+      "door": "#1F2A2E",
+      "blurb": "a 20ft living room with three period windows",
+      "tr": "A mill conversion with three windows in the living room. Even on a grey day, the light gets three chances.",
+      "src": "Winkworth Exeter",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/old-mill-close-exeter-devon-ex2/EXL260051",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-f91abbb3607f29d4",
+      "img": "img/uk/2026-12-21-direct-f91abbb3607f29d4-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-21-direct-f91abbb3607f29d4-gallery-1.jpg",
+        "img/uk/2026-12-21-direct-f91abbb3607f29d4-gallery-2.jpg",
+        "img/uk/2026-12-21-direct-f91abbb3607f29d4-gallery-3.jpg"
+      ],
+      "title": "7 bed detached house",
+      "area": "Acton, London",
+      "facts": [
+        "7 beds",
+        "3 baths",
+        "4,705 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 2750000,
+      "mat": "brickSand",
+      "door": "#1F2A2E",
+      "blurb": "walk-in pantry/second kitchen",
+      "tr": "The pantry is practically a second kitchen. Finally, somewhere to cook while the first kitchen stays tidy.",
+      "src": "Winkworth Ealing & Acton",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/avenue-crescent-london-w3/EAL250189",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-6329ba955a858d2d",
+      "img": "img/uk/2026-12-21-direct-6329ba955a858d2d-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-21-direct-6329ba955a858d2d-gallery-1.jpg",
+        "img/uk/2026-12-21-direct-6329ba955a858d2d-gallery-2.jpg",
+        "img/uk/2026-12-21-direct-6329ba955a858d2d-gallery-3.jpg"
+      ],
       "title": "3 bed semi-detached house",
-      "area": "Norwich, Norfolk",
+      "area": "Horfield, Bristol",
       "facts": [
-        "1,012 sq ft",
-        "3 bed"
+        "3 beds",
+        "1 bath",
+        "Guide price"
       ],
       "ber": "",
-      "el": "EPC",
-      "ask": 240000,
-      "mat": "white",
-      "door": "#5B3A2E",
-      "blurb": "",
-      "tr": "Three bedrooms in just over a thousand square feet, so the box of cables you might need one day is firmly on notice.",
-      "src": "Rose James Homes, Norwich",
-      "url": "https://www.rightmove.co.uk/properties/96570690",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "94893306",
-      "img": "img/uk/2026-12-21-94893306.jpg",
-      "title": "6 bed detached house",
-      "area": "Bideford, Devon",
-      "facts": [
-        "3,500 sq ft",
-        "6 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 1250000,
-      "mat": "newred",
-      "door": "#EFEDE6",
-      "blurb": "subject to the necessary planning permissions",
-      "tr": "The holiday let is currently at the “wouldn’t it be nice” stage.",
-      "src": "Stags, Bideford",
-      "url": "https://www.rightmove.co.uk/properties/94893306",
+      "el": "",
+      "ask": 465000,
+      "mat": "brickSand",
+      "door": "#1F2A2E",
+      "blurb": "landscaped rear garden",
+      "tr": "The garden is landscaped and has its own seating area. You can supervise the gardening from a very comfortable distance.",
+      "src": "Ocean Estate Agents",
+      "url": "https://www.oceanhome.co.uk/properties/sales/172548/",
       "copyStyle": "bespoke-v1"
     }
   ]
