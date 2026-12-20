@@ -1,174 +1,190 @@
 {
- "country": "ier",
- "date": "2026-12-22",
- "day": 38,
- "v": 3,
- "houses": [
-  {
-   "id": "6745094",
-   "img": "img/ier/2026-12-22-6745094.jpg",
-   "imgs": [
-    "img/ier/2026-12-22-6745094.jpg",
-    "img/ier/2026-12-22-6745094-2.jpg",
-    "img/ier/2026-12-22-6745094-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Kinnegad, Co. Westmeath",
-   "facts": [
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "C3",
-   "el": "BER",
-   "ask": 1500,
-   "mat": "pebble",
-   "door": "#5B3A2E",
-   "blurb": "",
-   "tr": "",
-   "src": "John Coyne Estates",
-   "url": "https://www.daft.ie/for-rent/17-clos-an-blinn-trim-road-kinnegad-co-westmeath/6745094"
-  },
-  {
-   "id": "6746265",
-   "img": "img/ier/2026-12-22-6746265.jpg",
-   "imgs": [
-    "img/ier/2026-12-22-6746265.jpg",
-    "img/ier/2026-12-22-6746265-2.jpg",
-    "img/ier/2026-12-22-6746265-3.jpg"
-   ],
-   "title": "Studio apartment",
-   "area": "Dillons Cross, Co. Cork",
-   "facts": [
-    "1 bed"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 1733,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "However, it still provides reliable information by indicating the correct area.",
-   "tr": "",
-   "src": "Hosting Power / hostingpower.ie",
-   "url": "https://www.daft.ie/for-rent/albert-street-dillons-cross-co-cork/6746265"
-  },
-  {
-   "id": "6746428",
-   "img": "img/ier/2026-12-22-6746428.jpg",
-   "imgs": [
-    "img/ier/2026-12-22-6746428.jpg",
-    "img/ier/2026-12-22-6746428-2.jpg",
-    "img/ier/2026-12-22-6746428-3.jpg"
-   ],
-   "title": "6 bed house",
-   "area": "Drumcondra, Dublin 9",
-   "facts": [
-    "6 bed",
-    "4 bath"
-   ],
-   "ber": "D1",
-   "el": "BER",
-   "ask": 5000,
-   "mat": "cream",
-   "door": "#D4A017",
-   "blurb": "Combining exceptionally spacious accommodation with a highly sought-after and convenient location, this property is sure to attract considerable…",
-   "tr": "",
-   "src": "KELLY BRADSHAW",
-   "url": "https://www.daft.ie/for-rent/millmount-avenue-drumcondra-drumcondra-dublin-9/6746428"
-  },
-  {
-   "id": "6746186",
-   "img": "img/ier/2026-12-22-6746186.jpg",
-   "imgs": [
-    "img/ier/2026-12-22-6746186.jpg",
-    "img/ier/2026-12-22-6746186-2.jpg",
-    "img/ier/2026-12-22-6746186-3.jpg"
-   ],
-   "title": "3 bed house",
-   "area": "Bettystown, Co. Meath",
-   "facts": [
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "A2",
-   "el": "BER",
-   "ask": 2500,
-   "mat": "red",
-   "door": "#D4A017",
-   "blurb": "To the rear of the property you will find a private garden, offering an ideal space to relax and enjoy the outdoors.",
-   "tr": "",
-   "src": "Ray Cooke Lettings",
-   "url": "https://www.daft.ie/for-rent/dun-eimear-bettystown-co-meath/6746186"
-  },
-  {
-   "id": "6679522",
-   "img": "img/ier/2026-12-22-6679522.jpg",
-   "imgs": [
-    "img/ier/2026-12-22-6679522.jpg",
-    "img/ier/2026-12-22-6679522-2.jpg",
-    "img/ier/2026-12-22-6679522-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Greystones, Co. Wicklow",
-   "facts": [
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "C2",
-   "el": "BER",
-   "ask": 2200,
-   "mat": "mixed",
-   "door": "#1F2A2E",
-   "blurb": "The location is excellent, with the Charlesland Centre just a short distance away offering a range of convenient local amenities including…",
-   "tr": "",
-   "src": "DNG Lettings",
-   "url": "https://www.daft.ie/for-rent/apartment-58-concordia-seabourne-view-charlesland-greystones-co-wicklow/6679522"
-  },
-  {
-   "id": "6746425",
-   "img": "img/ier/2026-12-22-6746425.jpg",
-   "imgs": [
-    "img/ier/2026-12-22-6746425.jpg",
-    "img/ier/2026-12-22-6746425-2.jpg",
-    "img/ier/2026-12-22-6746425-3.jpg"
-   ],
-   "title": "5 bed house",
-   "area": "Galway City Centre, Co. Galway",
-   "facts": [
-    "5 bed",
-    "2 bath"
-   ],
-   "ber": "C3",
-   "el": "BER",
-   "ask": 4250,
-   "mat": "white",
-   "door": "#D4A017",
-   "blurb": "The property comes fully furnished, with everything required for convenient day-to-day living.",
-   "tr": "",
-   "src": "Ocean Property Management",
-   "url": "https://www.daft.ie/for-rent/canal-road-lower-galway-city-centre-co-galway/6746425"
-  },
-  {
-   "id": "6742520",
-   "img": "img/ier/2026-12-22-6742520.jpg",
-   "imgs": [
-    "img/ier/2026-12-22-6742520.jpg",
-    "img/ier/2026-12-22-6742520-2.jpg",
-    "img/ier/2026-12-22-6742520-3.jpg"
-   ],
-   "title": "Studio apartment",
-   "area": "Mountshannon, Co. Clare",
-   "facts": [
-    "1 bed"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 1018,
-   "mat": "pebble",
-   "door": "#4A2C5A",
-   "blurb": "However, it still provides reliable information by indicating the correct area.",
-   "tr": "",
-   "src": "Hosting Power / hostingpower.ie",
-   "url": "https://www.daft.ie/for-rent/harbour-road-cottages-mountshannon-co-clare/6742520"
-  }
- ]
+  "country": "ier",
+  "date": "2026-12-22",
+  "day": 38,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-cac64fa07e9294e0",
+      "img": "img/ier/2026-12-22-direct-cac64fa07e9294e0-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-22-direct-cac64fa07e9294e0-gallery-1.jpg",
+        "img/ier/2026-12-22-direct-cac64fa07e9294e0-gallery-2.jpg",
+        "img/ier/2026-12-22-direct-cac64fa07e9294e0-gallery-3.jpg"
+      ],
+      "title": "3-bed detached house",
+      "area": "Louth Village, Co. Louth",
+      "facts": [
+        "3 beds",
+        "1 bath",
+        "Short-term let available"
+      ],
+      "ber": "F",
+      "el": "BER",
+      "ask": 1600,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "Front and rear gardens and parking",
+      "tr": "One garden for waving at the neighbours, one for avoiding the neighbours.",
+      "src": "Michael Lavelle Estate Agents",
+      "url": "https://lavelles.ie/property/priorstate-louth-village/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-37934f5a864b237f",
+      "img": "img/ier/2026-12-22-direct-37934f5a864b237f-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-22-direct-37934f5a864b237f-gallery-1.jpg",
+        "img/ier/2026-12-22-direct-37934f5a864b237f-gallery-2.jpg",
+        "img/ier/2026-12-22-direct-37934f5a864b237f-gallery-3.jpg"
+      ],
+      "title": "1 bed apartment",
+      "area": "Parkgate Street, Dublin 8",
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "52 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2200,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "Underground bike storage.",
+      "tr": "The bike gets a space downstairs, so you don’t have to squeeze past the handlebars with your shopping.",
+      "src": "Owen Reilly",
+      "url": "https://www.owenreilly.ie/property/block-2-parkgate-place-parkgate-street-dublin-8-d08-c7y8/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-c3a6581b4154d6fe",
+      "img": "img/ier/2026-12-22-direct-c3a6581b4154d6fe-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-22-direct-c3a6581b4154d6fe-gallery-1.jpg",
+        "img/ier/2026-12-22-direct-c3a6581b4154d6fe-gallery-2.jpg",
+        "img/ier/2026-12-22-direct-c3a6581b4154d6fe-gallery-3.jpg"
+      ],
+      "title": "2-bed cottage",
+      "area": "Creewood, Co. Meath",
+      "facts": [
+        "2 beds",
+        "1 bath",
+        "Wood stove"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 1950,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "has Starlink broadband and parking for 3 cars",
+      "tr": "A wood stove and Starlink. You can play at living off the grid without missing a single Teams call.",
+      "src": "Drogheda Property Shop",
+      "url": "https://droghedapropertyshop.com/property/2-bedroom-cottage-creewood-slane-co-meath-c15-f635/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-7dc30a1725965ff8",
+      "img": "img/ier/2026-12-22-direct-7dc30a1725965ff8-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-22-direct-7dc30a1725965ff8-gallery-1.jpg",
+        "img/ier/2026-12-22-direct-7dc30a1725965ff8-gallery-2.jpg",
+        "img/ier/2026-12-22-direct-7dc30a1725965ff8-gallery-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Ballinlough, Cork City",
+      "facts": [
+        "2 beds",
+        "1 bath",
+        "Designated parking"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2250,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "Two large double bedrooms and a main bathroom with power shower",
+      "tr": "Two double bedrooms, one power shower. You’ll still have to agree who gets in first.",
+      "src": "Powell Property",
+      "url": "https://www.powellproperty.ie/property/apartment-5-briarwoodt12yk64-ballinlough-co-cork-2/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-4965f26a20d8bdb7",
+      "img": "img/ier/2026-12-22-direct-4965f26a20d8bdb7-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-22-direct-4965f26a20d8bdb7-gallery-1.jpg",
+        "img/ier/2026-12-22-direct-4965f26a20d8bdb7-gallery-2.jpg",
+        "img/ier/2026-12-22-direct-4965f26a20d8bdb7-gallery-3.jpg"
+      ],
+      "title": "2-bed apartment",
+      "area": "Laurence Street, Drogheda",
+      "facts": [
+        "2 beds",
+        "1 bath",
+        "Recently renovated building"
+      ],
+      "ber": "C1",
+      "el": "BER",
+      "ask": 1900,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "Parking is on street and is available with an annual council permit",
+      "tr": "The permit lets you park on the street. Finding the actual space is still your evening hobby.",
+      "src": "Drogheda Property Shop",
+      "url": "https://droghedapropertyshop.com/property/apartment-2-13-laurence-street-drogheda-co-louth-a92-yp2x/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-36b270fc8ac0d283",
+      "img": "img/ier/2026-12-22-direct-36b270fc8ac0d283-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-22-direct-36b270fc8ac0d283-gallery-1.jpg",
+        "img/ier/2026-12-22-direct-36b270fc8ac0d283-gallery-2.jpg",
+        "img/ier/2026-12-22-direct-36b270fc8ac0d283-gallery-3.jpg"
+      ],
+      "title": "1 bed apartment",
+      "area": "Merrion, Dublin 4",
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "60 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2150,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "a fully enclosed glass balcony",
+      "tr": "You can drink your coffee on the balcony without your coffee going cold before you sit down.",
+      "src": "Owen Reilly",
+      "url": "https://www.owenreilly.ie/property/the-bay-elm-park-merrion-dublin-4-d04-yc67/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-a76de2e97279d784",
+      "img": "img/ier/2026-12-22-direct-a76de2e97279d784-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-22-direct-a76de2e97279d784-gallery-1.jpg",
+        "img/ier/2026-12-22-direct-a76de2e97279d784-gallery-2.jpg",
+        "img/ier/2026-12-22-direct-a76de2e97279d784-gallery-3.jpg"
+      ],
+      "title": "4-bed detached bungalow",
+      "area": "Littlegrange, Co. Louth",
+      "facts": [
+        "4 beds",
+        "Open fireplace",
+        "Two utility rooms"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 3000,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "2 utility rooms",
+      "tr": "Two utility rooms. The washing can finally have a room of its own, and so can the washing you haven’t folded.",
+      "src": "Drogheda Property Shop",
+      "url": "https://droghedapropertyshop.com/property/littlegrange-drogheda-co-louth-a92-ffw5/",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
