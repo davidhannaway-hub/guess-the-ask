@@ -1,205 +1,158 @@
 {
  "country": "usc-boston",
- "date": "2026-12-19",
- "day": 34,
+ "date": "2026-12-20",
+ "day": 35,
  "v": 3,
- "editorialRelease": "reviewed-us-city-v1",
  "houses": [
   {
-   "id": "bos-cp-1yc9kq",
-   "img": "img/usc-boston/2026-12-19-bos-cp-1yc9kq-1.jpg",
-   "imgs": [
-    "img/usc-boston/2026-12-19-bos-cp-1yc9kq-1.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-1yc9kq-2.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-1yc9kq-3.jpg"
-   ],
-   "title": "2 bed condo",
-   "propertyType": "condo",
-   "neighborhood": "Jones Hill",
-   "area": "Jones Hill, Boston, MA",
+   "id": "4020372541",
+   "img": "img/usc-boston/2026-12-20-4020372541.jpg",
+   "propertyType": "house",
+   "title": "5 bed house",
+   "area": "Boston, MA",
    "facts": [
-    "819 sq ft",
-    "2 beds",
-    "1 baths"
+    "2,302 sq ft",
+    "5 bed",
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 429000,
+   "ask": 1250000,
    "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "newly renovated kitchen and bath",
-   "tr": "Two rooms you don’t have to redo. Leave the tape measure at home.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/16-Everett-Ave-Unit-1C-Boston-MA-02125/1YC9KQ_pid/"
+   "door": "#D4A017",
+   "blurb": "A meticulously kept 1927 Arts & Crafts-style Bungalow in Dorchester's coveted Carruth area - this is the kind of house neighbors slow down to admire.",
+   "tr": "",
+   "src": "COMPASS",
+   "url": "https://www.realtor.com/realestateandhomes-detail/52-Elmer-Rd_Boston_MA_02124_M40203-72541"
   },
   {
-   "id": "bos-cp-1yj8wc",
-   "img": "img/usc-boston/2026-12-19-bos-cp-1yj8wc-1.jpg",
-   "imgs": [
-    "img/usc-boston/2026-12-19-bos-cp-1yj8wc-1.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-1yj8wc-2.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-1yj8wc-3.jpg"
-   ],
-   "title": "3 bed condo",
-   "propertyType": "condo",
-   "neighborhood": "Washington Park",
-   "area": "Washington Park, Boston, MA",
+   "id": "3177755464",
+   "img": "img/usc-boston/2026-12-20-3177755464.jpg",
+   "propertyType": "house",
+   "neighborhood": "Roslindale",
+   "title": "3 bed house",
+   "area": "Roslindale, Boston, MA",
    "facts": [
-    "1,050 sq ft",
-    "3 beds",
-    "1 baths"
+    "1,886 sq ft",
+    "3 bed",
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 494900,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "a built-in china cabinet",
-   "tr": "At last, somewhere to put the good plates that isn’t the box they moved in with.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/30-Harold-St-Unit-2-Boston-MA-02119/1YJ8WC_pid/"
+   "ask": 1100000,
+   "mat": "sidingBlue",
+   "door": "#EFEDE6",
+   "blurb": "This existing colonial and adjoining lot in desirable Roslindale neighborhood with plans for multi-unit development in hand.",
+   "tr": "",
+   "src": "Coldwell Banker Realty - Waltham",
+   "url": "https://www.realtor.com/realestateandhomes-detail/32-Grew-Ave_Boston_MA_02131_M31777-55464"
   },
   {
-   "id": "bos-cp-2k0u96",
-   "img": "img/usc-boston/2026-12-19-bos-cp-2k0u96-1.jpg",
-   "imgs": [
-    "img/usc-boston/2026-12-19-bos-cp-2k0u96-1.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-2k0u96-2.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-2k0u96-3.jpg"
-   ],
-   "title": "2 bed condo",
-   "propertyType": "condo",
-   "neighborhood": "Jeffries Point",
-   "area": "Jeffries Point, Boston, MA",
+   "id": "9986721546",
+   "img": "img/usc-boston/2026-12-20-9986721546.jpg",
+   "propertyType": "house",
+   "title": "3 bed house",
+   "area": "Boston, MA",
    "facts": [
-    "1,006 sq ft",
-    "2 beds",
-    "1.5 baths"
+    "1,250 sq ft",
+    "3 bed",
+    "3 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 799900,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "the private outdoor space directly off the living room",
-   "tr": "Dinner can move outside without anyone having to balance a plate on the stairs.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/46-Everett-St-Unit-PH2-Boston-MA-02128/2K0U96_pid/"
+   "ask": 675000,
+   "mat": "sidingSage",
+   "door": "#EFEDE6",
+   "blurb": "Heated garage parking & private roof deck with gas, water & power can be a rooftop retreat!",
+   "tr": "",
+   "src": "Insight Realty Group, Inc.",
+   "url": "https://www.realtor.com/realestateandhomes-detail/112-Armandine-St-3_Boston_MA_02124_M99867-21546"
   },
   {
-   "id": "bos-cp-28hs7b",
-   "img": "img/usc-boston/2026-12-19-bos-cp-28hs7b-1.jpg",
-   "imgs": [
-    "img/usc-boston/2026-12-19-bos-cp-28hs7b-1.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-28hs7b-2.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-28hs7b-3.jpg"
-   ],
-   "title": "3 bed condo",
-   "propertyType": "condo",
-   "neighborhood": "Forest Hills",
-   "area": "Forest Hills, Boston, MA",
+   "id": "3289625620",
+   "img": "img/usc-boston/2026-12-20-3289625620.jpg",
+   "propertyType": "house",
+   "title": "4 bed house",
+   "area": "Boston, MA",
    "facts": [
-    "1,406 sq ft",
-    "3 beds",
-    "2.5 baths"
+    "1,812 sq ft",
+    "4 bed",
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 790500,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "a private deck extends the home outdoors",
-   "tr": "The deck is right off the living room. When the grill’s ready, you won’t have to yell down the stairs.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/16-Yale-Ter-Unit-1-Boston-MA-02130/28HS7B_pid/"
+   "ask": 745000,
+   "mat": "sidingYellow",
+   "door": "#D4A017",
+   "blurb": "To truly appreciate the unique character and potential of this residence, we encourage a personal viewing.",
+   "tr": "",
+   "src": "Bohio Realty LLC",
+   "url": "https://www.realtor.com/realestateandhomes-detail/34-Ridlon-Rd_Boston_MA_02136_M32896-25620"
   },
   {
-   "id": "bos-cp-2kway2",
-   "img": "img/usc-boston/2026-12-19-bos-cp-2kway2-1.jpg",
-   "imgs": [
-    "img/usc-boston/2026-12-19-bos-cp-2kway2-1.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-2kway2-2.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-2kway2-3.jpg"
-   ],
-   "title": "2 bed condo",
-   "propertyType": "condo",
-   "neighborhood": "South End",
-   "area": "South End, Boston, MA",
+   "id": "4322075809",
+   "img": "img/usc-boston/2026-12-20-4322075809.jpg",
+   "propertyType": "house",
+   "title": "3 bed house",
+   "area": "Boston, MA",
    "facts": [
-    "867 sq ft",
-    "2 beds",
-    "1.5 baths"
+    "2,116 sq ft",
+    "3 bed",
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 1225000,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "PH605 is a 2 bed with a PRIVATE deck!",
-   "tr": "The caps lock is fair. A private deck means nobody else gets to decide when the chairs come out.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/1395-Washington-St-Unit-605-Boston-MA-02118/2KWAY2_pid/"
+   "ask": 769000,
+   "mat": "sidingGray",
+   "door": "#5B3A2E",
+   "blurb": "Newer heatpump, new roof and siding make this truly move-in ready.",
+   "tr": "",
+   "src": "Keller Williams Realty",
+   "url": "https://www.realtor.com/realestateandhomes-detail/10-Kardon-Rd_Boston_MA_02136_M43220-75809"
   },
   {
-   "id": "bos-cp-1yaxv5",
-   "img": "img/usc-boston/2026-12-19-bos-cp-1yaxv5-1.jpg",
-   "imgs": [
-    "img/usc-boston/2026-12-19-bos-cp-1yaxv5-1.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-1yaxv5-2.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-1yaxv5-3.jpg"
-   ],
-   "title": "3 bed condo",
-   "propertyType": "condo",
-   "neighborhood": "Back Bay",
-   "area": "Back Bay, Boston, MA",
+   "id": "4842531318",
+   "img": "img/usc-boston/2026-12-20-4842531318.jpg",
+   "propertyType": "house",
+   "neighborhood": "Mattapan",
+   "title": "3 bed house",
+   "area": "Mattapan, Boston, MA",
    "facts": [
-    "2,420 sq ft",
-    "3 beds",
-    "3 baths"
+    "1,275 sq ft",
+    "3 bed",
+    "2 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 4995000,
+   "ask": 564999,
    "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "All bedrooms have their own Nest thermostat for heating and cooling.",
-   "tr": "Three bedrooms, three thermostats. For once the person who’s always cold doesn’t have to win a vote.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/1-Charles-St-S-Unit-PH2C-Boston-MA-02116/1YAXV5_pid/"
+   "door": "#EFEDE6",
+   "blurb": "We invite you to experience the refined character and strategic location of this Boston residence.",
+   "tr": "",
+   "src": "RE/MAX Real Estate Center",
+   "url": "https://www.realtor.com/realestateandhomes-detail/62-Colorado-St_Boston_MA_02126_M48425-31318"
   },
   {
-   "id": "bos-cp-1yq29s",
-   "img": "img/usc-boston/2026-12-19-bos-cp-1yq29s-1.jpg",
-   "imgs": [
-    "img/usc-boston/2026-12-19-bos-cp-1yq29s-1.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-1yq29s-2.jpg",
-    "img/usc-boston/2026-12-19-bos-cp-1yq29s-3.jpg"
-   ],
-   "title": "3 bed co-op",
-   "propertyType": "co-op",
-   "neighborhood": "Beacon Hill",
-   "area": "Beacon Hill, Boston, MA",
+   "id": "3060499963",
+   "img": "img/usc-boston/2026-12-20-3060499963.jpg",
+   "propertyType": "house",
+   "neighborhood": "Dorchester",
+   "title": "5 bed house",
+   "area": "Dorchester, Boston, MA",
    "facts": [
-    "3,000 sq ft",
-    "3 beds",
-    "2.5 baths"
+    "2,127 sq ft",
+    "5 bed",
+    "4 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 6750000,
-   "mat": "sidingWhite",
-   "door": "#1F2A2E",
-   "blurb": "an expansive 3,000 square feet of single-level living",
-   "tr": "Three thousand square feet and not one flight of stairs between you and the kettle.",
-   "copyStyle": "bespoke-v1",
-   "src": "Compass",
-   "url": "https://www.compass.com/homedetails/62-Beacon-St-Unit-3-Boston-MA-02108/1YQ29S_pid/"
+   "ask": 920000,
+   "mat": "sidingBlue",
+   "door": "#4A2C5A",
+   "blurb": "Whether you're looking to continue its use as a high-yield rental or restore it to a more traditional single-family layout, this property offers…",
+   "tr": "",
+   "src": "Berkshire Hathaway Home Services Commonwealth Real Estate",
+   "url": "https://www.realtor.com/realestateandhomes-detail/113-Dakota-St_Dorchester-Center_MA_02124_M30604-99963"
   }
  ]
 }
