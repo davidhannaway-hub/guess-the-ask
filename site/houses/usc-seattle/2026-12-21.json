@@ -5,165 +5,200 @@
   "v": 3,
   "houses": [
     {
-      "id": "1652011202",
-      "img": "img/usc-seattle/2026-12-21-1652011202.jpg",
-      "propertyType": "house",
-      "neighborhood": "Beacon Hill",
-      "title": "4 bed house",
-      "area": "Beacon Hill, Seattle, WA",
-      "facts": [
-        "1,940 sq ft",
-        "4 bed",
-        "3 bath"
+      "id": "sea-cp-1s6cd0",
+      "img": "img/usc-seattle/2026-12-21-sea-cp-1s6cd0-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-21-sea-cp-1s6cd0-1.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-1s6cd0-2.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-1s6cd0-3.jpg"
       ],
-      "ber": "",
-      "el": "",
-      "ask": 850000,
-      "mat": "sidingWhite",
-      "door": "#5B3A2E",
-      "blurb": "a fully fenced backyard",
-      "tr": "The dog can roam the yard while you eat a burger with both hands.",
-      "src": "Skyline Properties, Inc.",
-      "url": "https://www.realtor.com/realestateandhomes-detail/2539-S-Graham-St_Seattle_WA_98108_M16520-11202",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "9792398218",
-      "img": "img/usc-seattle/2026-12-21-9792398218.jpg",
-      "propertyType": "house",
-      "neighborhood": "Beacon Hill",
-      "title": "6 bed house",
-      "area": "Beacon Hill, Seattle, WA",
+      "title": "2 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Bitter Lake",
+      "area": "Bitter Lake, Seattle, WA",
       "facts": [
-        "4,589 sq ft",
-        "6 bed",
-        "7 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 1675000,
-      "mat": "sidingBlue",
-      "door": "#D4A017",
-      "blurb": "Established rental income",
-      "tr": "It's a six-bedroom house that already has a line on the income side of the spreadsheet.",
-      "src": "Keller Williams Downtown Sea",
-      "url": "https://www.realtor.com/realestateandhomes-detail/1745-12th-Ave-S-Apt-1_Seattle_WA_98144_M97923-98218",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "2982935999",
-      "img": "img/usc-seattle/2026-12-21-2982935999.jpg",
-      "propertyType": "house",
-      "neighborhood": "Beacon Hill",
-      "title": "2 bed house",
-      "area": "Beacon Hill, Seattle, WA",
-      "facts": [
-        "810 sq ft",
+        "952 sq ft",
         "2 bed",
         "1 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 625000,
+      "ask": 274950,
+      "mat": "sidingWhite",
+      "door": "#34576A",
+      "blurb": "two walls of closet space",
+      "tr": "Two whole walls of closets. Go ahead and keep the coat you swore you’d donate.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/13717-Linden-Ave-N-Unit-104-Seattle-WA-98133/1S6CD0_pid/"
+    },
+    {
+      "id": "sea-cp-1t002r",
+      "img": "img/usc-seattle/2026-12-21-sea-cp-1t002r-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-21-sea-cp-1t002r-1.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-1t002r-2.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-1t002r-3.jpg"
+      ],
+      "title": "3 bed house",
+      "propertyType": "house",
+      "neighborhood": "Delridge",
+      "area": "Delridge, Seattle, WA",
+      "facts": [
+        "1,060 sq ft",
+        "3 bed",
+        "1.5 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 649000,
+      "mat": "sidingBlue",
+      "door": "#34576A",
+      "blurb": "a large lockable shed",
+      "tr": "A shed that locks means the leaf blower can finally stop living in your trunk.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/5231-17th-Ave-SW-Seattle-WA-98106/1T002R_pid/"
+    },
+    {
+      "id": "sea-cp-1s5e70",
+      "img": "img/usc-seattle/2026-12-21-sea-cp-1s5e70-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-21-sea-cp-1s5e70-1.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-1s5e70-2.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-1s5e70-3.jpg"
+      ],
+      "title": "1 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Belltown",
+      "area": "Belltown, Seattle, WA",
+      "facts": [
+        "603 sq ft",
+        "1 bed",
+        "1 bath"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 359000,
       "mat": "sidingSage",
-      "door": "#0B2A4A",
-      "blurb": "exceptional turnkey residence",
-      "tr": "Turnkey: move in before your relatives start volunteering to help you paint.",
-      "src": "Skyline Properties, Inc.",
-      "url": "https://www.realtor.com/realestateandhomes-detail/1729-S-Columbian-Way_Seattle_WA_98108_M29829-35999",
-      "copyStyle": "bespoke-v1"
+      "door": "#34576A",
+      "blurb": "two guest suites for visiting friends",
+      "tr": "Your friends can stay the weekend without the couch having to file for overtime.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/2911-2nd-Ave-Unit-708-Seattle-WA-98121/1S5E70_pid/"
     },
     {
-      "id": "1883784026",
-      "img": "img/usc-seattle/2026-12-21-1883784026.jpg",
+      "id": "sea-cp-2ln8l1",
+      "img": "img/usc-seattle/2026-12-21-sea-cp-2ln8l1-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-21-sea-cp-2ln8l1-1.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-2ln8l1-2.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-2ln8l1-3.jpg"
+      ],
+      "title": "3 bed house",
       "propertyType": "house",
-      "neighborhood": "Beacon Hill",
-      "title": "2 bed house",
-      "area": "Beacon Hill, Seattle, WA",
+      "neighborhood": "Genesee",
+      "area": "Genesee, Seattle, WA",
       "facts": [
-        "590 sq ft",
-        "2 bed",
-        "1 bath"
+        "1,433 sq ft",
+        "3 bed",
+        "3.5 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 410000,
+      "ask": 875000,
       "mat": "sidingYellow",
-      "door": "#5B3A2E",
-      "blurb": "an efficient layout on a sunny corner lot",
-      "tr": "The sunshine's included. The weekend at the hardware store is on you.",
-      "src": "John L. Scott - Des Moines",
-      "url": "https://www.realtor.com/realestateandhomes-detail/5208-15th-Ave-S_Seattle_WA_98108_M18837-84026",
-      "copyStyle": "bespoke-v1"
+      "door": "#34576A",
+      "blurb": "heated bathroom floor",
+      "tr": "Heated bathroom floors: socks are now optional, even when your alarm goes off before the sun comes up.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/4032-53rd-Ave-SW-Seattle-WA-98116/2LN8L1_pid/"
     },
     {
-      "id": "1260420159",
-      "img": "img/usc-seattle/2026-12-21-1260420159.jpg",
-      "propertyType": "house",
-      "neighborhood": "Beacon Hill",
+      "id": "sea-cp-1dzrj8",
+      "img": "img/usc-seattle/2026-12-21-sea-cp-1dzrj8-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-21-sea-cp-1dzrj8-1.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-1dzrj8-2.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-1dzrj8-3.jpg"
+      ],
       "title": "3 bed house",
-      "area": "Beacon Hill, Seattle, WA",
+      "propertyType": "house",
+      "neighborhood": "Matthews Beach",
+      "area": "Matthews Beach, Seattle, WA",
       "facts": [
-        "2,460 sq ft",
+        "1,810 sq ft",
         "3 bed",
-        "2 bath"
+        "2.5 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 739000,
+      "ask": 1100000,
       "mat": "sidingGray",
-      "door": "#1B3A5C",
-      "blurb": "move-in ready with room to grow",
-      "tr": "Unpack now. Figure out which room is mostly going to hold empty moving boxes later.",
-      "src": "John L. Scott, Inc.",
-      "url": "https://www.realtor.com/realestateandhomes-detail/7226-33rd-Ave-S_Seattle_WA_98118_M12604-20159",
-      "copyStyle": "bespoke-v1"
+      "door": "#34576A",
+      "blurb": "its charming window seat",
+      "tr": "A window seat is a perfectly respectable way to spend 20 minutes watching the delivery truck miss your house.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/11516-Bartlett-Ave-NE-Seattle-WA-98125/1DZRJ8_pid/"
     },
     {
-      "id": "1322527444",
-      "img": "img/usc-seattle/2026-12-21-1322527444.jpg",
+      "id": "sea-cp-2il2g9",
+      "img": "img/usc-seattle/2026-12-21-sea-cp-2il2g9-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-21-sea-cp-2il2g9-1.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-2il2g9-2.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-2il2g9-3.jpg"
+      ],
+      "title": "4 bed house",
       "propertyType": "house",
-      "neighborhood": "Beacon Hill",
-      "title": "3 bed house",
-      "area": "Beacon Hill, Seattle, WA",
+      "neighborhood": "West Woodland",
+      "area": "West Woodland, Seattle, WA",
       "facts": [
-        "1,570 sq ft",
-        "3 bed",
-        "2 bath"
+        "2,140 sq ft",
+        "4 bed",
+        "1.75 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 850000,
+      "ask": 849950,
       "mat": "sidingWhite",
-      "door": "#2E6B4E",
-      "blurb": "fully remodeled Craftsman bungalow",
-      "tr": "You get the Craftsman charm without spending your first Saturday debating the electrical panel.",
-      "src": "realtor.com",
-      "url": "https://www.realtor.com/realestateandhomes-detail/2301-19th-Ave-S_Seattle_WA_98144_M13225-27444",
-      "copyStyle": "bespoke-v1"
+      "door": "#34576A",
+      "blurb": "a second kitchenette already in place",
+      "tr": "Two kitchens means you can turn the upstairs one into a show kitchen and make the midnight nachos downstairs.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/935-NW-61st-St-Unit-A-Seattle-WA-98107/2IL2G9_pid/"
     },
     {
-      "id": "2508420529",
-      "img": "img/usc-seattle/2026-12-21-2508420529.jpg",
-      "propertyType": "house",
-      "neighborhood": "Beacon Hill",
-      "title": "2 bed house",
-      "area": "Beacon Hill, Seattle, WA",
+      "id": "sea-cp-1shnhh",
+      "img": "img/usc-seattle/2026-12-21-sea-cp-1shnhh-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-21-sea-cp-1shnhh-1.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-1shnhh-2.jpg",
+        "img/usc-seattle/2026-12-21-sea-cp-1shnhh-3.jpg"
+      ],
+      "title": "2 bed condo",
+      "propertyType": "condo",
+      "neighborhood": "Lower Queen Anne",
+      "area": "Lower Queen Anne, Seattle, WA",
       "facts": [
-        "1,840 sq ft",
+        "1,718 sq ft",
         "2 bed",
-        "2 bath"
+        "1.75 bath"
       ],
       "ber": "",
       "el": "",
-      "ask": 617499,
+      "ask": 2299000,
       "mat": "sidingBlue",
-      "door": "#0B2A4A",
-      "blurb": "The charming sunrooms",
-      "tr": "There are sunrooms, plural. Your coffee and your houseplants can each claim one.",
-      "src": "Real Broker LLC",
-      "url": "https://www.realtor.com/realestateandhomes-detail/8815-41st-Ave-S_Seattle_WA_98118_M25084-20529",
-      "copyStyle": "bespoke-v1"
+      "door": "#34576A",
+      "blurb": "a detached private studio accessed directly from the terrace",
+      "tr": "The studio is across the terrace, which is just far enough away to say you’re commuting to work.",
+      "copyStyle": "bespoke-v1",
+      "src": "Compass",
+      "url": "https://www.compass.com/homedetails/210-W-Comstock-St-Unit-301-Seattle-WA-98119/1SHNHH_pid/"
     }
   ]
 }
