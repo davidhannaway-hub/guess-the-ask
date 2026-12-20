@@ -1,195 +1,198 @@
 {
  "country": "uk",
- "date": "2026-12-19",
- "day": 41,
+ "date": "2026-12-20",
+ "day": 42,
  "v": 3,
  "houses": [
   {
-   "id": "direct-a5dfbab252f6c605",
-   "img": "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-1.jpg",
+   "id": "direct-b9eec5746f91592a",
+   "img": "img/uk/2026-12-20-direct-b9eec5746f91592a-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-1.jpg",
-    "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-2.jpg",
-    "img/uk/2026-12-19-direct-a5dfbab252f6c605-gallery-3.jpg"
+    "img/uk/2026-12-20-direct-b9eec5746f91592a-gallery-1.jpg",
+    "img/uk/2026-12-20-direct-b9eec5746f91592a-gallery-2.jpg",
+    "img/uk/2026-12-20-direct-b9eec5746f91592a-gallery-3.jpg"
    ],
-   "title": "6 bed Edwardian house",
-   "area": "Dulwich Village, London",
+   "title": "3 bed house",
+   "area": "Streatham Wells, London",
    "propertyType": "house",
    "facts": [
-    "6 beds",
-    "2 baths",
+    "3 beds",
+    "1 bath",
     "2 receptions"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 1700000,
-   "blurb": "Original fireplaces throughout the property",
-   "tr": "Fireplaces all over the house. You may need to pick a favourite mantelpiece before you buy the picture frames.",
-   "src": "Winkworth, Dulwich",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/woodwarde-road-dulwich-village-london-se22/DUL260335",
+   "ask": 650000,
+   "blurb": "the rear garden is laid to paving",
+   "tr": "The garden is laid to paving. Your lawnmower can finally pursue other interests.",
+   "src": "Winkworth, Streatham",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/leigh-orchard-close-london-sw16/sth260464",
    "copyStyle": "bespoke-v1",
    "mat": "red",
    "door": "#4A2C5A"
   },
   {
-   "id": "uk-ret-per260127",
-   "img": "img/uk/2026-12-19-uk-ret-per260127-gallery-1.jpg",
+   "id": "direct-efe6bda2effb6659",
+   "title": "3 bed semi-detached house",
+   "propertyType": "house",
+   "area": "Nether Blainslie, Scottish Borders",
+   "ask": 285000,
+   "img": "img/uk/2026-12-20-direct-efe6bda2effb6659-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-19-uk-ret-per260127-gallery-1.jpg",
-    "img/uk/2026-12-19-uk-ret-per260127-gallery-2.jpg",
-    "img/uk/2026-12-19-uk-ret-per260127-gallery-3.jpg"
+    "img/uk/2026-12-20-direct-efe6bda2effb6659-gallery-1.jpg",
+    "img/uk/2026-12-20-direct-efe6bda2effb6659-gallery-2.jpg",
+    "img/uk/2026-12-20-direct-efe6bda2effb6659-gallery-3.jpg"
    ],
-   "title": "2 bed flat",
-   "area": "West End, Edinburgh",
    "facts": [
-    "2 bedrooms",
-    "2 bathrooms",
-    "1,022 sq ft"
+    "3 beds",
+    "1 bath",
+    "Separate study"
    ],
-   "ber": "",
+   "ber": "E",
    "el": "EPC",
-   "ask": 450000,
-   "mat": "newred",
-   "door": "#1F2A2E",
-   "blurb": "large windows flood the space with natural light",
-   "tr": "The lounge gets enough daylight to make the big light feel a bit redundant.",
-   "src": "Rettie",
-   "url": "https://www.rettie.co.uk/property-sale/per260127",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "blurb": "Multi-fuel stove with a stone hearth",
+   "tr": "The stove takes more than one fuel. The best seat in the room still only takes one person.",
+   "src": "Ralph Sayer",
+   "url": "https://ralphsayer.com/property/the-cartshed-nether-blainslie-selkirkshire-td1-2pr-287478",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-4f272c47791eb4bc",
-   "img": "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-1.jpg",
+   "id": "direct-9649f6f09267b0f4",
+   "img": "img/uk/2026-12-20-direct-9649f6f09267b0f4-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-1.jpg",
-    "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-2.jpg",
-    "img/uk/2026-12-19-direct-4f272c47791eb4bc-gallery-3.jpg"
+    "img/uk/2026-12-20-direct-9649f6f09267b0f4-gallery-1.jpg",
+    "img/uk/2026-12-20-direct-9649f6f09267b0f4-gallery-2.jpg",
+    "img/uk/2026-12-20-direct-9649f6f09267b0f4-gallery-3.jpg"
    ],
-   "title": "4 bed detached house",
-   "area": "Quarry Bank, West Midlands",
+   "title": "1 bed ground-floor flat",
+   "area": "Winchester, Hampshire",
+   "propertyType": "apartment",
+   "facts": [
+    "1 bed",
+    "1 bath",
+    "Share of freehold"
+   ],
+   "ber": "D",
+   "el": "EPC",
+   "ask": 199995,
+   "blurb": "the building was originally used as a school",
+   "tr": "It used to be a school. Now the only person who can send you to your room is you.",
+   "src": "Winkworth, Winchester",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/city-road-winchester-hampshire-so23/WIN240433",
+   "copyStyle": "bespoke-v1",
+   "mat": "red",
+   "door": "#4A2C5A"
+  },
+  {
+   "id": "direct-2833476405851259",
+   "img": "img/uk/2026-12-20-direct-2833476405851259-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-20-direct-2833476405851259-gallery-1.jpg",
+    "img/uk/2026-12-20-direct-2833476405851259-gallery-2.jpg",
+    "img/uk/2026-12-20-direct-2833476405851259-gallery-3.jpg"
+   ],
+   "title": "2 bed apartment",
+   "area": "South Acton, London",
+   "propertyType": "apartment",
+   "facts": [
+    "2 beds",
+    "1,041 sq ft",
+    "Private balcony"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 590000,
+   "blurb": "sliding doors provide direct access to the private balcony",
+   "tr": "The balcony is right off the living room. Going out for one has never involved less walking.",
+   "src": "Winkworth, Ealing & Acton",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/bollo-bridge-road-london-w3/eal260220",
+   "copyStyle": "bespoke-v1",
+   "mat": "red",
+   "door": "#4A2C5A"
+  },
+  {
+   "id": "direct-39d8384f6adc57a0",
+   "title": "2 bed terraced house",
+   "propertyType": "townhouse",
+   "area": "Cardiff Bay, Wales",
+   "ask": 250000,
+   "img": "img/uk/2026-12-20-direct-39d8384f6adc57a0-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-20-direct-39d8384f6adc57a0-gallery-1.jpg",
+    "img/uk/2026-12-20-direct-39d8384f6adc57a0-gallery-2.jpg",
+    "img/uk/2026-12-20-direct-39d8384f6adc57a0-gallery-3.jpg"
+   ],
+   "facts": [
+    "2 beds",
+    "1 bath",
+    "River views"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "blurb": "double bay fronted windows",
+   "tr": "There’s a bay window upstairs and downstairs, so claiming the good window seat doesn’t have to be a family dispute.",
+   "src": "MGY",
+   "url": "https://www.mgy.co.uk/properties/2-bedroom-house-on-clarence-embankment-cardiff-cf10-5gr-7ca5704b-5793-4bdd-917d-011b9bf64618/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-4494ef066d62b18b",
+   "img": "img/uk/2026-12-20-direct-4494ef066d62b18b-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2026-12-20-direct-4494ef066d62b18b-gallery-1.jpg",
+    "img/uk/2026-12-20-direct-4494ef066d62b18b-gallery-2.jpg",
+    "img/uk/2026-12-20-direct-4494ef066d62b18b-gallery-3.jpg"
+   ],
+   "title": "4 bed semi-detached house",
+   "area": "Hallen, South Gloucestershire",
    "propertyType": "house",
    "facts": [
     "4 beds",
-    "Detached garage",
-    "South-facing garden"
+    "2 baths",
+    "3 receptions"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 375000,
-   "blurb": "a carport and a detached garage with overhead storage",
-   "tr": "The car gets a carport. The garage can carry on serving as a museum of half-finished projects.",
-   "src": "Hunters, Stourbridge",
-   "url": "https://www.hunters.com/properties-for-sale/4-bedrooms-house-in-patina-close-quarry-bank-dy5-2de-dy5/35105472/",
-   "copyStyle": "bespoke-v1",
-   "mat": "mixed",
-   "door": "#1F2A2E"
-  },
-  {
-   "id": "direct-6e56b25a963f56c2",
-   "img": "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-1.jpg",
-    "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-2.jpg",
-    "img/uk/2026-12-19-direct-6e56b25a963f56c2-gallery-3.jpg"
-   ],
-   "title": "3 bed semi-detached house",
-   "area": "Harrow Weald, London",
-   "propertyType": "house",
-   "facts": [
-    "3 beds",
-    "Separate dining room",
-    "Private garden"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 550000,
-   "blurb": "a casement door providing direct access to the patio",
-   "tr": "From the dining room straight to the patio. Moving lunch outside is no longer a removal job.",
-   "src": "Winkworth, Harrow",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/weald-lane-harrow-ha3/HRR230024",
+   "ask": 480000,
+   "blurb": "a cabin that’s perfect for home working",
+   "tr": "A cabin for home working. The commute is across the lawn, and you still get to slam the office door.",
+   "src": "Ocean, Westbury-on-Trym",
+   "url": "https://www.oceanhome.co.uk/properties/sales/188084/",
    "copyStyle": "bespoke-v1",
    "mat": "red",
-   "door": "#EFEDE6"
-  },
-  {
-   "id": "direct-cb71c7c5a0111c2d",
-   "img": "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-1.jpg",
-    "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-2.jpg",
-    "img/uk/2026-12-19-direct-cb71c7c5a0111c2d-gallery-3.jpg"
-   ],
-   "title": "Four-apartment detached property",
-   "area": "Penarth, Vale of Glamorgan",
-   "propertyType": "multi-family",
-   "facts": [
-    "4 self-contained apartments",
-    "3 floors",
-    "Lift"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 2800000,
-   "mat": "cream",
-   "door": "#4A2C5A",
-   "blurb": "Lift serving all floors",
-   "tr": "The good news: nobody has to help you carry a sofa up the stairs. The bad news: you can’t use the stairs as an excuse to leave it behind.",
-   "src": "Hern & Crabtree",
-   "url": "https://www.hern-crabtree.co.uk/property/marine-parade-penarth-cf64/herna-006157/1",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-0cb78925307308d4",
-   "img": "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-1.jpg",
-   "imgs": [
-    "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-1.jpg",
-    "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-2.jpg",
-    "img/uk/2026-12-19-direct-0cb78925307308d4-gallery-3.jpg"
-   ],
-   "title": "3 bed Victorian terrace",
-   "area": "Knowle, Bristol",
-   "propertyType": "house",
-   "facts": [
-    "3 beds",
-    "2 receptions",
-    "Front and rear gardens"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 650000,
-   "blurb": "Rear Access via Lane",
-   "tr": "A back gate onto the lane, so the compost and the dinner guests don’t have to use the same entrance.",
-   "src": "Hunters, Knowle",
-   "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-woodbridge-road-bristol-bs4/34897084/",
-   "copyStyle": "bespoke-v1",
-   "mat": "white",
    "door": "#4A2C5A"
   },
   {
-   "id": "direct-b109bbf40387939b",
-   "img": "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-1.jpg",
+   "id": "direct-30317bfe325c7922",
+   "img": "img/uk/2026-12-20-direct-30317bfe325c7922-gallery-1.jpg",
    "imgs": [
-    "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-1.jpg",
-    "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-2.jpg",
-    "img/uk/2026-12-19-direct-b109bbf40387939b-gallery-3.jpg"
+    "img/uk/2026-12-20-direct-30317bfe325c7922-gallery-1.jpg",
+    "img/uk/2026-12-20-direct-30317bfe325c7922-gallery-2.jpg",
+    "img/uk/2026-12-20-direct-30317bfe325c7922-gallery-3.jpg"
    ],
-   "title": "3 bed house",
-   "area": "Goodramgate, York",
+   "title": "4 bed Georgian townhouse",
+   "area": "York, North Yorkshire",
+   "propertyType": "townhouse",
    "facts": [
-    "3 bed",
-    "Integral garage",
-    "Private patio"
+    "4 beds",
+    "3 baths",
+    "3 receptions",
+    "Grade II listed"
    ],
-   "ber": "",
+   "ber": "D",
    "el": "EPC",
-   "ask": 375000,
-   "blurb": "Integral Garage Providing Rare Secure City Centre Parking",
-   "tr": "An integral garage in the middle of York. Your car gets a better parking spot than anyone coming to visit.",
-   "src": "Hunters",
-   "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-goodramgate-york-yo1/34974998/",
+   "ask": 1250000,
+   "blurb": "tiered formal front garden",
+   "tr": "The front garden has tiers. Even bringing the bins back feels like making an entrance.",
+   "src": "Ashtons, York",
+   "url": "https://www.ashtonsnet.com/property-details/34745384/york/york/mount-terrace",
    "copyStyle": "bespoke-v1",
-   "mat": "newred",
-   "door": "#EFEDE6"
+   "mat": "red",
+   "door": "#4A2C5A"
   }
  ]
 }
