@@ -1,24 +1,25 @@
 {
  "country": "usc-nyc",
- "day": 35,
- "date": "2026-12-20",
+ "day": 36,
+ "date": "2026-12-21",
  "v": 3,
  "editorialRelease": "reviewed-us-city-v1",
  "houses": [
   {
-   "id": "nyc-cp-20un84",
-   "img": "img/usc-nyc/2026-12-20-nyc-cp-20un84-1.jpg",
+   "id": "nyc-cp-278e7u",
+   "img": "img/usc-nyc/2026-12-21-nyc-cp-278e7u-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-20-nyc-cp-20un84-1.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20un84-2.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20un84-3.jpg"
+    "img/usc-nyc/2026-12-21-nyc-cp-278e7u-1.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-278e7u-2.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-278e7u-3.jpg"
    ],
    "propertyType": "co-op",
    "title": "1-bed co-op",
-   "area": "Jackson Heights, Queens, NY",
-   "neighborhood": "Jackson Heights",
-   "ask": 320000,
+   "area": "Bay Ridge, Brooklyn, NY",
+   "neighborhood": "Bay Ridge",
+   "ask": 335000,
    "facts": [
+    "710 sq ft",
     "1 bed",
     "1 bath"
    ],
@@ -26,82 +27,26 @@
    "el": "",
    "mat": "sidingWhite",
    "door": "#294454",
-   "url": "https://www.compass.com/homedetails/35-31-85th-St-Unit-2C-Queens-NY-11372/20UN84_pid/",
+   "url": "https://www.compass.com/homedetails/9801-Shore-Rd-Unit-3Q-Brooklyn-NY-11209/278E7U_pid/",
    "src": "Compass",
-   "blurb": "large, private screened terrace",
-   "tr": "The terrace is screened. The mosquitoes didn’t make it past the co-op board.",
+   "blurb": "an inviting oversized living room with a separate dining area",
+   "tr": "A separate dining area. Eating dinner on the couch is a choice again.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "nyc-cp-20a4mh",
-   "img": "img/usc-nyc/2026-12-20-nyc-cp-20a4mh-1.jpg",
+   "id": "nyc-cp-20crsk",
+   "img": "img/usc-nyc/2026-12-21-nyc-cp-20crsk-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-20-nyc-cp-20a4mh-1.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20a4mh-2.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20a4mh-3.jpg"
-   ],
-   "propertyType": "condo",
-   "title": "1-bed condo",
-   "area": "Bushwick, Brooklyn, NY",
-   "neighborhood": "Bushwick",
-   "ask": 499000,
-   "facts": [
-    "624 sq ft",
-    "1 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#294454",
-   "url": "https://www.compass.com/homedetails/40-Schaefer-St-Unit-3A-Brooklyn-NY-11207/20A4MH_pid/",
-   "src": "Compass",
-   "blurb": "just two units per floor",
-   "tr": "Only two apartments per floor. If a package shows up at the wrong door, the investigation’ll be short.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "nyc-cp-20wkbg",
-   "img": "img/usc-nyc/2026-12-20-nyc-cp-20wkbg-1.jpg",
-   "imgs": [
-    "img/usc-nyc/2026-12-20-nyc-cp-20wkbg-1.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20wkbg-2.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20wkbg-3.jpg"
+    "img/usc-nyc/2026-12-21-nyc-cp-20crsk-1.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-20crsk-2.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-20crsk-3.jpg"
    ],
    "propertyType": "co-op",
-   "title": "Alcove studio co-op",
-   "area": "Upper West Side, Manhattan, NY",
-   "neighborhood": "Upper West Side",
-   "ask": 550000,
-   "facts": [
-    "0.5 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#294454",
-   "url": "https://www.compass.com/homedetails/160-West-End-Ave-Unit-23C-Manhattan-NY-10023/20WKBG_pid/",
-   "src": "Compass",
-   "blurb": "a separate, enclosed kitchen with a dishwasher",
-   "tr": "An actual door on the kitchen. You can have guests over while the dishes are still negotiating with the sink.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "nyc-cp-204ujk",
-   "img": "img/usc-nyc/2026-12-20-nyc-cp-204ujk-1.jpg",
-   "imgs": [
-    "img/usc-nyc/2026-12-20-nyc-cp-204ujk-1.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-204ujk-2.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-204ujk-3.jpg"
-   ],
-   "propertyType": "co-op",
-   "title": "1-bed duplex co-op",
+   "title": "1-bed co-op",
    "area": "Lower East Side, Manhattan, NY",
    "neighborhood": "Lower East Side",
-   "ask": 649000,
+   "ask": 565000,
    "facts": [
-    "750 sq ft",
     "1 bed",
     "1 bath"
    ],
@@ -109,83 +54,111 @@
    "el": "",
    "mat": "sidingWhite",
    "door": "#294454",
-   "url": "https://www.compass.com/homedetails/118-Suffolk-St-Unit-1B-Manhattan-NY-10002/204UJK_pid/",
+   "url": "https://www.compass.com/homedetails/237-Eldridge-St-Unit-18-Manhattan-NY-10002/20CRSK_pid/",
    "src": "Compass",
-   "blurb": "a custom 10-foot Elfa closet system",
-   "tr": "Ten feet of closet. Your coat collection just signed a long-term lease.",
+   "blurb": "an in-unit washer and dryer",
+   "tr": "An in-unit washer and dryer. Your socks can disappear without ever leaving the apartment.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "nyc-cp-20ku3i",
-   "img": "img/usc-nyc/2026-12-20-nyc-cp-20ku3i-1.jpg",
+   "id": "nyc-cp-20uik7",
+   "img": "img/usc-nyc/2026-12-21-nyc-cp-20uik7-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-20-nyc-cp-20ku3i-1.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20ku3i-2.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20ku3i-3.jpg"
+    "img/usc-nyc/2026-12-21-nyc-cp-20uik7-1.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-20uik7-2.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-20uik7-3.jpg"
+   ],
+   "propertyType": "co-op",
+   "title": "2-bed co-op",
+   "area": "Sunnyside, Queens, NY",
+   "neighborhood": "Sunnyside",
+   "ask": 599000,
+   "facts": [
+    "950 sq ft",
+    "2 bed",
+    "1.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/45-08-40th-St-Unit-C44-Queens-NY-11104/20UIK7_pid/",
+   "src": "Compass",
+   "blurb": "a window bringing in natural light and ventilation",
+   "tr": "A kitchen window. The smoke alarm doesn’t have to be the first to know you’re making toast.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-20xkj9",
+   "img": "img/usc-nyc/2026-12-21-nyc-cp-20xkj9-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-21-nyc-cp-20xkj9-1.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-20xkj9-2.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-20xkj9-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "Triplex condo",
+   "area": "Upper East Side, Manhattan, NY",
+   "neighborhood": "Upper East Side",
+   "ask": 850000,
+   "facts": [
+    "838 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/225-E-86th-St-Unit-904-Manhattan-NY-10028/20XKJ9_pid/",
+   "src": "Compass",
+   "blurb": "a grand piano",
+   "tr": "The living room fits a grand piano. The neighbors are about to find out how much you remember from lessons.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-20gvnh",
+   "img": "img/usc-nyc/2026-12-21-nyc-cp-20gvnh-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-21-nyc-cp-20gvnh-1.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-20gvnh-2.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-20gvnh-3.jpg"
    ],
    "propertyType": "house",
-   "title": "Detached brick two-family home",
-   "area": "Bay Ridge, Brooklyn, NY",
-   "neighborhood": "Bay Ridge",
-   "ask": 1650000,
+   "title": "5-bed house",
+   "area": "Jackson Heights, Queens, NY",
+   "neighborhood": "Jackson Heights",
+   "ask": 999888,
    "facts": [
-    "2,503 sq ft",
-    "3 bed",
-    "2.5 bath"
+    "2,220 sq ft",
+    "5 bed",
+    "3.5 bath"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
    "door": "#294454",
-   "url": "https://www.compass.com/homedetails/119-86th-St-Brooklyn-NY-11209/20KU3I_pid/",
+   "url": "https://www.compass.com/homedetails/73-06-32nd-Ave-Queens-NY-11370/20GVNH_pid/",
    "src": "Compass",
-   "blurb": "an elevated terrace overlooking the backyard",
-   "tr": "The terrace looks over the backyard. You can supervise the grill from management level.",
+   "blurb": "beautifully refinished floors",
+   "tr": "The floors have been refinished. Enjoy that brief, magical window before somebody drags a chair.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "nyc-cp-20u53u",
-   "img": "img/usc-nyc/2026-12-20-nyc-cp-20u53u-1.jpg",
+   "id": "nyc-cp-20w7ca",
+   "img": "img/usc-nyc/2026-12-21-nyc-cp-20w7ca-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-20-nyc-cp-20u53u-1.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20u53u-2.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20u53u-3.jpg"
+    "img/usc-nyc/2026-12-21-nyc-cp-20w7ca-1.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-20w7ca-2.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-20w7ca-3.jpg"
    ],
    "propertyType": "multi-family",
-   "title": "Four-family brick house",
-   "area": "Bay Ridge, Brooklyn, NY",
-   "neighborhood": "Bay Ridge",
-   "ask": 1800000,
+   "title": "Two-family house",
+   "area": "Bushwick, Brooklyn, NY",
+   "neighborhood": "Bushwick",
+   "ask": 1495000,
    "facts": [
-    "2,458 sq ft",
-    "6 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#294454",
-   "url": "https://www.compass.com/homedetails/316-84th-St-Brooklyn-NY-11209/20U53U_pid/",
-   "src": "Compass",
-   "blurb": "a top-floor apartment complete with its own private balcony",
-   "tr": "The top-floor apartment gets its own balcony. That’s where you go to lose a game of ‘who can smell the barbecue first?’",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "nyc-cp-20mkyg",
-   "img": "img/usc-nyc/2026-12-20-nyc-cp-20mkyg-1.jpg",
-   "imgs": [
-    "img/usc-nyc/2026-12-20-nyc-cp-20mkyg-1.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20mkyg-2.jpg",
-    "img/usc-nyc/2026-12-20-nyc-cp-20mkyg-3.jpg"
-   ],
-   "propertyType": "townhouse",
-   "title": "1852 brownstone",
-   "area": "Boerum Hill, Brooklyn, NY",
-   "neighborhood": "Boerum Hill",
-   "ask": 3750000,
-   "facts": [
-    "3,780 sq ft",
+    "2,080 sq ft",
     "5 bed",
     "3 bath"
    ],
@@ -193,10 +166,38 @@
    "el": "",
    "mat": "sidingWhite",
    "door": "#294454",
-   "url": "https://www.compass.com/homedetails/217-Dean-St-Brooklyn-NY-11217/20MKYG_pid/",
+   "url": "https://www.compass.com/homedetails/71-Bleecker-St-Brooklyn-NY-11221/20W7CA_pid/",
    "src": "Compass",
-   "blurb": "two original fireplace mantels",
-   "tr": "Two original mantels. There was already a backup spot for the holiday photo in 1852.",
+   "blurb": "the rare bonus of private parking",
+   "tr": "Private parking. You can round the block because you missed your turn, not because you live there.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-21l4bw",
+   "img": "img/usc-nyc/2026-12-21-nyc-cp-21l4bw-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-21-nyc-cp-21l4bw-1.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-21l4bw-2.jpg",
+    "img/usc-nyc/2026-12-21-nyc-cp-21l4bw-3.jpg"
+   ],
+   "propertyType": "townhouse",
+   "title": "Historic three-family townhouse",
+   "area": "Prospect Heights, Brooklyn, NY",
+   "neighborhood": "Prospect Heights",
+   "ask": 3995000,
+   "facts": [
+    "3,764 sq ft",
+    "4 bed",
+    "4 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/399-Sterling-Pl-Brooklyn-NY-11238/21L4BW_pid/",
+   "src": "Compass",
+   "blurb": "substantial paneled doors",
+   "tr": "Substantial paneled doors. When you need a moment alone, the whole house doesn’t need to hear about it.",
    "copyStyle": "bespoke-v1"
   }
  ]
