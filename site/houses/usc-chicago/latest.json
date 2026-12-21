@@ -1,168 +1,202 @@
 {
-  "country": "usc-chicago",
-  "date": "2026-12-20",
-  "day": 35,
-  "v": 3,
-  "houses": [
-    {
-      "id": "7883901541",
-      "img": "img/usc-chicago/2026-12-20-7883901541.jpg",
-      "propertyType": "house",
-      "neighborhood": "Portage Park",
-      "title": "5 bed house",
-      "area": "Portage Park, Chicago, IL",
-      "facts": [
-        "2,035 sq ft",
-        "5 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 439900,
-      "mat": "sidingWhite",
-      "door": "#EFEDE6",
-      "blurb": "Large two story bungalow",
-      "tr": "A bungalow with a second story. Even the house wanted a little more headroom.",
-      "src": "Remax Premier",
-      "url": "https://www.realtor.com/realestateandhomes-detail/4847-W-Newport-Ave_Chicago_IL_60641_M78839-01541",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "7630181003",
-      "img": "img/usc-chicago/2026-12-20-7630181003.jpg",
-      "propertyType": "house",
-      "neighborhood": "Hyde Park",
-      "title": "3 bed house",
-      "area": "Hyde Park, Chicago, IL",
-      "facts": [
-        "3 bed",
-        "4 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 915000,
-      "mat": "sidingBlue",
-      "door": "#4A2C5A",
-      "blurb": "quintessential vintage rowhome",
-      "tr": "A vintage rowhome with four baths. Keep the old-house charm, lose the line for the shower.",
-      "src": "Jameson Sotheby's International Realty",
-      "url": "https://www.realtor.com/realestateandhomes-detail/5403-S-Greenwood-Ave_Chicago_IL_60615_M76301-81003",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "8830474670",
-      "img": "img/usc-chicago/2026-12-20-8830474670.jpg",
-      "propertyType": "house",
-      "neighborhood": "South Chicago",
-      "title": "3 bed house",
-      "area": "South Chicago, Chicago, IL",
-      "facts": [
-        "1,638 sq ft",
-        "3 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 200000,
-      "mat": "sidingSage",
-      "door": "#5B3A2E",
-      "blurb": "spacious living areas",
-      "tr": "Three bedrooms, three baths. The house has finally found a ratio the kids can’t argue about.",
-      "src": "Pearson Realty Group",
-      "url": "https://www.realtor.com/realestateandhomes-detail/8353-S-Paxton-Ave_Chicago_IL_60617_M88304-74670",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "8454160034",
-      "img": "img/usc-chicago/2026-12-20-8454160034.jpg",
-      "propertyType": "house",
-      "neighborhood": "Kenwood",
-      "title": "7 bed house",
-      "area": "Kenwood, Chicago, IL",
-      "facts": [
-        "5,100 sq ft",
-        "7 bed",
-        "4 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 1425000,
-      "mat": "sidingYellow",
-      "door": "#EFEDE6",
-      "blurb": "",
-      "tr": "Seven bedrooms. You’ll want a group text just to find out who’s home.",
-      "src": "Listhomeflatfee.Com Inc.",
-      "url": "https://www.realtor.com/realestateandhomes-detail/4940-S-Ellis-Ave_Chicago_IL_60615_M84541-60034",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "8110172640",
-      "img": "img/usc-chicago/2026-12-20-8110172640.jpg",
-      "propertyType": "house",
-      "neighborhood": "South Shore",
-      "title": "4 bed house",
-      "area": "South Shore, Chicago, IL",
-      "facts": [
-        "1,650 sq ft",
-        "4 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 189000,
-      "mat": "sidingGray",
-      "door": "#EFEDE6",
-      "blurb": "",
-      "tr": "Four bedrooms in 1,650 square feet. One of them can be an office until somebody’s in-laws show up.",
-      "src": "Top Care Realty LLC",
-      "url": "https://www.realtor.com/realestateandhomes-detail/7428-S-Yates-Blvd_Chicago_IL_60649_M81101-72640",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "7679572379",
-      "img": "img/usc-chicago/2026-12-20-7679572379.jpg",
-      "propertyType": "house",
-      "neighborhood": "Norwood Park",
-      "title": "2 bed house",
-      "area": "Norwood Park, Chicago, IL",
-      "facts": [
-        "801 sq ft",
-        "2 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 424500,
-      "mat": "sidingWhite",
-      "door": "#2E6B4E",
-      "blurb": "Dry full unfinished basement with flood control",
-      "tr": "They put “dry” before “full.” Anyone who’s owned a basement knows why.",
-      "src": "HomeSmart Connect LLC- Edison Parl",
-      "url": "https://www.realtor.com/realestateandhomes-detail/7532-W-Everell-Ave_Chicago_IL_60631_M76795-72379",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "8758576407",
-      "img": "img/usc-chicago/2026-12-20-8758576407.jpg",
-      "propertyType": "townhouse",
-      "neighborhood": "Bridgeport",
-      "title": "3 bed townhouse",
-      "area": "Bridgeport, Chicago, IL",
-      "facts": [
-        "1,530 sq ft",
-        "3 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 499000,
-      "mat": "sidingBlue",
-      "door": "#B03A2E",
-      "blurb": "freshly painted interiors",
-      "tr": "New paint means you get to put the first thumbprint on the light switch.",
-      "src": "Century 21 Realty Associates",
-      "url": "https://www.realtor.com/realestateandhomes-detail/423-W-29th-St_Chicago_IL_60616_M87585-76407",
-      "copyStyle": "bespoke-v1"
-    }
-  ]
+ "country": "usc-chicago",
+ "day": 36,
+ "date": "2026-12-21",
+ "v": 3,
+ "editorialRelease": "reviewed-us-city-v1",
+ "houses": [
+  {
+   "id": "chi-cp-1xej0p",
+   "img": "img/usc-chicago/2026-12-21-chi-cp-1xej0p-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-21-chi-cp-1xej0p-1.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1xej0p-2.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1xej0p-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "Junior one-bedroom condo",
+   "area": "River North, Chicago, IL",
+   "neighborhood": "River North",
+   "ask": 235000,
+   "facts": [
+    "765 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/10-E-Ontario-St-Unit-3006-Chicago-IL-60611/1XEJ0P_pid/",
+   "src": "Compass",
+   "blurb": "a huge west-facing balcony",
+   "tr": "The balcony faces west. Your after-work drink comes with a sunset and no bar tab.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1wtejx",
+   "img": "img/usc-chicago/2026-12-21-chi-cp-1wtejx-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-21-chi-cp-1wtejx-1.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1wtejx-2.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1wtejx-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed condo",
+   "area": "Printer's Row, Chicago, IL",
+   "neighborhood": "Printer's Row",
+   "ask": 365000,
+   "facts": [
+    "1,433 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/640-S-Federal-St-Unit-801-Chicago-IL-60605/1WTEJX_pid/",
+   "src": "Compass",
+   "blurb": "a conveniently located laundry room",
+   "tr": "The laundry room’s down the hall. You can call it a walk if the basket’s heavy enough.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1vqjbq",
+   "img": "img/usc-chicago/2026-12-21-chi-cp-1vqjbq-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-21-chi-cp-1vqjbq-1.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1vqjbq-2.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1vqjbq-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed condo",
+   "area": "Old Town, Chicago, IL",
+   "neighborhood": "Old Town",
+   "ask": 400000,
+   "facts": [
+    "2 bed",
+    "1.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/230-W-Division-St-Unit-1107-Chicago-IL-60610/1VQJBQ_pid/",
+   "src": "Compass",
+   "blurb": "Heated garage parking",
+   "tr": "The parking spot is heated. Your car gets a better winter welcome than your front porch does.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1wi058",
+   "img": "img/usc-chicago/2026-12-21-chi-cp-1wi058-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-21-chi-cp-1wi058-1.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1wi058-2.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1wi058-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed corner condo",
+   "area": "West Loop, Chicago, IL",
+   "neighborhood": "West Loop",
+   "ask": 750000,
+   "facts": [
+    "1,500 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/910-W-Madison-St-Unit-508-Chicago-IL-60607/1WI058_pid/",
+   "src": "Compass",
+   "blurb": "800+ square-foot private wraparound terrace",
+   "tr": "Eight hundred square feet outside. Go looking for your guests and you might have to make two laps.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1wlmed",
+   "img": "img/usc-chicago/2026-12-21-chi-cp-1wlmed-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-21-chi-cp-1wlmed-1.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1wlmed-2.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1wlmed-3.jpg"
+   ],
+   "propertyType": "multi-family",
+   "title": "Three-flat with coach-house roof deck",
+   "area": "Bronzeville, Chicago, IL",
+   "neighborhood": "Bronzeville",
+   "ask": 1499000,
+   "facts": [
+    "9 bed",
+    "6 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/3723-S-Lake-Park-Ave-Chicago-IL-60653/1WLMED_pid/",
+   "src": "Compass",
+   "blurb": "finished rooftop on the coach home",
+   "tr": "The coach house has a finished roof. Even the building out back gets an upstairs.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-1w9usq",
+   "img": "img/usc-chicago/2026-12-21-chi-cp-1w9usq-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-21-chi-cp-1w9usq-1.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1w9usq-2.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-1w9usq-3.jpg"
+   ],
+   "propertyType": "multi-family",
+   "title": "Six apartments across two buildings",
+   "area": "East Humboldt Park, Chicago, IL",
+   "neighborhood": "East Humboldt Park",
+   "ask": 1850000,
+   "facts": [
+    "9 bed",
+    "9 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/1425-N-Campbell-Ave-Chicago-IL-60622/1W9USQ_pid/",
+   "src": "Compass",
+   "blurb": "a red brick walkup and separate coach house",
+   "tr": "A walkup and a separate coach house. If you ask for directions to unit three, prepare for a follow-up question.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "chi-cp-2lebqv",
+   "img": "img/usc-chicago/2026-12-21-chi-cp-2lebqv-1.jpg",
+   "imgs": [
+    "img/usc-chicago/2026-12-21-chi-cp-2lebqv-1.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-2lebqv-2.jpg",
+    "img/usc-chicago/2026-12-21-chi-cp-2lebqv-3.jpg"
+   ],
+   "propertyType": "co-op",
+   "title": "Full-floor Art Deco co-op",
+   "area": "Gold Coast, Chicago, IL",
+   "neighborhood": "Gold Coast",
+   "ask": 1890000,
+   "facts": [
+    "3,500 sq ft",
+    "2 bed",
+    "2.5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#294454",
+   "url": "https://www.compass.com/homedetails/1301-N-Astor-St-Unit-6-Chicago-IL-60610/2LEBQV_pid/",
+   "src": "Compass",
+   "blurb": "A large library with beautiful built-ins",
+   "tr": "A whole library with built-in shelves. The pile next to your bed is finally getting a promotion.",
+   "copyStyle": "bespoke-v1"
+  }
+ ]
 }
