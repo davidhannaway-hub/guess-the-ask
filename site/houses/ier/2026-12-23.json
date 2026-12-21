@@ -1,174 +1,190 @@
 {
- "country": "ier",
- "date": "2026-12-23",
- "day": 39,
- "v": 3,
- "houses": [
-  {
-   "id": "6745074",
-   "img": "img/ier/2026-12-23-6745074.jpg",
-   "imgs": [
-    "img/ier/2026-12-23-6745074.jpg",
-    "img/ier/2026-12-23-6745074-2.jpg",
-    "img/ier/2026-12-23-6745074-3.jpg"
-   ],
-   "title": "4 bed house",
-   "area": "Navan, Co. Meath",
-   "facts": [
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "C1",
-   "el": "BER",
-   "ask": 2400,
-   "mat": "pebble",
-   "door": "#5B3A2E",
-   "blurb": "Conveniently located close to Navan town centre, local schools, shops, public transport and excellent commuter routes.",
-   "tr": "",
-   "src": "Smith Harrington Auctioneers",
-   "url": "https://www.daft.ie/for-rent/canterbrook-navan-co-meath/6745074"
-  },
-  {
-   "id": "6744281",
-   "img": "img/ier/2026-12-23-6744281.jpg",
-   "imgs": [
-    "img/ier/2026-12-23-6744281.jpg",
-    "img/ier/2026-12-23-6744281-2.jpg",
-    "img/ier/2026-12-23-6744281-3.jpg"
-   ],
-   "title": "4 bed house",
-   "area": "Leopardstown, Dublin 18",
-   "facts": [
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "A2",
-   "el": "BER",
-   "ask": 4500,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "Accommodation consists of a spacious living room to the front of the house and a full width open plan kitchen/diner top the rear with access to…",
-   "tr": "",
-   "src": "Mark Kelly & Associates",
-   "url": "https://www.daft.ie/for-rent/16-clay-farm-park-leopardstown-dublin-18/6744281"
-  },
-  {
-   "id": "6743332",
-   "img": "img/ier/2026-12-23-6743332.jpg",
-   "imgs": [
-    "img/ier/2026-12-23-6743332.jpg",
-    "img/ier/2026-12-23-6743332-2.jpg",
-    "img/ier/2026-12-23-6743332-3.jpg"
-   ],
-   "title": "4 bed house",
-   "area": "Portlaw, Co. Waterford",
-   "facts": [
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "C3",
-   "el": "BER",
-   "ask": 1600,
-   "mat": "cream",
-   "door": "#D4A017",
-   "blurb": "Spacious detached house situated in a peaceful rural setting in Kilmovee, Portlaw.",
-   "tr": "",
-   "src": "Cunningham Auctioneers",
-   "url": "https://www.daft.ie/for-rent/kilmovee-portlaw-portlaw-co-waterford/6743332"
-  },
-  {
-   "id": "6745163",
-   "img": "img/ier/2026-12-23-6745163.jpg",
-   "imgs": [
-    "img/ier/2026-12-23-6745163.jpg",
-    "img/ier/2026-12-23-6745163-2.jpg",
-    "img/ier/2026-12-23-6745163-3.jpg"
-   ],
-   "title": "1 bed apartment",
-   "area": "Galway City Centre, Co. Galway",
-   "facts": [
-    "1 bed",
-    "1 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 2500,
-   "mat": "red",
-   "door": "#B03A2E",
-   "blurb": "This beautifully designed 2nd floor apartment comprises of a spacious living/dining area, a spacious bedroom with ample storage and a main bathroom.",
-   "tr": "",
-   "src": "Ocean Property Management",
-   "url": "https://www.daft.ie/for-rent/luxury-one-bedroom-apartment-semple-mill-parkavara-galway-city-centre-co-galway/6745163"
-  },
-  {
-   "id": "6746736",
-   "img": "img/ier/2026-12-23-6746736.jpg",
-   "imgs": [
-    "img/ier/2026-12-23-6746736.jpg",
-    "img/ier/2026-12-23-6746736-2.jpg"
-   ],
-   "title": "Studio apartment",
-   "area": "Dillons Cross, Co. Cork",
-   "facts": [
-    "1 bed"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 1733,
-   "mat": "mixed",
-   "door": "#4A2C5A",
-   "blurb": "However, it still provides reliable information by indicating the correct area.",
-   "tr": "",
-   "src": "Hosting Power / hostingpower.ie",
-   "url": "https://www.daft.ie/for-rent/old-youghal-road-dillons-cross-co-cork/6746736"
-  },
-  {
-   "id": "6739360",
-   "img": "img/ier/2026-12-23-6739360.jpg",
-   "imgs": [
-    "img/ier/2026-12-23-6739360.jpg",
-    "img/ier/2026-12-23-6739360-2.jpg",
-    "img/ier/2026-12-23-6739360-3.jpg"
-   ],
-   "title": "3 bed house",
-   "area": "Sligo, Co. Sligo",
-   "facts": [
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 1500,
-   "mat": "white",
-   "door": "#B03A2E",
-   "blurb": "Ideal location close to town centre.",
-   "tr": "",
-   "src": "Oates Breheny Group",
-   "url": "https://www.daft.ie/for-rent/caltragh-heights-sligo-sligo-co-sligo/6739360"
-  },
-  {
-   "id": "6746158",
-   "img": "img/ier/2026-12-23-6746158.jpg",
-   "imgs": [
-    "img/ier/2026-12-23-6746158.jpg",
-    "img/ier/2026-12-23-6746158-2.jpg",
-    "img/ier/2026-12-23-6746158-3.jpg"
-   ],
-   "title": "5 bed house",
-   "area": "Sandyford, Dublin 18",
-   "facts": [
-    "5 bed",
-    "2 bath"
-   ],
-   "ber": "B3",
-   "el": "BER",
-   "ask": 4250,
-   "mat": "pebble",
-   "door": "#D4A017",
-   "blurb": "Dundrum Town Centre, Carrickmines Retail Park and Leopardstown Shopping Centre provide an excellent choice of shopping and leisure facilities.",
-   "tr": "",
-   "src": "Eoin O'Neill Property Advisers",
-   "url": "https://www.daft.ie/for-rent/coolkill-dublin-18-sandyford-dublin-18/6746158"
-  }
- ]
+  "country": "ier",
+  "date": "2026-12-23",
+  "day": 39,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-da42660255b6bd75",
+      "img": "img/ier/2026-12-23-direct-da42660255b6bd75-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-23-direct-da42660255b6bd75-gallery-1.jpg",
+        "img/ier/2026-12-23-direct-da42660255b6bd75-gallery-2.jpg",
+        "img/ier/2026-12-23-direct-da42660255b6bd75-gallery-3.jpg"
+      ],
+      "title": "2-bed semi-detached house",
+      "area": "Castlefin, Co. Donegal",
+      "facts": [
+        "2 beds",
+        "1 bath",
+        "Enclosed rear yard"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 970,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "Enclosed yard to rear.",
+      "tr": "An enclosed yard: the bins get their own room, and you don’t have to call it an open-plan feature.",
+      "src": "Charlene Patton Auctioneers",
+      "url": "https://cpauctioneers.com/property/millburn-castlefin-co-donegal-f93-w1hp/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-6823c831f794edd5",
+      "img": "img/ier/2026-12-23-direct-6823c831f794edd5-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-23-direct-6823c831f794edd5-gallery-1.jpg",
+        "img/ier/2026-12-23-direct-6823c831f794edd5-gallery-2.jpg",
+        "img/ier/2026-12-23-direct-6823c831f794edd5-gallery-3.jpg"
+      ],
+      "title": "3-bed end-of-terrace house",
+      "area": "Martello Village, Drogheda",
+      "facts": [
+        "3 beds",
+        "3 baths",
+        "100 m²"
+      ],
+      "ber": "B2",
+      "el": "BER",
+      "ask": 2300,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "directly overlooking a small green",
+      "tr": "A green out front that you can enjoy without ever being asked to mow it.",
+      "src": "Drogheda Property Shop",
+      "url": "https://droghedapropertyshop.com/property/11-the-avenue-martello-village-drogheda-co-louth-a92-y3xy/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-f044e6bceac864a1",
+      "img": "img/ier/2026-12-23-direct-f044e6bceac864a1-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-23-direct-f044e6bceac864a1-gallery-1.jpg",
+        "img/ier/2026-12-23-direct-f044e6bceac864a1-gallery-2.jpg",
+        "img/ier/2026-12-23-direct-f044e6bceac864a1-gallery-3.jpg"
+      ],
+      "title": "2-bed furnished house",
+      "area": "Booterstown, Co. Dublin",
+      "facts": [
+        "2 double bedrooms",
+        "70 m²",
+        "Off-street parking"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2600,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "Large rear garden with sunny aspect.",
+      "tr": "A sunny rear garden. Your laundry can finally dry somewhere that isn’t the back of a chair.",
+      "src": "Owen Reilly",
+      "url": "https://www.owenreilly.ie/property/17-rosemount-court-booterstown-county-dublin/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-9ab4f2981df10336",
+      "img": "img/ier/2026-12-23-direct-9ab4f2981df10336-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-23-direct-9ab4f2981df10336-gallery-1.jpg",
+        "img/ier/2026-12-23-direct-9ab4f2981df10336-gallery-2.jpg",
+        "img/ier/2026-12-23-direct-9ab4f2981df10336-gallery-3.jpg"
+      ],
+      "title": "8-bed detached house",
+      "area": "Gudderstown, Co. Louth",
+      "facts": [
+        "8 beds",
+        "2 receptions",
+        "Long-term let"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 4500,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "also a working stove",
+      "tr": "An open fire and a working stove. You can have a favourite and still keep the peace.",
+      "src": "Drogheda Property Shop",
+      "url": "https://droghedapropertyshop.com/property/8-bedroom-residence-gudderstown-ardee-co-louth-a92yr15/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-2733b2d71378870f",
+      "img": "img/ier/2026-12-23-direct-2733b2d71378870f-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-23-direct-2733b2d71378870f-gallery-1.jpg",
+        "img/ier/2026-12-23-direct-2733b2d71378870f-gallery-2.jpg",
+        "img/ier/2026-12-23-direct-2733b2d71378870f-gallery-3.jpg"
+      ],
+      "title": "3-bed detached house",
+      "area": "Coole, Co. Meath",
+      "facts": [
+        "3 beds",
+        "2 baths",
+        "Furnished or unfurnished"
+      ],
+      "ber": "D2",
+      "el": "BER",
+      "ask": 2100,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "This property can come furnished or unfurnished.",
+      "tr": "You can bring your own sofa, or skip the bit where it gets stuck halfway through the door.",
+      "src": "Daly Auctioneers",
+      "url": "https://dalyauctioneers.ie/property/coole-garadice-kilcock-co-meath/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-6bd71941823ea59f",
+      "img": "img/ier/2026-12-23-direct-6bd71941823ea59f-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-23-direct-6bd71941823ea59f-gallery-1.jpg",
+        "img/ier/2026-12-23-direct-6bd71941823ea59f-gallery-2.jpg",
+        "img/ier/2026-12-23-direct-6bd71941823ea59f-gallery-3.jpg"
+      ],
+      "title": "2-bed ground-floor flat",
+      "area": "Portmarnock, Co. Dublin",
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "Private sheltered terrace"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2350,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "private sheltered terrace",
+      "tr": "A terrace with shelter. The first cup of tea outdoors doesn’t have to wait for summer.",
+      "src": "Drogheda Property Shop",
+      "url": "https://droghedapropertyshop.com/property/88-the-kilns-station-road-portmarnock-co-dublin-d13-xa89/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-a1e1c7dad88f19d0",
+      "img": "img/ier/2026-12-23-direct-a1e1c7dad88f19d0-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-23-direct-a1e1c7dad88f19d0-gallery-1.jpg",
+        "img/ier/2026-12-23-direct-a1e1c7dad88f19d0-gallery-2.jpg",
+        "img/ier/2026-12-23-direct-a1e1c7dad88f19d0-gallery-3.jpg"
+      ],
+      "title": "2-bed terraced house",
+      "area": "Bredin Street, Drogheda",
+      "facts": [
+        "2 beds",
+        "1 bath",
+        "Furnished"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 1800,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "The rear garden is private and sheltered and easy to maintain",
+      "tr": "A sheltered garden that doesn’t want a full-time gardener. It barely wants a part-time one.",
+      "src": "Drogheda Property Shop",
+      "url": "https://droghedapropertyshop.com/property/35-bredin-street-drogheda-co-louth-a92-ayx8/",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
