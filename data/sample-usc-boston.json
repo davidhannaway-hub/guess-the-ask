@@ -1,50 +1,711 @@
 [
  {
-  "property_id": "3358495285",
-  "listing_id": "3004512680",
+  "property_id": "4742125497",
+  "listing_id": "3004451662",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/129-Sycamore-St_Boston_MA_02131_M33584-95285",
-  "list_price": 450000,
-  "price_per_sqft": 243,
-  "days_on_market": 7,
-  "list_date": "2026-12-14T18:08:47.000000Z",
-  "photo_count": 1,
-  "address_line": "129 Sycamore St",
+  "href": "https://www.realtor.com/realestateandhomes-detail/39-G-St_South-Boston_MA_02127_M47421-25497",
+  "list_price": 1635000,
+  "price_per_sqft": 799,
+  "days_on_market": 10,
+  "list_date": "2026-12-11T14:33:11.000000Z",
+  "photo_count": 39,
+  "address_line": "39 G St",
   "city": "Boston",
   "address_city": "Boston",
   "address_state": "Massachusetts",
   "address_state_code": "MA",
-  "address_postal_code": "02131",
+  "address_postal_code": "02127",
   "address_country": "USA",
-  "address_lat": 42.285262,
-  "address_lon": -71.123936,
+  "address_lat": 42.334703,
+  "address_lon": -71.044445,
   "county_name": "Suffolk",
   "county_fips": "25025",
-  "neighborhoods": "Roslindale, Lower Washington - Mount Hope",
-  "beds": 4,
-  "baths": 1,
-  "baths_full": 1,
-  "baths_consolidated": "1",
-  "sqft": 1853,
-  "lot_sqft": 2621,
-  "year_built": 1905,
+  "neighborhoods": "South Boston, Telegraph Hill, Dorchester Heights",
+  "beds": 3,
+  "baths": 4,
+  "baths_full": 3,
+  "baths_half": 1,
+  "baths_consolidated": "3.5",
+  "sqft": 2046,
+  "lot_sqft": 950,
+  "stories": 2,
+  "year_built": 1890,
   "property_type": "single_family",
-  "description_text": "Description: SHOWING DATE ON 12/17, 1:00 PM - 2:00 PM. PLEASE REFER TO SHOWING INSTRUCTIONS AND OPEN HOUSE DETAILS. Four Bedrooms of Opportunity in Boston! This single-family home offers 4 bedrooms and 1 bath across approximately 1,853 sq ft of living space, a roomy layout that gives an investor plenty to work with. Whether you're planning a flip, a rental hold, or a value-add renovation, the right updates can turn this one into a standout.Set in a convenient Boston location, 129 Sycamore St keeps you close to downtown Boston, Milton, Quincy, and the surrounding neighborhoods. Renovate, reposition, and unlock the value in this single-family home, whether you're an investor chasing your next profitable project or a homeowner ready to build equity with smart updates.",
+  "description_text": "Elevated Comfort! Find yourself at Home in this gorgeous Single Family at the top of the hill with 4 floors of living, deck, backyard and City Views! Complete renovation inside and out with luxurious touches. Warm wood paneled entryway welcomes you in to relax or entertain on open 1st floor with illuminated built-in shelving, electric fireplace with stunning single slab stone backdrop and real red oak hardwood floors throughout. Flowing into the sophisticated kitchen with sleek custom Lucas cabinetry, single slab waterfall island in Calcutta Malang quartz, top-of-the-line Bosch appliance package including gas cooktop with hood vented to exterior, paneled French-door refrigerator, dual wall oven/microwave and deep sink in island. A joy to cook in! Composite deck off kitchen and stylish guest 1/2 bath. 2nd floor features 2 generous bedrooms, laundry, and quartz & tile bath plus City Views start here! Top floor primary bedroom is flooded with sunlight and sweeping views of Boston skyline! Illuminated custom walk-in closet and bath with double sinks and massive quartz shower with double showerheads.Top notch fixtures and finishes throughout: Hansgrohe/Delta faucets, Calcutta Malang quartz counters, custom built-ins and more! Lower level flexes as a 4th bedroom, family room or office with separate back entrance, full quartz bath and walk-in closet. 2 Hydro-Air heating/Central A/C systems, on demand Navien combi boiler, exterior all new 30 yr architectural shingle roof and new Hardie Plank siding. Long-term rental parking quite easily available in neighborhood. Just 2 blocks to restaurants, shopping, bus and all the city has to offer! Move-in and Enjoy CIty Living! Open House Sat 12/19/26 1pm-2:30pm - Come Offer!",
   "tags": [
+   "central_air",
+   "city_view",
+   "community_boat_facilities",
+   "community_outdoor_space",
+   "community_park",
+   "dishwasher",
+   "fireplace",
+   "forced_air",
+   "hardwood_floors",
+   "ocean_view",
+   "recreation_facilities",
+   "view",
+   "washer_dryer",
+   "water_view",
+   "basement",
+   "two_or_more_stories",
+   "waterfront",
    "rental_property",
-   "open_house"
+   "open_house",
+   "views",
+   "walk_in_closet",
+   "office",
+   "family_room",
+   "shopping"
   ],
   "details": [
    {
+    "category": "Appliances",
+    "text": [
+     "Gas Water Heater",
+     "Tankless Water Heater",
+     "Oven",
+     "Dishwasher",
+     "Disposal",
+     "Microwave",
+     "Range",
+     "ENERGY STAR Qualified Refrigerator",
+     "ENERGY STAR Qualified Dryer",
+     "ENERGY STAR Qualified Washer",
+     "Range Hood",
+     "Laundry Features: Second Floor, Electric Dryer Hookup, Washer Hookup"
+    ]
+   },
+   {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 4"
+     "Bedrooms: 3",
+     "Primary Bedroom Level: Third",
+     "Bedroom 2 Level: Second",
+     "Bedroom 3 Level: Second"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Bathroom - Half",
+     "Bathroom",
+     "Finish - Sheetrock",
+     "Internet Available - Unknown",
+     "Door Features: Insulated Doors",
+     "Flooring: Tile, Hardwood",
+     "Window Features: Insulated Windows"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
-     "Total Rooms: 8"
+     "Total Rooms: 6",
+     "Basement Features: Full, Finished, Walk-Out Access, Interior Entry, Concrete",
+     "Family Room Level: Basement",
+     "Living Room Level: First"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 3.5",
+     "Full Bathrooms: 3",
+     "1/2 Bathrooms: 1",
+     "Bathroom 1 Level: Basement",
+     "Bathroom 2 Level: Second",
+     "Bathroom 3 Level: Third",
+     "Primary Bathroom Features: Yes"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Cooling Features: Central Air, Dual",
+     "Heating Features: Forced Air, Natural Gas, Hydro Air",
+     "Heating: Yes",
+     "Number of Fireplaces: 1"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Room Level: First",
+     "Kitchen Level: First"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Deck - Composite",
+     "Fenced Yard",
+     "Fencing: Fenced",
+     "Patio And Porch Features: Deck - Composite",
+     "Road Frontage Type: Public",
+     "Road Responsibility: Public Maintained Road",
+     "Road Surface Type: Paved",
+     "Deck: Yes"
+    ]
+   },
+   {
+    "category": "Waterfront and Water Access",
+    "text": [
+     "Beach Access",
+     "Bay",
+     "0 to 1/10 Mile To Beach",
+     "Beach Ownership(Public)"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Description: Zero Lot Line, Cleared, Level",
+     "Lot Size Acres: 0.021809",
+     "Lot Size Square Feet: 950"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Open Parking: Yes",
+     "Parking Features: On Street"
+    ]
+   },
+   {
+    "category": "Home Features",
+    "text": [
+     "View: City View(s)"
+    ]
+   },
+   {
+    "category": "Homeowners Association",
+    "text": [
+     "Association: No",
+     "Calculated Total Monthly Association Fees: 0"
+    ]
+   },
+   {
+    "category": "School Information",
+    "text": [
+     "Elementary School: Bps",
+     "High School: Bps",
+     "Middle School: Bps"
+    ]
+   },
+   {
+    "category": "Amenities and Community Features",
+    "text": [
+     "Community Features: Public Transportation, Shopping, Park, Walk/Jog Trails, Highway Access, Marina, Public School, T-Station, University, Sidewalks"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Annual Tax Amount: 9080",
+     "City Region: South Boston",
+     "Source Listing Status: Active",
+     "County: Suffolk",
+     "Directions: G Street between East Broadway and East 4th Street - Superb Location! A few blocks to everything!",
+     "Tax Year: 2027",
+     "Source Property Type: Residential",
+     "Exclusions: Furniture Available For Purchase With Property.",
+     "Home Warranty: No",
+     "Area: South Boston",
+     "Source Neighborhood: South Boston",
+     "Parcel Number: W:06 P:02002 S:000,1412151",
+     "Postal Code Plus 4: 4413",
+     "Zoning: R1",
+     "Property Subtype: Single Family Residence"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Electric: 200+ Amp Service",
+     "Sewer: Public Sewer",
+     "for Gas Range",
+     "for Electric Oven",
+     "for Electric Dryer",
+     "Washer Hookup",
+     "Water Source: Public"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 2046",
+     "Year Built: 1890",
+     "Above Grade Finished Area: 1480",
+     "BelowGradeFinishedArea: 566",
+     "Building Area Total: 2046",
+     "Building Area Units: Square Feet",
+     "Construction Materials: Frame",
+     "Foundation Details: Stone, Granite",
+     "Levels: Multi/Split",
+     "Property Age: 136",
+     "Property Attached: Yes",
+     "Roof: Shingle",
+     "Levels or Stories: Multi/Split",
+     "Year Built Details: Actual,Renovated Since",
+     "Year Built Source: Public Records"
+    ]
+   }
+  ],
+  "source_name": "MLSPIN",
+  "source_type": "mls",
+  "source_listing_id": "73609199",
+  "primary_agent_name": "Kathleen Alexander",
+  "primary_agent_email": "info@creativebostonliving.com",
+  "primary_agent_phone": "6177941253",
+  "primary_office_name": "Keller Williams Boston-Metro",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Kathleen Alexander",
+    "email": "info@creativebostonliving.com",
+    "fulfillment_id": "1905142",
+    "office": {
+     "name": "Keller Williams Boston-Metro"
+    },
+    "phones": [
+     {
+      "number": "6177941253",
+      "type": "Mobile"
+     }
+    ]
+   }
+  ],
+  "hoa_fee": 0,
+  "mortgage_monthly_payment": 10059,
+  "assigned_schools": [
+   {
+    "name": "Excel High School",
+    "distance_in_miles": 0.1,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 2
+   },
+   {
+    "name": "Boston Green Academy Horace Mann Charter School",
+    "distance_in_miles": 0.1,
+    "education_levels": [
+     "middle",
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 2
+   },
+   {
+    "name": "Gate of Heaven Elementary School",
+    "distance_in_miles": 0.2,
+    "education_levels": [
+     "elementary",
+     "middle"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Joseph P. Tynan Elementary School",
+    "distance_in_miles": 0.3,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "rating": 5
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-12-11",
+    "event_name": "Listed",
+    "price": 1635000,
+    "source_name": "LINKBoston"
+   },
+   {
+    "date": "2026-12-11",
+    "event_name": "Listed",
+    "price": 1635000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-18",
+    "event_name": "Listing removed",
+    "price": 1639000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-16",
+    "event_name": "Listed for rent",
+    "price": 9000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-15",
+    "event_name": "Listing removed",
+    "price": 1599000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-14",
+    "event_name": "Listed",
+    "price": 1599000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-14",
+    "event_name": "Listing removed",
+    "price": 1639000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-12",
+    "event_name": "Listing removed",
+    "price": 8000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-10",
+    "event_name": "Listed for rent",
+    "price": 8000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-07",
+    "event_name": "Listing removed",
+    "price": 1699000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-06",
+    "event_name": "Listing removed",
+    "price": 8000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-04",
+    "event_name": "Relisted",
+    "price": 1639000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-02",
+    "event_name": "Listed for rent",
+    "price": 8000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-01",
+    "event_name": "Listing removed",
+    "price": 1639000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-11-01",
+    "event_name": "Listing removed",
+    "price": 8000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-31",
+    "event_name": "Price Changed",
+    "price": 1639000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-22",
+    "event_name": "Price Changed",
+    "price": 1699000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-21",
+    "event_name": "Price Changed for rent",
+    "price": 8000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-18",
+    "event_name": "Price Changed for rent",
+    "price": 6000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-15",
+    "event_name": "Price Changed",
+    "price": 1649000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-13",
+    "event_name": "Listed for rent",
+    "price": 8000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-02",
+    "event_name": "Listing removed",
+    "price": 1699000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-02",
+    "event_name": "Listed",
+    "price": 1699000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-10-01",
+    "event_name": "Listing removed",
+    "price": 0,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-09-29",
+    "event_name": "Listing removed",
+    "price": 10000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-09-28",
+    "event_name": "Listing removed",
+    "price": 0,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-09-28",
+    "event_name": "Price Changed",
+    "price": 1699000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-09-01",
+    "event_name": "Listed for rent",
+    "price": 10000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-07-22",
+    "event_name": "Price Changed",
+    "price": 1749000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-07-01",
+    "event_name": "Listed",
+    "price": 1799000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2025-09-03",
+    "event_name": "Sold",
+    "price": 749000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2025-07-07",
+    "event_name": "Listed",
+    "price": 749900,
+    "source_name": "MLSPIN"
+   }
+  ],
+  "local_flood_score": 1,
+  "local_flood_severity": "minimal",
+  "local_fire_score": 1,
+  "local_fire_severity": "Minimal",
+  "local_heat_score": 6,
+  "local_heat_severity": "Major",
+  "local_wind_score": 6,
+  "local_wind_severity": "Major",
+  "local_air_score": 3,
+  "local_air_severity": "Moderate",
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 1623000,
+    "estimate_high": 1931400,
+    "estimate_low": 1314600,
+    "date": "2026-12-09"
+   },
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 1606300,
+    "estimate_high": 1730000,
+    "estimate_low": 1482700,
+    "date": "2026-12-07"
+   },
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 1631778,
+    "estimate_high": 1713366,
+    "estimate_low": 1550189,
+    "date": "2026-12-16"
+   }
+  ],
+  "photo_urls": [
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m3833874918s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m1659375660s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m2608786293s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m370005504s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m598497143s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m4011588622s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m1227084639s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m2784481551s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m20016647s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m928913590s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m4202199178s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m3899160226s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m3432062799s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m1236682401s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m369715017s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m1563309884s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m1389506165s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m2887664247s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m3375171933s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m2487994015s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m1048039143s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m4030293767s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m906224156s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m2464639745s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m1351826832s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m4181276302s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m2867203483s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m3311050655s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m2100775961s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m928113951s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m1216959975s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m877124502s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m2869444961s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m4106152105s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m3001324494s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m3396704994s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m861183549s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m3771469728s.jpg",
+   "https://ap.rdcpix.com/243182931643bbc7a34148c9ba8ae131l-m780852797s.jpg"
+  ],
+  "scraped_at": "2026-12-22T08:04:19Z",
+  "_search": "South Boston, Boston, MA"
+ },
+ {
+  "property_id": "4870171275",
+  "listing_id": "3004088980",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/884-E-2nd-St_South-Boston_MA_02127_M48701-71275",
+  "list_price": 699999,
+  "price_per_sqft": 512,
+  "days_on_market": 19,
+  "list_date": "2026-12-02T20:30:14.000000Z",
+  "photo_count": 26,
+  "address_line": "884 E 2nd St",
+  "city": "Boston",
+  "address_city": "Boston",
+  "address_state": "Massachusetts",
+  "address_state_code": "MA",
+  "address_postal_code": "02127",
+  "address_country": "USA",
+  "address_lat": 42.337617,
+  "address_lon": -71.027842,
+  "county_name": "Suffolk",
+  "county_fips": "25025",
+  "neighborhoods": "South Boston, City Point",
+  "beds": 3,
+  "baths": 1,
+  "baths_full": 1,
+  "baths_consolidated": "1",
+  "sqft": 1368,
+  "lot_sqft": 1214,
+  "year_built": 1890,
+  "property_type": "single_family",
+  "description_text": "OFFER DEADLINE: Offer received. Highest and best offers due Wednesday, December 16, at 3:00 PM. Please include a current mortgage preapproval or proof of funds with all offers. Vacant and easy to show. Showings by appointment. A compelling buy-and-hold opportunity in the sought-after area between L Street and the beach. This three-bedroom, one-bath home offers additional living space in the basement, a brand-new deck and roof, updated mechanicals, and a foundation that has been completely sealed. The location and flexible space offer strong long-term appeal. Maybe the best Christmas present you give yourself this year. Photos are virtual renovation concepts showing the planned fresh paint throughout and refinished floors; actual condition may vary.",
+  "tags": [
+   "city_view",
+   "community_boat_facilities",
+   "community_golf",
+   "community_outdoor_space",
+   "community_park",
+   "community_tennis_court",
+   "dishwasher",
+   "energy_efficient",
+   "hardwood_floors",
+   "recreation_facilities",
+   "view",
+   "washer_dryer",
+   "community_swimming_pool",
+   "basement",
+   "rental_property",
+   "beach"
+  ],
+  "details": [
+   {
+    "category": "Appliances",
+    "text": [
+     "Gas Water Heater",
+     "Range",
+     "Dishwasher",
+     "Disposal",
+     "Microwave",
+     "Refrigerator",
+     "Freezer",
+     "Dryer",
+     "Laundry Features: Gas Dryer Hookup, Washer Hookup"
+    ]
+   },
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 3"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 6",
+     "Basement Features: Partially Finished"
     ]
    },
    {
@@ -57,339 +718,60 @@
    {
     "category": "Heating and Cooling",
     "text": [
+     "Cooling Features: Window Unit(s), Wall Unit(s)",
      "Heating Features: Baseboard",
      "Heating: Yes"
     ]
    },
    {
-    "category": "Land Info",
-    "text": [
-     "Lot Description: Level",
-     "Lot Size Acres: 0.0601699",
-     "Lot Size Square Feet: 2621"
-    ]
-   },
-   {
-    "category": "Homeowners Association",
-    "text": [
-     "Association: No",
-     "Calculated Total Monthly Association Fees: 0"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Annual Tax Amount: 7346",
-     "Source Listing Status: Active",
-     "County: Suffolk",
-     "Directions: Please use GPS",
-     "Tax Year: 2026",
-     "Source Property Type: Residential",
-     "Home Warranty: No",
-     "Parcel Number: W:19 P:03586 S:000,1392210",
-     "Postal Code Plus 4: 2605",
-     "Zoning: R1",
-     "Property Subtype: Single Family Residence"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 1853",
-     "Year Built: 1905",
-     "Above Grade Finished Area: 1853",
-     "Building Area Total: 1853",
-     "Building Area Units: Square Feet",
-     "Foundation Details: Concrete Perimeter",
-     "Property Age: 121",
-     "Year Built Details: Actual",
-     "Year Built Source: Public Records",
-     "Architectural Style: Colonial"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Sewer: Public Sewer",
-     "Water Source: Public"
-    ]
-   }
-  ],
-  "source_name": "MLSPIN",
-  "source_type": "mls",
-  "source_listing_id": "73609670",
-  "primary_agent_name": "Kyle Seyboth",
-  "primary_agent_email": "kyle@seybothteam.com",
-  "primary_agent_phone": "5087263492",
-  "primary_office_name": "Century 21 Limitless",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Kyle Seyboth",
-    "email": "kyle@seybothteam.com",
-    "fulfillment_id": "1360809",
-    "office": {
-     "name": "Century 21 Limitless"
-    },
-    "phones": [
-     {
-      "number": "5087263492",
-      "type": "Mobile"
-     }
-    ]
-   }
-  ],
-  "hoa_fee": 0,
-  "mortgage_monthly_payment": 3172,
-  "assigned_schools": [
-   {
-    "name": "Sarah Roberts Elementary School",
-    "distance_in_miles": 0.1,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6"
-    ],
-    "rating": null
-   },
-   {
-    "name": "Children's Learning Center",
-    "distance_in_miles": 0.2,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4"
-    ],
-    "rating": null
-   },
-   {
-    "name": "Brooke Roslindale",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "elementary",
-     "middle",
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 8
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-12-14",
-    "event_name": "Listed",
-    "price": 450000,
-    "source_name": "MLSPIN"
-   }
-  ],
-  "local_flood_score": 1,
-  "local_flood_severity": "minimal",
-  "local_fire_score": 3,
-  "local_fire_severity": "Moderate",
-  "local_heat_score": 6,
-  "local_heat_severity": "Major",
-  "local_wind_score": 6,
-  "local_wind_severity": "Major",
-  "local_air_score": 3,
-  "local_air_severity": "Moderate",
-  "estimates_current": [
-   {
-    "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 775040,
-    "estimate_high": 930048,
-    "estimate_low": 620032,
-    "date": "2026-12-16"
-   },
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 673200,
-    "estimate_high": 746700,
-    "estimate_low": 599600,
-    "date": "2026-12-07"
-   },
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 797000,
-    "estimate_high": 860800,
-    "estimate_low": 733200,
-    "date": "2026-12-09"
-   }
-  ],
-  "photo_urls": [
-   "https://ap.rdcpix.com/4efaca8bb7df373335ede0647ce03dc2l-m1570218121s.jpg"
-  ],
-  "scraped_at": "2026-12-22T06:50:28Z",
-  "_search": "Roslindale, Boston, MA"
- },
- {
-  "property_id": "9669947875",
-  "listing_id": "3004483283",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/130-Kittredge-St-A_Boston_MA_02131_M96699-47875",
-  "list_price": 1299000,
-  "price_per_sqft": 525,
-  "days_on_market": 9,
-  "list_date": "2026-12-12T15:56:48.000000Z",
-  "photo_count": 7,
-  "address_line": "130 Kittredge St Unit A",
-  "address_unit": "Unit A",
-  "city": "Boston",
-  "address_city": "Boston",
-  "address_state": "Massachusetts",
-  "address_state_code": "MA",
-  "address_postal_code": "02131",
-  "address_country": "USA",
-  "address_lat": 42.280926,
-  "address_lon": -71.130348,
-  "county_name": "Suffolk",
-  "county_fips": "25025",
-  "neighborhoods": "Roslindale, Metropolitan Hill - Beech Street",
-  "beds": 4,
-  "baths": 4,
-  "baths_full": 3,
-  "baths_half": 1,
-  "baths_consolidated": "3.5",
-  "sqft": 2475,
-  "lot_sqft": 13068,
-  "garage": 2,
-  "year_built": 2027,
-  "property_type": "single_family",
-  "description_text": "A new standard for townhome living is coming to Roslindale in 2027! Just a short walk to Roslindale Village, this single family alternative offers 2,400+ sq ft and pairs designer finishes with exceptional space on every level. The first floor features an en suite bedroom, tiled mudroom, and an oversized 2-car garage. Upstairs, a sprawling open living, dining, and kitchen layout offers room for your sectional, a large dining table, and effortless entertaining. Complemented by a custom dry bar, designer powder room, and a huge pantry with arched entryway and additional cabinetry. The top floor features an en suite primary bedroom and two additional large bedrooms sharing a spacious bathroom with a double vanity. Bedroom-level laundry, abundant storage throughout, and a private fenced-in yard check the remaining boxes. Under construction with expected delivery March 2027.",
-  "tags": [
-   "central_air",
-   "central_heat",
-   "community_park",
-   "dishwasher",
-   "fireplace",
-   "forced_air",
-   "new_construction",
-   "recreation_facilities",
-   "garage_1_or_more",
-   "garage_2_or_more",
-   "two_or_more_stories",
-   "fenced_yard",
-   "big_bathroom",
-   "ensuite",
-   "mudroom"
-  ],
-  "details": [
-   {
-    "category": "Appliances",
-    "text": [
-     "Electric Water Heater",
-     "Range",
-     "Oven",
-     "Dishwasher",
-     "Disposal",
-     "Microwave",
-     "Refrigerator",
-     "Freezer",
-     "Laundry Features: Third Floor"
-    ]
-   },
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 4",
-     "Primary Bedroom Level: Third",
-     "Bedroom 2 Level: First",
-     "Bedroom 3 Level: Third",
-     "Bedroom 4 Level: Third"
-    ]
-   },
-   {
     "category": "Interior Features",
     "text": [
-     "Bathroom"
+     "Door Features: Storm Door(s)",
+     "Flooring: Wood, Tile"
     ]
    },
    {
-    "category": "Other Rooms",
+    "category": "Exterior and Lot Features",
     "text": [
-     "Total Rooms: 13",
-     "Living Room Level: Second"
+     "Porch - Enclosed",
+     "Deck - Roof",
+     "Patio - Enclosed",
+     "Fenced Yard",
+     "Fencing: Fenced",
+     "Patio And Porch Features: Porch - Enclosed, Deck - Roof, Enclosed",
+     "Road Frontage Type: Public",
+     "Patio: Yes",
+     "Porch: Yes",
+     "Deck: Yes"
     ]
    },
    {
-    "category": "Bathrooms",
+    "category": "Waterfront and Water Access",
     "text": [
-     "Total Bathrooms: 3.5",
-     "Full Bathrooms: 3",
-     "1/2 Bathrooms: 1",
-     "Bathroom 1 Level: First",
-     "Bathroom 2 Level: Second",
-     "Bathroom 3 Level: Third",
-     "Primary Bathroom Features: Yes"
+     "Walk to",
+     "0 to 1/10 Mile To Beach",
+     "Beach Ownership(Public)"
     ]
    },
    {
-    "category": "Heating and Cooling",
+    "category": "Land Info",
     "text": [
-     "Cooling Features: Central Air, Heat Pump",
-     "Heating Features: Central, Forced Air, Heat Pump",
-     "Heating: Yes",
-     "Number of Fireplaces: 1"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Level: Second",
-     "Kitchen Level: Second"
+     "Lot Size Acres: 0.0278696",
+     "Lot Size Square Feet: 1214"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
-     "Covered Spaces: 2",
-     "Garage Spaces: 2",
-     "Parking Total: 2"
+     "Open Parking: Yes",
+     "Parking Features: On Street"
     ]
    },
    {
-    "category": "Land Info",
+    "category": "Home Features",
     "text": [
-     "Lot Description: Easements",
-     "Lot Size Acres: 0.3",
-     "Lot Size Square Feet: 13068"
+     "View: City View(s)",
+     "Green Energy Efficient: Thermostat"
     ]
    },
    {
@@ -402,75 +784,106 @@
    {
     "category": "Amenities and Community Features",
     "text": [
-     "Community Features: Public Transportation, Shopping, Park, Walk/Jog Trails, Medical Facility, Bike Path, Conservation Area, Public School, T-Station, University"
+     "Community Features: Public Transportation, Shopping, Pool, Tennis Court(s), Park, Walk/Jog Trails, Golf, Medical Facility, Laundromat, Bike Path, Conservation Area, Highway Access, House of Worship, Marina, Private School, Public School, T-Station, University"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 9999",
-     "City Region: Roslindale",
-     "Source Listing Status: Active",
+     "Annual Tax Amount: 7595",
+     "City Region: South Boston's Castle Island",
+     "Source Listing Status: Contingent",
      "County: Suffolk",
-     "Directions: Kittredge and Rosecliff",
+     "Directions: Located on East 2nd between O & P Streets",
      "Tax Year: 2026",
      "Source Property Type: Residential",
      "Home Warranty: No",
-     "Area: Roslindale",
-     "Source Neighborhood: Roslindale",
-     "Parcel Number: 1390747",
-     "Zoning: RES",
+     "Area: South Boston's Castle Island",
+     "Source Neighborhood: South Boston's Castle Island",
+     "Parcel Number: W:06 P:03762 S:000,1413665",
+     "Postal Code Plus 4: 2364",
+     "Zoning: R1",
      "Property Subtype: Single Family Residence"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 2475",
-     "Year Built: 2027",
-     "Above Grade Finished Area: 2475",
-     "Building Area Total: 2475",
-     "Building Area Units: Square Feet",
-     "Foundation Details: Concrete Perimeter",
-     "New Construction: Yes",
-     "Property Attached: Yes",
-     "Year Built Details: Under Construction",
-     "Year Built Source: Public Records",
-     "Architectural Style: Colonial"
     ]
    },
    {
     "category": "Utilities",
     "text": [
+     "Electric: 200+ Amp Service",
      "Sewer: Public Sewer",
+     "for Gas Oven",
+     "for Gas Dryer",
+     "Washer Hookup",
      "Water Source: Public"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 1368",
+     "Year Built: 1890",
+     "Above Grade Finished Area: 1368",
+     "Building Area Total: 1368",
+     "Building Area Units: Square Feet",
+     "Construction Materials: Stone",
+     "Foundation Details: Concrete Perimeter",
+     "Property Age: 136",
+     "Property Attached: Yes",
+     "Roof: Rubber",
+     "Year Built Details: Renovated Since",
+     "Year Built Source: Public Records",
+     "Architectural Style: Cape"
     ]
    }
   ],
   "source_name": "MLSPIN",
   "source_type": "mls",
-  "source_listing_id": "73609433",
-  "primary_agent_name": "Zachary Feldshuh",
-  "primary_agent_email": "cn244688@mlspin.net",
-  "primary_office_name": "Choose Boston, LLC",
+  "source_listing_id": "73606730",
+  "primary_agent_name": "Michelle Talbot",
+  "primary_agent_email": "mtalbotrealestate@gmail.com",
+  "primary_agent_phone": "6175961948",
+  "primary_office_name": "Grove Property Group",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Zachary Feldshuh",
-    "email": "cn244688@mlspin.net",
-    "fulfillment_id": "100375257",
+    "name": "Michelle Talbot",
+    "email": "mtalbotrealestate@gmail.com",
+    "fulfillment_id": "1471640",
     "office": {
-     "name": "Choose Boston, LLC"
+     "name": "Grove Property Group"
     },
-    "phones": null
+    "phones": [
+     {
+      "number": "6175961948",
+      "type": "Home"
+     }
+    ]
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 8223,
+  "mortgage_monthly_payment": 4615,
   "assigned_schools": [
    {
-    "name": "Sarah Roberts Elementary School",
-    "distance_in_miles": 0.3,
+    "name": "South Boston Catholic Academy",
+    "distance_in_miles": 0.1,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Perry Elementary School",
+    "distance_in_miles": 0.4,
     "education_levels": [
      "elementary"
     ],
@@ -484,40 +897,17 @@
      "5",
      "6"
     ],
-    "rating": null
+    "rating": 7
    },
    {
-    "name": "St. Clare High School",
-    "distance_in_miles": 0.4,
+    "name": "Boston Green Academy Horace Mann Charter School",
+    "distance_in_miles": 0.9,
     "education_levels": [
-     "high"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": null
-   },
-   {
-    "name": "Brooke Roslindale",
-    "distance_in_miles": 0.4,
-    "education_levels": [
-     "elementary",
      "middle",
      "high"
     ],
     "funding_type": "public",
     "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
      "7",
      "8",
      "9",
@@ -525,44 +915,89 @@
      "11",
      "12"
     ],
-    "rating": 8
+    "rating": 2
    }
   ],
   "property_history": [
    {
-    "date": "2026-12-12",
+    "date": "2026-12-02",
     "event_name": "Listed",
-    "price": 1299000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-12-12",
-    "event_name": "Listed",
-    "price": 1299000,
+    "price": 699999,
     "source_name": "MLSPIN"
    }
   ],
   "local_flood_score": 1,
   "local_flood_severity": "minimal",
-  "local_fire_score": 3,
-  "local_fire_severity": "Moderate",
+  "local_fire_score": 1,
+  "local_fire_severity": "Minimal",
   "local_heat_score": 6,
   "local_heat_severity": "Major",
   "local_wind_score": 6,
   "local_wind_severity": "Major",
   "local_air_score": 3,
   "local_air_severity": "Moderate",
-  "photo_urls": [
-   "https://ap.rdcpix.com/1dd970ce963582ed980fd4921402e158l-m1462730015s.jpg",
-   "https://ap.rdcpix.com/1dd970ce963582ed980fd4921402e158l-m1828945792s.jpg",
-   "https://ap.rdcpix.com/1dd970ce963582ed980fd4921402e158l-m3125078938s.jpg",
-   "https://ap.rdcpix.com/1dd970ce963582ed980fd4921402e158l-m91941496s.jpg",
-   "https://ap.rdcpix.com/1dd970ce963582ed980fd4921402e158l-m280756451s.jpg",
-   "https://ap.rdcpix.com/1dd970ce963582ed980fd4921402e158l-m2398619931s.jpg",
-   "https://ap.rdcpix.com/1dd970ce963582ed980fd4921402e158l-m1837851136s.jpg"
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Collateral Analytics",
+     "type": "collateral"
+    },
+    "estimate": 862000,
+    "estimate_high": 1146500,
+    "estimate_low": 577500,
+    "date": "2026-12-09"
+   },
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 906200,
+    "estimate_high": 978600,
+    "estimate_low": 833900,
+    "date": "2026-12-07"
+   },
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 713094,
+    "estimate_high": 770141,
+    "estimate_low": 656046,
+    "date": "2026-12-16"
+   }
   ],
-  "is_new_construction": true,
-  "scraped_at": "2026-12-22T06:50:28Z",
-  "_search": "Roslindale, Boston, MA"
+  "photo_urls": [
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m3971598346s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m2567224963s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m422354003s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m161693523s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m2069565347s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m1161833160s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m1420931265s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m524622529s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m4138203368s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m4212647949s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m878974011s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m2697340131s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m1086809230s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m3681818323s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m785379737s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m1297864429s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m4082934996s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m3959415549s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m169510439s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m3804213370s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m3068648307s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m526669304s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m2138797310s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m1817279703s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m2494165717s.jpg",
+   "https://ap.rdcpix.com/ec74a95c87b8db07b249857c940c2437l-m1738395665s.jpg"
+  ],
+  "is_contingent": true,
+  "scraped_at": "2026-12-22T08:04:19Z",
+  "_search": "South Boston, Boston, MA"
  }
 ]

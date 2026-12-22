@@ -1,162 +1,204 @@
 {
-  "country": "usc-sf",
-  "date": "2026-12-18",
-  "day": 33,
-  "v": 3,
-  "houses": [
-    {
-      "id": "1766932583",
-      "img": "img/usc-sf/2026-12-18-1766932583.jpg",
-      "propertyType": "house",
-      "title": "2 bed house",
-      "area": "San Francisco, CA",
-      "facts": [
-        "1,564 sq ft",
-        "2 bed",
-        "1 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 1295000,
-      "mat": "sidingWhite",
-      "door": "#4A2C5A",
-      "blurb": "A charming breakfast area",
-      "tr": "Breakfast gets its own spot, which means the dinner table can keep its pile of mail.",
-      "src": "Sotheby's International Realty - San Francisco Brokerage",
-      "url": "https://www.realtor.com/realestateandhomes-detail/25-Westgate-Dr_San-Francisco_CA_94127_M17669-32583",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "2276638475",
-      "img": "img/usc-sf/2026-12-18-2276638475.jpg",
-      "propertyType": "house",
-      "title": "4 bed house",
-      "area": "San Francisco, CA",
-      "facts": [
-        "1,940 sq ft",
-        "4 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 1998000,
-      "mat": "sidingBlue",
-      "door": "#5B3A2E",
-      "blurb": "near Ocean Beach",
-      "tr": "Beach day can be a short outing instead of a whole group-text operation.",
-      "src": "COMPASS",
-      "url": "https://www.realtor.com/realestateandhomes-detail/570-44th-Ave_San-Francisco_CA_94121_M22766-38475",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "2735660758",
-      "img": "img/usc-sf/2026-12-18-2735660758.jpg",
-      "propertyType": "house",
-      "title": "5 bed house",
-      "area": "San Francisco, CA",
-      "facts": [
-        "1,569 sq ft",
-        "5 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 944999,
-      "mat": "sidingSage",
-      "door": "#5B3A2E",
-      "blurb": "two separate living areas",
-      "tr": "Two living areas: nobody has to negotiate over the remote.",
-      "src": "RUBIO REAL ESTATE",
-      "url": "https://www.realtor.com/realestateandhomes-detail/1115-Palou-Ave_San-Francisco_CA_94124_M27356-60758",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "2058527211",
-      "img": "img/usc-sf/2026-12-18-2058527211.jpg",
-      "propertyType": "house",
-      "neighborhood": "Bayview",
-      "title": "2 bed house",
-      "area": "Bayview, San Francisco, CA",
-      "facts": [
-        "1,219 sq ft",
-        "2 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 860000,
-      "mat": "sidingYellow",
-      "door": "#EFEDE6",
-      "blurb": "a front balcony",
-      "tr": "The balcony gets skyline and bridge views. Your phone’s camera roll is about to become very predictable.",
-      "src": "Corcoran Icon Properties",
-      "url": "https://www.realtor.com/realestateandhomes-detail/51-Rebecca-Ln_San-Francisco_CA_94124_M20585-27211",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "1874444795",
-      "img": "img/usc-sf/2026-12-18-1874444795.jpg",
-      "propertyType": "house",
-      "title": "2 bed house",
-      "area": "San Francisco, CA",
-      "facts": [
-        "648 sq ft",
-        "2 bed",
-        "1 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 246000,
-      "mat": "sidingGray",
-      "door": "#5B3A2E",
-      "blurb": "",
-      "tr": "Two bedrooms in 648 square feet. Every piece of furniture has to pass an audition.",
-      "src": "Nova Real Estate",
-      "url": "https://www.realtor.com/realestateandhomes-detail/380-Dolores-St-Apt-9_San-Francisco_CA_94110_M18744-44795",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "2101465800",
-      "img": "img/usc-sf/2026-12-18-2101465800.jpg",
-      "propertyType": "house",
-      "title": "3 bed house",
-      "area": "San Francisco, CA",
-      "facts": [
-        "1,500 sq ft",
-        "3 bed",
-        "3 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 1295000,
-      "mat": "sidingWhite",
-      "door": "#1B3A5C",
-      "blurb": "tasteful contemporary updates",
-      "tr": "‘Tasteful’ is doing the work of an entire Pinterest board here.",
-      "src": "Coldwell Banker Realty",
-      "url": "https://www.realtor.com/realestateandhomes-detail/2170-36th-Ave_San-Francisco_CA_94116_M21014-65800",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "1660526945",
-      "img": "img/usc-sf/2026-12-18-1660526945.jpg",
-      "propertyType": "house",
-      "title": "House",
-      "area": "San Francisco, CA",
-      "facts": [
-        "2,952 sq ft",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 1500000,
-      "mat": "sidingBlue",
-      "door": "#EFEDE6",
-      "blurb": "OPPORTUNITY for Upgrading / Rebuilding",
-      "tr": "The listing is already making a case for a standing date with your contractor.",
-      "src": "Mrl Group, Inc.",
-      "url": "https://www.realtor.com/realestateandhomes-detail/1278-Thomas-Ave_San-Francisco_CA_94124_M16605-26945",
-      "copyStyle": "bespoke-v1"
-    }
-  ]
+ "country": "usc-sf",
+ "date": "2026-12-22",
+ "day": 37,
+ "v": 3,
+ "editorialRelease": "reviewed-us-city-v1",
+ "houses": [
+  {
+   "id": "sf-cp-1q9s94",
+   "img": "img/usc-sf/2026-12-22-sf-cp-1q9s94-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-22-sf-cp-1q9s94-1.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1q9s94-2.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1q9s94-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "1-bed corner condo",
+   "area": "South Beach, San Francisco, CA",
+   "neighborhood": "South Beach",
+   "ask": 995000,
+   "facts": [
+    "759 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/401-Harrison-St-Unit-9H-San-Francisco-CA-94105/1Q9S94_pid/",
+   "src": "Compass",
+   "blurb": "The Pantry with daily coffee and weekend pastries",
+   "tr": "Coffee every day, pastries on weekends. For once the building is the reason you get out of bed.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1pvqme",
+   "img": "img/usc-sf/2026-12-22-sf-cp-1pvqme-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-22-sf-cp-1pvqme-1.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1pvqme-2.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1pvqme-3.jpg"
+   ],
+   "propertyType": "house",
+   "title": "1911 single-family home",
+   "area": "Inner Richmond, San Francisco, CA",
+   "neighborhood": "Inner Richmond",
+   "ask": 1595000,
+   "facts": [
+    "1,254 sq ft",
+    "3 bed listed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/665-Arguello-Blvd-San-Francisco-CA-94118/1PVQME_pid/",
+   "src": "Compass",
+   "blurb": "directly across from Rossi Park",
+   "tr": "The park is right across the street: all that grass, and not one inch to mow.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1racno",
+   "img": "img/usc-sf/2026-12-22-sf-cp-1racno-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-22-sf-cp-1racno-1.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1racno-2.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1racno-3.jpg"
+   ],
+   "propertyType": "co-op",
+   "title": "2-bed corner co-op",
+   "area": "Russian Hill, San Francisco, CA",
+   "neighborhood": "Russian Hill",
+   "ask": 1098000,
+   "facts": [
+    "1,200 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/1000-N-Point-St-Unit-201-San-Francisco-CA-94109/1RACNO_pid/",
+   "src": "Compass",
+   "blurb": "unobstructed views of Alcatraz",
+   "tr": "You can see Alcatraz from the living room. Makes staying in feel like a choice.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1oyocg",
+   "img": "img/usc-sf/2026-12-22-sf-cp-1oyocg-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-22-sf-cp-1oyocg-1.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1oyocg-2.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1oyocg-3.jpg"
+   ],
+   "propertyType": "multi-family",
+   "title": "Two-unit home",
+   "area": "Lower Pacific Heights, San Francisco, CA",
+   "neighborhood": "Lower Pacific Heights",
+   "ask": 1999000,
+   "facts": [
+    "3,124 sq ft",
+    "2 legal residential units"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/1619-Laguna-St-San-Francisco-CA-94115/1OYOCG_pid/",
+   "src": "Compass",
+   "blurb": "3 kitchens, 2 laundry rooms, and a kitchenette",
+   "tr": "Three kitchens and a kitchenette. You’re officially out of excuses for ordering takeout.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1r3u24",
+   "img": "img/usc-sf/2026-12-22-sf-cp-1r3u24-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-22-sf-cp-1r3u24-1.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1r3u24-2.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1r3u24-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "12th-floor 2-bed condo",
+   "area": "Nob Hill, San Francisco, CA",
+   "neighborhood": "Nob Hill",
+   "ask": 1550000,
+   "facts": [
+    "1,660 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/1177-California-St-Unit-1210-San-Francisco-CA-94108/1R3U24_pid/",
+   "src": "Compass",
+   "blurb": "The home needs updating, and the price reflects it",
+   "tr": "The kitchen needs an update. The cathedral outside the window is staying exactly where it is.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1p8bqq",
+   "img": "img/usc-sf/2026-12-22-sf-cp-1p8bqq-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-22-sf-cp-1p8bqq-1.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1p8bqq-2.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1p8bqq-3.jpg"
+   ],
+   "propertyType": "co-op",
+   "title": "2-bed co-op",
+   "area": "Russian Hill, San Francisco, CA",
+   "neighborhood": "Russian Hill",
+   "ask": 1960000,
+   "facts": [
+    "1,422 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/1750-Taylor-St-Unit-202-San-Francisco-CA-94133/1P8BQQ_pid/",
+   "src": "Compass",
+   "blurb": "including an interior bar area",
+   "tr": "A bar in the living area means “one more for the road” can mean the road to bed.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sf-cp-1p1p5f",
+   "img": "img/usc-sf/2026-12-22-sf-cp-1p1p5f-1.jpg",
+   "imgs": [
+    "img/usc-sf/2026-12-22-sf-cp-1p1p5f-1.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1p1p5f-2.jpg",
+    "img/usc-sf/2026-12-22-sf-cp-1p1p5f-3.jpg"
+   ],
+   "propertyType": "house",
+   "title": "Rebuilt 4-bed house",
+   "area": "Twin Peaks, San Francisco, CA",
+   "neighborhood": "Twin Peaks",
+   "ask": 5500000,
+   "facts": [
+    "3,302 sq ft",
+    "4 bed",
+    "4 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/771-Corbett-Ave-San-Francisco-CA-94131/1P1P5F_pid/",
+   "src": "Compass",
+   "blurb": "In-ceiling speakers play throughout the home",
+   "tr": "Ceiling speakers on four levels. Nobody gets to say they didn’t hear you put on Fleetwood Mac.",
+   "copyStyle": "bespoke-v1"
+  }
+ ]
 }

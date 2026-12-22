@@ -1,593 +1,123 @@
 [
  {
-  "property_id": "1232819637",
-  "listing_id": "3004175458",
+  "property_id": "2160900392",
+  "listing_id": "3004629074",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/4211-Whitman-Ave-N_Seattle_WA_98103_M12328-19637",
-  "list_price": 1350000,
-  "price_per_sqft": 823,
-  "last_sold_price": 945000,
-  "last_sold_date": "2021-05-13",
-  "days_on_market": 15,
-  "list_date": "2026-12-05T08:20:53.000000Z",
-  "photo_count": 40,
-  "address_line": "4211 Whitman Ave N",
+  "href": "https://www.realtor.com/realestateandhomes-detail/10011-Greenwood-Ave-N_Seattle_WA_98133_M21609-00392",
+  "list_price": 850000,
+  "price_per_sqft": 409,
+  "last_sold_price": 59950,
+  "last_sold_date": "1979-11-27",
+  "days_on_market": 4,
+  "list_date": "2026-12-17T21:50:40.000000Z",
+  "photo_count": 23,
+  "address_line": "10011 Greenwood Ave N",
   "city": "Seattle",
   "address_city": "Seattle",
   "address_state": "Washington",
   "address_state_code": "WA",
-  "address_postal_code": "98103",
+  "address_postal_code": "98133",
   "address_country": "USA",
-  "address_lat": 47.658075,
-  "address_lon": -122.346112,
+  "address_lat": 47.701893,
+  "address_lon": -122.355806,
   "county_name": "King",
   "county_fips": "53033",
-  "neighborhoods": "Motor Line, North Central, Fremont",
-  "beds": 4,
+  "neighborhoods": "Greenwood, Northwest Seattle",
+  "beds": 1,
   "baths": 3,
   "baths_full": 1,
-  "baths_half": 1,
-  "baths_consolidated": "2.5",
-  "sqft": 1640,
-  "lot_sqft": 1359,
-  "stories": 2,
-  "year_built": 2014,
+  "baths_half": 2,
+  "baths_consolidated": "1.5+",
+  "sqft": 2080,
+  "lot_sqft": 5105,
+  "stories": 1,
+  "year_built": 1945,
   "property_type": "single_family",
-  "description_text": "Right in the sweet spot of Wallingford, this standout detached home brings together modern design, great natural light, & the rare bonus of a private, fully fenced yard. Oversized windows brighten the open-concept interiors, where gas FP, bamboo floors & thoughtfully selected finishes set the tone. The stylish kitchen pairs warm natural wood cabinetry, stunning backsplash, & high-end fixtures, flowing effortlessly into the dining & living spaces. Sliding doors open to a spacious patio & fenced in yard all the way around the home, made for summer dinners, weekend hangs, & easy indoor-outdoor living. Upstairs, the primary suite is your own private escape, with exception light, a sleek bath, & an impressively spacious walk-in closet. Additional bedrooms flex easily as guest rooms, creative spaces, or a home office, while stylish bath & a dedicated laundry room add everyday convenience. The standout? A private deck off the primary suite with sweeping city, lake & Mt. Rainier views, an ideal retreat for morning coffee or sunset unwinding. Walk to neighborhood favorites including Tuta Bella, Paseo, Molly Moons, grab coffee or walk to nearby parks for a little fresh air. Gas Works Park, Green Lake, and Woodland Park Zoo are all just moments away. A fresh take on city living in one of Seattle's most loved neighborhoods, where great design and an effortlessly connected lifestyle come together. New 11'x5' shed, carpet, & paint, + Minisplit for heating & cooling for year-round comfort!",
+  "description_text": "Rare live/work opportunity in the heart of Seattle's vibrant Greenwood neighborhood! Imagine living downstairs while operating your own business upstairs or generating rental income to offset ownership costs. Offering 2,080 square feet across two separate units, this versatile property provides exceptional flexibility for entrepreneurs, small business owners, and buyers seeking an alternative to traditional homeownership. With 51 feet of prominent frontage along Greenwood Avenue N, valuable on-site parking, and a licensing agreement generating $4,150/month through May through 2029, the property offers immediate income potential with huge future upside. CI-55 (M) zoning presents compelling possibilities for live/work use, commercial or mixed-use investment, and future redevelopment up to 55 feet (buyer to verify). Whether you're looking to create a home, grow a business, build wealth through real estate, or a combination of all three, this unique Greenwood property offers endless potential. Financing option available.",
   "tags": [
-   "city_view",
-   "community_outdoor_space",
-   "dining_room",
-   "dishwasher",
-   "fireplace",
-   "hardwood_floors",
-   "hill_or_mountain_view",
-   "lake_view",
+   "family_room",
    "laundry_room",
    "view",
-   "washer_dryer",
-   "water_view",
-   "two_or_more_stories",
-   "fenced_yard",
-   "mount_rainier_view",
-   "views",
-   "lake",
-   "open_concept",
-   "walk_in_closet",
-   "home_office",
-   "office",
-   "patio",
+   "single_story",
+   "rental_property",
    "park"
   ],
   "details": [
    {
     "category": "Appliances",
     "text": [
-     "Dishwasher",
-     "Disposal",
-     "Dryer",
-     "Microwave",
-     "Refrigerator",
-     "Stove(s)/Range(s)",
-     "Washer"
+     "Refrigerator"
     ]
    },
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 4",
-     "Bedrooms On Upper Level: 4",
-     "Primary Bedroom Level: Third",
-     "Bedroom 1 Level: Second",
-     "Bedroom 2 Level: Second",
-     "Bedroom 3 Level: Second"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Bath Off Primary, Dbl Pane/Storm Window, Dining Room, Fireplace, Vaulted Ceiling(s), Walk-In Closet(s), Water Heater",
-     "Flooring: Bamboo/Cork, Ceramic Tile, Wall to Wall Carpet"
+     "Bedrooms: 1",
+     "Bedrooms On Lower Level: 1",
+     "Bedroom 1 Level: Lower"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 2.25",
+     "Total Bathrooms: 2",
      "Full Bathrooms: 1",
-     "1/2 Bathrooms: 1",
-     "3/4 Bathrooms: 1",
-     "Bathrooms On Main Level: 1",
-     "Half Bathrooms On Main Level: 1",
-     "Three Quarter Bathrooms On Upper Level: 1",
-     "Full Bathrooms On Upper Level: 1"
+     "1/2 Bathrooms: 2",
+     "Bathrooms On Main Level: 2",
+     "Half Bathrooms On Main Level: 2",
+     "Full Bathrooms On Lower Level: 1"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
-     "Bathroom - Full Level: Second",
+     "Bathroom - Full Level: Lower",
      "Bathroom - Half Level: Main",
-     "Bathroom - Three Quarter Level: Third",
-     "Entry Level: Main",
-     "Kitchen With Eating Space Level: Main",
-     "Utility Room Level: Second",
-     "Living Room Level: Main"
+     "Kitchen Without Eating Space Level: Lower",
+     "Utility Room Level: Lower",
+     "Basement Features: Partially Finished",
+     "Family Room Level: Lower"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
      "Cooling Features: Ductless",
-     "Fireplace Features: Gas",
      "Heating Features: Ductless",
-     "Heating Fuel: Electric,Natural Gas",
+     "Heating Fuel: Electric",
      "Heating: Yes",
-     "Number of Fireplaces: 1",
-     "Water Heaters: Tankless"
+     "Number of Fireplaces: 0"
     ]
    },
    {
-    "category": "Kitchen and Dining",
+    "category": "Interior Features",
     "text": [
-     "Dining Room Level: Main"
+     "Flooring: Ceramic Tile, Wall to Wall Carpet"
     ]
    },
    {
     "category": "Exterior and Lot Features",
     "text": [
-     "Deck",
-     "Dog Run",
-     "Fenced-Fully",
-     "Gas Available",
-     "High Speed Internet",
-     "Outbuildings",
-     "Patio",
-     "Rooftop Deck",
-     "Patio: Yes",
-     "Deck: Yes"
+     "Fenced-Partially"
     ]
    },
    {
     "category": "Land Info",
     "text": [
      "Land Lease: No",
-     "Lot Description: Paved, Sidewalk",
-     "Lot Size Acres: 0.0312",
-     "Lot Size Dimensions: 35'x40'",
-     "Lot Size Square Feet: 1357",
-     "Vegetation: Garden Space"
+     "Lot Description: Curbs, Paved, Sidewalk, Value In Land",
+     "Lot Size Acres: 0.1172",
+     "Lot Size Dimensions: 51' x 100' x 49' x 99'",
+     "Topography: Level",
+     "Lot Size Square Feet: 5106"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
      "Covered Spaces: 0",
-     "Open Parking: No"
-    ]
-   },
-   {
-    "category": "Home Features",
-    "text": [
-     "View: City, Lake, Mountains",
-     "Security Features: Fully Fenced"
-    ]
-   },
-   {
-    "category": "Homeowners Association",
-    "text": [
-     "Association: No",
-     "Calculated Total Monthly Association Fees: 0"
-    ]
-   },
-   {
-    "category": "School Information",
-    "text": [
-     "Elementary School: Bf Day",
-     "High School: Lincoln High",
-     "High School District: Seattle",
-     "Middle School: Hamilton Mid",
-     "School District: Seattle"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Annual Tax Amount: 8819",
-     "Source Listing Status: Active",
-     "County: King",
-     "Directions: Head south on East Green Lake Way N, Continue onto Green Lake Way, Slight left onto Woodland Park Ave N, Turn right onto N 42nd St,Turn right onto Whitman Ave N, Walk up concrete steps to gate 4211.",
-     "Tax Year: 2026",
-     "Source Property Type: Single Family Residence",
-     "Inclusions: Dishwasher(s), Dryer(s), Garbage Disposal, Microwave(s), Refrigerator(s), Stove(s)/Range(s), Washer(s)",
-     "Area: 705 - Ballard/Greenlake",
-     "List Development Name: Wallingford",
-     "Source Neighborhood: Wallingford",
-     "Parcel Number: 5694500451",
-     "Subdivision: Wallingford",
-     "Zoning: LR2 (M)"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 1640",
-     "Year Built: 2014",
-     "Building Area Total: 1640",
-     "Building Area Units: Square Feet",
-     "Construction Materials: Cement Planked, Wood, Wood Products, Cement Planked, Wood, Wood Products",
-     "Direction Faces: East",
-     "Entry Location: Main",
-     "Foundation Details: Poured Concrete",
-     "Levels: Multi/Split",
-     "Property Age: 12",
-     "Property Condition: Very Good",
-     "Roof: Flat",
-     "Levels or Stories: Multi/Split",
-     "Structure Type: House",
-     "House Style: Multi Level",
-     "Total Area Sqft: 1640",
-     "Elevation Units: Feet",
-     "Year Built Effective: 2014",
-     "Vaulted Ceiling: Yes",
-     "Architectural Style: Modern"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Power Production Type: Electric, Natural Gas",
-     "Sewer: Sewer Connected",
-     "Water Source: Public"
-    ]
-   }
-  ],
-  "source_name": "NWMLS",
-  "source_type": "mls",
-  "source_listing_id": "2607483",
-  "primary_agent_name": "Heather K. Rogers",
-  "primary_agent_phone": "2063654700",
-  "primary_office_name": "BHHS Signature Properties",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Heather K. Rogers",
-    "email": null,
-    "fulfillment_id": "0",
-    "office": {
-     "name": "BHHS Signature Properties"
-    },
-    "phones": [
-     {
-      "number": "2063654700",
-      "type": "Office"
-     }
-    ]
-   }
-  ],
-  "hoa_fee": 0,
-  "mortgage_monthly_payment": 8290,
-  "assigned_schools": [
-   {
-    "name": "B F Day Elementary School",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5"
-    ],
-    "rating": 9
-   },
-   {
-    "name": "Lincoln High School",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 10
-   },
-   {
-    "name": "Hamilton International Middle School",
-    "distance_in_miles": 0.4,
-    "education_levels": [
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 8
-   },
-   {
-    "name": "Kapka Cooperative School",
-    "distance_in_miles": 0.5,
-    "education_levels": [
-     "elementary"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5"
-    ],
-    "rating": null
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-12-05",
-    "event_name": "Listed",
-    "price": 1350000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2021-05-13",
-    "event_name": "Sold",
-    "price": 945000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2021-04-08",
-    "event_name": "Listed",
-    "price": 945000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2014-10-06",
-    "event_name": "Sold",
-    "price": 600000,
-    "source_name": "NWMLS"
-   },
-   {
-    "date": "2014-09-11",
-    "event_name": "Listed",
-    "price": 599950,
-    "source_name": "NWMLS"
-   }
-  ],
-  "local_flood_score": 1,
-  "local_flood_severity": "minimal",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 3,
-  "local_heat_severity": "Moderate",
-  "local_wind_score": 1,
-  "local_wind_severity": "Minimal",
-  "local_air_score": 7,
-  "local_air_severity": "Severe",
-  "estimates_current": [
-   {
-    "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
-    },
-    "estimate": 1308100,
-    "estimate_high": 1392500,
-    "estimate_low": 1223700,
-    "date": "2026-12-07"
-   },
-   {
-    "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
-    },
-    "estimate": 1334045,
-    "estimate_high": 1387406,
-    "estimate_low": 1280683,
-    "date": "2026-12-16"
-   },
-   {
-    "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
-    },
-    "estimate": 898000,
-    "estimate_high": 951900,
-    "estimate_low": 844100,
-    "date": "2026-12-09"
-   }
-  ],
-  "photo_urls": [
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1472147549s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m742473704s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1221856601s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2318098927s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m385950457s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2934818241s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1140285198s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1446828288s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2450031472s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m35255343s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m14286230s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2913166327s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2585294999s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m3448877222s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m117677443s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m4076022958s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m253245979s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2057764033s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1019566268s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2192587200s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m3189753118s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2460265026s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2865603142s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m3185844660s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1837625983s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m185347891s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m417957483s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m3606792267s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1185845551s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m380789897s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1657223846s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1151207597s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m45156901s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2232140609s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m2546397299s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m204396231s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1358364869s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m347917368s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m1703948584s.jpg",
-   "https://ap.rdcpix.com/6b79a033e693cbeb126e7ca3859295d2l-m3875368731s.jpg"
-  ],
-  "scraped_at": "2026-12-20T09:28:38Z",
-  "_search": "Fremont, Seattle, WA"
- },
- {
-  "property_id": "1859096302",
-  "listing_id": "3003802465",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/126-N-Bowdoin-Pl_Seattle_WA_98103_M18590-96302",
-  "list_price": 750000,
-  "price_per_sqft": 581,
-  "last_sold_price": 14500,
-  "last_sold_date": "1980-10-20",
-  "days_on_market": 30,
-  "list_date": "2026-11-20T08:22:39.000000Z",
-  "photo_count": 40,
-  "address_line": "126 N Bowdoin Pl",
-  "city": "Seattle",
-  "address_city": "Seattle",
-  "address_state": "Washington",
-  "address_state_code": "WA",
-  "address_postal_code": "98103",
-  "address_country": "USA",
-  "address_lat": 47.655084,
-  "address_lon": -122.355938,
-  "county_name": "King",
-  "county_fips": "53033",
-  "neighborhoods": "North Central, Fremont",
-  "beds": 2,
-  "baths": 2,
-  "baths_full": 1,
-  "baths_consolidated": "2",
-  "sqft": 1290,
-  "lot_sqft": 5502,
-  "stories": 1,
-  "year_built": 1919,
-  "property_type": "single_family",
-  "description_text": "{THIS LOCATION IS EVERYTHING!} Tucked into one of Seattle's most sought-after neighborhoods, this classic Fremont Craftsman is full of character and ready for its next chapter. Original architectural details, a beautiful fireplace, and an incredible fully enclosed sunroom showcase the charm that makes these older homes so special. The backyard offers additional outdoor space with plenty of room for creative ideas. This is a fixer with an opportunity to restore its original beauty while adding your own personal touches and modern updates. Just moments from the heart of Fremont, enjoy an eclectic mix of local restaurants, breweries, coffee shops, boutiques, parks, and neighborhood favorites. With nearby public transit and convenient access to downtown Seattle, Ballard, and the University District, it's easy to enjoy everything the city has to offer. Whether you're an investor looking for your next project or a buyer with a vision for transforming a home into something truly special, this property deserves a closer look. Bring your contractor, explore the possibilities, and imagine what a little creativity and thoughtful renovation could accomplish. Opportunities to make a classic Craftsman your own in a location like this don't come along every day!",
-  "tags": [
-   "community_outdoor_space",
-   "den_or_office",
-   "fireplace",
-   "forced_air",
-   "laundry_room",
-   "view",
-   "washer_dryer",
-   "single_story",
-   "garage_1_or_more",
-   "park",
-   "shopping",
-   "fixer_upper"
-  ],
-  "details": [
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 2",
-     "Bedrooms On Main Level: 2",
-     "Primary Bedroom Level: Main",
-     "Bedroom 1 Level: Main"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 1.75",
-     "Full Bathrooms: 1",
-     "3/4 Bathrooms: 1",
-     "Bathrooms On Main Level: 1",
-     "Full Bathrooms On Main Level: 1",
-     "Three Quarter Bathrooms On Lower Level: 1"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Fireplace, French Doors, Walk-In Closet(s)",
-     "Flooring: Concrete, Vinyl Plank"
-    ]
-   },
-   {
-    "category": "Appliances",
-    "text": [
-     "Dryer",
-     "Refrigerator",
-     "Stove(s)/Range(s)",
-     "Washer"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Bathroom - Full Level: Main",
-     "Bathroom - Three Quarter Level: Lower",
-     "Den/Office Level: Lower",
-     "Entry Level: Main",
-     "Extra Fin Room Level: Main",
-     "Kitchen With Eating Space Level: Main",
-     "Utility Room Level: Lower",
-     "Basement Features: Daylight",
-     "Living Room Level: Main"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Fireplace Features: Wood Burning",
-     "Heating Features: Forced Air",
-     "Heating Fuel: Oil,Wood",
-     "Heating: Yes",
-     "Number of Fireplaces: 1"
-    ]
-   },
-   {
-    "category": "Exterior and Lot Features",
-    "text": [
-     "Fenced-Partially",
-     "Gas Available",
-     "Patio",
-     "Patio: Yes"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Attached Garage: Yes",
-     "Covered Spaces: 1",
      "Open Parking: No",
-     "Parking Features: Driveway Parking, Garage-Attached, Off Street",
-     "Parking Total: 1",
-     "Garage Sqft: 200"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Land Lease: No",
-     "Lot Description: Curbs, Paved, Sidewalk",
-     "Lot Size Acres: 0.1263",
-     "Topography: Sloped, Terraces",
-     "Lot Size Square Feet: 5500"
+     "Parking Features: Driveway Parking, Off Street"
     ]
    },
    {
@@ -607,110 +137,91 @@
    {
     "category": "School Information",
     "text": [
-     "Elementary School: Buyer To Verify",
-     "High School: Buyer To Verify",
+     "Elementary School: Viewlands",
+     "High School: Ingraham High",
      "High School District: Seattle",
-     "Middle School: Buyer To Verify",
+     "Middle School: Whitman Mid",
      "School District: Seattle"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 9812",
+     "Annual Tax Amount: 8643",
      "Source Listing Status: Active",
      "County: King",
-     "Directions: GPS Works Great!",
-     "Tax Year: 2026",
+     "Directions: From Aurora Ave N, head west on N 105th St. Turn left onto Greenwood Ave N. Property is on the right.",
+     "Tax Year: 2025",
      "Source Property Type: Single Family Residence",
-     "Inclusions: Dryer(s), Refrigerator(s), Stove(s)/Range(s), Washer(s)",
+     "Inclusions: Refrigerator(s)",
      "Area: 705 - Ballard/Greenlake",
-     "List Development Name: Fremont",
-     "Source Neighborhood: Fremont",
-     "Parcel Number: 1324300470",
-     "Subdivision: Fremont"
+     "List Development Name: Greenwood",
+     "Source Neighborhood: Greenwood",
+     "Parcel Number: 6170900010",
+     "Subdivision: Greenwood",
+     "Zoning: C1-55 (M)"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 880",
-     "Year Built: 1919",
-     "Building Area Total: 1290",
+     "Total Square Feet Living: 2080",
+     "Year Built: 1945",
+     "Building Area Total: 2080",
      "Building Area Units: Square Feet",
-     "Construction Materials: Wood, Wood",
-     "Direction Faces: South",
-     "Entry Location: Main",
+     "Construction Materials: Wood Products, Wood Products",
      "Foundation Details: Poured Concrete",
      "Levels: One",
-     "Property Age: 107",
-     "Roof: Composition",
+     "Property Age: 81",
+     "Property Condition: Fixer",
+     "Roof: Flat",
      "Levels or Stories: One",
      "Structure Type: House",
      "House Style: 1 Story w/Bsmnt.",
-     "Total Area Sqft: 880",
-     "Total Unfinished Area: 410",
-     "Elevation Units: Feet"
+     "Total Area Sqft: 2080",
+     "Elevation Units: Feet",
+     "Year Built Effective: 1945"
     ]
    },
    {
     "category": "Utilities",
     "text": [
-     "Power Production Type: Oil, Wood",
-     "Sewer: Available, Sewer Connected",
+     "Power Production Type: Electric",
+     "Sewer: Sewer Connected",
      "Water Source: Public"
     ]
    }
   ],
   "source_name": "NWMLS",
   "source_type": "mls",
-  "source_listing_id": "2601349",
-  "primary_agent_name": "Nikki Ramsey",
-  "primary_agent_email": "Nikki@L47homes.com",
-  "primary_agent_phone": "4255778241",
-  "primary_office_name": "RE/MAX Elite",
+  "source_listing_id": "2610296",
+  "primary_agent_name": "Ashley Abrams",
+  "primary_agent_email": "",
+  "primary_agent_phone": "(855) 450-0442",
+  "primary_office_name": "Real Broker LLC",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Nikki Ramsey",
-    "email": "Nikki@L47homes.com",
-    "fulfillment_id": "100491033",
-    "office": {
-     "name": "RE/MAX Elite"
-    },
-    "phones": [
-     {
-      "number": "4255778241",
-      "type": "Mobile"
-     },
-     {
-      "number": "3608633940",
-      "type": "Office"
-     }
-    ]
-   },
-   {
-    "type": "co_seller",
-    "name": "Ryan Ramsey",
+    "name": "Ashley Abrams",
     "email": null,
-    "fulfillment_id": "100649170",
+    "fulfillment_id": "4435042",
     "office": {
-     "name": "RE/MAX Elite"
+     "name": "Real Broker LLC"
     },
     "phones": [
      {
-      "number": "(360) 863-3940",
+      "number": "(855) 450-0442",
       "type": "BUSINESS_PHONE"
      }
     ]
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 5015,
+  "mortgage_monthly_payment": 5487,
   "assigned_schools": [
    {
-    "name": "B F Day Elementary School",
-    "distance_in_miles": 0.3,
+    "name": "Viewlands Elementary School",
+    "distance_in_miles": 0.4,
     "education_levels": [
      "elementary"
     ],
@@ -723,26 +234,11 @@
      "4",
      "5"
     ],
-    "rating": 9
+    "rating": 7
    },
    {
-    "name": "Lincoln High School",
-    "distance_in_miles": 0.8,
-    "education_levels": [
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 10
-   },
-   {
-    "name": "Hamilton International Middle School",
-    "distance_in_miles": 0.8,
+    "name": "Whitman Middle School",
+    "distance_in_miles": 1.1,
     "education_levels": [
      "middle"
     ],
@@ -755,8 +251,388 @@
     "rating": 8
    },
    {
-    "name": "Pacific Crest Schools",
+    "name": "Ingraham High School",
+    "distance_in_miles": 1.9,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 8
+   },
+   {
+    "name": "Seattle Area German American School",
     "distance_in_miles": 0.5,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3"
+    ],
+    "rating": null
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-12-17",
+    "event_name": "Listed",
+    "price": 850000,
+    "source_name": "NWMLS"
+   },
+   {
+    "date": "1979-11-27",
+    "event_name": "Sold",
+    "price": 59950,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "1978-05-17",
+    "event_name": "Sold",
+    "price": 32000,
+    "source_name": "Public Record"
+   }
+  ],
+  "estimates_current": [
+   {
+    "source": {
+     "name": "Cotality™",
+     "type": "corelogic"
+    },
+    "estimate": 847500,
+    "estimate_high": 956400,
+    "estimate_low": 738700,
+    "date": "2026-12-07"
+   },
+   {
+    "source": {
+     "name": "Quantarium",
+     "type": "quantarium"
+    },
+    "estimate": 833166,
+    "estimate_high": 1083116,
+    "estimate_low": 583216,
+    "date": "2026-12-16"
+   }
+  ],
+  "photo_urls": [
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m4083300195s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m158070690s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m1803652115s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m1721774664s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m3785045204s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m1554061666s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m1375739280s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m3965151889s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m2161595770s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m2988658948s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m3810212610s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m2754156734s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m2662202302s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m2146550213s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m1865349325s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m3131232300s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m2012694070s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m3649409349s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m2734561590s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m4233857253s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m433794315s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m3059481977s.jpg",
+   "https://ap.rdcpix.com/db3f0a3bd78e34061e2d64dda7d6b594l-m3820829629s.jpg"
+  ],
+  "scraped_at": "2026-12-22T08:01:33Z",
+  "_search": "Greenwood, Seattle, WA"
+ },
+ {
+  "property_id": "1347741782",
+  "listing_id": "3004535207",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/8818-8th-Ave-NW_Seattle_WA_98117_M13477-41782",
+  "list_price": 615000,
+  "price_per_sqft": 389,
+  "last_sold_price": 120000,
+  "last_sold_date": "1990-04-20",
+  "days_on_market": 7,
+  "list_date": "2026-12-14T21:20:48.000000Z",
+  "photo_count": 40,
+  "address_line": "8818 8th St NW",
+  "city": "Seattle",
+  "address_city": "Seattle",
+  "address_state": "Washington",
+  "address_state_code": "WA",
+  "address_postal_code": "98117",
+  "address_country": "USA",
+  "address_lat": 47.69332,
+  "address_lon": -122.36579,
+  "county_name": "King",
+  "county_fips": "53033",
+  "neighborhoods": "Greenwood, Northwest Seattle",
+  "beds": 2,
+  "baths": 1,
+  "baths_full": 1,
+  "baths_consolidated": "1",
+  "sqft": 1580,
+  "lot_sqft": 4609,
+  "stories": 1,
+  "year_built": 1922,
+  "property_type": "single_family",
+  "description_text": "Welcome to this delightful 1920's 2-bedroom, 1 bath home! Freshly painted inside & out, ready for its next chapter. Set on a lovely corner lot, the property offers classic character in this wonderful location. Minutes to the shores of Puget Sound at Shilshole Gardens with Ballard's beloved shopping, beer gardens, pubs, coffee houses and restaurants all within easy reach. This is classic Ballard living. Vibrant and full of character. Commuters will love the near-straight shot to downtown Seattle, approx. 15 minutes. New roof in 2026.",
+  "tags": [
+   "corner_lot",
+   "dining_room",
+   "fireplace",
+   "forced_air",
+   "hardwood_floors",
+   "single_story",
+   "garage_1_or_more",
+   "new_roof",
+   "den",
+   "shopping"
+  ],
+  "details": [
+   {
+    "category": "Appliances",
+    "text": [
+     "Refrigerator"
+    ]
+   },
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 2",
+     "Bedrooms On Main Level: 2",
+     "Primary Bedroom Level: Main",
+     "Bedroom 1 Level: Main"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Fireplace",
+     "Flooring: Hardwood, Laminate"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 1",
+     "Full Bathrooms: 1",
+     "Bathrooms On Main Level: 1",
+     "Full Bathrooms On Main Level: 1"
+    ]
+   },
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Bathroom - Full Level: Main",
+     "Entry Level: Main",
+     "Kitchen Without Eating Space Level: Main",
+     "Basement Features: Partially Finished",
+     "Living Room Level: Main"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Fireplace Features: Wood Burning",
+     "Heating Features: Forced Air",
+     "Heating Fuel: Electric,Oil",
+     "Heating: Yes",
+     "Number of Fireplaces: 1"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Dining Room Level: Main"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Cable TV",
+     "Fenced-Fully",
+     "High Speed Internet"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Attached Garage: Yes",
+     "Covered Spaces: 1",
+     "Open Parking: No",
+     "Parking Features: Driveway Parking, Garage-Attached, Off Street",
+     "Parking Total: 3",
+     "Garage Sqft: 220"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Land Lease: No",
+     "Lot Description: Corner Lot, Curbs, Paved, Sidewalk",
+     "Lot Size Acres: 0.1058",
+     "Topography: Partial Slope",
+     "Lot Size Square Feet: 4608"
+    ]
+   },
+   {
+    "category": "Homeowners Association",
+    "text": [
+     "Association: No",
+     "Calculated Total Monthly Association Fees: 0"
+    ]
+   },
+   {
+    "category": "School Information",
+    "text": [
+     "High School District: Seattle",
+     "School District: Seattle"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Annual Tax Amount: 7753",
+     "Source Listing Status: Active",
+     "County: King",
+     "Directions: GPS friendly.",
+     "Tax Year: 2026",
+     "Source Property Type: Single Family Residence",
+     "Inclusions: Refrigerator(s)",
+     "Area: 705 - Ballard/Greenlake",
+     "List Development Name: Crown Hill",
+     "Source Neighborhood: Crown Hill",
+     "Parcel Number: 3501100180",
+     "Subdivision: Crown Hill"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 1080",
+     "Year Built: 1922",
+     "Building Area Total: 1580",
+     "Building Area Units: Square Feet",
+     "Construction Materials: Wood, Wood",
+     "Direction Faces: West",
+     "Entry Location: Main",
+     "Foundation Details: Poured Concrete",
+     "Levels: One",
+     "Property Age: 104",
+     "Roof: Composition",
+     "Levels or Stories: One",
+     "Structure Type: House",
+     "House Style: 1 Story w/Bsmnt.",
+     "Total Area Sqft: 1080",
+     "Total Unfinished Area: 500",
+     "Elevation Units: Feet",
+     "Year Built Effective: 1922"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Power Production Type: Electric, Oil",
+     "Sewer: Sewer Connected",
+     "Water Source: Public"
+    ]
+   },
+   {
+    "category": "Home Features",
+    "text": [
+     "Security Features: Fully Fenced"
+    ]
+   }
+  ],
+  "source_name": "NWMLS",
+  "source_type": "mls",
+  "source_listing_id": "2609545",
+  "primary_agent_name": "Heidi Braund",
+  "primary_agent_email": "heidi@corcoranlp.com",
+  "primary_agent_phone": "4254029020",
+  "primary_office_name": "Windermere Real Estate Central",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Heidi Braund",
+    "email": "heidi@corcoranlp.com",
+    "fulfillment_id": "1829278",
+    "office": {
+     "name": "Windermere Real Estate Central"
+    },
+    "phones": [
+     {
+      "number": "4254029020",
+      "type": "Office"
+     },
+     {
+      "number": "2062004650",
+      "type": "Mobile"
+     }
+    ]
+   }
+  ],
+  "hoa_fee": 0,
+  "mortgage_monthly_payment": 4095,
+  "assigned_schools": [
+   {
+    "name": "Whitman Middle School",
+    "distance_in_miles": 0.6,
+    "education_levels": [
+     "middle"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "6",
+     "7",
+     "8"
+    ],
+    "rating": 8
+   },
+   {
+    "name": "Loyal Heights Elementary School",
+    "distance_in_miles": 1.2,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "rating": 8
+   },
+   {
+    "name": "Ingraham High School",
+    "distance_in_miles": 2.6,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 8
+   },
+   {
+    "name": "St. John School",
+    "distance_in_miles": 0.6,
     "education_levels": [
      "elementary",
      "middle"
@@ -778,10 +654,94 @@
   ],
   "property_history": [
    {
-    "date": "2026-11-20",
-    "event_name": "Listed",
-    "price": 750000,
+    "date": "2026-12-15",
+    "event_name": "Listing removed",
+    "price": 0,
     "source_name": "NWMLS"
+   },
+   {
+    "date": "2026-12-14",
+    "event_name": "Listed",
+    "price": 615000,
+    "source_name": "NWMLS"
+   },
+   {
+    "date": "2026-09-24",
+    "event_name": "Listed",
+    "price": 650000,
+    "source_name": "NWMLS"
+   },
+   {
+    "date": "2022-09-13",
+    "event_name": "Listing removed",
+    "price": 0,
+    "source_name": "AppfolioUnits"
+   },
+   {
+    "date": "2022-09-07",
+    "event_name": "Listed for rent",
+    "price": 2900,
+    "source_name": "AppfolioUnits"
+   },
+   {
+    "date": "2019-03-26",
+    "event_name": "Listing removed",
+    "price": 2650,
+    "source_name": "AppfolioUnits"
+   },
+   {
+    "date": "2019-03-11",
+    "event_name": "Listed for rent",
+    "price": 2650,
+    "source_name": "AppfolioUnits"
+   },
+   {
+    "date": "2018-05-02",
+    "event_name": "Listing removed",
+    "price": 2650,
+    "source_name": "AppfolioUnits"
+   },
+   {
+    "date": "2018-05-01",
+    "event_name": "Price Changed for rent",
+    "price": 2650,
+    "source_name": "AppfolioUnits"
+   },
+   {
+    "date": "2018-04-14",
+    "event_name": "Listed for rent",
+    "price": 2750,
+    "source_name": "AppfolioUnits"
+   },
+   {
+    "date": "2017-03-03",
+    "event_name": "Listing removed",
+    "price": 2395,
+    "source_name": "AppfolioUnits"
+   },
+   {
+    "date": "2017-02-21",
+    "event_name": "Price Changed for rent",
+    "price": 2395,
+    "source_name": "AppfolioUnits"
+   },
+   {
+    "date": "2017-01-28",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "AppfolioUnits"
+   },
+   {
+    "date": "1990-04-20",
+    "event_name": "Sold",
+    "price": 120000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "1978-07-26",
+    "event_name": "Sold",
+    "price": 44950,
+    "source_name": "Public Record"
    }
   ],
   "local_flood_score": 1,
@@ -800,9 +760,9 @@
      "name": "Cotality™",
      "type": "corelogic"
     },
-    "estimate": 747300,
-    "estimate_high": 840500,
-    "estimate_low": 654000,
+    "estimate": 645100,
+    "estimate_high": 692500,
+    "estimate_low": 597800,
     "date": "2026-12-07"
    },
    {
@@ -810,9 +770,9 @@
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 742000,
-    "estimate_high": 875600,
-    "estimate_low": 608400,
+    "estimate": 644000,
+    "estimate_high": 792100,
+    "estimate_low": 495900,
     "date": "2026-12-09"
    },
    {
@@ -820,55 +780,55 @@
      "name": "Quantarium",
      "type": "quantarium"
     },
-    "estimate": 755281,
-    "estimate_high": 808150,
-    "estimate_low": 702411,
+    "estimate": 654324,
+    "estimate_high": 693583,
+    "estimate_low": 615064,
     "date": "2026-12-16"
    }
   ],
   "photo_urls": [
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3287843105s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3156325995s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2706821555s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3516737008s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m913562503s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3532417350s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2570122686s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2561626228s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m4140168212s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1591672577s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3337740504s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1129579852s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m552340995s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2087275376s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2768542512s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m224343210s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2487347492s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1491154159s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1718874293s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2864449432s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2274162726s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3600761943s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2140838899s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2134437600s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1129382742s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m103046431s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3574763768s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2318854126s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m934682499s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2333108129s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m754466356s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2260020220s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3847695160s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1801329172s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3241441958s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m474111800s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1062971562s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m2297108901s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m3755088555s.jpg",
-   "https://ap.rdcpix.com/f8a3c3c5d7fe509a48d21439b544f4c7l-m1107971593s.jpg"
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1608441416s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m3676427609s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m3842609401s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m4079837515s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m2252240292s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m3921379752s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m4166977292s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1565768465s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m3279332784s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1906102339s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m2172808315s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m2138848844s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m2151542272s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m754667609s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m92404227s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1549832703s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m2718590761s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1077015410s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m2932270016s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m3169907443s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1974476198s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m767636989s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m684503776s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1979813422s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1394279982s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m945444503s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m3368490369s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m708608932s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m2546768150s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m3704496607s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m706031510s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m2432381937s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m3743282536s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1994582379s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m2466627997s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1305835651s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m941304470s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m2773934094s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m57523310s.jpg",
+   "https://ap.rdcpix.com/227e5728de25314214e35bd82c19934el-m1996373544s.jpg"
   ],
-  "scraped_at": "2026-12-20T09:28:38Z",
-  "_search": "Fremont, Seattle, WA"
+  "scraped_at": "2026-12-22T08:01:33Z",
+  "_search": "Greenwood, Seattle, WA"
  }
 ]
