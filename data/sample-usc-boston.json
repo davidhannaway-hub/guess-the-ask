@@ -1,163 +1,152 @@
 [
  {
-  "property_id": "4156760296",
-  "listing_id": "3003288662",
+  "property_id": "3571722265",
+  "listing_id": "3004293561",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/2-Coral-Pl_Boston_MA_02129_M41567-60296",
-  "list_price": 1173900,
-  "price_per_sqft": 1019,
-  "days_on_market": 47,
-  "list_date": "2026-11-05T00:04:13.000000Z",
-  "photo_count": 38,
-  "address_line": "2 Coral Pl",
+  "href": "https://www.realtor.com/realestateandhomes-detail/12-Platt-Rd_Boston_MA_02135_M35717-22265",
+  "list_price": 950000,
+  "price_per_sqft": 489,
+  "last_sold_price": 402500,
+  "last_sold_date": "2007-01-19",
+  "days_on_market": 12,
+  "list_date": "2026-12-10T04:48:47.000000Z",
+  "photo_count": 28,
+  "address_line": "12 Platt Rd",
   "city": "Boston",
   "address_city": "Boston",
   "address_state": "Massachusetts",
   "address_state_code": "MA",
-  "address_postal_code": "02129",
+  "address_postal_code": "02135",
   "address_country": "USA",
-  "address_lat": 42.380818,
-  "address_lon": -71.062841,
+  "address_lat": 42.346743,
+  "address_lon": -71.156833,
   "county_name": "Suffolk",
   "county_fips": "25025",
-  "neighborhoods": "Thompson Square - Bunker Hill, Charlestown",
-  "beds": 3,
-  "baths": 4,
-  "baths_full": 3,
-  "baths_half": 1,
-  "baths_consolidated": "3.5",
-  "sqft": 1152,
-  "lot_sqft": 905,
-  "stories": 2,
-  "year_built": 1875,
+  "neighborhoods": "St. Elizabeth's, Brighton",
+  "beds": 4,
+  "baths": 2,
+  "baths_full": 2,
+  "baths_consolidated": "2",
+  "sqft": 1944,
+  "lot_sqft": 4128,
+  "garage": 1,
+  "year_built": 1962,
   "property_type": "single_family",
-  "description_text": "This Beautiful 3 story single family attached home with its updates, elegant finishes and prime location in the heart of historic Charlestown, blends both classic neighborhood charm with modern functionality. This home offers a thoughtful design, open concept layout and abundant storage throughout! The main level flows seamlessly between the living room and kitchen, with its custom cabinetry, quartz countertops, SS appliances and large center island, creating an inviting space to entertain. Recessed lighting and oversized windows fill the space with natural light along with rich dark hardwood floors throughout the 2nd & 3rd levels creating a warm cohesive feel from room to room. Multiple levels provide generous bedrooms, walk-in closets and well-appointed bathrooms, two of which include an en-suite offering both comfort and convenience. The garden level allows flexible living space and opens to an inviting enclosed patio, perfect for relaxing, entertaining and enjoying the outdoors!!",
+  "description_text": "Discover the perfect blend of privacy, space, and city convenience in this beautifully updated single-family home, tucked away on a quiet dead-end street just moments from vibrant Brighton Center with direct access to Rogers Park. Spanning three thoughtfully designed levels, this sun-filled residence features an inviting open floor plan, oversized windows, and gleaming hardwood floors. The expansive eat-in kitchen showcases stainless steel appliances, timeless cabinetry, and designer tile, creating an ideal setting for everyday living and entertaining. The second level offers two generously sized bedrooms and a full bath, while the third level features two additional bedrooms and a beautifully appointed designer bathroom with an oversized whirlpool tub. The first level boasts a spacious family room, ideal for a media room, playroom, or home office, along with a dedicated laundry area. Additional highlights include central air, a direct-entry one-car garage, and four additional parking spaces - a rare find in Brighton! Enjoy exceptional proximity to neighborhood restaurants, shops, public transportation, universities, houses of worship, and downtown Boston. A wonderful opportunity to enjoy single-family living in one of Boston's most convenient neighborhoods.",
   "tags": [
    "central_air",
+   "central_heat",
+   "community_golf",
    "community_outdoor_space",
    "community_park",
+   "community_tennis_court",
    "dishwasher",
-   "energy_efficient",
+   "forced_air",
    "hardwood_floors",
    "recreation_facilities",
-   "basement",
+   "washer_dryer",
+   "garage_1_or_more",
    "two_or_more_stories",
-   "ensuite",
-   "large_kitchen_island",
-   "oversized_island",
-   "huge_island",
-   "open_concept_living",
+   "open_floor_plan",
+   "floor_plan",
+   "media_room",
    "open_concept_floor_plan",
-   "open_concept",
-   "walk_in_closet",
+   "home_office",
+   "office",
    "den",
-   "covered_patio",
-   "patio"
+   "spacious_family_room",
+   "family_room",
+   "shopping"
   ],
   "details": [
    {
     "category": "Appliances",
     "text": [
-     "Electric Water Heater",
-     "Water Heater",
+     "Gas Water Heater",
      "Range",
      "Dishwasher",
      "Disposal",
      "Microwave",
      "Refrigerator",
-     "Laundry Features: Electric Dryer Hookup, Walk-in Storage, Washer Hookup, First Floor"
+     "Freezer",
+     "Washer",
+     "Dryer",
+     "Laundry Features: In Basement"
     ]
    },
    {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 3",
+     "Bedrooms: 4",
      "Primary Bedroom Level: Third",
-     "Bedroom 2 Level: Third",
-     "Bedroom 3 Level: First",
-     "Primary Bedroom Features: Bathroom - Full,Walk-In Closet(s),Cable Hookup,Recessed Lighting,Pocket Door",
-     "Bedroom 2 Features: Closet, Flooring - Hardwood, Recessed Lighting",
-     "Bedroom 3 Features: Bathroom - Full, Walk-In Closet(s), Flooring - Stone/Ceramic Tile, Recessed Lighting"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Bathroom - Tiled With Shower Stall",
-     "Countertops - Stone/Granite/Solid",
-     "Bathroom",
-     "Internet Available - Unknown",
-     "Door Features: Insulated Doors",
-     "Flooring: Tile, Marble, Hardwood, Flooring - Stone/Ceramic Tile",
-     "Window Features: Insulated Windows, Screens"
+     "Bedroom 2 Level: Second",
+     "Bedroom 3 Level: Second",
+     "Bedroom 4 Level: Third"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
-     "Total Rooms: 5",
-     "Basement Features: Full, Partially Finished, Walk-Out Access, Interior Entry, Concrete",
-     "Living Room Level: Main,Second",
-     "Living Room Features: Closet, Flooring - Hardwood, Cable Hookup, Exterior Access, Open Floorplan, Recessed Lighting"
+     "Total Rooms: 7",
+     "Family Room Level: First",
+     "Living Room Level: Second"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 3.5",
-     "Full Bathrooms: 3",
-     "1/2 Bathrooms: 1",
-     "Bathrooms On Main Level: 1",
-     "Bathroom 1 Level: First",
-     "Bathroom 2 Level: Main,Second",
-     "Bathroom 3 Level: Third",
-     "Primary Bathroom Features: Yes",
-     "Bathroom 1 Features: Bathroom - Tiled With Tub, Flooring - Stone/Ceramic Tile, Countertops - Stone/Granite/Solid",
-     "Bathroom 2 Features: Bathroom - Half, Flooring - Marble, Countertops - Stone/Granite/Solid",
-     "Bathroom 3 Features: Bathroom - Tiled With Shower Stall, Flooring - Stone/Ceramic Tile, Countertops - Stone/Granite/Solid, Flooring - Concrete"
+     "Total Bathrooms: 2",
+     "Full Bathrooms: 2",
+     "Bathroom 1 Level: Second",
+     "Bathroom 2 Level: Third"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
-     "Cooling Features: Central Air, Heat Pump",
-     "Heating Features: Heat Pump",
+     "Cooling Features: Central Air",
+     "Heating Features: Central, Forced Air, Natural Gas",
      "Heating: Yes"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Flooring: Wood"
     ]
    },
    {
     "category": "Kitchen and Dining",
     "text": [
-     "Kitchen Features: Bathroom - Half,Flooring - Hardwood,Countertops - Stone/Granite/Solid,Kitchen Island,Open Floorplan,Recessed Lighting,Stainless Steel Appliances,Gas Stove",
-     "Kitchen Level: Main,Second"
+     "Kitchen Level: Second"
     ]
    },
    {
     "category": "Exterior and Lot Features",
     "text": [
      "Patio",
-     "Patio - Enclosed",
-     "Screens",
-     "Patio And Porch Features: Patio, Enclosed",
-     "Road Frontage Type: Public",
-     "Road Responsibility: Public Maintained Road",
-     "Road Surface Type: Paved",
+     "Patio And Porch Features: Patio",
+     "Road Frontage Type: Private Road",
      "Patio: Yes"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Lot Description: Level",
-     "Lot Size Acres: 0.0207759",
-     "Lot Size Square Feet: 905"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
-     "Parking Features: Leased",
-     "Parking Total: 1"
+     "Attached Garage: Yes",
+     "Covered Spaces: 1",
+     "Garage Spaces: 1",
+     "Open Parking: Yes",
+     "Parking Features: Attached, Paved Drive, Tandem, Deeded, Paved",
+     "Parking Total: 5"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Description: Steep Slope",
+     "Lot Size Acres: 0.0947658",
+     "Lot Size Square Feet: 4128"
     ]
    },
    {
@@ -168,119 +157,126 @@
     ]
    },
    {
+    "category": "School Information",
+    "text": [
+     "High School: Bhs"
+    ]
+   },
+   {
     "category": "Amenities and Community Features",
     "text": [
-     "Community Features: Public Transportation, Shopping, Park, Walk/Jog Trails, Laundromat, Highway Access, House of Worship, Public School, Sidewalks"
+     "Community Features: Public Transportation, Shopping, Tennis Court(s), Park, Walk/Jog Trails, Golf, Medical Facility, Laundromat, Bike Path, Highway Access, House of Worship, Private School, Public School, T-Station, University"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 6534",
-     "City Region: Charlestown",
+     "Annual Tax Amount: 12240",
+     "City Region: Brighton",
      "Source Listing Status: Active",
      "County: Suffolk",
-     "Directions: Bunker Hill to Pearl St to Coral Place",
+     "Directions: Right on Mt Vernon from Academy Hill Rd and left on Platt Rd.",
      "Tax Year: 2026",
      "Source Property Type: Residential",
-     "Exclusions: Excludes Attached Tv's & Personal Property ** Ask Agent About Items For Sale**",
      "Home Warranty: No",
-     "Area: Charlestown",
-     "Source Neighborhood: Charlestown",
-     "Parcel Number: 1280121",
-     "Zoning: R1",
+     "Area: Brighton",
+     "Source Neighborhood: Brighton",
+     "Parcel Number: 1219211",
+     "Zoning: RES",
      "Property Subtype: Single Family Residence"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Electric: Circuit Breakers",
-     "Sewer: Public Sewer",
-     "for Gas Range",
-     "for Electric Dryer",
-     "Washer Hookup",
-     "Water Source: Public"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 1152",
-     "Year Built: 1875",
-     "Above Grade Finished Area: 1152",
-     "Building Area Total: 1152",
+     "Total Square Feet Living: 1944",
+     "Year Built: 1962",
+     "Above Grade Finished Area: 1944",
+     "Building Area Total: 1944",
      "Building Area Units: Square Feet",
-     "Construction Materials: Frame",
-     "Foundation Details: Stone",
-     "Levels: Multi/Split",
-     "Property Age: 151",
-     "Property Attached: Yes",
-     "Roof: Rubber",
-     "Levels or Stories: Multi/Split",
-     "Year Built Details: Renovated Since",
-     "Year Built Source: Public Records"
+     "Foundation Details: Concrete Perimeter",
+     "Property Age: 64",
+     "Roof: Shingle",
+     "Year Built Details: Actual",
+     "Year Built Source: Public Records",
+     "Architectural Style: Colonial"
     ]
    },
    {
-    "category": "Home Features",
+    "category": "Utilities",
     "text": [
-     "Green Energy Efficient: Thermostat"
+     "Sewer: Public Sewer",
+     "for Gas Range",
+     "Water Source: Public"
     ]
    }
   ],
   "source_name": "MLSPIN",
   "source_type": "mls",
-  "source_listing_id": "73598977",
-  "primary_agent_name": "Donna Arthur",
-  "primary_agent_email": "DArthur@ERAkey.com",
-  "primary_agent_phone": "5085233595",
-  "primary_office_name": "ERA KEY REALTY SERVICES",
+  "source_listing_id": "73608838",
+  "primary_agent_name": "Marika & Associates Group",
+  "primary_agent_email": "mfeuerstein@hammondre.com",
+  "primary_agent_phone": "(857) 225-2988",
+  "primary_office_name": "Hammond Residential Real Estate",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Donna Arthur",
-    "email": "DArthur@ERAkey.com",
-    "fulfillment_id": "238968",
+    "name": "Marika & Associates Group",
+    "email": "mfeuerstein@hammondre.com",
+    "fulfillment_id": "100830300",
     "office": {
-     "name": "ERA KEY REALTY SERVICES"
+     "name": "Hammond Residential Real Estate"
     },
     "phones": [
      {
-      "number": "5085233595",
-      "type": "Mobile"
-     },
-     {
-      "number": "5084787777",
-      "type": "Office"
+      "number": "(857) 225-2988",
+      "type": "BUSINESS_MOBILE"
      }
     ]
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 7223,
+  "mortgage_monthly_payment": 6425,
   "assigned_schools": [
    {
-    "name": "Charlestown High School",
+    "name": "Winship Elementary School",
     "distance_in_miles": 0.1,
     "education_levels": [
-     "middle",
-     "high"
+     "elementary"
     ],
     "funding_type": "public",
     "grades": [
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12"
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
     ],
-    "rating": 3
+    "rating": 7
    },
    {
-    "name": "Warren-Prescott K-8 School",
-    "distance_in_miles": 0.2,
+    "name": "Shaloh House Jewish Day School",
+    "distance_in_miles": 0.1,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "rating": null
+   },
+   {
+    "name": "Mary Lyon K-8 School",
+    "distance_in_miles": 0.4,
     "education_levels": [
      "elementary",
      "middle"
@@ -297,75 +293,513 @@
      "7",
      "8"
     ],
-    "rating": 8
+    "rating": 3
    },
    {
-    "name": "Seaport Academy",
-    "distance_in_miles": 0.7,
+    "name": "Lyon High School",
+    "distance_in_miles": 0.4,
     "education_levels": [
      "high"
     ],
-    "funding_type": "private",
+    "funding_type": "public",
     "grades": [
      "9",
      "10",
      "11",
      "12"
     ],
-    "rating": null
+    "rating": 4
    }
   ],
   "property_history": [
    {
-    "date": "2026-12-08",
-    "event_name": "Price Changed",
-    "price": 1173900,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-11-05",
+    "date": "2026-12-10",
     "event_name": "Listed",
-    "price": 1174000,
+    "price": 950000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2026-09-12",
+    "date": "2026-10-15",
     "event_name": "Listing removed",
-    "price": 1179000,
+    "price": 999000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2022-12-31",
-    "event_name": "Sold",
-    "price": 879000,
+    "date": "2026-09-23",
+    "event_name": "Relisted",
+    "price": 999000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2022-10-29",
+    "date": "2026-09-15",
+    "event_name": "Listing removed",
+    "price": 999000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-08-26",
+    "event_name": "Price Changed",
+    "price": 999000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-08-14",
+    "event_name": "Price Changed",
+    "price": 1060000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-07-24",
+    "event_name": "Price Changed",
+    "price": 1098000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2026-07-15",
     "event_name": "Listed",
-    "price": 849900,
+    "price": 1125000,
     "source_name": "MLSPIN"
+   },
+   {
+    "date": "2023-10-05",
+    "event_name": "Listing removed",
+    "price": 4600,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2023-09-27",
+    "event_name": "Price Changed for rent",
+    "price": 4600,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2023-09-01",
+    "event_name": "Price Changed for rent",
+    "price": 4900,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2023-08-08",
+    "event_name": "Listed for rent",
+    "price": 5100,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2021-09-25",
+    "event_name": "Listing removed",
+    "price": 4400,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2021-09-16",
+    "event_name": "Listed for rent",
+    "price": 4400,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2017-02-21",
+    "event_name": "Listing removed",
+    "price": 3600,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-12-29",
+    "event_name": "Listing removed",
+    "price": 3600,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2016-12-15",
+    "event_name": "Listed for rent",
+    "price": 3600,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-12-09",
+    "event_name": "Listing removed",
+    "price": 749995,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2016-11-27",
+    "event_name": "Listed for rent",
+    "price": 3600,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2016-09-23",
+    "event_name": "Price Changed",
+    "price": 749995,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2016-09-22",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-08-29",
+    "event_name": "Listed",
+    "price": 799000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2016-08-13",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-08-13",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-08-05",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-08-05",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-29",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-29",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-21",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-21",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-14",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-14",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-07",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-07-07",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-06-29",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-06-29",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-06-24",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-06-08",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-06-08",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-06-08",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-06-08",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-21",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-21",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-21",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-21",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-14",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-14",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-14",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-14",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-02",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-02",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-02",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-05-02",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-04-20",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-04-20",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-04-20",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-04-20",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-04-08",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-04-08",
+    "event_name": "Listing removed",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-04-08",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-04-08",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-02-18",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-02-17",
+    "event_name": "Listed for rent",
+    "price": 2500,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2014-08-05",
+    "event_name": "Listing removed",
+    "price": 3800,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2014-08-05",
+    "event_name": "Listing removed",
+    "price": 649000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2014-07-18",
+    "event_name": "Listed for rent",
+    "price": 3800,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2014-06-27",
+    "event_name": "Price Changed",
+    "price": 649000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2014-06-19",
+    "event_name": "Price Changed",
+    "price": 665000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2014-05-30",
+    "event_name": "Relisted",
+    "price": 675000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2014-05-17",
+    "event_name": "Listing removed",
+    "price": 675000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2014-05-14",
+    "event_name": "Relisted",
+    "price": 675000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2014-05-05",
+    "event_name": "Listing removed",
+    "price": 675000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2014-04-25",
+    "event_name": "Price Changed",
+    "price": 675000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2014-02-12",
+    "event_name": "Listed",
+    "price": 699000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2007-01-19",
+    "event_name": "Sold",
+    "price": 402500,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2006-11-15",
+    "event_name": "Listed",
+    "price": 419000,
+    "source_name": "MLSPIN"
+   },
+   {
+    "date": "2002-06-14",
+    "event_name": "Sold",
+    "price": 325000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "1998-12-07",
+    "event_name": "Sold",
+    "price": 220000,
+    "source_name": "Public Record"
    }
   ],
   "local_flood_score": 1,
   "local_flood_severity": "minimal",
   "local_fire_score": 1,
   "local_fire_severity": "Minimal",
-  "local_heat_score": 6,
+  "local_heat_score": 5,
   "local_heat_severity": "Major",
   "local_wind_score": 6,
   "local_wind_severity": "Major",
-  "local_air_score": 3,
-  "local_air_severity": "Moderate",
+  "local_air_score": 2,
+  "local_air_severity": "Minor",
   "estimates_current": [
    {
     "source": {
      "name": "Quantarium",
      "type": "quantarium"
     },
-    "estimate": 1159460,
-    "estimate_high": 1229027,
-    "estimate_low": 1089892,
+    "estimate": 1001957,
+    "estimate_high": 1082113,
+    "estimate_low": 921800,
     "date": "2026-12-16"
    },
    {
@@ -373,9 +807,9 @@
      "name": "Cotality™",
      "type": "corelogic"
     },
-    "estimate": 1145200,
-    "estimate_high": 1229200,
-    "estimate_low": 1061100,
+    "estimate": 971100,
+    "estimate_high": 1072000,
+    "estimate_low": 870200,
     "date": "2026-12-07"
    },
    {
@@ -383,214 +817,137 @@
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 1162000,
-    "estimate_high": 1289800,
-    "estimate_low": 1034200,
+    "estimate": 2324000,
+    "estimate_high": 3207100,
+    "estimate_low": 1440900,
     "date": "2026-12-09"
    }
   ],
   "photo_urls": [
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3595013749s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1027934554s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3933613585s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m2679651149s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3345525794s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1771876494s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3840805444s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m2482807458s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3144605050s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3551547427s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3475892614s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m2192912892s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1945102036s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m2253082329s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m2209113258s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m4073264033s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1671055954s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1406138746s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m774828009s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1476406032s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3135558418s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1783499542s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m920003337s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m2569987855s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m2319060644s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m860948820s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m2022690897s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m2384774297s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1836426592s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1232145908s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1460495783s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3286557530s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3150236287s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1233352397s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m236840001s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m817494911s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m3296713764s.jpg",
-   "https://ap.rdcpix.com/5e2855251909f5b6af852f37d8fad8ffl-m1222387301s.jpg"
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m1135007070s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m3208968700s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m1037919780s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m3475460173s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m1708993451s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m399811027s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m3888328322s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m4234599958s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m1085898040s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m921060710s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m808783258s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m295170349s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m1107197193s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m3283134593s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m2085937716s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m1648641535s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m2648397864s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m4132618485s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m3606454853s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m2389322567s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m1114090866s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m1342761171s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m3448092083s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m3485689280s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m371557500s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m616568364s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m695780394s.jpg",
+   "https://ap.rdcpix.com/6810ce3fda2509b242622269cf0f19ddl-m3010960430s.jpg"
   ],
-  "scraped_at": "2026-12-22T10:21:24Z",
-  "last_price_change_amount": 100,
-  "_search": "Charlestown, Boston, MA"
+  "scraped_at": "2026-12-22T12:08:00Z",
+  "_search": "Brighton, Boston, MA"
  },
  {
-  "property_id": "3260073696",
-  "listing_id": "3003241325",
+  "property_id": "3056400709",
+  "listing_id": "3003029804",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/8-Brighton-St-Apt-1_Boston_MA_02129_M32600-73696",
-  "list_price": 1099999,
-  "price_per_sqft": 685,
+  "href": "https://www.realtor.com/realestateandhomes-detail/34-Shannon-St_Boston_MA_02135_M30564-00709",
+  "list_price": 599000,
+  "price_per_sqft": 516,
+  "last_sold_price": 1135000,
+  "last_sold_date": "2016-12-05",
   "days_on_market": 48,
-  "list_date": "2026-11-03T19:36:33.000000Z",
-  "photo_count": 29,
-  "address_line": "8 Brighton St Apt 1",
-  "address_unit": "Apt 1",
+  "list_date": "2026-11-03T16:51:59.000000Z",
+  "photo_count": 5,
+  "address_line": "34 Shannon St",
   "city": "Boston",
   "address_city": "Boston",
   "address_state": "Massachusetts",
   "address_state_code": "MA",
-  "address_postal_code": "02129",
+  "address_postal_code": "02135",
   "address_country": "USA",
-  "address_lat": 42.38305,
-  "address_lon": -71.078526,
+  "address_lat": 42.346203,
+  "address_lon": -71.149427,
   "county_name": "Suffolk",
   "county_fips": "25025",
-  "neighborhoods": "Charlestown, Medford Street - The Neck",
+  "neighborhoods": "St. Elizabeth's, Brighton",
   "beds": 3,
-  "baths": 4,
-  "baths_full": 3,
-  "baths_half": 1,
-  "baths_consolidated": "3.5",
-  "sqft": 1605,
-  "lot_sqft": 1591,
-  "stories": 2,
-  "year_built": 2014,
+  "baths": 2,
+  "baths_full": 2,
+  "baths_consolidated": "2",
+  "sqft": 1160,
+  "lot_sqft": 1424,
+  "year_built": 1910,
   "property_type": "single_family",
-  "description_text": "Classic Charlestown townhouse lives like a single family, built from the ground up in 2014, boasts 3 large bedrooms, 3.5 bathrooms, crown molding, recessed lighting, hardwood floors, custom window treatments & an amazing open floor plan- perfect for entertaining! Chef's kitchen comes complete w/ five burner gas stove, granite counters, tiled back splash, pot-filler, Bosch appliances, & pantry. Deck is conveniently located off the kitchen & PRIVATE ROOF DECK is perfect for summer relaxation! Gas fireplace in living room adds to the ambiance of this handsome home. Master bedroom features double closets & en-suite bath. Second bedroom also has adjoining bath. The finished lower level provides flexible space for a guest suite, home office, gym, media room, or extended living. Full bathroom with spa bathtub & laundry, located on lower level. 3-zone heat & central air. High-efficiency gas furnace. 2 off-street parking spaces. Steps to T stop at Sullivan Square, easy access to major highways, & Assembly Row. Convenient to neighborhood shops & cafes. One could not ask for more!",
+  "description_text": "Detached single family home living on super centrally located Brighton Street. this home offers convenience and privacy for the discerning buyer with a sharp eye towards upside potential and location! Walk to Whole Foods, Commonwealth Avenue B Line (Washington Street stop), St Elizabeth's hospital is steps away Brighton Center with all its new restaurants shops/stores etc. great for a stroll any day of the week! Rounding out this home is washer and dryer and two tandem off street parking spaces with plenty of yard space. Property can also be purchased as part of a package with MLS #'s 73598156 and 73598170",
   "tags": [
-   "central_air",
    "central_heat",
+   "community_boat_facilities",
+   "community_golf",
    "community_park",
    "community_tennis_court",
-   "dishwasher",
-   "energy_efficient",
-   "fireplace",
-   "hardwood_floors",
    "recreation_facilities",
-   "washer_dryer",
    "community_swimming_pool",
    "basement",
-   "two_or_more_stories",
-   "master_bedroom",
-   "open_floor_plan",
-   "floor_plan",
-   "media_room",
-   "efficient",
-   "ensuite",
-   "chefs_kitchen",
-   "open_concept_floor_plan",
-   "home_office",
-   "office",
-   "exercise_room",
-   "soaking_tub",
+   "medicalcare",
    "shopping"
   ],
   "details": [
    {
-    "category": "Appliances",
-    "text": [
-     "Range",
-     "Dishwasher",
-     "Disposal",
-     "Microwave",
-     "Refrigerator",
-     "Washer",
-     "ENERGY STAR Qualified Dryer",
-     "ENERGY STAR Qualified Dishwasher",
-     "ENERGY STAR Qualified Washer",
-     "Range Hood"
-    ]
-   },
-   {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 3",
-     "Primary Bedroom Dimensions: 15' x 13'",
-     "Bedroom 2 Dimensions: 17' x 10'",
-     "Bedroom 3 Dimensions: 10' x 12'",
-     "Primary Bedroom Sqft: 195",
-     "Bedroom 2 Sqft: 170",
-     "Bedroom 3 Sqft: 120",
-     "Primary Bedroom Level: Second",
-     "Bedroom 2 Level: Second",
-     "Bedroom 3 Level: Basement",
-     "Primary Bedroom Features: Bathroom - Full,Walk-In Closet(s),Flooring - Wood,Recessed Lighting",
-     "Bedroom 2 Features: Closet, Flooring - Hardwood, Recessed Lighting",
-     "Bedroom 3 Features: Closet, Flooring - Wood, Recessed Lighting"
+     "Bedrooms: 3"
     ]
    },
    {
     "category": "Other Rooms",
     "text": [
      "Total Rooms: 6",
-     "Family Room Dimensions: 16' x 12'",
-     "Living Room Dimensions: 23' x 17'",
-     "Family Room Sqft: 192",
-     "Living Room Sqft: 391",
-     "Family Room Level: Basement",
-     "Living Room Level: First",
-     "Family Room Features: Recessed Lighting",
-     "Living Room Features: Bathroom - Half, Flooring - Stone/Ceramic Tile, Open Floorplan, Recessed Lighting"
+     "Basement Features: Full"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 3.5",
-     "Full Bathrooms: 3",
-     "1/2 Bathrooms: 1"
+     "Total Bathrooms: 2",
+     "Full Bathrooms: 2"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Gas Water Heater"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
-     "Cooling Features: Central Air",
-     "Fireplace Features: Living Room",
+     "Cooling Features: Window Unit(s)",
      "Heating Features: Central",
-     "Heating: Yes",
-     "Number of Fireplaces: 1"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Features: Open Floorplan, Recessed Lighting",
-     "Dining Room Level: First",
-     "Kitchen Dimensions: 17' x 12'",
-     "Kitchen Features: Closet,Flooring - Hardwood,Balcony / Deck,Countertops - Stone/Granite/Solid,Recessed Lighting,Pot Filler Faucet",
-     "Kitchen Level: First",
-     "Kitchen Sqft: 204"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "Flooring: Tile, Hardwood",
-     "Window Features: Insulated Windows"
+     "Heating: Yes"
     ]
    },
    {
     "category": "Land Info",
     "text": [
-     "Lot Size Acres: 0.0365243",
-     "Lot Size Square Feet: 1591"
+     "Lot Size Acres: 0.0326905",
+     "Lot Size Square Feet: 1424"
     ]
    },
    {
     "category": "Garage and Parking",
     "text": [
      "Open Parking: Yes",
-     "Parking Features: Paved Drive, Off Street, Deeded, Paved",
+     "Parking Features: Paved Drive, Off Street, Tandem",
      "Parking Total: 2"
     ]
    },
@@ -604,45 +961,37 @@
    {
     "category": "Amenities and Community Features",
     "text": [
-     "Community Features: Public Transportation, Shopping, Pool, Tennis Court(s), Park, Walk/Jog Trails, Medical Facility, Bike Path, Highway Access, House of Worship, Public School, T-Station, University"
+     "Community Features: Public Transportation, Shopping, Pool, Tennis Court(s), Park, Walk/Jog Trails, Golf, Medical Facility, Laundromat, Bike Path, Conservation Area, Highway Access, House of Worship, Marina, Private School, Public School, T-Station, University"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 10217",
-     "City Region: Charlestown",
+     "Annual Tax Amount: 7824",
      "Source Listing Status: Active",
      "County: Suffolk",
-     "Directions: Cambridge St to right on Brighton St",
+     "Directions: from Brighton Center Washington St right on Snow right on Union right is Shannon 34 is behind 36-38",
      "Tax Year: 2026",
      "Source Property Type: Residential",
      "Home Warranty: No",
-     "Area: Charlestown",
-     "Source Neighborhood: Charlestown",
-     "Parcel Number: W:02 P:02049 S:002,1279491",
-     "Postal Code Plus 4: 1260",
-     "Zoning: CD",
+     "Parcel Number: 1217552",
+     "Zoning: 1 Family",
      "Property Subtype: Single Family Residence"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 1605",
-     "Year Built: 2014",
-     "Above Grade Finished Area: 1214",
-     "BelowGradeFinishedArea: 391",
-     "Building Area Total: 1605",
+     "Total Square Feet Living: 1160",
+     "Year Built: 1910",
+     "Above Grade Finished Area: 1160",
+     "Building Area Total: 1160",
      "Building Area Units: Square Feet",
-     "Construction Materials: Brick, Stone",
-     "Foundation Details: Concrete Perimeter",
-     "Levels: Multi/Split",
-     "Property Age: 12",
-     "Roof: Rubber",
-     "Levels or Stories: Multi/Split",
+     "Foundation Details: Block",
+     "Property Age: 116",
      "Year Built Details: Approximate",
-     "Year Built Source: Public Records"
+     "Year Built Source: Public Records",
+     "Architectural Style: Ranch"
     ]
    },
    {
@@ -651,51 +1000,40 @@
      "Sewer: Public Sewer",
      "Water Source: Public"
     ]
-   },
-   {
-    "category": "Home Features",
-    "text": [
-     "Green Energy Efficient: Thermostat"
-    ]
    }
   ],
   "source_name": "MLSPIN",
   "source_type": "mls",
-  "source_listing_id": "73598257",
-  "primary_agent_name": "Karen Colombosian",
-  "primary_agent_email": "karen.colombosian@cbrealty.com",
-  "primary_agent_phone": "6172664430",
-  "primary_office_name": "Coldwell Banker Realty",
+  "source_listing_id": "73598161",
+  "primary_agent_name": "Sam Resnick",
+  "primary_agent_email": "sam@townpg.com",
+  "primary_agent_phone": "6175125712",
+  "primary_office_name": "Town Property Group",
   "advertisers": [
    {
     "type": "seller",
-    "name": "Karen Colombosian",
-    "email": "karen.colombosian@cbrealty.com",
-    "fulfillment_id": "422986",
+    "name": "Sam Resnick",
+    "email": "sam@townpg.com",
+    "fulfillment_id": "3981486",
     "office": {
-     "name": "Coldwell Banker Realty"
+     "name": "Town Property Group"
     },
     "phones": [
      {
-      "number": "6172664430",
-      "type": "Office"
-     },
-     {
-      "number": "6172664430",
+      "number": "6175125712",
       "type": "Mobile"
      }
     ]
    }
   ],
   "hoa_fee": 0,
-  "mortgage_monthly_payment": 7109,
+  "mortgage_monthly_payment": 4060,
   "assigned_schools": [
    {
-    "name": "Little Flower Elementary School",
+    "name": "Shaloh House Jewish Day School",
     "distance_in_miles": 0.3,
     "education_levels": [
-     "elementary",
-     "middle"
+     "elementary"
     ],
     "funding_type": "private",
     "grades": [
@@ -705,36 +1043,13 @@
      "3",
      "4",
      "5",
-     "6",
-     "7",
-     "8"
+     "6"
     ],
     "rating": null
    },
    {
-    "name": "Warren-Prescott K-8 School",
-    "distance_in_miles": 0.8,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 8
-   },
-   {
-    "name": "Charlestown High School",
-    "distance_in_miles": 0.9,
+    "name": "Brighton High School",
+    "distance_in_miles": 0.3,
     "education_levels": [
      "middle",
      "high"
@@ -749,80 +1064,74 @@
      "12"
     ],
     "rating": 3
+   },
+   {
+    "name": "Winship Elementary School",
+    "distance_in_miles": 0.3,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "K",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "rating": 7
    }
   ],
   "property_history": [
    {
-    "date": "2026-11-20",
-    "event_name": "Listed for rent",
-    "price": 5300,
-    "source_name": "MLSPIN"
-   },
-   {
     "date": "2026-11-03",
     "event_name": "Listed",
-    "price": 1099999,
+    "price": 599000,
     "source_name": "MLSPIN"
    },
    {
-    "date": "2026-10-27",
-    "event_name": "Listed",
-    "price": 1099999,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2026-10-20",
+    "date": "2017-05-24",
     "event_name": "Listing removed",
-    "price": 1150000,
-    "source_name": "MLSPIN"
+    "price": 2800,
+    "source_name": "Reallyo"
    },
    {
-    "date": "2026-10-16",
-    "event_name": "Price Changed",
-    "price": 1150000,
-    "source_name": "MLSPIN"
+    "date": "2017-05-16",
+    "event_name": "Listed for rent",
+    "price": 2800,
+    "source_name": "Reallyo"
    },
    {
-    "date": "2026-09-17",
-    "event_name": "Price Changed",
-    "price": 1175000,
-    "source_name": "MLSPIN"
+    "date": "2017-05-16",
+    "event_name": "Listing removed",
+    "price": 2800,
+    "source_name": "Reallyo"
    },
    {
-    "date": "2026-07-30",
-    "event_name": "Price Changed",
-    "price": 1199000,
-    "source_name": "MLSPIN"
+    "date": "2017-05-06",
+    "event_name": "Listed for rent",
+    "price": 2800,
+    "source_name": "Reallyo"
    },
    {
-    "date": "2026-06-23",
-    "event_name": "Listed",
-    "price": 1245000,
-    "source_name": "MLSPIN"
+    "date": "2017-05-06",
+    "event_name": "Listing removed",
+    "price": 2800,
+    "source_name": "Reallyo"
    },
    {
-    "date": "2017-03-15",
+    "date": "2017-04-28",
+    "event_name": "Listed for rent",
+    "price": 2800,
+    "source_name": "Reallyo"
+   },
+   {
+    "date": "2016-12-05",
     "event_name": "Sold",
-    "price": 800000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2017-01-31",
-    "event_name": "Listed",
-    "price": 749000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2014-02-06",
-    "event_name": "Sold",
-    "price": 677000,
-    "source_name": "MLSPIN"
-   },
-   {
-    "date": "2013-09-09",
-    "event_name": "Listed",
-    "price": 649000,
-    "source_name": "MLSPIN"
+    "price": 1135000,
+    "source_name": "Public Record"
    }
   ],
   "local_flood_score": 1,
@@ -838,67 +1147,43 @@
   "estimates_current": [
    {
     "source": {
-     "name": "Quantarium",
-     "type": "quantarium"
+     "name": "Cotality™",
+     "type": "corelogic"
     },
-    "estimate": 1105962,
-    "estimate_high": 1161260,
-    "estimate_low": 1050663,
-    "date": "2026-12-16"
+    "estimate": 610400,
+    "estimate_high": 664300,
+    "estimate_low": 556500,
+    "date": "2026-12-07"
    },
    {
     "source": {
      "name": "Collateral Analytics",
      "type": "collateral"
     },
-    "estimate": 1089000,
-    "estimate_high": 1121700,
-    "estimate_low": 1056300,
+    "estimate": 593000,
+    "estimate_high": 723500,
+    "estimate_low": 462500,
     "date": "2026-12-09"
    },
    {
     "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
+     "name": "Quantarium",
+     "type": "quantarium"
     },
-    "estimate": 1131000,
-    "estimate_high": 1221200,
-    "estimate_low": 1040700,
-    "date": "2026-12-07"
+    "estimate": 1689602,
+    "estimate_high": 1841666,
+    "estimate_low": 1537537,
+    "date": "2026-12-16"
    }
   ],
   "photo_urls": [
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m3344739668s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m1193899189s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m2915231281s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m1856398162s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m3968029776s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m1015144809s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m4133931917s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m237564145s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m3688193676s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m2887872517s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m3843343188s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m1733007853s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m3609838281s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m725461936s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m3176633603s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m1614034857s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m3307005808s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m4190552437s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m2059745890s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m210322929s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m277680012s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m1205379789s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m2210592824s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m3191281793s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m341269729s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m2482939592s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m423274702s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m1540088014s.jpg",
-   "https://ap.rdcpix.com/5f5231d1c822fdb4acd997fbea159e98l-m983730194s.jpg"
+   "https://ap.rdcpix.com/6cb799caa6837af4610bfac044d33b6el-m2664272504s.jpg",
+   "https://ap.rdcpix.com/6cb799caa6837af4610bfac044d33b6el-m852170415s.jpg",
+   "https://ap.rdcpix.com/6cb799caa6837af4610bfac044d33b6el-m123456827s.jpg",
+   "https://ap.rdcpix.com/6cb799caa6837af4610bfac044d33b6el-m1097730089s.jpg",
+   "https://ap.rdcpix.com/6cb799caa6837af4610bfac044d33b6el-m495147984s.jpg"
   ],
-  "scraped_at": "2026-12-22T10:21:24Z",
-  "_search": "Charlestown, Boston, MA"
+  "scraped_at": "2026-12-22T12:08:00Z",
+  "_search": "Brighton, Boston, MA"
  }
 ]
