@@ -1,189 +1,189 @@
 {
  "country": "ier",
- "date": "2026-12-21",
- "day": 37,
+ "date": "2026-12-22",
+ "day": 38,
  "v": 3,
  "houses": [
   {
-   "id": "direct-e259a8c159ff31b8",
-   "img": "img/ier/2026-12-21-direct-e259a8c159ff31b8-gallery-1.jpg",
+   "id": "direct-cac64fa07e9294e0",
+   "img": "img/ier/2026-12-22-direct-cac64fa07e9294e0-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-21-direct-e259a8c159ff31b8-gallery-1.jpg",
-    "img/ier/2026-12-21-direct-e259a8c159ff31b8-gallery-2.jpg",
-    "img/ier/2026-12-21-direct-e259a8c159ff31b8-gallery-3.jpg"
+    "img/ier/2026-12-22-direct-cac64fa07e9294e0-gallery-1.jpg",
+    "img/ier/2026-12-22-direct-cac64fa07e9294e0-gallery-2.jpg",
+    "img/ier/2026-12-22-direct-cac64fa07e9294e0-gallery-3.jpg"
+   ],
+   "title": "3-bed detached house",
+   "area": "Louth Village, Co. Louth",
+   "facts": [
+    "3 beds",
+    "1 bath",
+    "Short-term let available"
+   ],
+   "ber": "F",
+   "el": "BER",
+   "ask": 1600,
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "blurb": "Front and rear gardens and parking",
+   "tr": "One garden for waving at the neighbours, one for avoiding the neighbours.",
+   "src": "Michael Lavelle Estate Agents",
+   "url": "https://lavelles.ie/property/priorstate-louth-village/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-37934f5a864b237f",
+   "img": "img/ier/2026-12-22-direct-37934f5a864b237f-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-22-direct-37934f5a864b237f-gallery-1.jpg",
+    "img/ier/2026-12-22-direct-37934f5a864b237f-gallery-2.jpg",
+    "img/ier/2026-12-22-direct-37934f5a864b237f-gallery-3.jpg"
    ],
    "title": "1 bed apartment",
-   "area": "Echlin Street, Dublin 8",
+   "area": "Parkgate Street, Dublin 8",
    "facts": [
     "1 bed",
     "1 bath",
-    "Fitted wardrobe"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 1500,
-   "mat": "pebble",
-   "door": "#D4A017",
-   "blurb": "Fully tiled bathroom with power shower",
-   "tr": "A power shower: for when the alarm clock hasn’t quite finished the job.",
-   "src": "Ray Cooke Lettings",
-   "url": "https://raycooke.ie/properties/echlin-street-dublin-8/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-5d1117568c242eec",
-   "img": "img/ier/2026-12-21-direct-5d1117568c242eec-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-21-direct-5d1117568c242eec-gallery-1.jpg",
-    "img/ier/2026-12-21-direct-5d1117568c242eec-gallery-2.jpg",
-    "img/ier/2026-12-21-direct-5d1117568c242eec-gallery-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Stillorgan, Co. Dublin",
-   "facts": [
-    "2 beds",
-    "2 baths",
-    "64 m²"
-   ],
-   "ber": "B3",
-   "el": "BER",
-   "ask": 2600,
-   "mat": "white",
-   "door": "#4A2C5A",
-   "blurb": "Floor-to-ceiling windows in both bedrooms and living room.",
-   "tr": "Even the bedrooms get the big windows. Good morning, whether you asked for it or not.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/abalone-the-grange-brewery-road-stillorgan-co-dublin-a94-f2h0/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-1eabbc3806870482",
-   "img": "img/ier/2026-12-21-direct-1eabbc3806870482-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-21-direct-1eabbc3806870482-gallery-1.jpg",
-    "img/ier/2026-12-21-direct-1eabbc3806870482-gallery-2.jpg",
-    "img/ier/2026-12-21-direct-1eabbc3806870482-gallery-3.jpg"
-   ],
-   "title": "1 bed cottage",
-   "area": "Redgap, Co. Dublin",
-   "facts": [
-    "1 bed",
-    "1 bath",
-    "Private parking"
-   ],
-   "ber": "C1",
-   "el": "BER",
-   "ask": 1500,
-   "mat": "cream",
-   "door": "#0B2A4A",
-   "blurb": "a spacious storage closet",
-   "tr": "A whole closet for the things you’ll get around to sorting out next weekend. Any next weekend.",
-   "src": "Ray Cooke Lettings",
-   "url": "https://raycooke.ie/properties/bearna-rua-lodge-redgap-rathcoole-dublin-24-co-dublin/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-79f548330f7fa8de",
-   "img": "img/ier/2026-12-21-direct-79f548330f7fa8de-gallery-1.jpg",
-   "imgs": [
-    "img/ier/2026-12-21-direct-79f548330f7fa8de-gallery-1.jpg",
-    "img/ier/2026-12-21-direct-79f548330f7fa8de-gallery-2.jpg",
-    "img/ier/2026-12-21-direct-79f548330f7fa8de-gallery-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Ringsend, Dublin 4",
-   "facts": [
-    "2 beds",
-    "2 baths",
-    "87 m²"
+    "52 m²"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 3000,
-   "mat": "red",
-   "door": "#D4A017",
-   "blurb": "substantial south-facing roof terrace overlooking the River Dodder",
-   "tr": "You don’t have to book the good table overlooking the river. It’s already yours.",
+   "ask": 2200,
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "blurb": "Underground bike storage.",
+   "tr": "The bike gets a space downstairs, so you don’t have to squeeze past the handlebars with your shopping.",
    "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/apartment-44-the-moorings-ringsend-dublin-4-d04-w8a0/",
+   "url": "https://www.owenreilly.ie/property/block-2-parkgate-place-parkgate-street-dublin-8-d08-c7y8/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-141bde6315bed0a9",
-   "img": "img/ier/2026-12-21-direct-141bde6315bed0a9-gallery-1.jpg",
+   "id": "direct-c3a6581b4154d6fe",
+   "img": "img/ier/2026-12-22-direct-c3a6581b4154d6fe-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-21-direct-141bde6315bed0a9-gallery-1.jpg",
-    "img/ier/2026-12-21-direct-141bde6315bed0a9-gallery-2.jpg",
-    "img/ier/2026-12-21-direct-141bde6315bed0a9-gallery-3.jpg"
+    "img/ier/2026-12-22-direct-c3a6581b4154d6fe-gallery-1.jpg",
+    "img/ier/2026-12-22-direct-c3a6581b4154d6fe-gallery-2.jpg",
+    "img/ier/2026-12-22-direct-c3a6581b4154d6fe-gallery-3.jpg"
+   ],
+   "title": "2-bed cottage",
+   "area": "Creewood, Co. Meath",
+   "facts": [
+    "2 beds",
+    "1 bath",
+    "Wood stove"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 1950,
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "blurb": "has Starlink broadband and parking for 3 cars",
+   "tr": "A wood stove and Starlink. You can play at living off the grid without missing a single Teams call.",
+   "src": "Drogheda Property Shop",
+   "url": "https://droghedapropertyshop.com/property/2-bedroom-cottage-creewood-slane-co-meath-c15-f635/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-7dc30a1725965ff8",
+   "img": "img/ier/2026-12-22-direct-7dc30a1725965ff8-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-22-direct-7dc30a1725965ff8-gallery-1.jpg",
+    "img/ier/2026-12-22-direct-7dc30a1725965ff8-gallery-2.jpg",
+    "img/ier/2026-12-22-direct-7dc30a1725965ff8-gallery-3.jpg"
    ],
    "title": "2 bed apartment",
-   "area": "Clondalkin, Dublin 22",
+   "area": "Ballinlough, Cork City",
    "facts": [
     "2 beds",
     "1 bath",
     "Designated parking"
    ],
-   "ber": "C1",
+   "ber": "",
    "el": "BER",
-   "ask": 2200,
-   "mat": "mixed",
-   "door": "#1F2A2E",
-   "blurb": "leads onto the building’s courtyard",
-   "tr": "Your living room opens onto the courtyard. Good for a bit of air between the kettle boiling and the tea going cold.",
-   "src": "Ray Cooke Lettings",
-   "url": "https://raycooke.ie/properties/kilwarden-court-clondalkin-dublin-22-5/",
+   "ask": 2250,
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "blurb": "Two large double bedrooms and a main bathroom with power shower",
+   "tr": "Two double bedrooms, one power shower. You’ll still have to agree who gets in first.",
+   "src": "Powell Property",
+   "url": "https://www.powellproperty.ie/property/apartment-5-briarwoodt12yk64-ballinlough-co-cork-2/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-5e28d18d020ae6d7",
-   "img": "img/ier/2026-12-21-direct-5e28d18d020ae6d7-gallery-1.jpg",
+   "id": "direct-4965f26a20d8bdb7",
+   "img": "img/ier/2026-12-22-direct-4965f26a20d8bdb7-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-21-direct-5e28d18d020ae6d7-gallery-1.jpg",
-    "img/ier/2026-12-21-direct-5e28d18d020ae6d7-gallery-2.jpg",
-    "img/ier/2026-12-21-direct-5e28d18d020ae6d7-gallery-3.jpg"
+    "img/ier/2026-12-22-direct-4965f26a20d8bdb7-gallery-1.jpg",
+    "img/ier/2026-12-22-direct-4965f26a20d8bdb7-gallery-2.jpg",
+    "img/ier/2026-12-22-direct-4965f26a20d8bdb7-gallery-3.jpg"
    ],
-   "title": "2 bed townhouse",
-   "area": "Grand Canal Dock, Dublin 4",
+   "title": "2-bed apartment",
+   "area": "Laurence Street, Drogheda",
    "facts": [
     "2 beds",
-    "3 baths",
-    "93 m²"
+    "1 bath",
+    "Recently renovated building"
    ],
-   "ber": "A3",
+   "ber": "C1",
    "el": "BER",
-   "ask": 3200,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "terrazzo flooring with under-flooring heating",
-   "tr": "Terrazzo with the heat underneath. This is the rare hard floor that makes sense in bare feet.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/barrow-street-dublin-4-grand-canal-dock-dublin-4-d04-x5t7/",
+   "ask": 1900,
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "blurb": "Parking is on street and is available with an annual council permit",
+   "tr": "The permit lets you park on the street. Finding the actual space is still your evening hobby.",
+   "src": "Drogheda Property Shop",
+   "url": "https://droghedapropertyshop.com/property/apartment-2-13-laurence-street-drogheda-co-louth-a92-yp2x/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-088913a1a8c22a81",
-   "img": "img/ier/2026-12-21-direct-088913a1a8c22a81-gallery-1.jpg",
+   "id": "direct-36b270fc8ac0d283",
+   "img": "img/ier/2026-12-22-direct-36b270fc8ac0d283-gallery-1.jpg",
    "imgs": [
-    "img/ier/2026-12-21-direct-088913a1a8c22a81-gallery-1.jpg",
-    "img/ier/2026-12-21-direct-088913a1a8c22a81-gallery-2.jpg",
-    "img/ier/2026-12-21-direct-088913a1a8c22a81-gallery-3.jpg"
+    "img/ier/2026-12-22-direct-36b270fc8ac0d283-gallery-1.jpg",
+    "img/ier/2026-12-22-direct-36b270fc8ac0d283-gallery-2.jpg",
+    "img/ier/2026-12-22-direct-36b270fc8ac0d283-gallery-3.jpg"
    ],
-   "title": "1 bed terraced house",
-   "area": "Blackrock, Co. Dublin",
+   "title": "1 bed apartment",
+   "area": "Merrion, Dublin 4",
    "facts": [
     "1 bed",
-    "2 baths",
-    "46 m²"
+    "1 bath",
+    "60 m²"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 2100,
-   "mat": "pebble",
-   "door": "#2E6B4E",
-   "blurb": "kitchen/dining room to the rear with direct access to the garden",
-   "tr": "From the kitchen straight into the garden. If it starts raining mid-dinner, you can get everybody back inside before the plates get wet.",
+   "ask": 2150,
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "blurb": "a fully enclosed glass balcony",
+   "tr": "You can drink your coffee on the balcony without your coffee going cold before you sit down.",
    "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/galloping-green-stillorgan-road-blackrock-co-dublin/",
+   "url": "https://www.owenreilly.ie/property/the-bay-elm-park-merrion-dublin-4-d04-yc67/",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-a76de2e97279d784",
+   "img": "img/ier/2026-12-22-direct-a76de2e97279d784-gallery-1.jpg",
+   "imgs": [
+    "img/ier/2026-12-22-direct-a76de2e97279d784-gallery-1.jpg",
+    "img/ier/2026-12-22-direct-a76de2e97279d784-gallery-2.jpg",
+    "img/ier/2026-12-22-direct-a76de2e97279d784-gallery-3.jpg"
+   ],
+   "title": "4-bed detached bungalow",
+   "area": "Littlegrange, Co. Louth",
+   "facts": [
+    "4 beds",
+    "Open fireplace",
+    "Two utility rooms"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 3000,
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "blurb": "2 utility rooms",
+   "tr": "Two utility rooms. The washing can finally have a room of its own, and so can the washing you haven’t folded.",
+   "src": "Drogheda Property Shop",
+   "url": "https://droghedapropertyshop.com/property/littlegrange-drogheda-co-louth-a92-ffw5/",
    "copyStyle": "bespoke-v1"
   }
  ]
