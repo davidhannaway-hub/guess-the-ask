@@ -1,176 +1,89 @@
 [
  {
-  "property_id": "8454160034",
-  "listing_id": "3004639481",
+  "property_id": "8149839287",
+  "listing_id": "3003789415",
   "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/4940-S-Ellis-Ave_Chicago_IL_60615_M84541-60034",
-  "list_price": 1425000,
-  "last_sold_price": 800000,
-  "last_sold_date": "2025-10-07",
-  "list_date": "2026-12-18T04:51:06Z",
-  "days_on_market": 0,
+  "href": "https://www.realtor.com/realestateandhomes-detail/1544-W-Henderson-St_Chicago_IL_60657_M81498-39287",
+  "list_price": 2400000,
+  "price_per_sqft": 489,
+  "last_sold_price": 1575000,
+  "last_sold_date": "2019-12-16",
+  "days_on_market": 21,
+  "list_date": "2026-12-02T18:05:47.000000Z",
   "photo_count": 52,
-  "address_line": "4940 S Ellis Ave",
+  "address_line": "1544 W Henderson St",
+  "city": "Chicago",
   "address_city": "Chicago",
   "address_state": "Illinois",
   "address_state_code": "IL",
-  "address_postal_code": "60615",
-  "address_lat": 41.804743,
-  "address_lon": -87.602027,
+  "address_postal_code": "60657",
+  "address_country": "USA",
+  "address_lat": 41.942694,
+  "address_lon": -87.668052,
   "county_name": "Cook",
   "county_fips": "17031",
-  "beds": 7,
-  "baths": 4,
-  "baths_full": 2,
+  "neighborhoods": "North Side, Lake View, West Lakeview",
+  "beds": 3,
+  "baths": 5,
+  "baths_full": 3,
   "baths_half": 2,
-  "baths_consolidated": "2.5+",
-  "sqft": 5100,
-  "year_built": 1888,
-  "garage": 2,
-  "property_type": "single_family",
-  "source_name": "MRED",
-  "source_type": "mls",
-  "source_listing_id": "12769710",
-  "primary_agent_name": "Ronak Shah",
-  "primary_agent_email": "ronakshah@kw.com",
-  "primary_agent_phone": "6308905600",
-  "primary_office_name": "Listhomeflatfee.Com Inc.",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Ronak Shah",
-    "email": "ronakshah@kw.com",
-    "fulfillment_id": "4090690",
-    "office": {
-     "name": "Listhomeflatfee.Com Inc."
-    },
-    "phones": [
-     {
-      "number": "6308905600",
-      "type": "Mobile"
-     }
-    ]
-   }
-  ],
-  "photo_urls": [
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1275446823s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1690403602s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2459566491s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3606746673s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3572771952s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3499772239s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4008992903s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4206322418s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1151581787s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3837171041s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2040452902s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4210918880s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3105113132s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1767928468s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1829043375s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1330391002s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1004879453s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4264395362s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3288736919s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2362224640s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4250485745s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m92211388s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1564712111s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2113311985s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2416499263s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3850137822s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1744698579s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2604974822s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4189778675s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2235280353s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1655480633s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m862149742s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1921998161s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m945205546s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3128804215s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m4088721074s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1700020808s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2899636694s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2099653645s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m623944040s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m232291367s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3805155835s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3374877336s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3049253580s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3945640074s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2625296281s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3131377500s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m3439899818s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1471851283s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m2050995949s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m830359264s.jpg",
-   "http://ap.rdcpix.com/8c5107619a6be992a894716c12064130l-m1287094946s.jpg"
-  ],
-  "scraped_at": "2026-12-18T07:18:50Z",
-  "price_per_sqft": 279,
-  "address_country": "USA",
-  "neighborhoods": "Kenwood, South Side, Hyde Park Kenwood Historic District",
+  "baths_consolidated": "3.5+",
+  "sqft": 4905,
   "stories": 3,
-  "description_text": "Set in the heart of the prestigious Historic Kenwood District, this extraordinary residence is surrounded by one of Chicago's finest collections of architectural styles, including Richardsonian Romanesque, Italianate, Colonial Revival, Queen Anne, and Prairie School. The Kenwood neighborhood has long been home to many of Chicago's most prominent residents, including lumber merchant Martin Ryerson, meatpacking pioneer Gustavus Swift, Sears Roebuck executive Julius Rosenwald, former heavyweight champion of the world Muhammad Ali, and currently, the home President Obama and family. Designed by renowned architects Horatio Wilson and Oliver Marble, this magnificent three-story Romanesque Revival limestone row house was built in 1888 and offers approximately 5,000 square feet of elegant living space, with all the historic character and original modern comfort.",
+  "garage": 2,
+  "year_built": 2009,
+  "property_type": "single_family",
+  "description_text": "An architectural statement in the heart of Southport Corridor. Bold design, a show stopping primary suite, and nearly 1,700 square feet of outdoor living come together in this sun-drenched corner-lot residence. With nearly 5,000 square feet, five bedrooms, and preferred south and west exposures, light pours across custom finishes on every level. This home is made for entertaining. The main level features an elevated dining area, multiple living spaces, a striking fireplace and a bold kitchen. Renovated in 2024, the kitchen centers around a 10-foot 3.75\" thick Calacatta Grigio Quartz waterfall island that seats six with a Bellini 96 Pendant Light Chandelier. Airoom custom cabinetry and Wolf and Sub-Zero appliances complete the kitchen. Next to the kitchen is an intimate outdoor dining area or you can take a few steps to the large entertaining oasis. The custom garage roof deck (2022) is a standout, with plenty of space to host friends and family with your built-in Blaze Outdoor grill, gas firepit, outdoor tv and sound system. The deck has a combination of Porcelain Slate & Trex flooring for easy maintenance. The primary suite is a true retreat. Soaring ceilings, a fireplace, floor-to-ceiling south-facing windows and a private balcony set the tone. A generous walk-in closet, wet bar, and spa-like en-suite bath complete the retreat. The primary bathroom has an oversized balcony, heated floors, a steam shower and free standing 72\" Sheba soaking tub. Two additional bedrooms, a full bathroom, a sitting area and a laundry closet complete the level. The rare top-floor lounge offers a wet bar, half bath and the flexibility to serve as an executive office. It opens to the rooftop deck with an outdoor fireplace, with the option to build multi-level decks over the newly improved roof. Between the garage roof deck, the rooftop, and the additional dining and lounging spaces, every season is an entertaining season. The lower level has its own personality with a glamorous 2024 wet bar, wine cellar and spacious recreation room. To keep life practical, there are radiant heated floors, two bedrooms (one currently a gym) and an oversized laundry and mudroom. All of this is steps from the best of the Southport Corridor: acclaimed dining, boutique shopping, and everyday conveniences like Target and Whole Foods. Architectural character, remarkable entertaining spaces, and a true Southport lifestyle: this is the one in Hamilton Elementary.",
   "tags": [
+   "central_air",
+   "central_heat",
    "community_outdoor_space",
-   "community_park",
-   "community_tennis_court",
+   "community_security_features",
+   "corner_lot",
    "dining_room",
    "dishwasher",
    "family_room",
    "fireplace",
+   "forced_air",
    "hardwood_floors",
    "laundry_room",
-   "recreation_facilities",
-   "community_swimming_pool",
+   "washer_dryer",
    "basement",
    "two_or_more_stories",
    "garage_1_or_more",
    "garage_2_or_more",
-   "den"
+   "high_ceiling",
+   "wine_cellar",
+   "ensuite",
+   "water_view",
+   "wet_bar",
+   "walk_in_closet",
+   "balcony",
+   "office",
+   "den",
+   "game_room",
+   "mudroom",
+   "soaking_tub",
+   "maintenance",
+   "shopping"
   ],
   "details": [
    {
-    "category": "Appliances",
-    "text": [
-     "Double Oven",
-     "Range",
-     "Dishwasher",
-     "Refrigerator",
-     "Disposal",
-     "Stainless Steel Appliance(s)",
-     "Laundry Features: Main Level, Gas Dryer Hookup",
-     "Washer Dryer Hookup: Yes"
-    ]
-   },
-   {
     "category": "Bedrooms",
     "text": [
-     "Bedrooms: 7",
-     "Bedrooms Possible: 7",
-     "Primary Bedroom Dimensions: 19' x 16'",
-     "Bedroom 2 Dimensions: 11' x 16'",
-     "Bedroom 3 Dimensions: 11' x 16'",
-     "Bedroom 4 Dimensions: 19' x 16'",
-     "Bedroom 5 Dimensions: 11' x 16'",
-     "Bedroom 6 Dimensions: 11' x 16'",
-     "Bedroom 7 Dimensions: 11' x 16'",
+     "Bedrooms: 3",
+     "Bedrooms Possible: 5",
+     "Bedrooms On Basement Level: 2",
+     "Primary Bedroom Dimensions: 13' x 18'",
+     "Bedroom 2 Dimensions: 11' x 13'",
+     "Bedroom 3 Dimensions: 13' x 10'",
+     "Bedroom 4 Dimensions: 13' x 16'",
+     "Bedroom 5 Dimensions: 10' x 14'",
      "Primary Bedroom Level: Second",
      "Bedroom 2 Level: Second",
      "Bedroom 3 Level: Second",
-     "Bedroom 4 Level: Third",
-     "Bedroom 5 Level: Second",
-     "Bedroom 6 Level: Second",
-     "Bedroom 7 Level: Second"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "In-Law Floorplan",
-     "Built-in Features",
-     "Flooring: Hardwood"
+     "Bedroom 4 Level: Basement",
+     "Bedroom 5 Level: Basement"
     ]
    },
    {
@@ -178,48 +91,112 @@
     "text": [
      "Total Rooms: 11",
      "Bedroom 5",
-     "Bedroom 6",
-     "Bedroom 7",
-     "Laundry Dimensions: 7' x 6'",
-     "Laundry Level: Main",
-     "Basement Features: Finished, Partial",
-     "Family Room Dimensions: 14' x 16'",
-     "Living Room Dimensions: 11' x 19'",
-     "Basement Sqft: 1400",
-     "Family Room Level: Main",
-     "Living Room Level: Main"
+     "Office",
+     "Sitting Room",
+     "Foyer",
+     "Walk In Closet",
+     "Mud Room",
+     "Balcony/Porch/Lanai",
+     "Other Room",
+     "Balcony/Porch/Lanai Dimensions: 9' x 4'",
+     "Balcony/Porch/Lanai Level: Second",
+     "Bar/Entertainment Dimensions: 11' x 5'",
+     "Bar/Entertainment Level: Basement",
+     "Laundry Dimensions: 9' x 12'",
+     "Laundry Level: Basement",
+     "Other Room Dimensions: 6' x 8'",
+     "Other Room Level: Basement",
+     "Sitting Room Dimensions: 10' x 11'",
+     "Sitting Room Level: Main",
+     "Walk In Closet Dimensions: 7' x 17'",
+     "Walk In Closet Level: Second",
+     "Basement Features: Finished, Full, Walk-Out Access",
+     "Office: Yes",
+     "Entry Foyer Dimensions: 6' x 11'",
+     "Family Room Dimensions: 20' x 16'",
+     "Living Room Dimensions: 14' x 27'",
+     "Mud Room Dimensions: 6' x 7'",
+     "Office/Study Room Dimensions: 12' x 12'",
+     "Entry Foyer Level: Main",
+     "Family Room Level: Basement",
+     "Living Room Level: Main",
+     "Mud Room Level: Basement",
+     "Office/Study Room Level: Third"
     ]
    },
    {
     "category": "Bathrooms",
     "text": [
-     "Total Bathrooms: 4",
-     "Full Bathrooms: 2",
+     "Total Bathrooms: 5",
+     "Full Bathrooms: 3",
      "1/2 Bathrooms: 2"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Dry Bar",
+     "Wet Bar",
+     "Flooring: Hardwood, Carpet, Stone, Porcelain Tile",
+     "Window Features: Screens, Skylight(s)"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Double Oven",
+     "Microwave",
+     "Dishwasher",
+     "Refrigerator",
+     "High End Refrigerator",
+     "Freezer",
+     "Washer",
+     "Dryer",
+     "Disposal",
+     "Stainless Steel Appliance(s)",
+     "Wine Refrigerator",
+     "Range Hood",
+     "Gas Cooktop",
+     "Humidifier",
+     "Laundry Features: In Unit, Laundry Closet, Multiple Locations, Sink"
     ]
    },
    {
     "category": "Heating and Cooling",
     "text": [
-     "Fireplace Features: Wood Burning",
-     "Heating Features: Gas, Radiator(s)",
-     "Number of Fireplaces: 5"
+     "Cooling Features: Central Air, Zoned",
+     "Fireplace Features: Wood Burning, Gas Starter",
+     "Heating Features: Gas, Forced Air, Radiant, Radiator(s), Zoned",
+     "Heating: Yes",
+     "Number of Fireplaces: 3"
     ]
    },
    {
     "category": "Kitchen and Dining",
     "text": [
-     "Dining Room Dimensions: 13' x 19'",
+     "Dining Room Dimensions: 13' x 8'",
      "Dining Room Level: Main",
-     "Kitchen Dimensions: 13' x 16'",
+     "Kitchen Dimensions: 20' x 19'",
      "Kitchen Level: Main"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Balcony",
+     "Roof Deck",
+     "Fencing: Fenced",
+     "Patio And Porch Features: Deck, Patio",
+     "Patio: Yes",
+     "Deck: Yes"
     ]
    },
    {
     "category": "Land Info",
     "text": [
      "Additional Parcels: No",
-     "Lot Size Dimensions: 21 x 150"
+     "Lot Description: Corner Lot",
+     "Lot Size Dimensions: 25 X 125"
     ]
    },
    {
@@ -233,11 +210,9 @@
    {
     "category": "School Information",
     "text": [
-     "Elementary School: Reavis Elementary School Math &",
+     "Elementary School: Hamilton Elementary School",
      "Elementary School District: 299",
-     "High School: Kenwood Academy High School",
      "High School District: 299",
-     "Middle School: Murray Elementary School Languag",
      "School District: 299",
      "Middle or Junior School District: 299"
     ]
@@ -245,47 +220,46 @@
    {
     "category": "Amenities and Community Features",
     "text": [
-     "Community Features: Park, Pool, Tennis Court(s), Lake, Curbs, Sidewalks, Street Lights, Street Paved"
+     "Community Features: Curbs, Gated, Sidewalks, Street Lights"
     ]
    },
    {
     "category": "Other Property Info",
     "text": [
-     "Annual Tax Amount: 17293",
+     "Annual Tax Amount: 34055",
      "Source Listing Status: Active",
      "County: Cook",
-     "Directions: Lake Shore Dr to 47th St, west to Ellis Ave, south to 4940 S Ellis Ave.",
+     "Directions: Take Ashland to Henderson and East to Home",
      "Tax Year: 2025",
      "Ownership: Fee Simple",
      "Source Property Type: Residential",
-     "Area: CHI - Hyde Park",
-     "Source Neighborhood: CHI - Hyde Park",
-     "Parcel Number: 20111100200000",
-     "Township: Hyde Park",
+     "Area: CHI - Lake View",
+     "Source Neighborhood: CHI - Lake View",
+     "Parcel Number: 14203160260000",
+     "Township: Lake View",
      "Property Subtype: Detached Single"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Electric: Circuit Breakers",
-     "Sewer: Public Sewer",
-     "Water Source: Public"
     ]
    },
    {
     "category": "Building and Construction",
     "text": [
-     "Total Square Feet Living: 5100",
-     "Year Built: 1888",
-     "BelowGradeFinishedArea: 1400",
-     "Construction Materials: Brick, Glass, Limestone",
-     "Living Area Source: Estimated",
-     "Property Age: 100",
-     "Roof: Asphalt, Rubber, Slate",
+     "Total Square Feet Living: 4905",
+     "Year Built: 2009",
+     "Construction Materials: Brick, Limestone",
+     "Foundation Details: Concrete Perimeter",
+     "Living Area Source: Appraiser",
+     "Roof: Rubber",
      "Levels or Stories: 3 Stories",
-     "Total Area Sqft: 5100",
-     "Architectural Style: Greystone"
+     "Total Area Sqft: 4905",
+     "Architectural Style: Contemporary"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Electric: 200+ Amp Service",
+     "Sewer: Public Sewer",
+     "Water Source: Public"
     ]
    },
    {
@@ -293,12 +267,46 @@
     "text": [
      "Disabled Access: No"
     ]
+   },
+   {
+    "category": "Home Features",
+    "text": [
+     "Other Equipment: Security System, Intercom, CO Detectors, Ceiling Fan(s), Sump Pump"
+    ]
    }
   ],
-  "mortgage_monthly_payment": 9982,
+  "source_name": "MRED",
+  "source_type": "mls",
+  "source_listing_id": "12695455",
+  "primary_agent_name": "Sara Linton",
+  "primary_agent_email": "sara.linton@bairdwarner.com",
+  "primary_agent_phone": "8034145235",
+  "primary_office_name": "Baird & Warner Lincoln Park",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Sara Linton",
+    "email": "sara.linton@bairdwarner.com",
+    "fulfillment_id": "3077969",
+    "office": {
+     "name": "Baird & Warner Lincoln Park"
+    },
+    "phones": [
+     {
+      "number": "8034145235",
+      "type": "Mobile"
+     },
+     {
+      "number": "8034145235",
+      "type": "Mobile"
+     }
+    ]
+   }
+  ],
+  "mortgage_monthly_payment": 17349,
   "assigned_schools": [
    {
-    "name": "Reavis Elementary Math & Sci Spec School",
+    "name": "Hamilton Elementary School",
     "distance_in_miles": 0.2,
     "education_levels": [
      "elementary",
@@ -316,34 +324,559 @@
      "7",
      "8"
     ],
-    "rating": 3
+    "rating": 9
    },
    {
-    "name": "Kenwood Academy High School",
-    "distance_in_miles": 0.6,
+    "name": "Lake View High School",
+    "distance_in_miles": 0.9,
     "education_levels": [
-     "middle",
      "high"
     ],
     "funding_type": "public",
     "grades": [
-     "7",
-     "8",
      "9",
      "10",
      "11",
      "12"
     ],
-    "rating": 7
+    "rating": 3
    },
    {
-    "name": "Chicago Free School",
+    "name": "St Luke Academy",
+    "distance_in_miles": 0.2,
+    "education_levels": [
+     "elementary"
+    ],
+    "funding_type": "private",
+    "grades": [
+     "PK",
+     "K",
+     "1",
+     "2",
+     "3"
+    ],
+    "rating": null
+   }
+  ],
+  "property_history": [
+   {
+    "date": "2026-12-02",
+    "event_name": "Listed",
+    "price": 2400000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2019-12-06",
+    "event_name": "Sold",
+    "price": 1575000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2019-09-07",
+    "event_name": "Listing removed",
+    "price": 1700000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2019-03-29",
+    "event_name": "Listing removed",
+    "price": 1700000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2019-02-08",
+    "event_name": "Listed",
+    "price": 1700000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2019-02-08",
+    "event_name": "Listing removed",
+    "price": 1749900,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2019-01-28",
+    "event_name": "Listing removed",
+    "price": 1749900,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2018-12-17",
+    "event_name": "Listing removed",
+    "price": 1795000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2018-09-07",
+    "event_name": "Listed",
+    "price": 1749900,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2018-09-07",
+    "event_name": "Listing removed",
+    "price": 1795000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2018-07-20",
+    "event_name": "Listed",
+    "price": 1795000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2013-04-25",
+    "event_name": "Listing removed",
+    "price": 1999999,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2011-11-28",
+    "event_name": "Sold",
+    "price": 1500000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "2010-04-05",
+    "event_name": "Sold",
+    "price": 1765000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "2009-12-08",
+    "event_name": "Listing removed",
+    "price": 1999999,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-11-26",
+    "event_name": "Listed",
+    "price": 1999999,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-11-20",
+    "event_name": "Listing removed",
+    "price": 1999999,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-11-19",
+    "event_name": "Listed",
+    "price": 1199999,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-11-19",
+    "event_name": "Listing removed",
+    "price": 1999999,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-11-09",
+    "event_name": "Listed",
+    "price": 1999999,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-11-08",
+    "event_name": "Listing removed",
+    "price": 2095000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-11-04",
+    "event_name": "Listing removed",
+    "price": 1999999,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-10-20",
+    "event_name": "Listed",
+    "price": 1999999,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-10-09",
+    "event_name": "Listed",
+    "price": 2095000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-10-03",
+    "event_name": "Listing removed",
+    "price": 2095000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2009-09-28",
+    "event_name": "Listed",
+    "price": 2095000,
+    "source_name": "MRED"
+   },
+   {
+    "date": "2008-06-05",
+    "event_name": "Sold",
+    "price": 550000,
+    "source_name": "Public Record"
+   },
+   {
+    "date": "2006-12-28",
+    "event_name": "Sold",
+    "price": 620000,
+    "source_name": "Public Record"
+   }
+  ],
+  "local_flood_score": 1,
+  "local_flood_severity": "minimal",
+  "local_fire_score": 1,
+  "local_fire_severity": "Minimal",
+  "local_heat_score": 3,
+  "local_heat_severity": "Moderate",
+  "local_wind_score": 2,
+  "local_wind_severity": "Minor",
+  "local_air_score": 4,
+  "local_air_severity": "Moderate",
+  "photo_urls": [
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m38492845s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m1663260234s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m444919935s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3219162315s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2209707401s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2019583741s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m4093330692s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m245962740s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2667694130s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m4136135913s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3215137703s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3796342970s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m644866354s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3832264058s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2085207237s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2039279831s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m1764967650s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2763457504s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3534748631s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3980964152s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3318864580s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m779923780s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2487322385s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m1541704988s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m1128015357s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m1485874979s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m1286456949s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m104233938s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m374763424s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2142203214s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2785084205s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m15376422s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3893258878s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m640637904s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m1329417174s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2825268508s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2461113387s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2503202940s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2356492247s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2818898322s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2138715389s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3461512464s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3165567368s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m1741307896s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m4001201159s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m1983221485s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m998329868s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m3912214653s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2172657978s.jpg",
+   "https://ap.rdcpix.com/76946664c53e1dc51c80979cf7428770l-m2843955721s.jpg"
+  ],
+  "scraped_at": "2026-12-24T06:17:32Z",
+  "_search": "Lakeview, Chicago, IL"
+ },
+ {
+  "property_id": "7470629759",
+  "listing_id": "2990268618",
+  "status": "for_sale",
+  "href": "https://www.realtor.com/realestateandhomes-detail/Chicago_IL_60657_M74706-29759",
+  "list_price": 5250000,
+  "price_per_sqft": 738,
+  "days_on_market": 343,
+  "list_date": "2026-01-14T15:50:56.000000Z",
+  "photo_count": 1,
+  "city": "Chicago",
+  "address_city": "Chicago",
+  "address_state": "Illinois",
+  "address_state_code": "IL",
+  "address_postal_code": "60657",
+  "address_country": "USA",
+  "address_lat": 41.946046,
+  "address_lon": -87.667276,
+  "county_name": "Cook",
+  "county_fips": "17031",
+  "neighborhoods": "North Side, Lake View, West Lakeview",
+  "beds": 8,
+  "baths": 8,
+  "baths_full": 7,
+  "baths_half": 1,
+  "baths_consolidated": "7.5",
+  "sqft": 7118,
+  "garage": 3,
+  "year_built": 2026,
+  "property_type": "single_family",
+  "tags": [
+   "central_air",
+   "central_heat",
+   "community_elevator",
+   "community_outdoor_space",
+   "dining_room",
+   "dishwasher",
+   "family_room",
+   "fireplace",
+   "forced_air",
+   "game_room",
+   "laundry_room",
+   "new_construction",
+   "washer_dryer",
+   "basement",
+   "garage_1_or_more",
+   "garage_2_or_more",
+   "garage_3_or_more",
+   "two_or_more_stories",
+   "cathedral_ceiling",
+   "floor_plan",
+   "wine_cellar",
+   "elevator",
+   "golf_course"
+  ],
+  "details": [
+   {
+    "category": "Other Rooms",
+    "text": [
+     "Total Rooms: 14",
+     "Bedroom 5",
+     "Bedroom 7",
+     "Bedroom 6",
+     "Bedroom 8",
+     "Breakfast Room",
+     "Recreation Room",
+     "Sun Room",
+     "Mud Room",
+     "Deck",
+     "Terrace",
+     "Laundry Dimensions: 9' x 7'",
+     "Laundry Level: Second",
+     "Terrace Dimensions: 29' x 13'",
+     "Terrace Level: Main",
+     "Basement Features: Finished, Storage Space, Daylight",
+     "Family Room Dimensions: 23' x 20'",
+     "Sun Room Dimensions: 30' x 21'",
+     "Game/Recreation Room Dimensions: 25' x 20'",
+     "Living Room Dimensions: 19' x 14'",
+     "Mud Room Dimensions: 13' x 7'",
+     "Family Room Level: Main",
+     "Sun Room Level: Third",
+     "Game/Recreation Room Level: Lower",
+     "Living Room Level: Main",
+     "Mud Room Level: Main"
+    ]
+   },
+   {
+    "category": "Appliances",
+    "text": [
+     "Range",
+     "Dishwasher",
+     "High End Refrigerator",
+     "Bar Fridge",
+     "Washer",
+     "Dryer",
+     "Laundry Features: Multiple Locations, Sink"
+    ]
+   },
+   {
+    "category": "Bedrooms",
+    "text": [
+     "Bedrooms: 8",
+     "Bedrooms Possible: 8",
+     "Primary Bedroom Dimensions: 22' x 14'",
+     "Bedroom 2 Dimensions: 13' x 12'",
+     "Bedroom 3 Dimensions: 14' x 11'",
+     "Bedroom 4 Dimensions: 14' x 11'",
+     "Bedroom 5 Dimensions: 17' x 14'",
+     "Bedroom 6 Dimensions: 18' x 14'",
+     "Bedroom 7 Dimensions: 16' x 13'",
+     "Bedroom 8 Dimensions: 16' x 11'",
+     "Primary Bedroom Level: Second",
+     "Bedroom 2 Level: Second",
+     "Bedroom 3 Level: Second",
+     "Bedroom 4 Level: Second",
+     "Bedroom 5 Level: Third",
+     "Bedroom 6 Level: Lower",
+     "Bedroom 7 Level: Lower",
+     "Bedroom 8 Level: Lower"
+    ]
+   },
+   {
+    "category": "Bathrooms",
+    "text": [
+     "Total Bathrooms: 8",
+     "Full Bathrooms: 7",
+     "1/2 Bathrooms: 1"
+    ]
+   },
+   {
+    "category": "Interior Features",
+    "text": [
+     "Cathedral Ceiling(s)",
+     "Wet Bar",
+     "Elevator",
+     "Window Features: Skylight(s)"
+    ]
+   },
+   {
+    "category": "Heating and Cooling",
+    "text": [
+     "Cooling Features: Central Air, Zoned",
+     "Fireplace Features: Wood Burning, Gas Starter",
+     "Heating Features: Forced Air, Radiant, Zoned",
+     "Heating: Yes",
+     "Number of Fireplaces: 2"
+    ]
+   },
+   {
+    "category": "Kitchen and Dining",
+    "text": [
+     "Breakfast Room Dimensions: 17' x 10'",
+     "Breakfast Room Level: Main",
+     "Dining Room Dimensions: 19' x 11'",
+     "Dining Room Level: Main",
+     "Kitchen Dimensions: 18' x 14'",
+     "Kitchen Level: Main"
+    ]
+   },
+   {
+    "category": "Exterior and Lot Features",
+    "text": [
+     "Roof Deck",
+     "Breezeway",
+     "Patio And Porch Features: Deck",
+     "Deck: Yes",
+     "Deck Dimensions: 32' x 20'",
+     "Deck Level: Second"
+    ]
+   },
+   {
+    "category": "Garage and Parking",
+    "text": [
+     "Garage Spaces: 3",
+     "Parking Features: Heated Garage, Yes, Garage Owned, Attached, Garage",
+     "Parking Total: 3"
+    ]
+   },
+   {
+    "category": "Land Info",
+    "text": [
+     "Lot Size Dimensions: 37.5 x 124",
+     "Lot Size Source: Survey"
+    ]
+   },
+   {
+    "category": "School Information",
+    "text": [
+     "Elementary School District: 299",
+     "High School District: 299",
+     "School District: 299",
+     "Middle or Junior School District: 299"
+    ]
+   },
+   {
+    "category": "Other Property Info",
+    "text": [
+     "Source Listing Status: Pending",
+     "County: Cook",
+     "Directions: Bosworth is one way south from Addison",
+     "Tax Year: 2024",
+     "Ownership: Fee Simple",
+     "Source Property Type: Residential",
+     "Area: CHI - Lake View",
+     "Source Neighborhood: CHI - Lake View",
+     "Parcel Number: 14203010140000",
+     "Township: Lake View",
+     "Property Subtype: Detached Single"
+    ]
+   },
+   {
+    "category": "Building and Construction",
+    "text": [
+     "Total Square Feet Living: 7118",
+     "Year Built: 2026",
+     "Construction Materials: Brick, Limestone",
+     "Living Area Source: Builder",
+     "New Construction: Yes",
+     "Levels or Stories: 4+ Stories",
+     "Total Area Sqft: 7118",
+     "Elevator: Yes",
+     "Vaulted Ceiling: Yes"
+    ]
+   },
+   {
+    "category": "Utilities",
+    "text": [
+     "Electric: Service - 400 Amp or Greater",
+     "Sewer: Public Sewer",
+     "Water Source: Public"
+    ]
+   },
+   {
+    "category": "Accessibility Features",
+    "text": [
+     "Disabled Access: No"
+    ]
+   },
+   {
+    "category": "Home Features",
+    "text": [
+     "Other Equipment: Security System, Fire Sprinklers"
+    ]
+   }
+  ],
+  "source_name": "MRED",
+  "source_type": "mls",
+  "source_listing_id": "12544564",
+  "primary_agent_name": "Kevin Wood",
+  "primary_agent_email": "kevin@kevinwoodgroup.com",
+  "primary_agent_phone": "7733824310",
+  "primary_office_name": "@properties East Lincoln Park",
+  "advertisers": [
+   {
+    "type": "seller",
+    "name": "Kevin Wood",
+    "email": "kevin@kevinwoodgroup.com",
+    "fulfillment_id": "348358",
+    "office": {
+     "name": "@properties East Lincoln Park"
+    },
+    "phones": [
+     {
+      "number": "7733824310",
+      "type": "Office"
+     },
+     {
+      "number": "8883576240",
+      "type": "Fax"
+     }
+    ]
+   }
+  ],
+  "mortgage_monthly_payment": 32070,
+  "assigned_schools": [
+   {
+    "name": "Hamilton Elementary School",
     "distance_in_miles": 0.2,
     "education_levels": [
      "elementary",
      "middle"
     ],
-    "funding_type": "private",
+    "funding_type": "public",
     "grades": [
      "K",
      "1",
@@ -352,12 +885,28 @@
      "4",
      "5",
      "6",
-     "7"
+     "7",
+     "8"
     ],
-    "rating": null
+    "rating": 9
    },
    {
-    "name": "City Elementary",
+    "name": "Lake View High School",
+    "distance_in_miles": 0.6,
+    "education_levels": [
+     "high"
+    ],
+    "funding_type": "public",
+    "grades": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "rating": 3
+   },
+   {
+    "name": "St Andrew School",
     "distance_in_miles": 0.2,
     "education_levels": [
      "elementary",
@@ -365,6 +914,7 @@
     ],
     "funding_type": "private",
     "grades": [
+     "K",
      "1",
      "2",
      "3",
@@ -379,22 +929,22 @@
   ],
   "property_history": [
    {
-    "date": "2026-12-18",
+    "date": "2026-01-14",
     "event_name": "Listed",
-    "price": 1425000,
+    "price": 5250000,
     "source_name": "MRED"
    },
    {
-    "date": "2025-10-07",
+    "date": "2025-10-27",
     "event_name": "Sold",
-    "price": 800000,
-    "source_name": "Public Record"
+    "price": 1812500,
+    "source_name": "MRED"
    },
    {
-    "date": "1992-04-09",
-    "event_name": "Sold",
-    "price": 225000,
-    "source_name": "Public Record"
+    "date": "2025-09-05",
+    "event_name": "Listed",
+    "price": 1750000,
+    "source_name": "MRED"
    }
   ],
   "local_flood_score": 1,
@@ -410,457 +960,41 @@
   "estimates_current": [
    {
     "source": {
-     "name": "Cotality™",
-     "type": "corelogic"
+     "name": "Collateral Analytics",
+     "type": "collateral"
     },
-    "estimate": 808300,
-    "estimate_high": 953200,
-    "estimate_low": 663500,
-    "date": "2026-12-07"
+    "estimate": 3398000,
+    "estimate_high": 5063000,
+    "estimate_low": 1733000,
+    "date": "2026-12-09"
    },
    {
     "source": {
      "name": "Quantarium",
      "type": "quantarium"
     },
-    "estimate": 827591,
-    "estimate_high": 976557,
-    "estimate_low": 678624,
-    "date": "2026-12-09"
+    "estimate": 2688200,
+    "estimate_high": 3494660,
+    "estimate_low": 1881740,
+    "date": "2026-12-16"
    },
    {
     "source": {
-     "name": "Collateral Analytics",
-     "type": "collateral"
+     "name": "Cotality™",
+     "type": "corelogic"
     },
-    "estimate": 600000,
-    "estimate_high": 714000,
-    "estimate_low": 486000,
-    "date": "2026-12-04"
-   }
-  ],
-  "_search": "Chicago, IL"
- },
- {
-  "property_id": "8284523538",
-  "listing_id": "3004639430",
-  "status": "for_sale",
-  "href": "https://www.realtor.com/realestateandhomes-detail/6040-S-Laflin-St_Chicago_IL_60636_M82845-23538",
-  "list_price": 190000,
-  "list_date": "2026-12-18T04:40:52Z",
-  "days_on_market": 0,
-  "photo_count": 9,
-  "address_line": "6040 S Laflin St",
-  "address_city": "Chicago",
-  "address_state": "Illinois",
-  "address_state_code": "IL",
-  "address_postal_code": "60636",
-  "address_lat": 41.783799,
-  "address_lon": -87.662251,
-  "county_name": "Cook",
-  "county_fips": "17031",
-  "beds": 5,
-  "baths": 2,
-  "baths_full": 2,
-  "baths_consolidated": "2",
-  "sqft": 1300,
-  "year_built": 1905,
-  "garage": 1,
-  "property_type": "single_family",
-  "source_name": "MRED",
-  "source_type": "mls",
-  "source_listing_id": "12827506",
-  "primary_agent_name": "Aleta Outerbridge",
-  "primary_agent_email": "aleta.outerbridge@remax.net",
-  "primary_agent_phone": "6302352897",
-  "primary_office_name": "Remax Professionals Select",
-  "advertisers": [
-   {
-    "type": "seller",
-    "name": "Aleta Outerbridge",
-    "email": "aleta.outerbridge@remax.net",
-    "fulfillment_id": "520894",
-    "office": {
-     "name": "Remax Professionals Select"
-    },
-    "phones": [
-     {
-      "number": "6302352897",
-      "type": "Office"
-     },
-     {
-      "number": "6302352897",
-      "type": "Mobile"
-     }
-    ]
+    "estimate": 5337000,
+    "estimate_high": 5908600,
+    "estimate_low": 4765500,
+    "date": "2026-12-07"
    }
   ],
   "photo_urls": [
-   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m88567620s.jpg",
-   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m1786212686s.jpg",
-   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m1979819213s.jpg",
-   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m3069028466s.jpg",
-   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m3765900051s.jpg",
-   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m1315818232s.jpg",
-   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m1381822326s.jpg",
-   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m1790349503s.jpg",
-   "http://ap.rdcpix.com/290753ac99f99973d86cace111347b60l-m4012262691s.jpg"
+   "https://ap.rdcpix.com/069fec970697d5024e0dd7e937b34e3al-m2933368689s.jpg"
   ],
-  "scraped_at": "2026-12-18T07:18:51Z",
-  "price_per_sqft": 146,
-  "address_country": "USA",
-  "neighborhoods": "West Englewood, Southwest Side",
-  "stories": 2,
-  "description_text": "THIS 5BR/2BTH 2 STORY IS A LOT OF HOUSE FOR THE MONEY. FORMAL LIVING ROOM AND DINING ROOM WITH HANDSOME HARDWOOD FLOORS AND LARGE EAT-IN KITCHEN WITH NEW COUNTER TOP AND CERAMIC TILE FLOORING BOTH BATHS HAVE BEEN UPDATED AND THE BASEMENT HAS BEEN PARTIALLY FINISHED. DON'T MISS THIS ONE. NEEDS SOME TLC BEING SOLD \"AS IS\"",
-  "tags": [
-   "community_outdoor_space",
-   "dining_room",
-   "family_room",
-   "hardwood_floors",
-   "basement",
-   "two_or_more_stories",
-   "garage_1_or_more",
-   "fixer_upper"
-  ],
-  "details": [
-   {
-    "category": "Bedrooms",
-    "text": [
-     "Bedrooms: 5",
-     "Bedrooms Possible: 5",
-     "Primary Bedroom Dimensions: 20' x 12'",
-     "Bedroom 2 Dimensions: 10' x 9'",
-     "Bedroom 3 Dimensions: 15' x 14'",
-     "Bedroom 4 Dimensions: 12' x 10'",
-     "Bedroom 5 Dimensions: 10' x 10'",
-     "Primary Bedroom Level: Main",
-     "Bedroom 2 Level: Main",
-     "Bedroom 3 Level: Second",
-     "Bedroom 4 Level: Second",
-     "Bedroom 5 Level: Second"
-    ]
-   },
-   {
-    "category": "Interior Features",
-    "text": [
-     "1st Floor Full Bath",
-     "Flooring: Hardwood"
-    ]
-   },
-   {
-    "category": "Other Rooms",
-    "text": [
-     "Total Rooms: 8",
-     "Bedroom 5",
-     "Basement Features: Partially Finished, Full",
-     "Living Room Dimensions: 14' x 12'",
-     "Living Room Level: Main"
-    ]
-   },
-   {
-    "category": "Bathrooms",
-    "text": [
-     "Total Bathrooms: 2",
-     "Full Bathrooms: 2"
-    ]
-   },
-   {
-    "category": "Heating and Cooling",
-    "text": [
-     "Cooling Features: Wall Unit(s)",
-     "Heating Features: Gas"
-    ]
-   },
-   {
-    "category": "Kitchen and Dining",
-    "text": [
-     "Dining Room Dimensions: 14' x 12'",
-     "Dining Room Level: Main",
-     "Kitchen Dimensions: 14' x 10'",
-     "Kitchen Level: Main"
-    ]
-   },
-   {
-    "category": "Land Info",
-    "text": [
-     "Additional Parcels: No",
-     "Lot Size Dimensions: 25X110"
-    ]
-   },
-   {
-    "category": "Exterior and Lot Features",
-    "text": [
-     "Patio And Porch Features: Porch",
-     "Porch: Yes"
-    ]
-   },
-   {
-    "category": "Garage and Parking",
-    "text": [
-     "Garage Spaces: 1",
-     "Parking Features: Off Alley, Yes, Garage Owned, Detached, Garage",
-     "Parking Total: 2"
-    ]
-   },
-   {
-    "category": "School Information",
-    "text": [
-     "Elementary School District: 299",
-     "High School District: 299",
-     "School District: 299",
-     "Middle or Junior School District: 299"
-    ]
-   },
-   {
-    "category": "Amenities and Community Features",
-    "text": [
-     "Community Features: Curbs, Sidewalks, Street Paved"
-    ]
-   },
-   {
-    "category": "Other Property Info",
-    "text": [
-     "Annual Tax Amount: 5200",
-     "Source Listing Status: Active",
-     "County: Cook",
-     "Directions: ASHLAND AVE SOUTH TO 61ST E, LAFLIN NORTH TO HOME",
-     "Tax Year: 2025",
-     "Ownership: Fee Simple",
-     "Source Property Type: Residential",
-     "Area: CHI - West Englewood",
-     "Source Neighborhood: CHI - West Englewood",
-     "Parcel Number: 20173090080000",
-     "Township: Lake",
-     "Property Subtype: Detached Single"
-    ]
-   },
-   {
-    "category": "Building and Construction",
-    "text": [
-     "Total Square Feet Living: 1300",
-     "Year Built: 1905",
-     "Construction Materials: Aluminum Siding",
-     "Foundation Details: Concrete Perimeter",
-     "Living Area Source: Estimated",
-     "Property Age: 100",
-     "Roof: Asphalt",
-     "Levels or Stories: 2 Stories",
-     "Total Area Sqft: 1300",
-     "Architectural Style: Traditional"
-    ]
-   },
-   {
-    "category": "Utilities",
-    "text": [
-     "Sewer: Public Sewer",
-     "Water Source: Lake Michigan"
-    ]
-   },
-   {
-    "category": "Accessibility Features",
-    "text": [
-     "Disabled Access: No"
-    ]
-   },
-   {
-    "category": "Home Features",
-    "text": [
-     "Other Equipment: Ceiling Fan(s)"
-    ]
-   }
-  ],
-  "mortgage_monthly_payment": 1572,
-  "assigned_schools": [
-   {
-    "name": "Langford A Elementary School",
-    "distance_in_miles": 0.3,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": 3
-   },
-   {
-    "name": "Englewood STEM High School",
-    "distance_in_miles": 1.6,
-    "education_levels": [
-     "high"
-    ],
-    "funding_type": "public",
-    "grades": [
-     "9",
-     "10",
-     "11",
-     "12"
-    ],
-    "rating": 1
-   },
-   {
-    "name": "Academy Of St Benedict The African",
-    "distance_in_miles": 0,
-    "education_levels": [
-     "elementary",
-     "middle"
-    ],
-    "funding_type": "private",
-    "grades": [
-     "K",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8"
-    ],
-    "rating": null
-   }
-  ],
-  "property_history": [
-   {
-    "date": "2026-12-18",
-    "event_name": "Listed",
-    "price": 190000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-12-14",
-    "event_name": "Listed for rent",
-    "price": 2000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-12-08",
-    "event_name": "Listing removed",
-    "price": 2000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2026-12-04",
-    "event_name": "Listed for rent",
-    "price": 2000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2024-08-15",
-    "event_name": "Listing removed",
-    "price": 2000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2024-07-22",
-    "event_name": "Relisted",
-    "price": 2000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2024-06-05",
-    "event_name": "Listing removed",
-    "price": 0,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2024-03-28",
-    "event_name": "Listed for rent",
-    "price": 2000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2024-03-19",
-    "event_name": "Listing removed",
-    "price": 2000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2024-03-01",
-    "event_name": "Listed for rent",
-    "price": 2000,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2020-03-11",
-    "event_name": "Listing removed",
-    "price": 1450,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2019-08-10",
-    "event_name": "Listing removed",
-    "price": 1400,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2018-12-17",
-    "event_name": "Listing removed",
-    "price": 1500,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2018-08-05",
-    "event_name": "Listing removed",
-    "price": 1400,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2018-01-04",
-    "event_name": "Listed for rent",
-    "price": 1500,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2015-10-05",
-    "event_name": "Listing removed",
-    "price": 1868,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2015-09-15",
-    "event_name": "Listing removed",
-    "price": 1500,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2015-07-13",
-    "event_name": "Listed for rent",
-    "price": 1500,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2014-01-23",
-    "event_name": "Listing removed",
-    "price": 69900,
-    "source_name": "MRED"
-   },
-   {
-    "date": "2013-11-29",
-    "event_name": "Listed",
-    "price": 69900,
-    "source_name": "MRED"
-   }
-  ],
-  "local_flood_score": 6,
-  "local_flood_severity": "major",
-  "local_fire_score": 1,
-  "local_fire_severity": "Minimal",
-  "local_heat_score": 3,
-  "local_heat_severity": "Moderate",
-  "local_wind_score": 2,
-  "local_wind_severity": "Minor",
-  "local_air_score": 4,
-  "local_air_severity": "Moderate",
-  "_search": "Chicago, IL"
+  "is_new_construction": true,
+  "is_pending": true,
+  "scraped_at": "2026-12-24T06:17:32Z",
+  "_search": "Lakeview, Chicago, IL"
  }
 ]
