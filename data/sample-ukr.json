@@ -1,16 +1,112 @@
 [
  {
-  "id": "94950579",
-  "url": "https://www.rightmove.co.uk/properties/94950579",
+  "id": "96703443",
+  "url": "https://www.rightmove.co.uk/properties/96703443",
   "channel": "RENT",
-  "propertyTitle": "1 bedroom flat",
-  "displayAddress": "Randolph Road, Broomhill, Glasgow, G11",
-  "postcode": "G11 7JL",
-  "outcode": "G11",
-  "price": 1250,
+  "propertyTitle": "1 bedroom house share",
+  "displayAddress": "Morris Lane (Room 6), Kirkstall, Leeds",
+  "postcode": "LS5 3JD",
+  "outcode": "LS5",
+  "price": 550,
   "priceCurrency": "GBP",
   "priceFrequency": "PER_MONTH",
-  "priceDisplay": "£1,250 pcm",
+  "priceDisplay": "£550 pcm",
+  "priceQualifier": null,
+  "propertyType": "House Share",
+  "propertySubType": "House Share",
+  "bedrooms": 1,
+  "bathrooms": 0,
+  "tenure": null,
+  "sizeSqFt": null,
+  "latitude": 53.819898,
+  "longitude": -1.602303,
+  "listingStatus": "AVAILABLE",
+  "listedDate": "2026-12-23T20:54:03Z",
+  "listingUpdateReason": "new",
+  "listingUpdateDate": "2026-12-23T20:59:03Z",
+  "addedOrReduced": "Added yesterday",
+  "availableFrom": "2027-02-11T00:00:00Z",
+  "soldDate": null,
+  "description": "LETS LIVE LEEDS PRESENTS: MORRIS LANE\n\nROOM 6 AVAILABLE 11/02/27!\n2 Bathrooms between 4 tenants\n\n***ALL BILLS INCLUDED – WIFI, COUNCIL TAX, GAS, ELECTRIC AND WATER!***\n\nA communal cleaner attends 2x a month!\n\nAbout this property:\nCalling all Professionals looking for a spacious and modern Room in Kirkstall! Morris Lane is a spacious 6 Bed House right next to Kirkstall Abbey (Washing Dishes with a lovely view!). This property has a large living Room/dining Area, kitchen (overlooking the Abbey!) with 2 x large fridge freezers for 5 people. This property also has a washing machine, tumble dryer & double range oven with gas hob!! 2 of the rooms have ensuites and the other 4 rooms share 2 bathrooms.\n\nLocation:\n- This is the perfect location, 10 Minute Walk to Headingley Train Station, fantastic Bus Links via Burley Road & Kirkstall Road (A65) to Leeds City Centre.\n- Just a few mins walk to all the Amenities Kirkstall Has to offer (Inc Kirkstall Leisure Centre/Pure Gym/Supermarkets & Lots of lovely Pubs & Restaurants!)\n- Easy access to the city centre\n\nNearest Stations:\nHeadingley Station - 0.4 miles\nKirkstall Forge Station - 0.8 miles\nBurley Park Station - 1.2 miles\n\nContact the office today, this property is not one to be missed!",
+  "keyFeatures": [],
+  "images": [
+   "https://media.rightmove.co.uk/property-photo/a11ae7aec/96703443/a11ae7aecea5336568aaa600fa0616b7.jpeg",
+   "https://media.rightmove.co.uk/property-photo/a1fde2f1c/96703443/a1fde2f1cbfb6b47debf9c11430ba043.jpeg",
+   "https://media.rightmove.co.uk/property-photo/5cd1ce981/96703443/5cd1ce9811b0435603ccd735339b1972.jpeg",
+   "https://media.rightmove.co.uk/property-photo/453bb7513/96703443/453bb75133f666dd05c28092e1127fbb.jpeg",
+   "https://media.rightmove.co.uk/property-photo/67fe8323b/96703443/67fe8323b3e6c264fddfac7cf6080a2b.jpeg",
+   "https://media.rightmove.co.uk/property-photo/82e41b226/96703443/82e41b22681a99a4609e4aa89f5e1c54.jpeg",
+   "https://media.rightmove.co.uk/property-photo/e80fb98e0/96703443/e80fb98e0d8f81f1474d7e1a58091988.jpeg",
+   "https://media.rightmove.co.uk/property-photo/91ffb2f70/96703443/91ffb2f70f1da9159eb92fec96542dbe.jpeg"
+  ],
+  "floorplans": [],
+  "imageCount": 8,
+  "floorplanCount": 0,
+  "isPremiumListing": false,
+  "isFeaturedListing": false,
+  "isAuction": false,
+  "isNewHome": false,
+  "isStudent": false,
+  "agentName": "Lets Live Leeds, Leeds",
+  "agentBranchName": "Leeds",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Lets-Live-Leeds/Leeds-106288.html",
+  "agentLogoUrl": null,
+  "agentPhone": "0113 519 3991",
+  "councilTaxIncluded": true,
+  "nearestStations": [
+   {
+    "name": "Headingley Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 0.36
+   },
+   {
+    "name": "Kirkstall Forge Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 0.86
+   },
+   {
+    "name": "Burley Park Station",
+    "types": [
+     "NATIONAL_TRAIN"
+    ],
+    "distanceMiles": 1.13
+   }
+  ],
+  "brochures": [
+   {
+    "caption": "Property Brochure",
+    "url": "https://property.agentos.com/letslivel/inst-5258"
+   }
+  ],
+  "propertyFeatures": {
+   "parking": [
+    "No disabled parking",
+    "Not allocated",
+    "No permit"
+   ]
+  },
+  "isSharedOwnership": false,
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/ls5-3jd.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E787&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
+  "scrapedAt": "2026-12-24T00:09:44.612Z",
+  "_search": "Leeds"
+ },
+ {
+  "id": "96702534",
+  "url": "https://www.rightmove.co.uk/properties/96702534",
+  "channel": "RENT",
+  "propertyTitle": "1 bedroom flat",
+  "displayAddress": "Newton Park Court, Leeds, West Yorkshire, LS7",
+  "postcode": "LS7 4RD",
+  "outcode": "LS7",
+  "price": 625,
+  "priceCurrency": "GBP",
+  "priceFrequency": "PER_MONTH",
+  "priceDisplay": "£625 pcm",
   "priceQualifier": null,
   "propertyType": "Flat",
   "propertySubType": "Flat",
@@ -18,211 +114,90 @@
   "bathrooms": 1,
   "tenure": null,
   "sizeSqFt": null,
-  "latitude": 55.87858,
-  "longitude": -4.32138,
+  "latitude": 53.81979,
+  "longitude": -1.525368,
   "listingStatus": "AVAILABLE",
-  "listedDate": "2026-11-23",
-  "listingUpdateReason": "price_reduced",
-  "listingUpdateDate": "2026-11-23T14:41:06Z",
-  "addedOrReduced": "Reduced on 23/11/2026",
-  "availableFrom": "2026-11-10T00:00:00Z",
+  "listedDate": "2026-12-23T18:59:11Z",
+  "listingUpdateReason": "new",
+  "listingUpdateDate": "2026-12-23T19:05:03Z",
+  "addedOrReduced": "Added yesterday",
+  "availableFrom": "2026-12-23T00:00:00Z",
   "soldDate": null,
-  "description": "To be considered for this property, please note your interest via the Note Your Interest button on the property page of our website, or by visiting the following link: yateshellier.com/apply.\n\nOnce you have completed your note of interest, we will be in touch within 48 hours to confirm availability and viewing arrangements.\n\nYates Hellier present this third floor, fully furnished one bedroom property located in the popular Broomhill district.\n\nInternally the property has been recently decorated and comprises, reception hallway with storage cupboard off, bright living room with bay window, generous double bedroom, spacious kitchen / dining area with integrated appliances, separate utility room with further storage space and washing machine and a fully tiled family bathroom with three piece suite and shower over bath.\n\nThe apartment further benefits from gas central heating, double glazing and brand new carpets.\n\nThe property is in an excellent location for the local shops and retail park on Crow Road. Excellent road and public transport links can be found close by with the Clyde Tunnel and M8 motorway network within just a few minutes of the property.\n\nThis property is fully managed by Yates Hellier.\n\n EPC rating: C.  Landlord Registration Number: 179108/260/18290. Letting Agent Registration Number: 1812011.",
+  "description": "No deposit option available | Single occupants only | Modern studio flat | Redecorated throughout | Offered Unfurnished or Furnished | Available now\n\n\rLinley and Simpson are pleased to offer this 1 bedroom flat 5 minutes away from Chapel Allerton. The Chapel Allerton area has a great range of shops, cafes, bars and restaurants plus there are good transport links into the City Centre. Newton Park Court is in a quiet, secluded position and overlooks Potternewton Park.\n\nOffered UNFURNISHED is a great size for a single person and actually offers an internal bedroom, open plan kitchen/living room (including the washer/dryer, fridge, freezer and cooker/hob) and bathroom. Externally the grounds are well kept and there is plenty of un-allocated off street parking.\n\nDeposit Free option available\nCouncil tax band: A\nEnergy rating: E\nDeposit: £721",
   "keyFeatures": [
-   "Gas Central Heating",
-   "Furnished",
-   "Council Tax Band D",
-   "Double Glazing",
-   "Utility Room"
+   "Separate internal bedroom",
+   "Modern bathroom and kitchen",
+   "Off Street Parking",
+   "Open plan living kitchen",
+   "Unfurnished",
+   "Good transport links to the City Centre",
+   "Close to Chapel Allerton Hospital"
   ],
   "images": [
-   "https://media.rightmove.co.uk/property-photo/089459801/94950579/089459801747f0d12da5bcba3790bb35.jpeg",
-   "https://media.rightmove.co.uk/property-photo/9d8796f9c/94950579/9d8796f9c4e190e63939dc178531b67c.jpeg",
-   "https://media.rightmove.co.uk/property-photo/1941e81ba/94950579/1941e81ba2e7a1bf7df809bc6b69753a.jpeg",
-   "https://media.rightmove.co.uk/property-photo/4e7e48b5f/94950579/4e7e48b5f42a2c92a705b2297997234e.jpeg",
-   "https://media.rightmove.co.uk/property-photo/dc37695ec/94950579/dc37695ec0f9f0c0a36342bab5114cf1.jpeg",
-   "https://media.rightmove.co.uk/property-photo/f17643b0f/94950579/f17643b0f509cbc33adabb558b1a75cc.jpeg",
-   "https://media.rightmove.co.uk/property-photo/ee0140c12/94950579/ee0140c12e827110fdb601c70323c97e.jpeg",
-   "https://media.rightmove.co.uk/property-photo/93d192460/94950579/93d192460a4d8a6865ea5d8a1bb668e1.jpeg",
-   "https://media.rightmove.co.uk/property-photo/86e9fabe1/94950579/86e9fabe11cff5cb8a2ffd10abe85981.jpeg",
-   "https://media.rightmove.co.uk/property-photo/063198cdf/94950579/063198cdf4d3f0cc915d8d043949746f.jpeg",
-   "https://media.rightmove.co.uk/property-photo/dbb841af0/94950579/dbb841af0cc6fb07408584ce45761cd2.jpeg",
-   "https://media.rightmove.co.uk/property-photo/ab0adb8f6/94950579/ab0adb8f6daaabbaf5fc3974e6f85c9c.jpeg",
-   "https://media.rightmove.co.uk/property-photo/30e681ef8/94950579/30e681ef8a93724ed22d6ed6dd768522.jpeg",
-   "https://media.rightmove.co.uk/property-photo/d8bf6c0f8/94950579/d8bf6c0f86fc524a8838424ea2ad8739.jpeg",
-   "https://media.rightmove.co.uk/property-photo/53e180036/94950579/53e1800365da9e49e9d4113373c58c92.jpeg",
-   "https://media.rightmove.co.uk/property-photo/8c8905bd0/94950579/8c8905bd04d387bd04e166ecf5d7e5b9.jpeg"
+   "https://media.rightmove.co.uk/property-photo/5f5efb7d7/96702534/5f5efb7d7c92dfdb97b07e2c811b6100.jpeg",
+   "https://media.rightmove.co.uk/property-photo/22d1d3a85/96702534/22d1d3a856b49d0fb6f4de690a64c1e6.jpeg",
+   "https://media.rightmove.co.uk/property-photo/8c08643d6/96702534/8c08643d6c259daf2cdbad06083b18f9.jpeg",
+   "https://media.rightmove.co.uk/property-photo/2f17bfde7/96702534/2f17bfde788872b634b1ac600a785833.jpeg",
+   "https://media.rightmove.co.uk/property-photo/28df6fd7f/96702534/28df6fd7f8c799422b4f6644c72d02fc.jpeg",
+   "https://media.rightmove.co.uk/property-photo/e3e9914ea/96702534/e3e9914eaa57fa87507a6ca51194625a.jpeg",
+   "https://media.rightmove.co.uk/property-photo/27942de55/96702534/27942de5527d6f16d36403abd7ae3de4.jpeg",
+   "https://media.rightmove.co.uk/property-photo/114121099/96702534/114121099aab53be9d327a04fb6c1e84.jpeg"
   ],
   "floorplans": [
-   "https://media.rightmove.co.uk/property-floorplan/f257bda81/94950579/f257bda81fdfdec7d5aef17859cdad9b.jpeg"
+   "https://media.rightmove.co.uk/property-floorplan/1b0db37c8/96702534/1b0db37c8276485d423b93e2ff193a10.jpeg"
   ],
-  "imageCount": 16,
+  "imageCount": 8,
   "floorplanCount": 1,
-  "isPremiumListing": false,
-  "isFeaturedListing": true,
-  "isAuction": false,
-  "isNewHome": false,
-  "isStudent": false,
-  "agentName": "Yates Hellier, Glasgow",
-  "agentBranchName": "Glasgow",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Yates-Hellier/Glasgow-126982.html",
-  "agentLogoUrl": null,
-  "agentPhone": "0141 673 1184",
-  "councilTaxBand": "D",
-  "councilTaxIncluded": false,
-  "nearestStations": [
-   {
-    "name": "Jordanhill Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 0.31
-   },
-   {
-    "name": "Hyndland Station",
-    "types": [
-     "NATIONAL_TRAIN"
-    ],
-    "distanceMiles": 0.33
-   },
-   {
-    "name": "Partick Station",
-    "types": [
-     "LIGHT_RAILWAY"
-    ],
-    "distanceMiles": 0.72
-   }
-  ],
-  "propertyFeatures": {
-   "heating": [
-    "Gas central"
-   ],
-   "parking": [
-    "On street"
-   ],
-   "garden": [
-    "Communal garden"
-   ]
-  },
-  "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/g11-7jl.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E550&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
-  "scrapedAt": "2026-12-23T00:10:16.066Z",
-  "_search": "Glasgow"
- },
- {
-  "id": "96224586",
-  "url": "https://www.rightmove.co.uk/properties/96224586",
-  "channel": "RENT",
-  "propertyTitle": "4 bedroom flat",
-  "displayAddress": "Sauchiehall Street, Glasgow City Centre, Glasgow, G2",
-  "postcode": "G2 3HU",
-  "outcode": "G2",
-  "price": 2200,
-  "priceCurrency": "GBP",
-  "priceFrequency": "PER_MONTH",
-  "priceDisplay": "£2,200 pcm",
-  "priceQualifier": null,
-  "propertyType": "Flat",
-  "propertySubType": "Flat",
-  "bedrooms": 4,
-  "bathrooms": 2,
-  "tenure": null,
-  "sizeSqFt": null,
-  "latitude": 55.86564,
-  "longitude": -4.267,
-  "listingStatus": "AVAILABLE",
-  "listedDate": "2026-12-07T17:17:44Z",
-  "listingUpdateReason": "price_reduced",
-  "listingUpdateDate": "2026-12-22T21:04:26Z",
-  "addedOrReduced": "Reduced yesterday",
-  "availableFrom": "2026-12-10T00:00:00Z",
-  "soldDate": null,
-  "description": "Step inside this newly refurbished 4-bedroom HMO flat, perfect for those wishing a city living experience being located in the heart of vibrant Sauchiehall Street, Glasgow.\n\nThis tastefully upgraded apartment offers space in abundance along with modern interior and brand new furniture throughout making it an ideal choice for students or professionals seeking a comfortable and centrally located living space.\n\nInternally the flat boasts four sizeable bedrooms, each offering ample privacy.\n\nAn open plan kitchen / lounge includes all the essential appliances and a selection of grey base and wall units with pine worktops matching the laminate flooring to create a welcoming hub of the home environment.\n\nWarmth is provided by Gas Central Heating in an apartment where heat is easily preserved and consumption easy to manage so you can remain comfortable in an energy / cost  saving home.\n\nSauchiehall Street is renowned for its position as one of Glasgow's landmark streets with it's wide range of shopping options, restaurants, nearby Universities and cultural attractions it really is a stunning location.\n\nWhether you're looking for a quiet café or a lively night out, you'll find it all within walking distance. The nearby Art Gallery, Kelvingrove Park and Glasgow University add to the appeal of this central location.\n\nDon't miss out on the opportunity to make this fantastic 5-bedroom HMO flat on Sauchiehall Street your home. Contact us today to arrange a viewing and secure your new residence in the heart of Glasgow!\n\nCouncil Tax Band D\n\nLetting Agent Code: LARN2011002.\n EPC rating: E.  Landlord Registration Number: Pending. Letting Agent Registration Number: LARN2011002.",
-  "keyFeatures": [
-   "Recently renovated",
-   "Student Friendly",
-   "City Centre Location",
-   "Gas Central Heating",
-   "University nearby",
-   "Close to train station",
-   "Double glazing",
-   "Shower",
-   "Washing machine",
-   "Fridge Freezer"
-  ],
-  "images": [
-   "https://media.rightmove.co.uk/property-photo/029479cc8/96224586/029479cc85136bc139676def94e590fa.jpeg",
-   "https://media.rightmove.co.uk/property-photo/5e7bd88f9/96224586/5e7bd88f98c4f3a877c21be3ad08a07e.jpeg",
-   "https://media.rightmove.co.uk/property-photo/513a939b3/96224586/513a939b385a905e330c19a3f1cf5cfd.jpeg",
-   "https://media.rightmove.co.uk/property-photo/0e0a4f237/96224586/0e0a4f237aaa77db5b10acfc3685637a.jpeg",
-   "https://media.rightmove.co.uk/property-photo/e9978fc31/96224586/e9978fc31d1d1e08c092effed8c0db9a.jpeg",
-   "https://media.rightmove.co.uk/property-photo/88cd4bf64/96224586/88cd4bf64b54c51e55fbb3c62506d27c.jpeg",
-   "https://media.rightmove.co.uk/property-photo/b6473be44/96224586/b6473be441372b0d07adf0fed8acee7f.jpeg",
-   "https://media.rightmove.co.uk/property-photo/ad97a8338/96224586/ad97a83381b0fbd3f3eba3c5f79d40d1.jpeg",
-   "https://media.rightmove.co.uk/property-photo/199183b2a/96224586/199183b2a1cbb208609d5c3e31da9d81.jpeg",
-   "https://media.rightmove.co.uk/property-photo/cc800dfbf/96224586/cc800dfbf9a2e6ca84a55b891fc849c6.jpeg",
-   "https://media.rightmove.co.uk/property-photo/0c5296787/96224586/0c52967874e7c42230b0e2f735678bc7.jpeg",
-   "https://media.rightmove.co.uk/property-photo/3536896a5/96224586/3536896a5ec06556de2a3247f2e486f5.jpeg",
-   "https://media.rightmove.co.uk/property-photo/cd156041d/96224586/cd156041d61602f068b6771188819952.jpeg",
-   "https://media.rightmove.co.uk/property-photo/06f412afc/96224586/06f412afc55b7526c7cb1810b10f7908.jpeg",
-   "https://media.rightmove.co.uk/property-photo/9d7fa625a/96224586/9d7fa625a757857f7581e7af4bd0d661.jpeg",
-   "https://media.rightmove.co.uk/property-photo/1c73cf983/96224586/1c73cf9838899b5ca305c43d77dcb11b.jpeg"
-  ],
-  "floorplans": [],
-  "imageCount": 16,
-  "floorplanCount": 0,
   "isPremiumListing": false,
   "isFeaturedListing": false,
   "isAuction": false,
   "isNewHome": false,
-  "isStudent": true,
-  "agentName": "The Stirling Property Shop, Stirling",
-  "agentBranchName": "Stirling",
-  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/The-Stirling-Property-Shop/Stirling-226616.html",
+  "isStudent": false,
+  "agentName": "Linley & Simpson, Roundhay",
+  "agentBranchName": "Roundhay",
+  "agentBranchUrl": "https://www.rightmove.co.uk/estate-agents/agent/Linley-and-Simpson/Roundhay-6452.html",
   "agentLogoUrl": null,
-  "agentPhone": "01786 232570",
-  "councilTaxBand": "D",
+  "agentPhone": "0113 519 1814",
+  "councilTaxBand": "A",
   "councilTaxIncluded": false,
   "nearestStations": [
    {
-    "name": "Charing Cross (Glasgow) Station",
+    "name": "Leeds Station",
     "types": [
      "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 0.24
+    "distanceMiles": 1.99
    },
    {
-    "name": "Cowcaddens Station",
+    "name": "Burley Park Station",
     "types": [
-     "LIGHT_RAILWAY"
+     "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 0.32
+    "distanceMiles": 2.22
    },
    {
-    "name": "St. George's Cross Station",
+    "name": "Headingley Station",
     "types": [
-     "LIGHT_RAILWAY"
+     "NATIONAL_TRAIN"
     ],
-    "distanceMiles": 0.43
+    "distanceMiles": 2.82
    }
   ],
   "epcGraphUrls": [
-   "https://media.rightmove.co.uk/property-epc/649bd0bb1/96224586/649bd0bb179bca29929ef2a922c3de35.pdf"
+   "https://media.rightmove.co.uk/property-epc/a85e4bb07/96702534/a85e4bb073184f3ec6228109aaf434fd.png"
   ],
   "propertyFeatures": {
-   "heating": [
-    "Double glazing",
-    "Gas central"
-   ],
    "parking": [
-    "No parking"
+    "Yes"
+   ],
+   "garden": [
+    "Yes"
    ]
   },
   "isSharedOwnership": false,
-  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/g2-3hu.html",
-  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E550&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
-  "scrapedAt": "2026-12-23T00:10:17.106Z",
-  "_search": "Glasgow"
+  "soldPricesNearbyUrl": "https://www.rightmove.co.uk/house-prices/ls7-4rd.html",
+  "inputUrl": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E787&radius=0.0&sortType=6&index=0&minPrice=500&maxPrice=25000",
+  "scrapedAt": "2026-12-24T00:09:48.512Z",
+  "_search": "Leeds"
  }
 ]
