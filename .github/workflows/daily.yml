@@ -3,7 +3,7 @@ name: Daily houses
 on:
   schedule:
     # GitHub silently drops scheduled runs sometimes, so there are backup slots.
-    # The picker skips if today's houses already exist, so extra runs are harmless.
+    # Scheduled runs promote verified curated decks and report gaps; they never start paid actors.
     - cron: "17 0 * * *"   # 00:17 UTC
     - cron: "47 1 * * *"   # 01:47 UTC
     - cron: "17 3 * * *"   # 03:17 UTC
@@ -71,6 +71,7 @@ jobs:
       # (about a week of houses). We only warn here, and fail the run at the very end,
       # after today's houses are saved, so GitHub still emails about it.
       - name: Check the Apify token
+        if: github.event_name == 'workflow_dispatch' && (inputs.force_refill || inputs.refill_only || inputs.fix_photos || inputs.vary || inputs.swap)
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: |
@@ -85,7 +86,11 @@ jobs:
         run: |
           mkdir -p /tmp/live
           for c in ie uk us ier ukr usr usc-nyc usc-sf usc-chicago usc-seattle usc-boston; do cp "site/houses/$c/latest.json" "/tmp/live/$c.json" 2>/dev/null || true; done
+      - name: Promote verified daily decks
+        if: ${{ !(github.event_name == 'workflow_dispatch' && (inputs.force_refill || inputs.refill_only || inputs.fix_photos || inputs.vary || inputs.swap)) }}
+        run: node scripts/promote-verified-runway.mjs
       - name: Pick today's houses
+        if: github.event_name == 'workflow_dispatch' && (inputs.force_refill || inputs.refill_only || inputs.fix_photos || inputs.vary || inputs.swap)
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: |
@@ -153,20 +158,9 @@ jobs:
         # Lines reused within 14 days (only when the jokes run short) show as warnings.
         if: always() && inputs.fix_photos != true
         run: node scripts/check-banter.mjs
-      - name: "Check: three days of houses built in every game"
-        # today and the next two days must exist for Ireland, the UK and every US city, or the run fails and GitHub emails
+      - name: Check today's game and three future days for every active edition
         if: always() && inputs.fix_photos != true && (inputs.country == '' || inputs.country == 'both')
-        run: |
-          bad=0
-          for c in ie uk ier ukr usc-nyc usc-sf usc-chicago usc-seattle usc-boston; do
-            case $c in usc-sf|usc-seattle) tz=America/Los_Angeles;; usc-chicago) tz=America/Chicago;; usc-*) tz=America/New_York;; *) tz=Europe/London;; esac
-            for i in 0 1 2; do
-              d=$(TZ=$tz date -d "+$i day" +%F)
-              n=$(node -e "try{console.log(require('./site/houses/$c/$d.json').houses.length)}catch(e){console.log(0)}")
-              if [ "$n" -lt 7 ]; then echo "::error::$c has no full game for $d (day +$i)"; bad=1; fi
-            done
-          done
-          [ "$bad" = 0 ] || exit 1
+        run: node scripts/promote-verified-runway.mjs --audit-only
       - name: Flag a bad Apify token
         if: always()
         run: |
