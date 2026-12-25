@@ -1,3 +1,4 @@
+import { blockedListing } from './blocked-listing.mjs';
 // Nightly: keep a pool of real listings per country (topped up from Apify when it runs low),
 // pick today's 7 houses, save their photos, and write site/houses/<country>/latest.json.
 // Usage: APIFY_TOKEN=... node scripts/daily.mjs [--country ie|uk|us] [--force-refill]
@@ -39,7 +40,7 @@ const dayNo = (d, c) => Math.floor((Date.parse(d) - Date.parse(CFG[c].launch || 
 const readJSON = async (p, d) => { try { return JSON.parse(await fs.readFile(path.join(ROOT, p), 'utf8')); } catch { return d; } };
 // Agents we must not use (data/blocked-agents.json, regex strings). Checked for every house, sales and rentals, at every point a house is chosen.
 const BLOCKED = (await readJSON('data/blocked-agents.json', [])).map(x => new RegExp(x, 'i'));
-const blockedAgent = h => BLOCKED.some(rx => rx.test(`${h.agent || ''} ${h.src || ''}`));
+const blockedAgent = h => blockedListing(h, BLOCKED);
 const writeJSON = async (p, v) => { await fs.mkdir(path.dirname(path.join(ROOT, p)), { recursive: true }); await fs.writeFile(path.join(ROOT, p), JSON.stringify(v, null, 1)); };
 const log = (...a) => console.log(`[${new Date().toISOString().slice(11, 19)}]`, ...a);
 
@@ -586,7 +587,9 @@ async function doCountry(c, used, avoid, date = TODAY, ahead = false) {
 async function cleanImages() {
   for (const c of COUNTRIES) {
     const dir = path.join(ROOT, 'site/img', c);
-    for (const f of await fs.readdir(dir).catch(() => [])) {
+    for (const entry of await fs.readdir(dir, { withFileTypes: true }).catch(() => [])) {
+      if (!entry.isFile()) continue;
+      const f = entry.name;
       const d = f.slice(0, 10);
       if ((Date.parse(TODAY) - Date.parse(d)) / 864e5 > CFG.keepImagesDays) await fs.rm(path.join(dir, f));
     }

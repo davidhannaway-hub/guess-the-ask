@@ -1,1 +1,6 @@
-["sherry\\s*fitz"]
+[
+  "\\bsherry[\\s._-]*fitz(?:gerald)?\\b",
+  "\\bd[\\s._-]*n[\\s._-]*g(?:group|auctions)?\\b",
+  "\\bsavills\\b",
+  "\\blisney\\b"
+]
