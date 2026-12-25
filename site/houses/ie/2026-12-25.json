@@ -1,146 +1,190 @@
 {
- "country": "ie",
- "date": "2026-12-25",
- "day": 47,
- "v": 3,
- "houses": [
-  {
-   "id": "6712421",
-   "img": "img/ie/2026-12-25-6712421.jpg",
-   "title": "3 bed house",
-   "area": "Ballsbridge, Dublin 4",
-   "facts": [
-    "140 m²",
-    "3 bed",
-    "4 bath"
-   ],
-   "ber": "A3",
-   "el": "BER",
-   "ask": 1295000,
-   "mat": "pebble",
-   "door": "#5B3A2E",
-   "blurb": "To the rear, there is a private, low-maintenance garden incorporating a versatile home office/gym, providing an ideal space for working from home…",
-   "tr": "Low maintenance. Gravel and a wheelie bin.",
-   "src": "Lisney Sotheby's International Realty Ballsbridge",
-   "url": "https://www.daft.ie/for-sale/93-waterloo-lane-ballsbridge-dublin-4/6712421"
-  },
-  {
-   "id": "6672626",
-   "img": "img/ie/2026-12-25-6672626.jpg",
-   "title": "6 bed detached house",
-   "area": "Rathangan, Co. Kildare",
-   "facts": [
-    "571 m²",
-    "6 bed",
-    "4 bath"
-   ],
-   "ber": "D",
-   "el": "BER",
-   "ask": 2000000,
-   "mat": "white",
-   "door": "#D4A017",
-   "blurb": "Type of Transaction Private Treaty Accommodation: Ground floor comprises an impressive entrance hallway leading to a generous drawing room, formal…",
-   "tr": "Open plan. Every room smells of dinner.",
-   "src": "Coonan Property",
-   "url": "https://www.daft.ie/for-sale/mount-prospect-stud-mount-prospect-rathangan-co-kildare/6672626"
-  },
-  {
-   "id": "6694840",
-   "img": "img/ie/2026-12-25-6694840.jpg",
-   "title": "3 bed detached house",
-   "area": "Roundfort, Co. Mayo",
-   "facts": [
-    "84 m²",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "F",
-   "el": "BER",
-   "ask": 130000,
-   "mat": "cream",
-   "door": "#8C1C13",
-   "blurb": "For those seeking a rewarding refurbishment project with an abundance of outdoor space, this property represents an opportunity not to be missed.",
-   "tr": "Doer-upper. The doing is all yours.",
-   "src": "Fair Deal Property Ltd -Galway",
-   "url": "https://www.daft.ie/for-sale/greaghans-hollymount-roundfort-co-mayo/6694840"
-  },
-  {
-   "id": "6721887",
-   "img": "img/ie/2026-12-25-6721887.jpg",
-   "title": "3 bed terraced house",
-   "area": "Killarney, Co. Kerry",
-   "facts": [
-    "105 m²",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "B",
-   "el": "BER",
-   "ask": 350000,
-   "mat": "red",
-   "door": "#D4A017",
-   "blurb": "Ideally positioned within an established cul-de-sac of just 28 houses, this well-maintained mid-terrace residence enjoys an exceptionally…",
-   "tr": "Above, beside or behind a chipper.",
-   "src": "Property Partners Gallivan",
-   "url": "https://www.daft.ie/for-sale/27-saill-ardan-park-road-killarney-co-kerry/6721887"
-  },
-  {
-   "id": "6732424",
-   "img": "img/ie/2026-12-25-6732424.jpg",
-   "title": "3 bed house",
-   "area": "Dungarvan, Co. Waterford",
-   "facts": [
-    "3 bed"
-   ],
-   "ber": "A0",
-   "el": "BER",
-   "ask": 395000,
-   "mat": "mixed",
-   "door": "#EFEDE6",
-   "blurb": "Positioned within walking distance of Dungarvan town centre and with the Waterford Greenway on the doorstep, Silver Wood is ideally suited to…",
-   "tr": "Main street. The smoking area is your front step.",
-   "src": "Quantum Group",
-   "url": "https://www.daft.ie/new-home-for-sale/silver-wood-kilrush-dungarvan-co-waterford-dungarvan-co-waterford/6732424"
-  },
-  {
-   "id": "6735866",
-   "img": "img/ie/2026-12-25-6735866.jpg",
-   "title": "5 bed detached house",
-   "area": "Shankill, Dublin 18",
-   "facts": [
-    "131 m²",
-    "5 bed",
-    "3 bath"
-   ],
-   "ber": "C2",
-   "el": "BER",
-   "ask": 725000,
-   "mat": "white",
-   "door": "#5B3A2E",
-   "blurb": "The mature trees and green spaces as well as its thoughtfully designed residential layout make this a highly sought after place to call home and…",
-   "tr": "Sought after. By everyone with more money than you.",
-   "src": "LWK Premium Collection",
-   "url": "https://www.daft.ie/for-sale/149-castle-farm-shankill-dublin-18/6735866"
-  },
-  {
-   "id": "6732745",
-   "img": "img/ie/2026-12-25-6732745.jpg",
-   "title": "3 bed semi-detached house",
-   "area": "Limerick, Co. Limerick",
-   "facts": [
-    "167 m²",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "D",
-   "el": "BER",
-   "ask": 475000,
-   "mat": "pebble",
-   "door": "#5B3A2E",
-   "blurb": "Built in 1948, the house is full of character and extends to approximately 167.4 sq.",
-   "tr": "Character means a ghost or a damp patch.",
-   "src": "GVM Auctioneers - Limerick",
-   "url": "https://www.daft.ie/for-sale/chalfonte-ennis-road-limerick-co-limerick/6732745"
-  }
- ]
+  "country": "ie",
+  "date": "2026-12-25",
+  "day": 47,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-1bc29685baa07791",
+      "img": "img/ie/2026-12-25/direct-1bc29685baa07791-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-25/direct-1bc29685baa07791-1.jpg",
+        "img/ie/2026-12-25/direct-1bc29685baa07791-2.jpg",
+        "img/ie/2026-12-25/direct-1bc29685baa07791-3.jpg"
+      ],
+      "title": "2 bed terraced house",
+      "area": "North Strand, Dublin 3",
+      "facts": [
+        "2 beds",
+        "1 bath",
+        "56 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 310000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "private enclosed courtyard with access to laneway",
+      "tr": "The courtyard has a back way out. No need to drag the bins through the house and pretend they’re guests.",
+      "src": "Owen Reilly",
+      "url": "https://www.owenreilly.ie/property/70-leinster-avenue-north-strand-dublin-3-d03-a395/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-c16d73a2b405fad0",
+      "img": "img/ie/2026-12-25/direct-c16d73a2b405fad0-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-25/direct-c16d73a2b405fad0-1.jpg",
+        "img/ie/2026-12-25/direct-c16d73a2b405fad0-2.jpg",
+        "img/ie/2026-12-25/direct-c16d73a2b405fad0-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Clonakilty, Co. Cork",
+      "facts": [
+        "3 beds",
+        "3 baths",
+        "98 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 390000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "fully floored attic space",
+      "tr": "The attic has a floor already. Your boxes of Christmas decorations are basically homeowners.",
+      "src": "Hodnett Forde Property Services",
+      "url": "https://www.hodnettforde.com/properties/17-ladys-cross-clonakilty/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-9b5066846c692dfc",
+      "img": "img/ie/2026-12-25/direct-9b5066846c692dfc-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-25/direct-9b5066846c692dfc-1.jpg",
+        "img/ie/2026-12-25/direct-9b5066846c692dfc-2.jpg",
+        "img/ie/2026-12-25/direct-9b5066846c692dfc-3.jpg"
+      ],
+      "title": "3 bed end-of-terrace house",
+      "area": "Ballybunion, Co. Kerry",
+      "facts": [
+        "3 beds",
+        "3 baths",
+        "105 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 295000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "south-facing rear aspect commands breathtaking, panoramic views",
+      "tr": "Even pegging the washing out comes with a panoramic sea view. The socks will be very impressed.",
+      "src": "Dillon Prendiville",
+      "url": "https://www.dpa.ie/sales/residential-sales/dpa-ref-784-33-dun-ard-doon-road-ballybunion-co-kerry-v31nh73-784",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-c9009b22d219860a",
+      "img": "img/ie/2026-12-25/direct-c9009b22d219860a-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-25/direct-c9009b22d219860a-1.jpg",
+        "img/ie/2026-12-25/direct-c9009b22d219860a-2.jpg",
+        "img/ie/2026-12-25/direct-c9009b22d219860a-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Tralee, Co. Kerry",
+      "facts": [
+        "3 beds",
+        "2 baths",
+        "116 m²"
+      ],
+      "ber": "D",
+      "el": "BER",
+      "ask": 295000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "separate living spaces",
+      "tr": "Two living spaces: one for the match and one for the people who’d like to hear themselves think.",
+      "src": "Gary O'Driscoll & Co. Limited",
+      "url": "https://odriscollpropertykerry.com/properties/97-kevin-barry-villas-tralee-tralee-co-kerry",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-332cf43a8847056b",
+      "img": "img/ie/2026-12-25/direct-332cf43a8847056b-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-25/direct-332cf43a8847056b-1.jpg",
+        "img/ie/2026-12-25/direct-332cf43a8847056b-2.jpg",
+        "img/ie/2026-12-25/direct-332cf43a8847056b-3.jpg"
+      ],
+      "title": "4 bed detached bungalow",
+      "area": "Blackwater, Co. Wexford",
+      "facts": [
+        "4 beds",
+        "5 baths",
+        "210 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 599000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "dedicated home office and five bathrooms",
+      "tr": "There’s a bathroom for every bedroom and then one extra. The home office has better facilities than most offices.",
+      "src": "Kehoe & Associates",
+      "url": "https://kehoeproperty.com/property/sea-view-lodge-blackwater-co-wexford/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-71f71542b9c0b35d",
+      "img": "img/ie/2026-12-25/direct-71f71542b9c0b35d-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-25/direct-71f71542b9c0b35d-1.jpg",
+        "img/ie/2026-12-25/direct-71f71542b9c0b35d-2.jpg",
+        "img/ie/2026-12-25/direct-71f71542b9c0b35d-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Cappagh Road, Galway",
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "67 m²"
+      ],
+      "ber": "C1",
+      "el": "BER",
+      "ask": 285000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "two allocated car parking spaces",
+      "tr": "Two allocated spaces. The car that normally gets parked around the corner is finally invited home.",
+      "src": "Colleran Auctioneers",
+      "url": "https://collerans.com/property/apt-4-coill-mhara-cappagh-road-galway-h91a376/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-2f1bc4fafefa38cc",
+      "img": "img/ie/2026-12-25/direct-2f1bc4fafefa38cc-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-25/direct-2f1bc4fafefa38cc-1.jpg",
+        "img/ie/2026-12-25/direct-2f1bc4fafefa38cc-2.jpg",
+        "img/ie/2026-12-25/direct-2f1bc4fafefa38cc-3.jpg"
+      ],
+      "title": "3–4 bed detached house",
+      "area": "Fenagh, Co. Leitrim",
+      "facts": [
+        "3 beds + study",
+        "4 baths",
+        "205 m²"
+      ],
+      "ber": "B1",
+      "el": "BER",
+      "ask": 345000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "study/library area complete with fitted shelving",
+      "tr": "A whole wall for books you definitely intend to finish. The sofa is very conveniently nearby.",
+      "src": "Gordon Hughes Estate Agents Limited",
+      "url": "https://ghproperty.com/property/1-saint-caillins-view-fenagh-co-leitrim-n41-d376/",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
