@@ -1,145 +1,190 @@
 {
- "country": "ie",
- "date": "2026-12-26",
- "day": 48,
- "v": 3,
- "houses": [
-  {
-   "id": "6702202",
-   "img": "img/ie/2026-12-26-6702202.jpg",
-   "title": "6 bed detached house",
-   "area": "Headford, Co. Galway",
-   "facts": [
-    "352 m²",
-    "6 bed",
-    "6 bath"
-   ],
-   "ber": "B2",
-   "el": "BER",
-   "ask": 750000,
-   "mat": "pebble",
-   "door": "#B03A2E",
-   "blurb": "Ideally situated at the gateway to Connemara, and within comfortable commuting distance of Galway City, Claddagh House combines the tranquillity…",
-   "tr": "Rural. Your nearest neighbour is a cow.",
-   "src": "Fair Deal Property Ltd -Galway",
-   "url": "https://www.daft.ie/for-sale/claddagh-house-lettera-headford-co-galway/6702202"
-  },
-  {
-   "id": "6734019",
-   "img": "img/ie/2026-12-26-6734019.jpg",
-   "title": "4 bed semi-detached house",
-   "area": "Blackrock, Co. Dublin",
-   "facts": [
-    "113 m²",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "A3",
-   "el": "BER",
-   "ask": 895000,
-   "mat": "white",
-   "door": "#1F2A2E",
-   "blurb": "The result is a beautifully presented, contemporary home finished to exacting standards, offering stylish interiors and an impressive range of…",
-   "tr": "Staged by someone with more cushions than you.",
-   "src": "Hunters Estate Agent Foxrock",
-   "url": "https://www.daft.ie/for-sale/63-coppinger-glade-blackrock-co-dublin/6734019"
-  },
-  {
-   "id": "6700225",
-   "img": "img/ie/2026-12-26-6700225.jpg",
-   "title": "4 bed detached house",
-   "area": "Carne, Co. Wexford",
-   "facts": [
-    "163 m²",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 445000,
-   "mat": "cream",
-   "door": "#B03A2E",
-   "blurb": "The gardens offer a delightful balance of established character and usable outdoor space, with ample opportunity to enjoy the changing seasons and…",
-   "tr": "Charming. Drop a marble and watch it roll.",
-   "src": "Keane Auctioneers",
-   "url": "https://www.daft.ie/for-sale/2-sea-breeze-carne-co-wexford/6700225"
-  },
-  {
-   "id": "6737616",
-   "img": "img/ie/2026-12-26-6737616.jpg",
-   "title": "3 bed terraced house",
-   "area": "Limerick, Co. Limerick",
-   "facts": [
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "D",
-   "el": "BER",
-   "ask": 260000,
-   "mat": "red",
-   "door": "#B03A2E",
-   "blurb": "6 combines two reception rooms and a converted attic with a long rear garden, gated vehicular access and off-street parking to the rear.",
-   "tr": "Mind your head. Always mind your head.",
-   "src": "GVM Auctioneers - Limerick",
-   "url": "https://www.daft.ie/for-sale/6-singland-court-dublin-road-limerick-co-limerick/6737616"
-  },
-  {
-   "id": "6601056",
-   "img": "img/ie/2026-12-26-6601056.jpg",
-   "title": "3 bed house",
-   "area": "Ennis, Co. Clare",
-   "facts": [
-    "3 bed"
-   ],
-   "ber": "A",
-   "el": "BER",
-   "ask": 400000,
-   "mat": "mixed",
-   "door": "#EFEDE6",
-   "blurb": "Riverwood enjoys a superb location in the heart of Quin, a charming and historic village renowned for its strong community spirit, local…",
-   "tr": "Nothing in it is level.",
-   "src": "DNG O'Sullivan Hurley Property & Financial Services",
-   "url": "https://www.daft.ie/new-home-for-sale/riverwood-coill-na-habhann-quin-ennis-co-clare/6601056"
-  },
-  {
-   "id": "6178275",
-   "img": "img/ie/2026-12-26-6178275.jpg",
-   "title": "5 bed semi-detached house",
-   "area": "Balbriggan, Co. Dublin",
-   "facts": [
-    "389 m²",
-    "5 bed",
-    "4 bath"
-   ],
-   "ber": "D2",
-   "el": "BER",
-   "ask": 1200000,
-   "mat": "white",
-   "door": "#B03A2E",
-   "blurb": "5 George`s Square represents a unique opportunity to secure a substantial house in Balbriggan with zoning and location that support a multitude of…",
-   "tr": "The last owner lasted 40 years. Ask why.",
-   "src": "Halligan O’Connor",
-   "url": "https://www.daft.ie/for-sale/5-georges-square-balbriggan-co-dublin/6178275"
-  },
-  {
-   "id": "6736582",
-   "img": "img/ie/2026-12-26-6736582.jpg",
-   "title": "4 bed detached house",
-   "area": "Claremorris, Co. Mayo",
-   "facts": [
-    "132 m²",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "A2",
-   "el": "BER",
-   "ask": 430000,
-   "mat": "pebble",
-   "door": "#2E6B4E",
-   "blurb": "Ideally located just 1.5 kilometres from Claremorris town centre, the development also benefits from close proximity to primary and secondary…",
-   "tr": "Town centre. Closing time is your alarm clock.",
-   "src": "Fair Deal Property Ltd -Galway",
-   "url": "https://www.daft.ie/for-sale/ard-rua-meadows-claremorris-co-mayo/6736582"
-  }
- ]
+  "country": "ie",
+  "date": "2026-12-26",
+  "day": 48,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-22d6d6edeb0206bf",
+      "img": "img/ie/2026-12-26/direct-22d6d6edeb0206bf-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-22d6d6edeb0206bf-1.jpg",
+        "img/ie/2026-12-26/direct-22d6d6edeb0206bf-2.jpg",
+        "img/ie/2026-12-26/direct-22d6d6edeb0206bf-3.jpg"
+      ],
+      "title": "4 bed detached house",
+      "area": "Hollystown, Dublin 15",
+      "facts": [
+        "4 beds",
+        "4 baths",
+        "180 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 595000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "four double bedrooms (two en-suite)",
+      "tr": "Two of the four bedrooms come with bathroom privileges. The other two will have to form a coalition.",
+      "src": "O'Connor Shannon",
+      "url": "https://www.oconnorshannon.ie/residential/2-chapelton-hollystown-dublin-15",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-3510f8e6006522cd",
+      "img": "img/ie/2026-12-26/direct-3510f8e6006522cd-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-3510f8e6006522cd-1.jpg",
+        "img/ie/2026-12-26/direct-3510f8e6006522cd-2.jpg",
+        "img/ie/2026-12-26/direct-3510f8e6006522cd-3.jpg"
+      ],
+      "title": "3 bed end-of-terrace house",
+      "area": "Carrickbeg, Co. Tipperary",
+      "facts": [
+        "3 beds",
+        "1 bath",
+        "Wet room"
+      ],
+      "ber": "D",
+      "el": "BER",
+      "ask": 200000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "a private rear patio and two sheds",
+      "tr": "Two sheds. One for the lawnmower and one for the things you swear you’ll sort out next weekend.",
+      "src": "Brophy Cusack",
+      "url": "https://brophycusack.ie/property/8-saint-mollerans-carrickbeg-carrick-on-suir-co-tipperary/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-5ea307a1630720df",
+      "img": "img/ie/2026-12-26/direct-5ea307a1630720df-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-5ea307a1630720df-1.jpg",
+        "img/ie/2026-12-26/direct-5ea307a1630720df-2.jpg",
+        "img/ie/2026-12-26/direct-5ea307a1630720df-3.jpg"
+      ],
+      "title": "1 bed ground-floor apartment",
+      "area": "Ongar, Dublin 15",
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "50 m²"
+      ],
+      "ber": "C",
+      "el": "BER",
+      "ask": 230000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "private east-facing garden, which enjoys morning sun",
+      "tr": "The garden is a breakfast person. Get the first cup of tea out there before lunch.",
+      "src": "Baxter Real Estate Limited",
+      "url": "https://baxter.ie/property/34-the-crescent-ongar-dublin-15-d15-c9we/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-fd0d7292e0448acb",
+      "img": "img/ie/2026-12-26/direct-fd0d7292e0448acb-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-fd0d7292e0448acb-1.jpg",
+        "img/ie/2026-12-26/direct-fd0d7292e0448acb-2.jpg",
+        "img/ie/2026-12-26/direct-fd0d7292e0448acb-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Enniscorthy, Co. Wexford",
+      "facts": [
+        "3 beds",
+        "3 baths",
+        "96 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 270000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "private cobblelock driveway comfortably accommodates two to three vehicles",
+      "tr": "There’s room for the second car without making the first driver come downstairs in their slippers.",
+      "src": "Paula Treacy Estates",
+      "url": "https://www.paulatreacy.ie/property/40-bridgemeadow-milehouse-road-enniscorthy-co-wexford-y21f6x2/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-2295797906ccf206",
+      "img": "img/ie/2026-12-26/direct-2295797906ccf206-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-2295797906ccf206-1.jpg",
+        "img/ie/2026-12-26/direct-2295797906ccf206-2.jpg",
+        "img/ie/2026-12-26/direct-2295797906ccf206-3.jpg"
+      ],
+      "title": "4 bed semi-detached house",
+      "area": "Maunsells Park, Galway",
+      "facts": [
+        "4 beds",
+        "2 baths",
+        "142 m²"
+      ],
+      "ber": "E",
+      "el": "BER",
+      "ask": 580000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "cherished family home for over 50 years",
+      "tr": "Half a century of family dinners. The next owners get to decide which wallpaper memories survive.",
+      "src": "Colleran Auctioneers",
+      "url": "https://collerans.com/property/28-maunsells-park-galway-h91-fcp2/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-ee5ea4b280ae0db0",
+      "img": "img/ie/2026-12-26/direct-ee5ea4b280ae0db0-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-ee5ea4b280ae0db0-1.jpg",
+        "img/ie/2026-12-26/direct-ee5ea4b280ae0db0-2.jpg",
+        "img/ie/2026-12-26/direct-ee5ea4b280ae0db0-3.jpg"
+      ],
+      "title": "3 bed house",
+      "area": "Listowel, Co. Kerry",
+      "facts": [
+        "3 beds",
+        "1 en-suite",
+        "105 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 369000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "detached block-built garage",
+      "tr": "The garage has its own building. Your half-finished DIY projects need never see the inside of the good sitting room.",
+      "src": "Dillon Prendiville",
+      "url": "https://www.dpa.ie/sales/residential-sales/dpa-ref-800-9-sli-na-coille-gurtinard-cahirdown-listowel-co-kerry-v31x202-800",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-ea7b5bd514e9862e",
+      "img": "img/ie/2026-12-26/direct-ea7b5bd514e9862e-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-ea7b5bd514e9862e-1.jpg",
+        "img/ie/2026-12-26/direct-ea7b5bd514e9862e-2.jpg",
+        "img/ie/2026-12-26/direct-ea7b5bd514e9862e-3.jpg"
+      ],
+      "title": "4 bed detached bungalow",
+      "area": "Carrick-on-Shannon, Co. Leitrim",
+      "facts": [
+        "4 beds",
+        "2 baths",
+        "207 m²"
+      ],
+      "ber": "C2",
+      "el": "BER",
+      "ask": 435000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "professionally landscaped gardens",
+      "tr": "The garden has already had professional help. Your contribution can be a cup of tea and an approving nod.",
+      "src": "Gordon Hughes Estate Agents Limited",
+      "url": "https://ghproperty.com/property/tonnagh-carrick-on-shannon-co-leitrim-n41-k275/",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

@@ -1,146 +1,190 @@
 {
- "country": "ie",
- "date": "2026-12-27",
- "day": 49,
- "v": 3,
- "houses": [
-  {
-   "id": "6735953",
-   "img": "img/ie/2026-12-27-6735953.jpg",
-   "title": "4 bed detached house",
-   "area": "Knocknacarra, Co. Galway",
-   "facts": [
-    "151 m²",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "A",
-   "el": "BER",
-   "ask": 675000,
-   "mat": "pebble",
-   "door": "#1F2A2E",
-   "blurb": "Beautifully presented throughout, it combines stylish interiors, spacious accommodation and excellent energy efficiency in a setting ideally…",
-   "tr": "Presented beautifully. Lived in by nobody.",
-   "src": "Fair Deal Property Ltd -Galway",
-   "url": "https://www.daft.ie/for-sale/8-l-ana-theas-cappagh-road-knocknacarra-co-galway/6735953"
-  },
-  {
-   "id": "6685547",
-   "img": "img/ie/2026-12-27-6685547.jpg",
-   "title": "5 bed detached house",
-   "area": "Castlebridge, Co. Wexford",
-   "facts": [
-    "282 m²",
-    "5 bed",
-    "5 bath"
-   ],
-   "ber": "C1",
-   "el": "BER",
-   "ask": 895000,
-   "mat": "white",
-   "door": "#4A2C5A",
-   "blurb": "Curracloe Beach and The Raven Nature Reserve are within easy reach, while nearby attractions include Johnstown Castle Estate, Wells House &…",
-   "tr": "Charm is what old houses have instead of insulation.",
-   "src": "Savills",
-   "url": "https://www.daft.ie/for-sale/riverside-house-kilcorral-castlebridge-co-wexford/6685547"
-  },
-  {
-   "id": "6735429",
-   "img": "img/ie/2026-12-27-6735429.jpg",
-   "title": "6 bed detached house",
-   "area": "Myra Manor, Malahide",
-   "facts": [
-    "623 m²",
-    "6 bed",
-    "7 bath"
-   ],
-   "ber": "A",
-   "el": "BER",
-   "ask": 3000000,
-   "mat": "cream",
-   "door": "#2E6B4E",
-   "blurb": "17 Myra Manor is a truly exceptional residence that has been completely re-imagined from its original style and layout to create a one-of-a-kind…",
-   "tr": "Floor-to-ceiling windows. Floor-to-ceiling heating bills.",
-   "src": "Lisney Sotheby’s International Realty Dublin North.",
-   "url": "https://www.daft.ie/for-sale/17-myra-manor-malahide/6735429"
-  },
-  {
-   "id": "6733852",
-   "img": "img/ie/2026-12-27-6733852.jpg",
-   "title": "3 bed semi-detached house",
-   "area": "Sligo, Co. Sligo",
-   "facts": [
-    "85 m²",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 259000,
-   "mat": "red",
-   "door": "#D4A017",
-   "blurb": "Combining its convenient location, well-proportioned accommodation, three bathroom facilities and potential for additional living space, this…",
-   "tr": "Well proportioned. The agent ran out of adjectives.",
-   "src": "Oates Breheny Group",
-   "url": "https://www.daft.ie/for-sale/19-rusheen-rd-caltragh-sligo-co-sligo/6733852"
-  },
-  {
-   "id": "6445048",
-   "img": "img/ie/2026-12-27-6445048.jpg",
-   "title": "23 bed house",
-   "area": "Kilmacthomas, Co. Waterford",
-   "facts": [
-    "23 bed"
-   ],
-   "ber": "A0",
-   "el": "BER",
-   "ask": 355000,
-   "mat": "mixed",
-   "door": "#5B3A2E",
-   "blurb": "Nestled in the heart of County Waterford, Kilmacthomas is a charming village that perfectly balances rural tranquillity with modern convenience.",
-   "tr": "Charming, like an uncle who won't leave.",
-   "src": "Kent Homes",
-   "url": "https://www.daft.ie/new-home-for-sale/learg-n-kilmacthomas-kilmacthomas-co-waterford/6445048"
-  },
-  {
-   "id": "6736763",
-   "img": "img/ie/2026-12-27-6736763.jpg",
-   "title": "3 bed townhouse",
-   "area": "Castletroy, Co. Limerick",
-   "facts": [
-    "100 m²",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "A2",
-   "el": "BER",
-   "ask": 390000,
-   "mat": "white",
-   "door": "#0B2A4A",
-   "blurb": "The property is not rent capped as the previous tenants left of their own accord making a very attractive investment opportunity.",
-   "tr": "Ideal for investors. Not for anyone living in it.",
-   "src": "Rowan Fitzgerald Auctioneers Ltd.",
-   "url": "https://www.daft.ie/for-sale/72-newtown-avenue-newtown-castletroy-co-limerick/6736763"
-  },
-  {
-   "id": "6714421",
-   "img": "img/ie/2026-12-27-6714421.jpg",
-   "title": "4 bed semi-detached house",
-   "area": "Newbridge, Co. Kildare",
-   "facts": [
-    "151 m²",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "A3",
-   "el": "BER",
-   "ask": 495000,
-   "mat": "pebble",
-   "door": "#4A2C5A",
-   "blurb": "One of the area's key attractions is its unique combination of accessibility and a peaceful setting.",
-   "tr": "Quiet. The nearest shop is a twenty-minute drive.",
-   "src": "Byrne Malone Estate Agents",
-   "url": "https://www.daft.ie/for-sale/34-barretstown-meadows-roseberry-newbridge-co-kildare/6714421"
-  }
- ]
+  "country": "ie",
+  "date": "2026-12-27",
+  "day": 49,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-b778685541a83eb8",
+      "title": "3 bed semi-detached house",
+      "area": "Fiddown, Co. Kilkenny",
+      "facts": [
+        "3 beds",
+        "3 baths",
+        "Rear garden"
+      ],
+      "ber": "C",
+      "el": "BER",
+      "ask": 255000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "spacious rear garden",
+      "tr": "The garden has room for a kickabout without the ball ending up in the kitchen.",
+      "src": "Brophy Cusack",
+      "url": "https://brophycusack.ie/property/3-kylemore-walk-fiddown-piltown-co-kilkenny/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ie/2026-12-27/direct-b778685541a83eb8-1.jpg",
+        "img/ie/2026-12-27/direct-b778685541a83eb8-2.jpg",
+        "img/ie/2026-12-27/direct-b778685541a83eb8-3.jpg"
+      ],
+      "img": "img/ie/2026-12-27/direct-b778685541a83eb8-1.jpg"
+    },
+    {
+      "id": "direct-b77c5ffad1764445",
+      "title": "4 bed period end-of-terrace house",
+      "area": "Harold’s Cross, Dublin 6W",
+      "facts": [
+        "4 beds",
+        "2 baths",
+        "173 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 1100000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "ceiling heights up to 3.1m (10 ft) throughout",
+      "tr": "At ten feet, the ceilings are finally giving the Christmas tree the space it deserves.",
+      "src": "Owen Reilly",
+      "url": "https://www.owenreilly.ie/property/322-harolds-cross-road-harolds-cross-dublin-6w-d6w-kw31/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ie/2026-12-27/direct-b77c5ffad1764445-1.jpg",
+        "img/ie/2026-12-27/direct-b77c5ffad1764445-2.jpg",
+        "img/ie/2026-12-27/direct-b77c5ffad1764445-3.jpg"
+      ],
+      "img": "img/ie/2026-12-27/direct-b77c5ffad1764445-1.jpg"
+    },
+    {
+      "id": "direct-a88a6ac9ebe05307",
+      "title": "3 bed end-of-terrace house",
+      "area": "Dundalk, Co. Louth",
+      "facts": [
+        "3 beds",
+        "1 bath",
+        "77 m²"
+      ],
+      "ber": "C",
+      "el": "BER",
+      "ask": 265000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "sliding door leading to the sunny back garden with garden shed",
+      "tr": "When the sun comes out, slide the door open and tell yourself the garden shed is organised.",
+      "src": "Michael Lavelles Estate Agents",
+      "url": "https://lavelles.ie/property/25-mountain-court-dundalk-a91-v4x0/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ie/2026-12-27/direct-a88a6ac9ebe05307-1.jpg",
+        "img/ie/2026-12-27/direct-a88a6ac9ebe05307-2.jpg",
+        "img/ie/2026-12-27/direct-a88a6ac9ebe05307-3.jpg"
+      ],
+      "img": "img/ie/2026-12-27/direct-a88a6ac9ebe05307-1.jpg"
+    },
+    {
+      "id": "direct-676d6197803a8b24",
+      "img": "img/ie/2026-12-27/direct-676d6197803a8b24-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-27/direct-676d6197803a8b24-1.jpg",
+        "img/ie/2026-12-27/direct-676d6197803a8b24-2.jpg",
+        "img/ie/2026-12-27/direct-676d6197803a8b24-3.jpg"
+      ],
+      "title": "4 bed detached house",
+      "area": "Ballinamore, Co. Leitrim",
+      "facts": [
+        "4 beds",
+        "5 baths",
+        "215 m²"
+      ],
+      "ber": "D",
+      "el": "BER",
+      "ask": 365000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "All bedrooms benefit from ensuite facilities",
+      "tr": "Four en-suites. The only person who needs to queue for the bathroom is the one who turns up uninvited.",
+      "src": "Gordon Hughes Estate Agents Limited",
+      "url": "https://ghproperty.com/property/kildorragh-ballinamore-co-leitrim-n41-f998/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-286f6828f0e271c5",
+      "title": "3 bed terraced house",
+      "area": "Clonsilla, Dublin 15",
+      "facts": [
+        "3 beds",
+        "1 bath",
+        "81 m²"
+      ],
+      "ber": "C",
+      "el": "BER",
+      "ask": 350000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "large concrete shed, suitable for a variety of uses, such as a home office or gym",
+      "tr": "The shed is wired for a gym. Whether it becomes a gym or a place to store the exercise bike is up to you.",
+      "src": "Baxter Real Estate Limited",
+      "url": "https://baxter.ie/property/9-whitechapel-road-clonsilla-dublin-15-d15-w2vh/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ie/2026-12-27/direct-286f6828f0e271c5-1.jpg",
+        "img/ie/2026-12-27/direct-286f6828f0e271c5-2.jpg",
+        "img/ie/2026-12-27/direct-286f6828f0e271c5-3.jpg"
+      ],
+      "img": "img/ie/2026-12-27/direct-286f6828f0e271c5-1.jpg"
+    },
+    {
+      "id": "direct-99188e648f16b53a",
+      "title": "3 bed semi-detached house",
+      "area": "Carrigaline, Co. Cork",
+      "facts": [
+        "3 beds",
+        "1 bath",
+        "Attached garage"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 380000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "an attached garage, offering excellent potential for conversion",
+      "tr": "The garage is currently for the car. It’s already auditioning for a role as the new playroom.",
+      "src": "Dennehy Auctioneers",
+      "url": "https://dennehyauctioneers.ie/properties/17-owenabue-circle-carrigaline-co-cork-p43-vx47/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ie/2026-12-27/direct-99188e648f16b53a-1.jpg",
+        "img/ie/2026-12-27/direct-99188e648f16b53a-2.jpg",
+        "img/ie/2026-12-27/direct-99188e648f16b53a-3.jpg"
+      ],
+      "img": "img/ie/2026-12-27/direct-99188e648f16b53a-1.jpg"
+    },
+    {
+      "id": "direct-ce385facaceba3b9",
+      "title": "3 bed semi-detached house",
+      "area": "Wexford Town, Co. Wexford",
+      "facts": [
+        "3 beds",
+        "2 baths",
+        "91 m²"
+      ],
+      "ber": "C",
+      "el": "BER",
+      "ask": 330000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "a floored attic with lighting",
+      "tr": "All the Christmas decorations can be put away without fumbling around in the dark.",
+      "src": "Kehoe & Associates",
+      "url": "https://kehoeproperty.com/property/15-corrys-villas-wexford/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ie/2026-12-27/direct-ce385facaceba3b9-1.jpg",
+        "img/ie/2026-12-27/direct-ce385facaceba3b9-2.jpg",
+        "img/ie/2026-12-27/direct-ce385facaceba3b9-3.jpg"
+      ],
+      "img": "img/ie/2026-12-27/direct-ce385facaceba3b9-1.jpg"
+    }
+  ]
 }
