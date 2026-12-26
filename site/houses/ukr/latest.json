@@ -1,185 +1,190 @@
 {
- "country": "ukr",
- "date": "2026-12-25",
- "day": 41,
- "v": 3,
- "houses": [
-  {
-   "id": "96671781",
-   "img": "img/ukr/2026-12-25-96671781.jpg",
-   "imgs": [
-    "img/ukr/2026-12-25-96671781.jpg",
-    "img/ukr/2026-12-25-96671781-2.jpg",
-    "img/ukr/2026-12-25-96671781-3.jpg"
-   ],
-   "title": "3 bed apartment",
-   "area": "Drumchapel, Glasgow",
-   "facts": [
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 1200,
-   "mat": "red",
-   "door": "#0B2A4A",
-   "blurb": "marble-effect wall panelling",
-   "tr": "All the grandeur of a Roman bath, none of the quarrying.",
-   "src": "1-2-Let, Glasgow",
-   "url": "https://www.rightmove.co.uk/properties/96671781",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "96674928",
-   "img": "img/ukr/2026-12-25-96674928.jpg",
-   "imgs": [
-    "img/ukr/2026-12-25-96674928.jpg",
-    "img/ukr/2026-12-25-96674928-2.jpg",
-    "img/ukr/2026-12-25-96674928-3.jpg"
-   ],
-   "title": "1 bed apartment",
-   "area": "East Dulwich, London",
-   "facts": [
-    "1 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 2100,
-   "mat": "newred",
-   "door": "#2E6B4E",
-   "blurb": "ground floor garden flat",
-   "tr": "The garden is one door away, not three flights of stairs.",
-   "src": "Winkworth, Dulwich",
-   "url": "https://www.rightmove.co.uk/properties/96674928",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "96615987",
-   "img": "img/ukr/2026-12-25-96615987.jpg",
-   "imgs": [
-    "img/ukr/2026-12-25-96615987.jpg",
-    "img/ukr/2026-12-25-96615987-2.jpg",
-    "img/ukr/2026-12-25-96615987-3.jpg"
-   ],
-   "title": "3 bed terraced house",
-   "area": "Page Moss, Liverpool",
-   "facts": [
-    "764 sq ft",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 900,
-   "mat": "mixed",
-   "door": "#1B3A5C",
-   "blurb": "Useful conservatory space off the kitchen.",
-   "tr": "A place to watch the rain while insisting it's almost barbecue weather.",
-   "src": "Hello Neighbour, London",
-   "url": "https://www.rightmove.co.uk/properties/96615987",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "96671685",
-   "img": "img/ukr/2026-12-25-96671685.jpg",
-   "imgs": [
-    "img/ukr/2026-12-25-96671685.jpg",
-    "img/ukr/2026-12-25-96671685-2.jpg",
-    "img/ukr/2026-12-25-96671685-3.jpg"
-   ],
-   "title": "4 bed detached house",
-   "area": "Bramham, Leeds",
-   "facts": [
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 4250,
-   "mat": "red",
-   "door": "#D4A017",
-   "blurb": "three reception rooms",
-   "tr": "At last, a room for telly, a room for guests and a room nobody is allowed to touch.",
-   "src": "Linley & Simpson, Wetherby",
-   "url": "https://www.rightmove.co.uk/properties/96671685",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "94226763",
-   "img": "img/ukr/2026-12-25-94226763.jpg",
-   "imgs": [
-    "img/ukr/2026-12-25-94226763.jpg",
-    "img/ukr/2026-12-25-94226763-2.jpg",
-    "img/ukr/2026-12-25-94226763-3.jpg"
-   ],
-   "title": "3 bed apartment",
-   "area": "Notting Hill, Kensington",
-   "facts": [
-    "1,724 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 8750,
-   "mat": "cream",
-   "door": "#EFEDE6",
-   "blurb": "",
-   "tr": "Three beds and two baths in 1,724 square feet. Your housemates might not have to hear every phone call.",
-   "src": "Dexters, Notting Hill",
-   "url": "https://www.rightmove.co.uk/properties/94226763",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "96486318",
-   "img": "img/ukr/2026-12-25-96486318.jpg",
-   "imgs": [
-    "img/ukr/2026-12-25-96486318.jpg",
-    "img/ukr/2026-12-25-96486318-2.jpg",
-    "img/ukr/2026-12-25-96486318-3.jpg"
-   ],
-   "title": "5 bed terraced house",
-   "area": "Queen'S Park, Brighton",
-   "facts": [
-    "1,485 sq ft",
-    "5 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 3434,
-   "mat": "white",
-   "door": "#1B3A5C",
-   "blurb": "a place of their own.",
-   "tr": "The greatest student luxury is a door you can actually close.",
-   "src": "Coapt, Brighton",
-   "url": "https://www.rightmove.co.uk/properties/96486318",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "96674040",
-   "img": "img/ukr/2026-12-25-96674040.jpg",
-   "imgs": [
-    "img/ukr/2026-12-25-96674040.jpg",
-    "img/ukr/2026-12-25-96674040-2.jpg",
-    "img/ukr/2026-12-25-96674040-3.jpg"
-   ],
-   "title": "Studio apartment",
-   "area": "Edgbaston, Birmingham",
-   "facts": [
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "EPC",
-   "ask": 850,
-   "mat": "newred",
-   "door": "#0B2A4A",
-   "blurb": "electric heating and double glazing",
-   "tr": "The windows and radiators are on the same side for once.",
-   "src": "Martin & Co, Harborne",
-   "url": "https://www.rightmove.co.uk/properties/96674040",
-   "copyStyle": "bespoke-v1"
-  }
- ]
+  "country": "ukr",
+  "date": "2026-12-26",
+  "day": 42,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-5ff7538ff87ed629",
+      "img": "img/ukr/2026-12-26-direct-5ff7538ff87ed629-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-26-direct-5ff7538ff87ed629-gallery-1.jpg",
+        "img/ukr/2026-12-26-direct-5ff7538ff87ed629-gallery-2.jpg",
+        "img/ukr/2026-12-26-direct-5ff7538ff87ed629-gallery-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Atlantic Wharf, Cardiff",
+      "facts": [
+        "3 bedrooms",
+        "Off-road parking",
+        "Rear garden"
+      ],
+      "ber": "C",
+      "el": "EPC",
+      "ask": 1350,
+      "mat": "red",
+      "door": "#0B2A4A",
+      "blurb": "kitchen leading to the rear garden",
+      "tr": "The kitchen opens onto the garden, so you can keep an eye on the barbecue without leaving the oven unsupervised.",
+      "src": "MGY",
+      "url": "https://mgy.co.uk/properties/3-bedroom-house-on-kirkby-court-craiglee-drive-cardiff-a14656d3-b6dc-4676-b4d1-9a3008e61231/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-fc9e1d69a0d736cd",
+      "img": "img/ukr/2026-12-26-direct-fc9e1d69a0d736cd-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-26-direct-fc9e1d69a0d736cd-gallery-1.jpg",
+        "img/ukr/2026-12-26-direct-fc9e1d69a0d736cd-gallery-2.jpg",
+        "img/ukr/2026-12-26-direct-fc9e1d69a0d736cd-gallery-3.jpg"
+      ],
+      "title": "3 bed apartment",
+      "area": "Finchley, London",
+      "facts": [
+        "3 bedrooms",
+        "2 bathrooms",
+        "1,200 sq ft"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 2500,
+      "mat": "newred",
+      "door": "#2E6B4E",
+      "blurb": "air conditioning to main bedroom",
+      "tr": "Air conditioning in the main bedroom: finally, a British heatwave you don’t have to spend hugging a fan.",
+      "src": "Winkworth, Finchley",
+      "url": "https://www.winkworth.co.uk/properties/to-let/charter-way-finchley-london-n3/FIN210278",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-a1e94929cdab8ee8",
+      "img": "img/ukr/2026-12-26-direct-a1e94929cdab8ee8-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-26-direct-a1e94929cdab8ee8-gallery-1.jpg",
+        "img/ukr/2026-12-26-direct-a1e94929cdab8ee8-gallery-2.jpg",
+        "img/ukr/2026-12-26-direct-a1e94929cdab8ee8-gallery-3.jpg"
+      ],
+      "title": "1 bed flat",
+      "area": "Gorgie, Edinburgh",
+      "facts": [
+        "1 double bedroom",
+        "Furnished",
+        "Available 28 December"
+      ],
+      "ber": "C",
+      "el": "EPC",
+      "ask": 1000,
+      "mat": "mixed",
+      "door": "#1B3A5C",
+      "blurb": "a separate toilet and sink",
+      "tr": "A separate loo is a small triumph for anyone who’s ever queued behind someone having a shower.",
+      "src": "Umega",
+      "url": "https://www.umega.co.uk/lettings/gorgie-road-frd240998",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-6b3a9985b192a762",
+      "img": "img/ukr/2026-12-26-direct-6b3a9985b192a762-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-26-direct-6b3a9985b192a762-gallery-1.jpg",
+        "img/ukr/2026-12-26-direct-6b3a9985b192a762-gallery-2.jpg",
+        "img/ukr/2026-12-26-direct-6b3a9985b192a762-gallery-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Racecourse, Northampton",
+      "facts": [
+        "2 bedrooms",
+        "Balcony",
+        "Allocated parking"
+      ],
+      "ber": "B",
+      "el": "EPC",
+      "ask": 1050,
+      "mat": "red",
+      "door": "#D4A017",
+      "blurb": "Off the lounge there is a small balcony",
+      "tr": "A little balcony gives your morning coffee an outdoor department of its own.",
+      "src": "Winkworth, Northampton",
+      "url": "https://www.winkworth.co.uk/properties/to-let/stimpson-avenue-northampton-northamptonshire-nn1/NOR260083",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-a0ad5ccbb9f55cee",
+      "img": "img/ukr/2026-12-26-direct-a0ad5ccbb9f55cee-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-26-direct-a0ad5ccbb9f55cee-gallery-1.jpg",
+        "img/ukr/2026-12-26-direct-a0ad5ccbb9f55cee-gallery-2.jpg",
+        "img/ukr/2026-12-26-direct-a0ad5ccbb9f55cee-gallery-3.jpg"
+      ],
+      "title": "2 bed apartment",
+      "area": "Central Winchester, Hampshire",
+      "facts": [
+        "2 double bedrooms",
+        "Lift access",
+        "En-suite"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 1450,
+      "mat": "cream",
+      "door": "#EFEDE6",
+      "blurb": "Sociable Open Plan Layout",
+      "tr": "The open-plan layout means the person cooking can stay involved in the debate over who’s washing up.",
+      "src": "Winkworth, Winchester",
+      "url": "https://www.winkworth.co.uk/properties/to-let/saxon-house-36-st-georges-street-winchester-hampshire-so23/WIN230078",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-0ebc2ead358f5cee",
+      "img": "img/ukr/2026-12-26-direct-0ebc2ead358f5cee-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-26-direct-0ebc2ead358f5cee-gallery-1.jpg",
+        "img/ukr/2026-12-26-direct-0ebc2ead358f5cee-gallery-2.jpg",
+        "img/ukr/2026-12-26-direct-0ebc2ead358f5cee-gallery-3.jpg"
+      ],
+      "title": "1 bed apartment",
+      "area": "Walworth, London",
+      "facts": [
+        "1 bedroom",
+        "Private terrace",
+        "Furnished"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 2300,
+      "mat": "white",
+      "door": "#1B3A5C",
+      "blurb": "a huge private terrace",
+      "tr": "A huge terrace, for all those carefully planned outdoor dinners that turn into British indoor dinners.",
+      "src": "Winkworth, Kennington",
+      "url": "https://www.winkworth.co.uk/properties/to-let/angel-lane-london-se17/KEN260538",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-98bbdf613eb78e0d",
+      "img": "img/ukr/2026-12-26-direct-98bbdf613eb78e0d-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-26-direct-98bbdf613eb78e0d-gallery-1.jpg",
+        "img/ukr/2026-12-26-direct-98bbdf613eb78e0d-gallery-2.jpg",
+        "img/ukr/2026-12-26-direct-98bbdf613eb78e0d-gallery-3.jpg"
+      ],
+      "title": "3 bed terraced house",
+      "area": "Abington, Northampton",
+      "facts": [
+        "3 double bedrooms",
+        "Private rear garden",
+        "Cellar"
+      ],
+      "ber": "C",
+      "el": "EPC",
+      "ask": 1200,
+      "mat": "newred",
+      "door": "#0B2A4A",
+      "blurb": "private rear garden, predominantly laid to lawn",
+      "tr": "A lawn, a cellar and three double bedrooms. Somewhere for the guests, somewhere for the gardening kit, and somewhere to hide the mess.",
+      "src": "Winkworth, Northampton",
+      "url": "https://www.winkworth.co.uk/properties/to-let/derby-road-abington-northampton-northamptonshire-nn1/NOR210079",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }

@@ -1,182 +1,190 @@
 {
- "country": "ier",
- "date": "2026-12-25",
- "day": 41,
- "v": 3,
- "houses": [
-  {
-   "id": "6739875",
-   "img": "img/ier/2026-12-25-6739875.jpg",
-   "imgs": [
-    "img/ier/2026-12-25-6739875.jpg",
-    "img/ier/2026-12-25-6739875-2.jpg",
-    "img/ier/2026-12-25-6739875-3.jpg"
-   ],
-   "title": "3 bed house",
-   "area": "Tralee, Co. Kerry",
-   "facts": [
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 1850,
-   "mat": "pebble",
-   "door": "#0B2A4A",
-   "blurb": "Link roads and the Tralee bypass are also easily accessible.",
-   "tr": "The morning school run has an escape route.",
-   "src": "Tommy Carmody's Property House",
-   "url": "https://www.daft.ie/for-rent/9-oakley-park-tralee-tralee-co-kerry/6739875",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "6746471",
-   "img": "img/ier/2026-12-25-6746471.jpg",
-   "imgs": [
-    "img/ier/2026-12-25-6746471.jpg",
-    "img/ier/2026-12-25-6746471-2.jpg",
-    "img/ier/2026-12-25-6746471-3.jpg"
-   ],
-   "title": "3 bed house",
-   "area": "Dundalk, Co. Louth",
-   "facts": [
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "D",
-   "el": "BER",
-   "ask": 1800,
-   "mat": "white",
-   "door": "#5B3A2E",
-   "blurb": "kitchen/dining room",
-   "tr": "Dinner can go from the hob to the table without a relay team.",
-   "src": "REA Gunne Property",
-   "url": "https://www.daft.ie/for-rent/the-green-lennonstown-manor-dundalk-co-louth/6746471",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "6746172",
-   "img": "img/ier/2026-12-25-6746172.jpg",
-   "imgs": [
-    "img/ier/2026-12-25-6746172.jpg",
-    "img/ier/2026-12-25-6746172-2.jpg",
-    "img/ier/2026-12-25-6746172-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Mahon, Co. Cork",
-   "facts": [
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "B2",
-   "el": "BER",
-   "ask": 2100,
-   "mat": "cream",
-   "door": "#D4A017",
-   "blurb": "Underground Parking with one designated car space.",
-   "tr": "",
-   "src": "DNG O’Connor Finn",
-   "url": "https://www.daft.ie/for-rent/235-the-kestrel-the-sanctuary-jacobs-island-mahon-co-cork/6746172"
-  },
-  {
-   "id": "6745153",
-   "img": "img/ier/2026-12-25-6745153.jpg",
-   "imgs": [
-    "img/ier/2026-12-25-6745153.jpg",
-    "img/ier/2026-12-25-6745153-2.jpg",
-    "img/ier/2026-12-25-6745153-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Ratoath, Co. Meath",
-   "facts": [
-    "2 bed",
-    "1 bath"
-   ],
-   "ber": "B",
-   "el": "BER",
-   "ask": 2000,
-   "mat": "red",
-   "door": "#B03A2E",
-   "blurb": "Fully furnished.",
-   "tr": "You can move in without a frantic flat-pack marathon.",
-   "src": "Gordon Hughes Estate Agents - Ratoath",
-   "url": "https://www.daft.ie/for-rent/the-grange-beechlawn-ratoath-co-meath/6745153",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "6744568",
-   "img": "img/ier/2026-12-25-6744568.jpg",
-   "imgs": [
-    "img/ier/2026-12-25-6744568.jpg",
-    "img/ier/2026-12-25-6744568-2.jpg",
-    "img/ier/2026-12-25-6744568-3.jpg"
-   ],
-   "title": "4 bed house",
-   "area": "Rush, Co. Dublin",
-   "facts": [
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "C3",
-   "el": "BER",
-   "ask": 3500,
-   "mat": "mixed",
-   "door": "#B03A2E",
-   "blurb": "",
-   "tr": "Four bedrooms and three bathrooms: finally, the morning routine has a bit of breathing space.",
-   "src": "Brant & Co",
-   "url": "https://www.daft.ie/for-rent/walshs-lane-rush-rush-co-dublin/6744568",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "6746533",
-   "img": "img/ier/2026-12-25-6746533.jpg",
-   "imgs": [
-    "img/ier/2026-12-25-6746533.jpg",
-    "img/ier/2026-12-25-6746533-2.jpg",
-    "img/ier/2026-12-25-6746533-3.jpg"
-   ],
-   "title": "5 bed house",
-   "area": "Dublin 22, Co. Dublin",
-   "facts": [
-    "5 bed",
-    "2 bath"
-   ],
-   "ber": "E1",
-   "el": "BER",
-   "ask": 3100,
-   "mat": "white",
-   "door": "#B03A2E",
-   "blurb": "offered fully furnished",
-   "tr": "The big moving-day decision is which sofa cushion to claim.",
-   "src": "Get Property Estate Agents",
-   "url": "https://www.daft.ie/for-rent/6-saint-john-s-road-clondalkin-dublin-22-co-dublin/6746533",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "6745154",
-   "img": "img/ier/2026-12-25-6745154.jpg",
-   "imgs": [
-    "img/ier/2026-12-25-6745154.jpg",
-    "img/ier/2026-12-25-6745154-2.jpg",
-    "img/ier/2026-12-25-6745154-3.jpg"
-   ],
-   "title": "2 bed apartment",
-   "area": "Galway City Centre, Co. Galway",
-   "facts": [
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "B",
-   "el": "BER",
-   "ask": 3000,
-   "mat": "pebble",
-   "door": "#B03A2E",
-   "blurb": "bathrooms with ample storage",
-   "tr": "The toiletries might actually make it out of the shower tray.",
-   "src": "Ocean Property Management",
-   "url": "https://www.daft.ie/for-rent/luxury-two-bedroom-apartment-semple-mill-parkavara-galway-city-centre-co-galway/6745154",
-   "copyStyle": "bespoke-v1"
-  }
- ]
+  "country": "ier",
+  "date": "2026-12-26",
+  "day": 42,
+  "v": 3,
+  "houses": [
+    {
+      "id": "direct-1e2e1cf141d3aea7",
+      "title": "3-bed house",
+      "area": "Williamstown Road, Waterford",
+      "facts": [
+        "3 beds",
+        "3 baths",
+        "Utility room"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2300,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "utility room, storage room",
+      "tr": "A utility room and a separate storage room: the good sitting room need never meet the vacuum.",
+      "src": "Brophy Cusack",
+      "url": "https://brophycusack.ie/property/71-cul-dara-williamstown-road-waterford/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ier/2026-12-26-direct-1e2e1cf141d3aea7-gallery-1.jpg",
+        "img/ier/2026-12-26-direct-1e2e1cf141d3aea7-gallery-2.jpg",
+        "img/ier/2026-12-26-direct-1e2e1cf141d3aea7-gallery-3.jpg"
+      ],
+      "img": "img/ier/2026-12-26-direct-1e2e1cf141d3aea7-gallery-1.jpg"
+    },
+    {
+      "id": "direct-7873139d1eaf30d6",
+      "img": "img/ier/2026-12-26-direct-7873139d1eaf30d6-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-26-direct-7873139d1eaf30d6-gallery-1.jpg",
+        "img/ier/2026-12-26-direct-7873139d1eaf30d6-gallery-2.jpg",
+        "img/ier/2026-12-26-direct-7873139d1eaf30d6-gallery-3.jpg"
+      ],
+      "title": "2-bed apartment",
+      "area": "Milltown, Dublin 6",
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "Dual-aspect balconies"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2750,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "dual-aspect balconies",
+      "tr": "Two sides to choose from. Whichever way the wind blows, the tea doesn’t have to come back inside.",
+      "src": "Howley Souhan",
+      "url": "https://howleysouhan.ie/property/the-elms-grove-house-apartments-milltown-dublin-6/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-39fb5458b4e4d0ed",
+      "title": "1-bed apartment",
+      "area": "Hanover Quay, Dublin 2",
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "Private balcony"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2750,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "generous private balcony",
+      "tr": "A balcony generous enough for a table, chairs and a completely unjustified opinion on the weather.",
+      "src": "Howley Souhan",
+      "url": "https://howleysouhan.ie/property/block-l-riverside-hanover-quay-dublin-2/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ier/2026-12-26-direct-39fb5458b4e4d0ed-gallery-1.jpg",
+        "img/ier/2026-12-26-direct-39fb5458b4e4d0ed-gallery-2.jpg",
+        "img/ier/2026-12-26-direct-39fb5458b4e4d0ed-gallery-3.jpg"
+      ],
+      "img": "img/ier/2026-12-26-direct-39fb5458b4e4d0ed-gallery-1.jpg"
+    },
+    {
+      "id": "direct-79539f545e5c7ecf",
+      "img": "img/ier/2026-12-26-direct-79539f545e5c7ecf-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-26-direct-79539f545e5c7ecf-gallery-1.jpg",
+        "img/ier/2026-12-26-direct-79539f545e5c7ecf-gallery-2.jpg",
+        "img/ier/2026-12-26-direct-79539f545e5c7ecf-gallery-3.jpg"
+      ],
+      "title": "2-bed first-floor apartment",
+      "area": "Naas, Co. Kildare",
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "Short-term lease: 2–6 months"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2000,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "‘Jack and Jill’ bathroom",
+      "tr": "A bathroom with two doors. Whoever gets there first has twice as many locks to remember.",
+      "src": "Howley Souhan",
+      "url": "https://howleysouhan.ie/property/waters-edge-oldtown-demesne-naas-co-kildare/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-2ac34124330aa8b9",
+      "title": "2-bed home",
+      "area": "Ferrybank, Co. Kilkenny",
+      "facts": [
+        "2 beds",
+        "1 bath",
+        "Gated parking"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 1800,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "access conveniently operated via smartphone",
+      "tr": "The gate opens from your phone. The only thing you have to remember is to charge it.",
+      "src": "Brophy Cusack",
+      "url": "https://brophycusack.ie/property/rockshire-mews-ferrybank-co-kilkenny/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ier/2026-12-26-direct-2ac34124330aa8b9-gallery-1.jpg",
+        "img/ier/2026-12-26-direct-2ac34124330aa8b9-gallery-2.jpg",
+        "img/ier/2026-12-26-direct-2ac34124330aa8b9-gallery-3.jpg"
+      ],
+      "img": "img/ier/2026-12-26-direct-2ac34124330aa8b9-gallery-1.jpg"
+    },
+    {
+      "id": "direct-aff82069fd16092c",
+      "img": "img/ier/2026-12-26-direct-aff82069fd16092c-gallery-1.jpg",
+      "imgs": [
+        "img/ier/2026-12-26-direct-aff82069fd16092c-gallery-1.jpg",
+        "img/ier/2026-12-26-direct-aff82069fd16092c-gallery-2.jpg",
+        "img/ier/2026-12-26-direct-aff82069fd16092c-gallery-3.jpg"
+      ],
+      "title": "1-bed apartment",
+      "area": "Rathgar, Dublin 6",
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "Small development"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2000,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "Located in a small development of apartments just off Rathgar Road",
+      "tr": "A small block just off the main road. Less traffic, and a fighting chance of recognising who’s at the door.",
+      "src": "Howley Souhan",
+      "url": "https://howleysouhan.ie/property/madison-house-rathgar-dublin-6/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-8fe7e0cf7ed53d29",
+      "title": "2-bed ground-floor apartment",
+      "area": "Swords, Co. Dublin",
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "Kitchen island"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 2400,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "feature island",
+      "tr": "The island is a handy spot for breakfast, homework and a week’s worth of unopened post.",
+      "src": "Howley Souhan",
+      "url": "https://howleysouhan.ie/property/holywell-manor-swords-swords-co-dublin/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ier/2026-12-26-direct-8fe7e0cf7ed53d29-gallery-1.jpg",
+        "img/ier/2026-12-26-direct-8fe7e0cf7ed53d29-gallery-2.jpg",
+        "img/ier/2026-12-26-direct-8fe7e0cf7ed53d29-gallery-3.jpg"
+      ],
+      "img": "img/ier/2026-12-26-direct-8fe7e0cf7ed53d29-gallery-1.jpg"
+    }
+  ]
 }

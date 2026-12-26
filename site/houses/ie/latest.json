@@ -1,189 +1,189 @@
 {
   "country": "ie",
-  "date": "2026-12-25",
-  "day": 47,
+  "date": "2026-12-26",
+  "day": 48,
   "v": 3,
   "houses": [
     {
-      "id": "direct-1bc29685baa07791",
-      "img": "img/ie/2026-12-25/direct-1bc29685baa07791-1.jpg",
+      "id": "direct-22d6d6edeb0206bf",
+      "img": "img/ie/2026-12-26/direct-22d6d6edeb0206bf-1.jpg",
       "imgs": [
-        "img/ie/2026-12-25/direct-1bc29685baa07791-1.jpg",
-        "img/ie/2026-12-25/direct-1bc29685baa07791-2.jpg",
-        "img/ie/2026-12-25/direct-1bc29685baa07791-3.jpg"
+        "img/ie/2026-12-26/direct-22d6d6edeb0206bf-1.jpg",
+        "img/ie/2026-12-26/direct-22d6d6edeb0206bf-2.jpg",
+        "img/ie/2026-12-26/direct-22d6d6edeb0206bf-3.jpg"
       ],
-      "title": "2 bed terraced house",
-      "area": "North Strand, Dublin 3",
+      "title": "4 bed detached house",
+      "area": "Hollystown, Dublin 15",
       "facts": [
-        "2 beds",
-        "1 bath",
-        "56 m²"
+        "4 beds",
+        "4 baths",
+        "180 m²"
       ],
       "ber": "",
       "el": "BER",
-      "ask": 310000,
+      "ask": 595000,
       "mat": "cream",
       "door": "#1F2A2E",
-      "blurb": "private enclosed courtyard with access to laneway",
-      "tr": "The courtyard has a back way out. No need to drag the bins through the house and pretend they’re guests.",
-      "src": "Owen Reilly",
-      "url": "https://www.owenreilly.ie/property/70-leinster-avenue-north-strand-dublin-3-d03-a395/",
+      "blurb": "four double bedrooms (two en-suite)",
+      "tr": "Two of the four bedrooms come with bathroom privileges. The other two will have to form a coalition.",
+      "src": "O'Connor Shannon",
+      "url": "https://www.oconnorshannon.ie/residential/2-chapelton-hollystown-dublin-15",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "direct-c16d73a2b405fad0",
-      "img": "img/ie/2026-12-25/direct-c16d73a2b405fad0-1.jpg",
+      "id": "direct-3510f8e6006522cd",
+      "img": "img/ie/2026-12-26/direct-3510f8e6006522cd-1.jpg",
       "imgs": [
-        "img/ie/2026-12-25/direct-c16d73a2b405fad0-1.jpg",
-        "img/ie/2026-12-25/direct-c16d73a2b405fad0-2.jpg",
-        "img/ie/2026-12-25/direct-c16d73a2b405fad0-3.jpg"
-      ],
-      "title": "3 bed semi-detached house",
-      "area": "Clonakilty, Co. Cork",
-      "facts": [
-        "3 beds",
-        "3 baths",
-        "98 m²"
-      ],
-      "ber": "",
-      "el": "BER",
-      "ask": 390000,
-      "mat": "cream",
-      "door": "#1F2A2E",
-      "blurb": "fully floored attic space",
-      "tr": "The attic has a floor already. Your boxes of Christmas decorations are basically homeowners.",
-      "src": "Hodnett Forde Property Services",
-      "url": "https://www.hodnettforde.com/properties/17-ladys-cross-clonakilty/",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-9b5066846c692dfc",
-      "img": "img/ie/2026-12-25/direct-9b5066846c692dfc-1.jpg",
-      "imgs": [
-        "img/ie/2026-12-25/direct-9b5066846c692dfc-1.jpg",
-        "img/ie/2026-12-25/direct-9b5066846c692dfc-2.jpg",
-        "img/ie/2026-12-25/direct-9b5066846c692dfc-3.jpg"
+        "img/ie/2026-12-26/direct-3510f8e6006522cd-1.jpg",
+        "img/ie/2026-12-26/direct-3510f8e6006522cd-2.jpg",
+        "img/ie/2026-12-26/direct-3510f8e6006522cd-3.jpg"
       ],
       "title": "3 bed end-of-terrace house",
-      "area": "Ballybunion, Co. Kerry",
+      "area": "Carrickbeg, Co. Tipperary",
+      "facts": [
+        "3 beds",
+        "1 bath",
+        "Wet room"
+      ],
+      "ber": "D",
+      "el": "BER",
+      "ask": 200000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "a private rear patio and two sheds",
+      "tr": "Two sheds. One for the lawnmower and one for the things you swear you’ll sort out next weekend.",
+      "src": "Brophy Cusack",
+      "url": "https://brophycusack.ie/property/8-saint-mollerans-carrickbeg-carrick-on-suir-co-tipperary/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-5ea307a1630720df",
+      "img": "img/ie/2026-12-26/direct-5ea307a1630720df-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-5ea307a1630720df-1.jpg",
+        "img/ie/2026-12-26/direct-5ea307a1630720df-2.jpg",
+        "img/ie/2026-12-26/direct-5ea307a1630720df-3.jpg"
+      ],
+      "title": "1 bed ground-floor apartment",
+      "area": "Ongar, Dublin 15",
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "50 m²"
+      ],
+      "ber": "C",
+      "el": "BER",
+      "ask": 230000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "private east-facing garden, which enjoys morning sun",
+      "tr": "The garden is a breakfast person. Get the first cup of tea out there before lunch.",
+      "src": "Baxter Real Estate Limited",
+      "url": "https://baxter.ie/property/34-the-crescent-ongar-dublin-15-d15-c9we/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-fd0d7292e0448acb",
+      "img": "img/ie/2026-12-26/direct-fd0d7292e0448acb-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-fd0d7292e0448acb-1.jpg",
+        "img/ie/2026-12-26/direct-fd0d7292e0448acb-2.jpg",
+        "img/ie/2026-12-26/direct-fd0d7292e0448acb-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Enniscorthy, Co. Wexford",
       "facts": [
         "3 beds",
         "3 baths",
+        "96 m²"
+      ],
+      "ber": "",
+      "el": "BER",
+      "ask": 270000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "private cobblelock driveway comfortably accommodates two to three vehicles",
+      "tr": "There’s room for the second car without making the first driver come downstairs in their slippers.",
+      "src": "Paula Treacy Estates",
+      "url": "https://www.paulatreacy.ie/property/40-bridgemeadow-milehouse-road-enniscorthy-co-wexford-y21f6x2/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-2295797906ccf206",
+      "img": "img/ie/2026-12-26/direct-2295797906ccf206-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-2295797906ccf206-1.jpg",
+        "img/ie/2026-12-26/direct-2295797906ccf206-2.jpg",
+        "img/ie/2026-12-26/direct-2295797906ccf206-3.jpg"
+      ],
+      "title": "4 bed semi-detached house",
+      "area": "Maunsells Park, Galway",
+      "facts": [
+        "4 beds",
+        "2 baths",
+        "142 m²"
+      ],
+      "ber": "E",
+      "el": "BER",
+      "ask": 580000,
+      "mat": "cream",
+      "door": "#1F2A2E",
+      "blurb": "cherished family home for over 50 years",
+      "tr": "Half a century of family dinners. The next owners get to decide which wallpaper memories survive.",
+      "src": "Colleran Auctioneers",
+      "url": "https://collerans.com/property/28-maunsells-park-galway-h91-fcp2/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-ee5ea4b280ae0db0",
+      "img": "img/ie/2026-12-26/direct-ee5ea4b280ae0db0-1.jpg",
+      "imgs": [
+        "img/ie/2026-12-26/direct-ee5ea4b280ae0db0-1.jpg",
+        "img/ie/2026-12-26/direct-ee5ea4b280ae0db0-2.jpg",
+        "img/ie/2026-12-26/direct-ee5ea4b280ae0db0-3.jpg"
+      ],
+      "title": "3 bed house",
+      "area": "Listowel, Co. Kerry",
+      "facts": [
+        "3 beds",
+        "1 en-suite",
         "105 m²"
       ],
       "ber": "",
       "el": "BER",
-      "ask": 295000,
+      "ask": 369000,
       "mat": "cream",
       "door": "#1F2A2E",
-      "blurb": "south-facing rear aspect commands breathtaking, panoramic views",
-      "tr": "Even pegging the washing out comes with a panoramic sea view. The socks will be very impressed.",
+      "blurb": "detached block-built garage",
+      "tr": "The garage has its own building. Your half-finished DIY projects need never see the inside of the good sitting room.",
       "src": "Dillon Prendiville",
-      "url": "https://www.dpa.ie/sales/residential-sales/dpa-ref-784-33-dun-ard-doon-road-ballybunion-co-kerry-v31nh73-784",
+      "url": "https://www.dpa.ie/sales/residential-sales/dpa-ref-800-9-sli-na-coille-gurtinard-cahirdown-listowel-co-kerry-v31x202-800",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "direct-c9009b22d219860a",
-      "img": "img/ie/2026-12-25/direct-c9009b22d219860a-1.jpg",
+      "id": "direct-ea7b5bd514e9862e",
+      "img": "img/ie/2026-12-26/direct-ea7b5bd514e9862e-1.jpg",
       "imgs": [
-        "img/ie/2026-12-25/direct-c9009b22d219860a-1.jpg",
-        "img/ie/2026-12-25/direct-c9009b22d219860a-2.jpg",
-        "img/ie/2026-12-25/direct-c9009b22d219860a-3.jpg"
-      ],
-      "title": "3 bed semi-detached house",
-      "area": "Tralee, Co. Kerry",
-      "facts": [
-        "3 beds",
-        "2 baths",
-        "116 m²"
-      ],
-      "ber": "D",
-      "el": "BER",
-      "ask": 295000,
-      "mat": "cream",
-      "door": "#1F2A2E",
-      "blurb": "separate living spaces",
-      "tr": "Two living spaces: one for the match and one for the people who’d like to hear themselves think.",
-      "src": "Gary O'Driscoll & Co. Limited",
-      "url": "https://odriscollpropertykerry.com/properties/97-kevin-barry-villas-tralee-tralee-co-kerry",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-332cf43a8847056b",
-      "img": "img/ie/2026-12-25/direct-332cf43a8847056b-1.jpg",
-      "imgs": [
-        "img/ie/2026-12-25/direct-332cf43a8847056b-1.jpg",
-        "img/ie/2026-12-25/direct-332cf43a8847056b-2.jpg",
-        "img/ie/2026-12-25/direct-332cf43a8847056b-3.jpg"
+        "img/ie/2026-12-26/direct-ea7b5bd514e9862e-1.jpg",
+        "img/ie/2026-12-26/direct-ea7b5bd514e9862e-2.jpg",
+        "img/ie/2026-12-26/direct-ea7b5bd514e9862e-3.jpg"
       ],
       "title": "4 bed detached bungalow",
-      "area": "Blackwater, Co. Wexford",
+      "area": "Carrick-on-Shannon, Co. Leitrim",
       "facts": [
         "4 beds",
-        "5 baths",
-        "210 m²"
-      ],
-      "ber": "",
-      "el": "BER",
-      "ask": 599000,
-      "mat": "cream",
-      "door": "#1F2A2E",
-      "blurb": "dedicated home office and five bathrooms",
-      "tr": "There’s a bathroom for every bedroom and then one extra. The home office has better facilities than most offices.",
-      "src": "Kehoe & Associates",
-      "url": "https://kehoeproperty.com/property/sea-view-lodge-blackwater-co-wexford/",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-71f71542b9c0b35d",
-      "img": "img/ie/2026-12-25/direct-71f71542b9c0b35d-1.jpg",
-      "imgs": [
-        "img/ie/2026-12-25/direct-71f71542b9c0b35d-1.jpg",
-        "img/ie/2026-12-25/direct-71f71542b9c0b35d-2.jpg",
-        "img/ie/2026-12-25/direct-71f71542b9c0b35d-3.jpg"
-      ],
-      "title": "2 bed apartment",
-      "area": "Cappagh Road, Galway",
-      "facts": [
-        "2 beds",
         "2 baths",
-        "67 m²"
+        "207 m²"
       ],
-      "ber": "C1",
+      "ber": "C2",
       "el": "BER",
-      "ask": 285000,
+      "ask": 435000,
       "mat": "cream",
       "door": "#1F2A2E",
-      "blurb": "two allocated car parking spaces",
-      "tr": "Two allocated spaces. The car that normally gets parked around the corner is finally invited home.",
-      "src": "Colleran Auctioneers",
-      "url": "https://collerans.com/property/apt-4-coill-mhara-cappagh-road-galway-h91a376/",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-2f1bc4fafefa38cc",
-      "img": "img/ie/2026-12-25/direct-2f1bc4fafefa38cc-1.jpg",
-      "imgs": [
-        "img/ie/2026-12-25/direct-2f1bc4fafefa38cc-1.jpg",
-        "img/ie/2026-12-25/direct-2f1bc4fafefa38cc-2.jpg",
-        "img/ie/2026-12-25/direct-2f1bc4fafefa38cc-3.jpg"
-      ],
-      "title": "3–4 bed detached house",
-      "area": "Fenagh, Co. Leitrim",
-      "facts": [
-        "3 beds + study",
-        "4 baths",
-        "205 m²"
-      ],
-      "ber": "B1",
-      "el": "BER",
-      "ask": 345000,
-      "mat": "cream",
-      "door": "#1F2A2E",
-      "blurb": "study/library area complete with fitted shelving",
-      "tr": "A whole wall for books you definitely intend to finish. The sofa is very conveniently nearby.",
+      "blurb": "professionally landscaped gardens",
+      "tr": "The garden has already had professional help. Your contribution can be a cup of tea and an approving nod.",
       "src": "Gordon Hughes Estate Agents Limited",
-      "url": "https://ghproperty.com/property/1-saint-caillins-view-fenagh-co-leitrim-n41-d376/",
+      "url": "https://ghproperty.com/property/tonnagh-carrick-on-shannon-co-leitrim-n41-k275/",
       "copyStyle": "bespoke-v1"
     }
   ]
