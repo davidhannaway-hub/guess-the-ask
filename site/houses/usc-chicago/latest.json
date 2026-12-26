@@ -1,163 +1,204 @@
 {
- "country": "usc-chicago",
- "date": "2026-12-25",
- "day": 40,
- "v": 3,
- "houses": [
-  {
-   "id": "7902365485",
-   "img": "img/usc-chicago/2026-12-25-7902365485.jpg",
-   "propertyType": "house",
-   "neighborhood": "Portage Park",
-   "title": "4 bed house",
-   "area": "Portage Park, Chicago, IL",
-   "facts": [
-    "2,050 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 635000,
-   "mat": "sidingWhite",
-   "door": "#EFEDE6",
-   "blurb": "a great way to enjoy morning coffee and talking with neighbors.",
-   "tr": "The front porch is your own little neighborhood news desk.",
-   "src": "COMPASS",
-   "url": "https://www.realtor.com/realestateandhomes-detail/5708-W-Waveland-Ave_Chicago_IL_60634_M79023-65485",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "8387708562",
-   "img": "img/usc-chicago/2026-12-25-8387708562.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "1,095 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 285000,
-   "mat": "sidingBlue",
-   "door": "#2E6B4E",
-   "blurb": "hardwood floors",
-   "tr": "The floors don't need a throw rug to look respectable.",
-   "src": "NOWAK REALTY",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4857-S-LA-Crosse-Ave_Chicago_IL_60638_M83877-08562",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "7289430671",
-   "img": "img/usc-chicago/2026-12-25-7289430671.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "2,400 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 300000,
-   "mat": "sidingSage",
-   "door": "#1F2A2E",
-   "blurb": "Beautiful rarely available corner lot!",
-   "tr": "Two sides of the house to landscape and twice the audience for your lawn care.",
-   "src": "@properties East Lincoln Park",
-   "url": "https://www.realtor.com/realestateandhomes-detail/6058-S-Whipple-St_Chicago_IL_60629_M72894-30671",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "8784800258",
-   "img": "img/usc-chicago/2026-12-25-8784800258.jpg",
-   "propertyType": "house",
-   "title": "5 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "1,895 sq ft",
-    "5 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 300000,
-   "mat": "sidingYellow",
-   "door": "#0B2A4A",
-   "blurb": "beautiful original wood ceilings",
-   "tr": "Even looking up is an architecture tour.",
-   "src": "Keller Williams Experience",
-   "url": "https://www.realtor.com/realestateandhomes-detail/143-W-106th-Pl_Chicago_IL_60628_M87848-00258",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "8437973316",
-   "img": "img/usc-chicago/2026-12-25-8437973316.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "3,724 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1100000,
-   "mat": "sidingGray",
-   "door": "#1B3A5C",
-   "blurb": "",
-   "tr": "Four bedrooms and four bathrooms across 3,724 square feet. Nobody needs to shout through a locked bathroom door.",
-   "src": "Coldwell Banker Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/9100-S-Winchester-Ave_Chicago_IL_60643_M84379-73316",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "8348756725",
-   "img": "img/usc-chicago/2026-12-25-8348756725.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "4,125 sq ft",
-    "3 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 309000,
-   "mat": "sidingWhite",
-   "door": "#B03A2E",
-   "blurb": "just rehabbed, started in 2025 and concluded in may 2026.",
-   "tr": "The renovation is finally finished. The next owner's weekends may actually be weekends.",
-   "src": "Remax City",
-   "url": "https://www.realtor.com/realestateandhomes-detail/853-E-88th-St_Chicago_IL_60619_M83487-56725",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "8362062592",
-   "img": "img/usc-chicago/2026-12-25-8362062592.jpg",
-   "propertyType": "house",
-   "title": "5 bed house",
-   "area": "Chicago, IL",
-   "facts": [
-    "1,100 sq ft",
-    "5 bed",
-    "5 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 239000,
-   "mat": "sidingBlue",
-   "door": "#EFEDE6",
-   "blurb": "room to add value.",
-   "tr": "Your idea board needs to be accompanied by some actual tools.",
-   "src": "The Chicagoland Re Auction Co.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/9055-S-Marshfield-Ave_Chicago_IL_60620_M83620-62592",
-   "copyStyle": "bespoke-v1"
-  }
- ]
+  "country": "usc-chicago",
+  "date": "2026-12-26",
+  "day": 41,
+  "v": 3,
+  "houses": [
+    {
+      "id": "chi-cp-1w2d6w",
+      "img": "img/usc-chicago/2026-12-26-chi-cp-1w2d6w-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-26-chi-cp-1w2d6w-1.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1w2d6w-2.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1w2d6w-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "5-bed two-flat",
+      "area": "Greater Grand Crossing, Chicago, IL",
+      "neighborhood": "Greater Grand Crossing",
+      "ask": 285000,
+      "facts": [
+        "5 beds",
+        "4 baths",
+        "2-car garage"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/101-W-72nd-St-Chicago-IL-60621/1W2D6W_pid/",
+      "src": "Compass",
+      "blurb": "Lower unit has it's own back porch while the upper unit has its own private balcony.",
+      "tr": "Two apartments, two outdoor retreats. Even the porch seating chart is already sorted.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1waffi",
+      "img": "img/usc-chicago/2026-12-26-chi-cp-1waffi-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-26-chi-cp-1waffi-1.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1waffi-2.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1waffi-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "3-bed condo",
+      "area": "Magnificent Mile, Chicago, IL",
+      "neighborhood": "Magnificent Mile",
+      "ask": 1190000,
+      "facts": [
+        "3 beds",
+        "4 baths",
+        "2,880 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/100-E-Huron-St-Unit-3705-Chicago-IL-60611/1WAFFI_pid/",
+      "src": "Compass",
+      "blurb": "The Primary Suite is like no other with two Baths and a sitting room",
+      "tr": "The primary suite has two bathrooms and a sitting room. You could stage an entire weekend in there and never touch the hallway.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1x4csr",
+      "img": "img/usc-chicago/2026-12-26-chi-cp-1x4csr-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-26-chi-cp-1x4csr-1.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1x4csr-2.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1x4csr-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "3-bed house",
+      "area": "Tri-Taylor, Chicago, IL",
+      "neighborhood": "Tri-Taylor",
+      "ask": 465333,
+      "facts": [
+        "3 beds",
+        "2 baths",
+        "2-car garage"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/2242-W-Taylor-St-Chicago-IL-60612/1X4CSR_pid/",
+      "src": "Compass",
+      "blurb": "2 central air conditioning units and 2 forced air gas heat furnaces",
+      "tr": "Two furnaces and two AC units. The thermostat negotiations finally have room for a compromise.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1wyrzd",
+      "img": "img/usc-chicago/2026-12-26-chi-cp-1wyrzd-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-26-chi-cp-1wyrzd-1.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1wyrzd-2.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1wyrzd-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "8-bed brick two-flat",
+      "area": "Chatham, Chicago, IL",
+      "neighborhood": "Chatham",
+      "ask": 395000,
+      "facts": [
+        "8 beds",
+        "3 baths",
+        "Fenced yard"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/830-E-90th-St-Chicago-IL-60619/1WYRZD_pid/",
+      "src": "Compass",
+      "blurb": "Basement laundry access is available.",
+      "tr": "The building comes with two apartments and one laundry destination. At least the socks have a predictable commute.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1vuoia",
+      "img": "img/usc-chicago/2026-12-26-chi-cp-1vuoia-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-26-chi-cp-1vuoia-1.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1vuoia-2.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1vuoia-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "3-bed condo",
+      "area": "Lakeshore East, Chicago, IL",
+      "neighborhood": "Lakeshore East",
+      "ask": 2295000,
+      "facts": [
+        "3 beds",
+        "2.5 baths",
+        "2,499 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/363-E-Wacker-Dr-Unit-1906-Chicago-IL-60601/1VUOIA_pid/",
+      "src": "Compass",
+      "blurb": "custom built-in entertainment wall with hidden wine fridge",
+      "tr": "Your media wall has a secret wine fridge. Movie night just got a very convenient intermission.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1vzlgd",
+      "img": "img/usc-chicago/2026-12-26-chi-cp-1vzlgd-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-26-chi-cp-1vzlgd-1.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1vzlgd-2.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1vzlgd-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "3-bed duplex condo",
+      "area": "Wrigleyville, Chicago, IL",
+      "neighborhood": "Wrigleyville",
+      "ask": 499000,
+      "facts": [
+        "3 beds",
+        "2 baths",
+        "1,400 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/867-W-Cornelia-Ave-Unit-1-Chicago-IL-60657/1VZLGD_pid/",
+      "src": "Compass",
+      "blurb": "a convenient office nook ideal for remote work or study",
+      "tr": "The office nook means your laptop no longer gets a permanent reservation at the dining table.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-cp-1wlfyb",
+      "img": "img/usc-chicago/2026-12-26-chi-cp-1wlfyb-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2026-12-26-chi-cp-1wlfyb-1.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1wlfyb-2.jpg",
+        "img/usc-chicago/2026-12-26-chi-cp-1wlfyb-3.jpg"
+      ],
+      "propertyType": "multi-family",
+      "title": "7-bed brick three-flat",
+      "area": "Woodlawn, Chicago, IL",
+      "neighborhood": "Woodlawn",
+      "ask": 625000,
+      "facts": [
+        "7 beds",
+        "3 units",
+        "2-car garage"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1526-E-65th-Pl-Chicago-IL-60637/1WLFYB_pid/",
+      "src": "Compass",
+      "blurb": "With a little creativity and vision, the basement has the potential to be transformed into a garden unit",
+      "tr": "That basement is a future project with ambitions. For now, keep the contractor’s number handy.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
