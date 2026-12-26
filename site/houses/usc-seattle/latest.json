@@ -1,169 +1,204 @@
 {
- "country": "usc-seattle",
- "date": "2026-12-25",
- "day": 40,
- "v": 3,
- "houses": [
-  {
-   "id": "2301952871",
-   "img": "img/usc-seattle/2026-12-25-2301952871.jpg",
-   "propertyType": "house",
-   "neighborhood": "Greenwood",
-   "title": "4 bed house",
-   "area": "Greenwood, Seattle, WA",
-   "facts": [
-    "2,040 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 825000,
-   "mat": "sidingWhite",
-   "door": "#D4A017",
-   "blurb": "quartz counters and a gas range with a pantry.",
-   "tr": "A kitchen that can handle the cooking and hide the embarrassing snack stash.",
-   "src": "Windermere Real Estate/East",
-   "url": "https://www.realtor.com/realestateandhomes-detail/9752-Evanston-Ave-N_Seattle_WA_98103_M23019-52871",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "2622109474",
-   "img": "img/usc-seattle/2026-12-25-2622109474.jpg",
-   "propertyType": "house",
-   "neighborhood": "Beacon Hill",
-   "title": "4 bed house",
-   "area": "Beacon Hill, Seattle, WA",
-   "facts": [
-    "1,440 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 899000,
-   "mat": "sidingBlue",
-   "door": "#0B2A4A",
-   "blurb": "Large parcels like this are increasingly difficult to find",
-   "tr": "The land gets top billing; the house is sharing the stage.",
-   "src": "Realogics Sotheby's International Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1924-S-Graham-St_Seattle_WA_98108_M26221-09474",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "1141709055",
-   "img": "img/usc-seattle/2026-12-25-1141709055.jpg",
-   "propertyType": "house",
-   "neighborhood": "Greenwood",
-   "title": "5 bed house",
-   "area": "Greenwood, Seattle, WA",
-   "facts": [
-    "2,690 sq ft",
-    "5 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1550000,
-   "mat": "sidingSage",
-   "door": "#4A2C5A",
-   "blurb": "many transom windows add additional light",
-   "tr": "The windows have windows. The daylight has a backup plan.",
-   "src": "Congress Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/7618-Linden-Ave-N_Seattle_WA_98103_M11417-09055",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "2712738320",
-   "img": "img/usc-seattle/2026-12-25-2712738320.jpg",
-   "propertyType": "house",
-   "neighborhood": "Beacon Hill",
-   "title": "3 bed house",
-   "area": "Beacon Hill, Seattle, WA",
-   "facts": [
-    "2,130 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 690000,
-   "mat": "sidingYellow",
-   "door": "#5B3A2E",
-   "blurb": "split-entry home",
-   "tr": "Come in the front door and immediately pick a direction.",
-   "src": "Windermere Real Estate JS",
-   "url": "https://www.realtor.com/realestateandhomes-detail/8507-39th-Ave-S_Seattle_WA_98118_M27127-38320",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "9148344446",
-   "img": "img/usc-seattle/2026-12-25-9148344446.jpg",
-   "propertyType": "townhouse",
-   "neighborhood": "Greenwood",
-   "title": "2 bed townhouse",
-   "area": "Greenwood, Seattle, WA",
-   "facts": [
-    "1,030 sq ft",
-    "2 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 599000,
-   "mat": "sidingGray",
-   "door": "#2E6B4E",
-   "blurb": "slab quartz countertops, premium stainless steel appliances",
-   "tr": "A kitchen that looks ready for a cooking show, even if you're heating up leftovers.",
-   "src": "YuenCo",
-   "url": "https://www.realtor.com/realestateandhomes-detail/10413-Alderbrook-Pl-NW_Seattle_WA_98177_M91483-44446",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "2887146080",
-   "img": "img/usc-seattle/2026-12-25-2887146080.jpg",
-   "propertyType": "house",
-   "neighborhood": "Greenwood",
-   "title": "4 bed house",
-   "area": "Greenwood, Seattle, WA",
-   "facts": [
-    "1,434 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 669000,
-   "mat": "sidingWhite",
-   "door": "#B03A2E",
-   "blurb": "a separate entrance, and two kitchenette areas",
-   "tr": "Downstairs has enough independence for two snack stations.",
-   "src": "John L. Scott - Renton",
-   "url": "https://www.realtor.com/realestateandhomes-detail/942-N-82nd-St_Seattle_WA_98103_M28871-46080",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "1134911429",
-   "img": "img/usc-seattle/2026-12-25-1134911429.jpg",
-   "propertyType": "house",
-   "neighborhood": "Fremont",
-   "title": "3 bed house",
-   "area": "Fremont, Seattle, WA",
-   "facts": [
-    "1,300 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 779000,
-   "mat": "sidingBlue",
-   "door": "#5B3A2E",
-   "blurb": "",
-   "tr": "Three bathrooms in 1,300 square feet. The plumbing gets its money’s worth.",
-   "src": "Sound Counsel Realty",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3635-Greenwood-Ave-N-B_Seattle_WA_98103_M11349-11429",
-   "copyStyle": "bespoke-v1"
-  }
- ]
+  "country": "usc-seattle",
+  "date": "2026-12-26",
+  "day": 41,
+  "v": 3,
+  "houses": [
+    {
+      "id": "sea-cp-1srg3f",
+      "img": "img/usc-seattle/2026-12-26-sea-cp-1srg3f-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-26-sea-cp-1srg3f-1.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1srg3f-2.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1srg3f-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Pike-Market, Seattle, WA",
+      "neighborhood": "Pike-Market",
+      "ask": 419000,
+      "facts": [
+        "2 beds",
+        "1 baths",
+        "1,083 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/121-Stewart-St-Unit-505-Seattle-WA-98101/1SRG3F_pid/",
+      "src": "Compass",
+      "blurb": "integrated Bosch appliances, rich walnut cabinetry, and quartz countertops",
+      "tr": "This kitchen has the appliance lineup of a cooking show; the takeout boxes will look very out of place.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sea-cp-1ru6r6",
+      "img": "img/usc-seattle/2026-12-26-sea-cp-1ru6r6-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-26-sea-cp-1ru6r6-1.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1ru6r6-2.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1ru6r6-3.jpg"
+      ],
+      "propertyType": "townhouse",
+      "title": "2-bed townhouse",
+      "area": "Cherry Hill, Seattle, WA",
+      "neighborhood": "Cherry Hill",
+      "ask": 890000,
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "1,248 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1414-E-Cherry-St-Unit-F-Seattle-WA-98122/1RU6R6_pid/",
+      "src": "Compass",
+      "blurb": "a sun-filled private rooftop deck",
+      "tr": "The rooftop is an invitation to grow herbs that have a better view than most people.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sea-cp-1scgkw",
+      "img": "img/usc-seattle/2026-12-26-sea-cp-1scgkw-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-26-sea-cp-1scgkw-1.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1scgkw-2.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1scgkw-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "4-bed house",
+      "area": "West Queen Anne, Seattle, WA",
+      "neighborhood": "West Queen Anne",
+      "ask": 1490000,
+      "facts": [
+        "4 beds",
+        "4 baths",
+        "2,980 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1307-W-Boston-St-Seattle-WA-98119/1SCGKW_pid/",
+      "src": "Compass",
+      "blurb": "all bedrooms on the same level",
+      "tr": "Nobody gets sent to a different floor just because somebody snores.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sea-cp-1swxve",
+      "img": "img/usc-seattle/2026-12-26-sea-cp-1swxve-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-26-sea-cp-1swxve-1.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1swxve-2.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1swxve-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Madrona Valley, Seattle, WA",
+      "neighborhood": "Madrona Valley",
+      "ask": 815000,
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "1,128 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/1705-Martin-Luther-King-Jr-Way-Seattle-WA-98122/1SWXVE_pid/",
+      "src": "Compass",
+      "blurb": "vaulted ceilings, skylights & big windows",
+      "tr": "The ceiling is so high that the sunlight gets its own entrance.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sea-cp-1s5fet",
+      "img": "img/usc-seattle/2026-12-26-sea-cp-1s5fet-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-26-sea-cp-1s5fet-1.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1s5fet-2.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1s5fet-3.jpg"
+      ],
+      "propertyType": "house",
+      "title": "4-bed house",
+      "area": "Crown Hill, Seattle, WA",
+      "neighborhood": "Crown Hill",
+      "ask": 1349999,
+      "facts": [
+        "4 beds",
+        "4 baths",
+        "2,452 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/8821-Dibble-Ave-NW-Seattle-WA-98117/1S5FET_pid/",
+      "src": "Compass",
+      "blurb": "an oversized island designed for gathering",
+      "tr": "One giant island, designed for the guests who insist on standing in the kitchen.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sea-cp-2lneie",
+      "img": "img/usc-seattle/2026-12-26-sea-cp-2lneie-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-26-sea-cp-2lneie-1.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-2lneie-2.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-2lneie-3.jpg"
+      ],
+      "propertyType": "townhouse",
+      "title": "3-bed townhouse",
+      "area": "Genesee, Seattle, WA",
+      "neighborhood": "Genesee",
+      "ask": 879000,
+      "facts": [
+        "3 beds",
+        "3 baths",
+        "1,536 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/3819-36th-Ave-SW-Unit-A-Seattle-WA-98126/2LNEIE_pid/",
+      "src": "Compass",
+      "blurb": "real wide-plank white oak hardwood floors",
+      "tr": "The floors are real oak, so now the dog is going to need a nail-care routine.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "sea-cp-1ryonu",
+      "img": "img/usc-seattle/2026-12-26-sea-cp-1ryonu-1.jpg",
+      "imgs": [
+        "img/usc-seattle/2026-12-26-sea-cp-1ryonu-1.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1ryonu-2.jpg",
+        "img/usc-seattle/2026-12-26-sea-cp-1ryonu-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Belltown, Seattle, WA",
+      "neighborhood": "Belltown",
+      "ask": 1325000,
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "1,806 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/2929-1st-Ave-Unit-1200-Seattle-WA-98121/1RYONU_pid/",
+      "src": "Compass",
+      "blurb": "Two secure parking spaces, dedicated storage, pet-friendly living",
+      "tr": "Two parking spaces, a storage unit, and permission for the dog to come too. Finally, all the stuff fits.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
 }
