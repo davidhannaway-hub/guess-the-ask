@@ -29,10 +29,8 @@ jobs:
         with:
           path: .cache/hf
           key: hf-clip-vit-base-patch32-v1
-      - name: Top up the bank and schedule the next 7+ days
-        env:
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: node scripts/extraordinary.mjs
+      - name: Schedule only previously verified stock (no paid refill)
+        run: node scripts/extraordinary.mjs --no-refill
       - name: Commit
         if: always()   # save whatever was found even when the run fails for being short
         run: |

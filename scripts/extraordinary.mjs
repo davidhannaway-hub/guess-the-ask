@@ -1,7 +1,7 @@
 // Extraordinary: keeps a bank of luxury houses (data/extraordinary-bank.json), tops it up from
-// Apify (parseforge/luxuryestate-scraper) when fewer than 49 are unused, and always keeps at least
+// explicitly authorised Apify runs only; scheduled runs use saved verified stock and aim to keep
 // 7 days of 7 houses scheduled ahead in site/xtra/days.json. Property-specific quips are added to the dated rounds after review.
-// Usage: APIFY_TOKEN=... node scripts/extraordinary.mjs [--no-refill]
+// Usage: node scripts/extraordinary.mjs --no-refill (default); paid refill requires explicit --refill
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -92,20 +92,29 @@ async function refill(bank, need) {
   }
 }
 
-const bank = (await J('data/extraordinary-bank.json', { houses: [] })).houses;
+const bankDoc = await J('data/extraordinary-bank.json', { houses: [] });
+const bank = bankDoc.houses;
+const historicalIds = new Set((bankDoc.usedIds || []).map(String));
 const doc = await J('site/xtra/days.json', { days: {} });
 const days = doc.days;
 const today = dublinToday();
-const used = () => new Set(Object.values(days).flat().map(h => h.id));
+const used = () => new Set([...historicalIds, ...Object.values(days).flat().map(h => String(h.id))]);
 const last = () => Object.keys(days).sort().pop() || addDays(today, -1);
 const want = Math.max(0, (AHEAD + 1) - Math.round((new Date(last()) - new Date(today)) / 864e5) - 1);
-const unused = () => bank.filter(h => !used().has(h.id));
-if (!process.argv.includes('--no-refill') && unused().length < 21) await refill(bank, 28 - unused().length);
+const unused = () => bank.filter(h => !used().has(String(h.id)));
+// A paid refill is an explicit manual operation, never part of scheduled publication.
+if (process.argv.includes('--refill') && !process.argv.includes('--no-refill') && unused().length < 21) await refill(bank, 28 - unused().length);
+// Previously collected stock is not automatically release-ready. Curated records must
+// have been checked for identity, current asking price, active source and distinct photos.
+const qualified = h => h.verified === true && h.copyStyle === 'bespoke-v1' &&
+  typeof h.quip === 'string' && h.quip.trim() && typeof h.tease === 'string' && h.tease.trim() &&
+  Array.isArray(h.photos) && h.photos.length === 3 && new Set(h.photos).size === 3 &&
+  Number.isFinite(h.ask) && h.ask >= MIN_ASK && /^https:\/\//.test(h.url || '') && !!h.agent;
 
 // schedule forward until the last scheduled day is at least AHEAD days after today
 while (new Date(last()) < new Date(addDays(today, AHEAD))) {
   const d = addDays(last() < today ? addDays(today, -1) : last(), 1);
-  const pool = unused().sort((a, b) => hash(a.id + d) - hash(b.id + d));
+  const pool = unused().filter(qualified).sort((a, b) => hash(a.id + d) - hash(b.id + d));
   if (pool.length < PER_DAY) { log(`bank short: ${pool.length} unused, cannot fill ${d}`); break; }
   // varied day: spread asks, then shuffle order by hash
   const today7 = pool.slice(0, PER_DAY).map(h => ({ ...h }));
@@ -113,8 +122,10 @@ while (new Date(last()) < new Date(addDays(today, AHEAD))) {
   days[d] = today7;
   log(`scheduled ${d}`);
 }
+// Capture all used IDs BEFORE pruning old date entries. Otherwise those homes become fresh stock again.
+const usedIds = [...used()].sort();
 for (const d of Object.keys(days)) if (d < addDays(today, -14)) delete days[d];
-await W('data/extraordinary-bank.json', { houses: bank });
+await W('data/extraordinary-bank.json', { ...bankDoc, houses: bank, usedIds });
 await fs.mkdir(path.join(ROOT, 'site/xtra'), { recursive: true });
 await W('site/xtra/days.json', { days });
 log(`days: ${Object.keys(days).sort().join(', ')} · bank ${bank.length} (${unused().length} unused)`);
