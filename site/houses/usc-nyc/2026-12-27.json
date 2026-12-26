@@ -5,157 +5,198 @@
  "v": 3,
  "houses": [
   {
-   "id": "3403956555",
-   "img": "img/usc-nyc/2026-12-27-3403956555.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Staten Island, NY",
-   "facts": [
-    "1,439 sq ft",
-    "3 bed",
-    "4 bath"
+   "id": "nyc-cp-19c2oz",
+   "img": "img/usc-nyc/2026-12-27-nyc-cp-19c2oz-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-27-nyc-cp-19c2oz-1.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-19c2oz-2.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-19c2oz-3.jpg"
    ],
-   "ber": "",
-   "el": "",
-   "ask": 819999,
-   "mat": "sidingWhite",
-   "door": "#1B3A5C",
-   "blurb": "two large rooms currently used as a recreation and flexible space and office/storage",
-   "tr": "The basement has room for hobbies and somewhere to hide their equipment.",
-   "src": "Remax Edge",
-   "url": "https://www.realtor.com/realestateandhomes-detail/88-Harris-Ln_Staten-Island_NY_10309_M34039-56555",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "9847422813",
-   "img": "img/usc-nyc/2026-12-27-9847422813.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Staten Island, NY",
+   "propertyType": "co-op",
+   "title": "Studio co-op",
+   "area": "Lenox Hill, Manhattan, NY",
+   "neighborhood": "Lenox Hill",
+   "ask": 398000,
    "facts": [
-    "1,207 sq ft",
-    "3 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 589888,
-   "mat": "sidingBlue",
-   "door": "#8C1C13",
-   "blurb": "Full Unfinished Basement.",
-   "tr": "The basement is a blank canvas. Bring a contractor, not just paint swatches.",
-   "src": "Staten Island Premiere Properties",
-   "url": "https://www.realtor.com/realestateandhomes-detail/463-Van-Duzer-St-8064_Staten-Island_NY_10304_M98474-22813",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "3870651099",
-   "img": "img/usc-nyc/2026-12-27-3870651099.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Queens, NY",
-   "facts": [
-    "3,240 sq ft",
-    "4 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 929999,
-   "mat": "sidingSage",
-   "door": "#D4A017",
-   "blurb": "Delivered vacant and move-in ready",
-   "tr": "No need to schedule moving day around someone else's boxes.",
-   "src": "5 Boro Realty Corp",
-   "url": "https://www.realtor.com/realestateandhomes-detail/4253-248th-St_Little-Neck_NY_11363_M38706-51099",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "4301471808",
-   "img": "img/usc-nyc/2026-12-27-4301471808.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Staten Island, NY",
-   "facts": [
-    "1,016 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 749999,
-   "mat": "sidingYellow",
-   "door": "#4A2C5A",
-   "blurb": "a brand-new roof, windows, utilities, interior finishes",
-   "tr": "The big renovation projects have already been crossed off the list.",
-   "src": "Robert DeFalco Realty, Inc.",
-   "url": "https://www.realtor.com/realestateandhomes-detail/3-Oceanview-Ave_Staten-Island_NY_10312_M43014-71808",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "9527353255",
-   "img": "img/usc-nyc/2026-12-27-9527353255.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Brooklyn, NY",
-   "facts": [
-    "640 sq ft",
-    "3 bed",
-    "3 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 1350000,
-   "mat": "sidingGray",
-   "door": "#1B3A5C",
-   "blurb": "a finished basement",
-   "tr": "The basement is ready for the movie marathon the moment the couch arrives.",
-   "src": "Fillmore Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/370-81th-St_Brooklyn_NY_11209_M95273-53255",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "3908892253",
-   "img": "img/usc-nyc/2026-12-27-3908892253.jpg",
-   "propertyType": "house",
-   "title": "4 bed house",
-   "area": "Staten Island, NY",
-   "facts": [
-    "1,360 sq ft",
-    "4 bed",
-    "2 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "ask": 599000,
-   "mat": "sidingWhite",
-   "door": "#5B3A2E",
-   "blurb": "A massive backyard",
-   "tr": "The backyard has room for an ambitious barbecue setup.",
-   "src": "Top Choice Realty LLC",
-   "url": "https://www.realtor.com/realestateandhomes-detail/50-Brook-St_Staten-Island_NY_10301_M39088-92253",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "3293585900",
-   "img": "img/usc-nyc/2026-12-27-3293585900.jpg",
-   "propertyType": "house",
-   "title": "3 bed house",
-   "area": "Brooklyn, NY",
-   "facts": [
-    "1,078 sq ft",
-    "3 bed",
+    "Studio",
     "1 bath"
    ],
    "ber": "",
    "el": "",
-   "ask": 648888,
-   "mat": "sidingBlue",
-   "door": "#B03A2E",
-   "blurb": "traditional semi-detached, single-family frame home",
-   "tr": "One shared wall rather than two: a little more room for the family soundtrack.",
-   "src": "Fillmore Real Estate",
-   "url": "https://www.realtor.com/realestateandhomes-detail/1849-E-36th-St_Brooklyn_NY_11234_M32935-85900",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/321-E-71st-St-Unit-5E-Manhattan-NY-10021/19C2OZ_pid/",
+   "src": "Compass",
+   "blurb": "tastefully refreshed skylit bathroom",
+   "tr": "Your bathroom gets a skylight. Your commute still gets the subway.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-2798bv",
+   "img": "img/usc-nyc/2026-12-27-nyc-cp-2798bv-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-27-nyc-cp-2798bv-1.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-2798bv-2.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-2798bv-3.jpg"
+   ],
+   "propertyType": "co-op",
+   "title": "1-bed co-op",
+   "area": "Hamilton Heights, Manhattan, NY",
+   "neighborhood": "Hamilton Heights",
+   "ask": 439000,
+   "facts": [
+    "690 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/502-W-141st-St-Unit-2A-Manhattan-NY-10031/2798BV_pid/",
+   "src": "Compass",
+   "blurb": "in-unit washer and dryer",
+   "tr": "Laundry day no longer includes a trip down the stairs.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-20bi7r",
+   "img": "img/usc-nyc/2026-12-27-nyc-cp-20bi7r-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-27-nyc-cp-20bi7r-1.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-20bi7r-2.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-20bi7r-3.jpg"
+   ],
+   "propertyType": "house",
+   "title": "4-bed house",
+   "area": "Concord, Staten Island, NY",
+   "neighborhood": "Concord",
+   "ask": 1250000,
+   "facts": [
+    "1,932 sq ft",
+    "4 bed",
+    "4 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/79-Sparkill-Ave-Staten-Island-NY-10304/20BI7R_pid/",
+   "src": "Compass",
+   "blurb": "fully paid solar panels",
+   "tr": "The roof is already doing its bit for your electric bill.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-2geto6",
+   "img": "img/usc-nyc/2026-12-27-nyc-cp-2geto6-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-27-nyc-cp-2geto6-1.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-2geto6-2.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-2geto6-3.jpg"
+   ],
+   "propertyType": "co-op",
+   "title": "2-bed co-op",
+   "area": "Forest Hills, Queens, NY",
+   "neighborhood": "Forest Hills",
+   "ask": 415000,
+   "facts": [
+    "1,062 sq ft",
+    "2 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/68-61-Yellowstone-Blvd-Unit-518-Queens-NY-11375/2GETO6_pid/",
+   "src": "Compass",
+   "blurb": "newly re-finished matte-stained hardwood floors",
+   "tr": "Fresh hardwoods: your first housewarming gift should be felt pads.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-20jmhp",
+   "img": "img/usc-nyc/2026-12-27-nyc-cp-20jmhp-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-27-nyc-cp-20jmhp-1.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-20jmhp-2.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-20jmhp-3.jpg"
+   ],
+   "propertyType": "house",
+   "title": "4-bed house",
+   "area": "Jamaica Estates, Queens, NY",
+   "neighborhood": "Jamaica Estates",
+   "ask": 1299000,
+   "facts": [
+    "1,738 sq ft",
+    "4 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/181-32-Henley-Rd-Queens-NY-11432/20JMHP_pid/",
+   "src": "Compass",
+   "blurb": "newly renovated kitchen with breakfast nook",
+   "tr": "A breakfast nook means your coffee has its very own address.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-1zzdqw",
+   "img": "img/usc-nyc/2026-12-27-nyc-cp-1zzdqw-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-27-nyc-cp-1zzdqw-1.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-1zzdqw-2.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-1zzdqw-3.jpg"
+   ],
+   "propertyType": "multi-family",
+   "title": "5-bed two-family home",
+   "area": "Bushwick, Brooklyn, NY",
+   "neighborhood": "Bushwick",
+   "ask": 2099000,
+   "facts": [
+    "3,190 sq ft",
+    "5 bed",
+    "5 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/125-Schaefer-St-Brooklyn-NY-11207/1ZZDQW_pid/",
+   "src": "Compass",
+   "blurb": "five-burner gas range",
+   "tr": "A burner for every dish and still one left for the forgotten gravy.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-19drjr",
+   "img": "img/usc-nyc/2026-12-27-nyc-cp-19drjr-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-27-nyc-cp-19drjr-1.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-19drjr-2.jpg",
+    "img/usc-nyc/2026-12-27-nyc-cp-19drjr-3.jpg"
+   ],
+   "propertyType": "multi-family",
+   "title": "7-bed three-family home",
+   "area": "Bedford-Stuyvesant, Brooklyn, NY",
+   "neighborhood": "Bedford-Stuyvesant",
+   "ask": 2395000,
+   "facts": [
+    "3,775 sq ft",
+    "7 bed",
+    "7 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/495-Bainbridge-St-Brooklyn-NY-11233/19DRJR_pid/",
+   "src": "Compass",
+   "blurb": "three separate residences",
+   "tr": "Three households, three kitchens, and no need to negotiate fridge shelves.",
    "copyStyle": "bespoke-v1"
   }
  ]
