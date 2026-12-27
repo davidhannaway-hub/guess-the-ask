@@ -1,182 +1,183 @@
 {
   "country": "uk",
-  "date": "2026-12-26",
-  "day": 48,
+  "date": "2026-12-27",
+  "day": 49,
   "v": 3,
   "houses": [
     {
-      "id": "direct-a8316b7680a32223",
-      "img": "img/uk/2026-12-26-direct-a8316b7680a32223-gallery-1.jpg",
+      "id": "direct-87a87a7df19814bf",
+      "img": "img/uk/2026-12-27-direct-87a87a7df19814bf-gallery-1.jpg",
       "imgs": [
-        "img/uk/2026-12-26-direct-a8316b7680a32223-gallery-1.jpg",
-        "img/uk/2026-12-26-direct-a8316b7680a32223-gallery-2.jpg",
-        "img/uk/2026-12-26-direct-a8316b7680a32223-gallery-3.jpg"
+        "img/uk/2026-12-27-direct-87a87a7df19814bf-gallery-1.jpg",
+        "img/uk/2026-12-27-direct-87a87a7df19814bf-gallery-2.jpg",
+        "img/uk/2026-12-27-direct-87a87a7df19814bf-gallery-3.jpg"
+      ],
+      "title": "2 bed flat",
+      "area": "Acton, London",
+      "facts": [
+        "2 beds",
+        "Flat"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 450000,
+      "mat": "brickSand",
+      "door": "#1F2A2E",
+      "blurb": "excellent storage and workspace",
+      "tr": "The kitchen has enough workspace to make a proper dinner without chopping onions on top of the toaster.",
+      "src": "Foxtons",
+      "url": "https://www.foxtons.co.uk/properties-for-sale/W3/CHPK3709549",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-f00c2865a3cf8d00",
+      "img": "img/uk/2026-12-27-direct-f00c2865a3cf8d00-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-27-direct-f00c2865a3cf8d00-gallery-1.jpg",
+        "img/uk/2026-12-27-direct-f00c2865a3cf8d00-gallery-2.jpg",
+        "img/uk/2026-12-27-direct-f00c2865a3cf8d00-gallery-3.jpg"
+      ],
+      "title": "3 bed semi-detached house",
+      "area": "Creigiau, Cardiff, Wales",
+      "facts": [
+        "3 beds",
+        "Semi-detached house"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 299950,
+      "mat": "brickSand",
+      "door": "#1F2A2E",
+      "blurb": "separate freestanding island",
+      "tr": "A freestanding island: the family’s breakfast bar, schoolwork station and permanent collection of unopened post.",
+      "src": "MGY",
+      "url": "https://www.mgy.co.uk/properties/3-bedroom-house-on-llys-dewi-creigiau-cardiff-cf15-9jy-4e1284d3-f17a-459d-8da4-808163a879d1/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-8f5139df67202d91",
+      "title": "2 bed flat",
+      "area": "St Leonards, Exeter",
+      "facts": [
+        "2 beds",
+        "Ground floor",
+        "Private garden"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 225000,
+      "mat": "brickSand",
+      "door": "#1F2A2E",
+      "blurb": "rear courtyard garden",
+      "tr": "A courtyard garden for a barbecue without having to buy a lawnmower first.",
+      "src": "Winkworth Exeter",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/raleigh-road-exeter-devon-ex1/EXE260129",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/uk/2026-12-27-direct-8f5139df67202d91-gallery-1.jpg",
+        "img/uk/2026-12-27-direct-8f5139df67202d91-gallery-2.jpg",
+        "img/uk/2026-12-27-direct-8f5139df67202d91-gallery-3.jpg"
+      ],
+      "img": "img/uk/2026-12-27-direct-8f5139df67202d91-gallery-1.jpg"
+    },
+    {
+      "id": "direct-8d30dcec1d7b5a7d",
+      "img": "img/uk/2026-12-27-direct-8d30dcec1d7b5a7d-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-27-direct-8d30dcec1d7b5a7d-gallery-1.jpg",
+        "img/uk/2026-12-27-direct-8d30dcec1d7b5a7d-gallery-2.jpg",
+        "img/uk/2026-12-27-direct-8d30dcec1d7b5a7d-gallery-3.jpg"
+      ],
+      "title": "2 bed flat",
+      "area": "Chesser, Edinburgh, Scotland",
+      "facts": [
+        "2 beds",
+        "Flat"
+      ],
+      "ber": "",
+      "el": "",
+      "ask": 190000,
+      "mat": "brickSand",
+      "door": "#1F2A2E",
+      "blurb": "a sunny reception room with a fireplace",
+      "tr": "A fireplace and a sun-filled room: two ways to get warm without arguing over the thermostat.",
+      "src": "Ralph Sayer",
+      "url": "https://ralphsayer.com/property/14/3-hutchison-crossway-chesser-edinburgh-eh14-1rt-270492",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-43e141f38d3249c4",
+      "img": "img/uk/2026-12-27-direct-43e141f38d3249c4-gallery-1.jpg",
+      "imgs": [
+        "img/uk/2026-12-27-direct-43e141f38d3249c4-gallery-1.jpg",
+        "img/uk/2026-12-27-direct-43e141f38d3249c4-gallery-2.jpg",
+        "img/uk/2026-12-27-direct-43e141f38d3249c4-gallery-3.jpg"
       ],
       "title": "3 bed terraced house",
-      "area": "Grangetown, Cardiff, Wales",
+      "area": "Horfield, Bristol",
       "facts": [
         "3 beds",
         "Terraced house"
       ],
       "ber": "",
       "el": "",
-      "ask": 325000,
+      "ask": 425000,
       "mat": "brickSand",
       "door": "#1F2A2E",
-      "blurb": "separate dining room",
-      "tr": "A separate dining room: nobody has to see the leaning tower of washing-up while they eat.",
-      "src": "MGY",
-      "url": "https://www.mgy.co.uk/properties/3-bedroom-house-on-corporation-road-grangetown-cardiff-cf11-7ax-66112efd-98c0-43a5-8294-024cf78cc405/",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-4cbb172ef17ea618",
-      "img": "img/uk/2026-12-26-direct-4cbb172ef17ea618-gallery-1.jpg",
-      "imgs": [
-        "img/uk/2026-12-26-direct-4cbb172ef17ea618-gallery-1.jpg",
-        "img/uk/2026-12-26-direct-4cbb172ef17ea618-gallery-2.jpg",
-        "img/uk/2026-12-26-direct-4cbb172ef17ea618-gallery-3.jpg"
-      ],
-      "title": "4 bed end-terraced house",
-      "area": "Hounslow, London",
-      "facts": [
-        "4 beds",
-        "End-terraced house"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 650000,
-      "mat": "brickSand",
-      "door": "#1F2A2E",
-      "blurb": "Garden studio with en suite shower room",
-      "tr": "The garden studio has its own shower. That's one way to get the queue for the bathroom out of the house.",
-      "src": "Foxtons",
-      "url": "https://www.foxtons.co.uk/properties-for-sale/TW3/chpk2408811",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-8b3772d77e206f9a",
-      "img": "img/uk/2026-12-26-direct-8b3772d77e206f9a-gallery-1.jpg",
-      "imgs": [
-        "img/uk/2026-12-26-direct-8b3772d77e206f9a-gallery-1.jpg",
-        "img/uk/2026-12-26-direct-8b3772d77e206f9a-gallery-2.jpg",
-        "img/uk/2026-12-26-direct-8b3772d77e206f9a-gallery-3.jpg"
-      ],
-      "title": "3 bed semi-detached house",
-      "area": "Monks Park, Bristol",
-      "facts": [
-        "3 beds",
-        "Semi-detached house"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 399950,
-      "mat": "brickSand",
-      "door": "#1F2A2E",
-      "blurb": "White goods can be included free of charge",
-      "tr": "The white goods can stay. Your first spin cycle is one less thing to negotiate.",
+      "blurb": "bay-fronted living room",
+      "tr": "A bay-fronted living room gives you the perfect perch for checking whether the neighbours have put their bins out yet.",
       "src": "Ocean Estate Agents",
-      "url": "https://www.oceanhome.co.uk/properties/sales/1017983/",
+      "url": "https://www.oceanhome.co.uk/properties/sales/977687/",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "direct-1900ff37fee569f6",
-      "img": "img/uk/2026-12-26-direct-1900ff37fee569f6-gallery-1.jpg",
+      "id": "direct-fd9045a5e143e846",
+      "img": "img/uk/2026-12-27-direct-fd9045a5e143e846-gallery-1.jpg",
       "imgs": [
-        "img/uk/2026-12-26-direct-1900ff37fee569f6-gallery-1.jpg",
-        "img/uk/2026-12-26-direct-1900ff37fee569f6-gallery-2.jpg",
-        "img/uk/2026-12-26-direct-1900ff37fee569f6-gallery-3.jpg"
-      ],
-      "title": "2 bed maisonette",
-      "area": "Merchant City, Glasgow, Scotland",
-      "facts": [
-        "2 beds",
-        "Maisonette"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 230000,
-      "mat": "brickSand",
-      "door": "#1F2A2E",
-      "blurb": "former Glasgow Sheriff Court Building",
-      "tr": "It used to be a courthouse. If your guests object to the décor, you can finally say “overruled” with a straight face.",
-      "src": "Batchelor’s Estate Agents",
-      "url": "https://batchelorsestates.co.uk/property/ingram-street-merchant-city-glasgow-rs0441/",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-c9a5a418d3e916df",
-      "img": "img/uk/2026-12-26-direct-c9a5a418d3e916df-gallery-1.jpg",
-      "imgs": [
-        "img/uk/2026-12-26-direct-c9a5a418d3e916df-gallery-1.jpg",
-        "img/uk/2026-12-26-direct-c9a5a418d3e916df-gallery-2.jpg",
-        "img/uk/2026-12-26-direct-c9a5a418d3e916df-gallery-3.jpg"
-      ],
-      "title": "3 bed detached house",
-      "area": "Nether Poppleton, York",
-      "facts": [
-        "3 beds",
-        "Detached house"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 550000,
-      "mat": "brickSand",
-      "door": "#1F2A2E",
-      "blurb": "gardens to all four sides",
-      "tr": "Garden on all four sides. The lawnmower has done more laps of this house than you ever will.",
-      "src": "Ashtons",
-      "url": "https://www.ashtonsnet.com/property-details/34701771/york/york/millfield-lane-2",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-a1a64a614e488aea",
-      "img": "img/uk/2026-12-26-direct-a1a64a614e488aea-gallery-1.jpg",
-      "imgs": [
-        "img/uk/2026-12-26-direct-a1a64a614e488aea-gallery-1.jpg",
-        "img/uk/2026-12-26-direct-a1a64a614e488aea-gallery-2.jpg",
-        "img/uk/2026-12-26-direct-a1a64a614e488aea-gallery-3.jpg"
+        "img/uk/2026-12-27-direct-fd9045a5e143e846-gallery-1.jpg",
+        "img/uk/2026-12-27-direct-fd9045a5e143e846-gallery-2.jpg",
+        "img/uk/2026-12-27-direct-fd9045a5e143e846-gallery-3.jpg"
       ],
       "title": "1 bed flat",
-      "area": "Little Venice, London",
+      "area": "Blackheath, London",
       "facts": [
         "1 beds",
         "Flat"
       ],
       "ber": "",
       "el": "",
-      "ask": 650000,
+      "ask": 325000,
       "mat": "brickSand",
       "door": "#1F2A2E",
-      "blurb": "lobby area for WFH",
-      "tr": "There’s room to work in the lobby. Your commute is now a lift ride, and the office dress code stops at your slippers.",
-      "src": "Foxtons",
-      "url": "https://www.foxtons.co.uk/properties-for-sale/W2/chpk5074178",
+      "blurb": "its own private entrance",
+      "tr": "Your own front door, so no awkward lift conversation about the weather.",
+      "src": "Winkworth Blackheath",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/ryculff-square-blackheath-london-se3/BLA140563",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "direct-f5e002c4ecb1c367",
-      "img": "img/uk/2026-12-26-direct-f5e002c4ecb1c367-gallery-1.jpg",
+      "id": "direct-e86043205981f637",
+      "img": "img/uk/2026-12-27-direct-e86043205981f637-gallery-1.jpg",
       "imgs": [
-        "img/uk/2026-12-26-direct-f5e002c4ecb1c367-gallery-1.jpg",
-        "img/uk/2026-12-26-direct-f5e002c4ecb1c367-gallery-2.jpg",
-        "img/uk/2026-12-26-direct-f5e002c4ecb1c367-gallery-3.jpg"
+        "img/uk/2026-12-27-direct-e86043205981f637-gallery-1.jpg",
+        "img/uk/2026-12-27-direct-e86043205981f637-gallery-2.jpg",
+        "img/uk/2026-12-27-direct-e86043205981f637-gallery-3.jpg"
       ],
-      "title": "3 bed semi-detached house",
-      "area": "Horfield, Bristol",
+      "title": "2 bed detached coach house",
+      "area": "Grantham, Lincolnshire",
       "facts": [
-        "3 beds",
-        "Semi-detached house"
+        "2 beds",
+        "Detached coach house"
       ],
       "ber": "",
       "el": "",
-      "ask": 425000,
+      "ask": 175000,
       "mat": "brickSand",
       "door": "#1F2A2E",
-      "blurb": "Extended kitchen/diner",
-      "tr": "The kitchen has been extended, which should buy you at least six more months before everyone crowds round the fridge.",
-      "src": "Ocean Estate Agents",
-      "url": "https://www.oceanhome.co.uk/properties/sales/823036/",
+      "blurb": "single garage and a large private garden",
+      "tr": "A garage and a proper garden: somewhere to store all the gardening kit you were definitely going to use.",
+      "src": "Winkworth Sleaford",
+      "url": "https://www.winkworth.co.uk/properties/for-sale/neals-crescent-grantham-lincolnshire-ng31/SLE250640",
       "copyStyle": "bespoke-v1"
     }
   ]

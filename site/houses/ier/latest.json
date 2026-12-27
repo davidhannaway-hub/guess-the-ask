@@ -1,190 +1,190 @@
 {
   "country": "ier",
-  "date": "2026-12-26",
-  "day": 42,
+  "date": "2026-12-27",
+  "day": 43,
   "v": 3,
   "houses": [
     {
-      "id": "direct-1e2e1cf141d3aea7",
-      "title": "3-bed house",
-      "area": "Williamstown Road, Waterford",
-      "facts": [
-        "3 beds",
-        "3 baths",
-        "Utility room"
-      ],
-      "ber": "",
-      "el": "BER",
-      "ask": 2300,
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "blurb": "utility room, storage room",
-      "tr": "A utility room and a separate storage room: the good sitting room need never meet the vacuum.",
-      "src": "Brophy Cusack",
-      "url": "https://brophycusack.ie/property/71-cul-dara-williamstown-road-waterford/",
-      "copyStyle": "bespoke-v1",
-      "imgs": [
-        "img/ier/2026-12-26-direct-1e2e1cf141d3aea7-gallery-1.jpg",
-        "img/ier/2026-12-26-direct-1e2e1cf141d3aea7-gallery-2.jpg",
-        "img/ier/2026-12-26-direct-1e2e1cf141d3aea7-gallery-3.jpg"
-      ],
-      "img": "img/ier/2026-12-26-direct-1e2e1cf141d3aea7-gallery-1.jpg"
-    },
-    {
-      "id": "direct-7873139d1eaf30d6",
-      "img": "img/ier/2026-12-26-direct-7873139d1eaf30d6-gallery-1.jpg",
-      "imgs": [
-        "img/ier/2026-12-26-direct-7873139d1eaf30d6-gallery-1.jpg",
-        "img/ier/2026-12-26-direct-7873139d1eaf30d6-gallery-2.jpg",
-        "img/ier/2026-12-26-direct-7873139d1eaf30d6-gallery-3.jpg"
-      ],
-      "title": "2-bed apartment",
-      "area": "Milltown, Dublin 6",
+      "id": "direct-87080bda4674388d",
+      "title": "2-bed detached cottage",
+      "area": "Navan, Co. Meath",
       "facts": [
         "2 beds",
-        "2 baths",
-        "Dual-aspect balconies"
+        "1 bath",
+        "Private rear garden"
       ],
-      "ber": "",
+      "ber": "C1",
       "el": "BER",
-      "ask": 2750,
+      "ask": 2200,
       "mat": "sidingWhite",
       "door": "#354951",
-      "blurb": "dual-aspect balconies",
-      "tr": "Two sides to choose from. Whichever way the wind blows, the tea doesn’t have to come back inside.",
-      "src": "Howley Souhan",
-      "url": "https://howleysouhan.ie/property/the-elms-grove-house-apartments-milltown-dublin-6/",
-      "copyStyle": "bespoke-v1"
+      "blurb": "private rear garden",
+      "tr": "A little patch of privacy for the cups of tea you refuse to make indoors.",
+      "src": "Gordon Hughes Estate Agents",
+      "url": "https://ghproperty.com/property/sandymount-abbey-road-navan-co-meath-c15-v6x5/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ier/2026-12-27-direct-87080bda4674388d-gallery-1.jpg",
+        "img/ier/2026-12-27-direct-87080bda4674388d-gallery-2.jpg",
+        "img/ier/2026-12-27-direct-87080bda4674388d-gallery-3.jpg"
+      ],
+      "img": "img/ier/2026-12-27-direct-87080bda4674388d-gallery-1.jpg"
     },
     {
-      "id": "direct-39fb5458b4e4d0ed",
+      "id": "direct-05fc4a2df2547937",
+      "title": "2-bed home",
+      "area": "Carrick-on-Shannon, Co. Leitrim",
+      "facts": [
+        "2 beds",
+        "Utility room",
+        "Walk to town amenities"
+      ],
+      "ber": "B",
+      "el": "BER",
+      "ask": 1500,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "the town’s tennis and rowing clubs",
+      "tr": "You can take up two new hobbies. Or just walk past both on the way to dinner.",
+      "src": "Gordon Hughes Estate Agents",
+      "url": "https://ghproperty.com/property/14-quay-rd-marketyard-carrick-on-shannon-co-leitrim-n41-fh72/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ier/2026-12-27-direct-05fc4a2df2547937-gallery-1.jpg",
+        "img/ier/2026-12-27-direct-05fc4a2df2547937-gallery-2.jpg",
+        "img/ier/2026-12-27-direct-05fc4a2df2547937-gallery-3.jpg"
+      ],
+      "img": "img/ier/2026-12-27-direct-05fc4a2df2547937-gallery-1.jpg"
+    },
+    {
+      "id": "direct-7312a00c9d8c147a",
+      "title": "2-bed country cottage",
+      "area": "Ballinamore, Co. Leitrim",
+      "facts": [
+        "2 beds",
+        "Unfurnished",
+        "1.5 km from town"
+      ],
+      "ber": "F",
+      "el": "BER",
+      "ask": 960,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "This property is unfurnished",
+      "tr": "Bring your sofa. The cottage has already taken care of the walls.",
+      "src": "Gordon Hughes Estate Agents",
+      "url": "https://ghproperty.com/property/whites-house-dromore-ballinamore-co-leitrim-n41-c3v8/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ier/2026-12-27-direct-7312a00c9d8c147a-gallery-1.jpg",
+        "img/ier/2026-12-27-direct-7312a00c9d8c147a-gallery-2.jpg",
+        "img/ier/2026-12-27-direct-7312a00c9d8c147a-gallery-3.jpg"
+      ],
+      "img": "img/ier/2026-12-27-direct-7312a00c9d8c147a-gallery-1.jpg"
+    },
+    {
+      "id": "direct-006b97ecaeb4b5d7",
       "title": "1-bed apartment",
-      "area": "Hanover Quay, Dublin 2",
+      "area": "Terenure, Dublin 6",
       "facts": [
         "1 bed",
         "1 bath",
-        "Private balcony"
+        "Private courtyard"
       ],
       "ber": "",
       "el": "BER",
-      "ask": 2750,
+      "ask": 1930,
       "mat": "sidingWhite",
       "door": "#354951",
-      "blurb": "generous private balcony",
-      "tr": "A balcony generous enough for a table, chairs and a completely unjustified opinion on the weather.",
+      "blurb": "its own private courtyard",
+      "tr": "A courtyard of your very own. No fighting a neighbour for the bit of sun.",
       "src": "Howley Souhan",
-      "url": "https://howleysouhan.ie/property/block-l-riverside-hanover-quay-dublin-2/",
+      "url": "https://howleysouhan.ie/property/saint-endas-road-terenure-terenure-dublin-6/",
       "copyStyle": "bespoke-v1",
       "imgs": [
-        "img/ier/2026-12-26-direct-39fb5458b4e4d0ed-gallery-1.jpg",
-        "img/ier/2026-12-26-direct-39fb5458b4e4d0ed-gallery-2.jpg",
-        "img/ier/2026-12-26-direct-39fb5458b4e4d0ed-gallery-3.jpg"
+        "img/ier/2026-12-27-direct-006b97ecaeb4b5d7-gallery-1.jpg",
+        "img/ier/2026-12-27-direct-006b97ecaeb4b5d7-gallery-2.jpg",
+        "img/ier/2026-12-27-direct-006b97ecaeb4b5d7-gallery-3.jpg"
       ],
-      "img": "img/ier/2026-12-26-direct-39fb5458b4e4d0ed-gallery-1.jpg"
+      "img": "img/ier/2026-12-27-direct-006b97ecaeb4b5d7-gallery-1.jpg"
     },
     {
-      "id": "direct-79539f545e5c7ecf",
-      "img": "img/ier/2026-12-26-direct-79539f545e5c7ecf-gallery-1.jpg",
-      "imgs": [
-        "img/ier/2026-12-26-direct-79539f545e5c7ecf-gallery-1.jpg",
-        "img/ier/2026-12-26-direct-79539f545e5c7ecf-gallery-2.jpg",
-        "img/ier/2026-12-26-direct-79539f545e5c7ecf-gallery-3.jpg"
-      ],
-      "title": "2-bed first-floor apartment",
-      "area": "Naas, Co. Kildare",
-      "facts": [
-        "2 beds",
-        "2 baths",
-        "Short-term lease: 2–6 months"
-      ],
-      "ber": "",
-      "el": "BER",
-      "ask": 2000,
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "blurb": "‘Jack and Jill’ bathroom",
-      "tr": "A bathroom with two doors. Whoever gets there first has twice as many locks to remember.",
-      "src": "Howley Souhan",
-      "url": "https://howleysouhan.ie/property/waters-edge-oldtown-demesne-naas-co-kildare/",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-2ac34124330aa8b9",
-      "title": "2-bed home",
-      "area": "Ferrybank, Co. Kilkenny",
-      "facts": [
-        "2 beds",
-        "1 bath",
-        "Gated parking"
-      ],
-      "ber": "",
-      "el": "BER",
-      "ask": 1800,
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "blurb": "access conveniently operated via smartphone",
-      "tr": "The gate opens from your phone. The only thing you have to remember is to charge it.",
-      "src": "Brophy Cusack",
-      "url": "https://brophycusack.ie/property/rockshire-mews-ferrybank-co-kilkenny/",
-      "copyStyle": "bespoke-v1",
-      "imgs": [
-        "img/ier/2026-12-26-direct-2ac34124330aa8b9-gallery-1.jpg",
-        "img/ier/2026-12-26-direct-2ac34124330aa8b9-gallery-2.jpg",
-        "img/ier/2026-12-26-direct-2ac34124330aa8b9-gallery-3.jpg"
-      ],
-      "img": "img/ier/2026-12-26-direct-2ac34124330aa8b9-gallery-1.jpg"
-    },
-    {
-      "id": "direct-aff82069fd16092c",
-      "img": "img/ier/2026-12-26-direct-aff82069fd16092c-gallery-1.jpg",
-      "imgs": [
-        "img/ier/2026-12-26-direct-aff82069fd16092c-gallery-1.jpg",
-        "img/ier/2026-12-26-direct-aff82069fd16092c-gallery-2.jpg",
-        "img/ier/2026-12-26-direct-aff82069fd16092c-gallery-3.jpg"
-      ],
-      "title": "1-bed apartment",
+      "id": "direct-4608265daff0ea6c",
+      "title": "2-bed ground-floor apartment",
       "area": "Rathgar, Dublin 6",
       "facts": [
-        "1 bed",
-        "1 bath",
-        "Small development"
+        "2 beds",
+        "2 baths",
+        "Refurbished kitchen"
       ],
       "ber": "",
       "el": "BER",
-      "ask": 2000,
+      "ask": 2600,
       "mat": "sidingWhite",
       "door": "#354951",
-      "blurb": "Located in a small development of apartments just off Rathgar Road",
-      "tr": "A small block just off the main road. Less traffic, and a fighting chance of recognising who’s at the door.",
+      "blurb": "sliding patio doors leading to a private patio",
+      "tr": "The sitting room now comes with an outdoor extension you can open with one hand.",
       "src": "Howley Souhan",
-      "url": "https://howleysouhan.ie/property/madison-house-rathgar-dublin-6/",
-      "copyStyle": "bespoke-v1"
+      "url": "https://howleysouhan.ie/property/sherborne-rathgar-dublin-6/",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ier/2026-12-27-direct-4608265daff0ea6c-gallery-1.jpg",
+        "img/ier/2026-12-27-direct-4608265daff0ea6c-gallery-2.jpg",
+        "img/ier/2026-12-27-direct-4608265daff0ea6c-gallery-3.jpg"
+      ],
+      "img": "img/ier/2026-12-27-direct-4608265daff0ea6c-gallery-1.jpg"
     },
     {
-      "id": "direct-8fe7e0cf7ed53d29",
-      "title": "2-bed ground-floor apartment",
-      "area": "Swords, Co. Dublin",
+      "id": "direct-bccc8c3a4b79a02f",
+      "title": "2-bed penthouse",
+      "area": "Rathgar, Dublin 6",
       "facts": [
         "2 beds",
         "2 baths",
-        "Kitchen island"
+        "Concierge and resident cinema"
       ],
       "ber": "",
       "el": "BER",
-      "ask": 2400,
+      "ask": 3500,
       "mat": "sidingWhite",
       "door": "#354951",
-      "blurb": "feature island",
-      "tr": "The island is a handy spot for breakfast, homework and a week’s worth of unopened post.",
+      "blurb": "his-and-hers washbasins",
+      "tr": "Finally, separate sinks. The bathroom has negotiated a peace treaty.",
       "src": "Howley Souhan",
-      "url": "https://howleysouhan.ie/property/holywell-manor-swords-swords-co-dublin/",
+      "url": "https://howleysouhan.ie/property/orwell-gate-marianella-rathgar-dublin-6/",
       "copyStyle": "bespoke-v1",
       "imgs": [
-        "img/ier/2026-12-26-direct-8fe7e0cf7ed53d29-gallery-1.jpg",
-        "img/ier/2026-12-26-direct-8fe7e0cf7ed53d29-gallery-2.jpg",
-        "img/ier/2026-12-26-direct-8fe7e0cf7ed53d29-gallery-3.jpg"
+        "img/ier/2026-12-27-direct-bccc8c3a4b79a02f-gallery-1.jpg",
+        "img/ier/2026-12-27-direct-bccc8c3a4b79a02f-gallery-2.jpg",
+        "img/ier/2026-12-27-direct-bccc8c3a4b79a02f-gallery-3.jpg"
       ],
-      "img": "img/ier/2026-12-26-direct-8fe7e0cf7ed53d29-gallery-1.jpg"
+      "img": "img/ier/2026-12-27-direct-bccc8c3a4b79a02f-gallery-1.jpg"
+    },
+    {
+      "id": "direct-07837b2bd15a0bbd",
+      "title": "4-bed semi-detached house",
+      "area": "Leopardstown, Dublin 18",
+      "facts": [
+        "4 beds",
+        "4 baths",
+        "183 m²"
+      ],
+      "ber": "A2",
+      "el": "BER",
+      "ask": 4500,
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "blurb": "a spacious living room to the front of the house and a full width open plan kitchen/diner",
+      "tr": "The front room is for guests. The full-width kitchen-diner is where everyone ends up anyway.",
+      "src": "Mark Kelly & Associates",
+      "url": "https://www.mkproperty.ie/property/16-clay-farm-park-leopardstown-dublin-18-d18-w68a",
+      "copyStyle": "bespoke-v1",
+      "imgs": [
+        "img/ier/2026-12-27-direct-07837b2bd15a0bbd-gallery-1.jpg",
+        "img/ier/2026-12-27-direct-07837b2bd15a0bbd-gallery-2.jpg",
+        "img/ier/2026-12-27-direct-07837b2bd15a0bbd-gallery-3.jpg"
+      ],
+      "img": "img/ier/2026-12-27-direct-07837b2bd15a0bbd-gallery-1.jpg"
     }
   ]
 }
