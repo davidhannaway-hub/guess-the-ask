@@ -762,7 +762,7 @@ const pick=a=>a[Math.floor(Math.random()*a.length)];
 const usedGuessLines=new Set();
 function pickGuessLine(lines){const available=lines.filter(x=>!usedGuessLines.has(x));const chosen=pick(available.length?available:lines);usedGuessLines.add(chosen);return chosen;}
 
-let deck=[],round=0,results=[],val=400000,timer=null,tLeft=TIME,phase='start',startWall=null,soundOn=true;
+let deck=[],round=0,results=[],val=400000,timer=null,tLeft=TIME,phase='start',startWall=null,soundOn=true,dailyReady=false;
 
 /* ---------- sound ---------- */
 let ac=null;
@@ -955,7 +955,7 @@ let lockedSet=false;
 function lockedCard(){$('hcard').hidden=false;$('hq').textContent='What are they asking?';$('hsub').textContent='Boston \u00b7 tap to play';
  if(lockedSet)return;lockedSet=true;const im=$('himg'),k='usc-boston',B=gtaRaw(k),d=gtaDate('us'),get=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
  im.src='/ed/boston.jpg';im.alt='A house for sale in Boston';
- get(B+'houses/'+k+'/'+d+'.json').then(x=>x&&x.houses?x:get(B+'houses/'+k+'/latest.json?d='+d)).then(x=>{const h=x&&x.houses&&x.houses[0];if(!h||!h.img)return;
+ get(B+'houses/'+k+'/'+d+'.json').then(x=>dailyMatch(x,d)?x:get(B+'houses/'+k+'/latest.json?d='+d)).then(x=>{const h=dailyMatch(x,d)&&x.houses[0];if(!h||!h.img){$('hsub').textContent='Pick a city below';document.querySelectorAll('#plaque .gno').forEach(e=>e.textContent='USA');return}
   im.onerror=()=>{im.onerror=null;im.src='/ed/boston.jpg'};im.src=/^(https?:|data:)/.test(h.img)?h.img:B+h.img;im.alt=h.title+' in '+h.area;$('hsub').textContent=h.area.split(' - ')[0].replace(/, Boston.*$/,'')+', Boston \u00b7 tap to play';
   if(x.day)document.querySelectorAll('#plaque .gno').forEach(e=>e.textContent='No. '+x.day)})}
 /* Ask Index sticker, top-left: on the country picker and on Irish games */
@@ -978,7 +978,7 @@ function daySave(done){try{localStorage.setItem(DAYKEY,JSON.stringify({g:results
 function dayLoad(){try{return JSON.parse(localStorage.getItem(DAYKEY)||'null')}catch(e){return null}}
 function rebuild(g,i){const h=deck[i],err=(g-h.ask)/h.ask;if(!g)return{h,g:0,err,tier:TIERS[TIERS.length-1],pts:0};const re=Math.max(g,h.ask)/Math.min(g,h.ask)-1;return{h,g,err,tier:(TIERS.find(t=>re<=t.max)||TIERS[TIERS.length-1]),pts:re<=.02?100:Math.max(0,Math.round(100-220*re))}}
 $('knock').addEventListener('click',()=>{
- if(window.GTA_NOCITY)return;
+ if(window.GTA_NOCITY||!dailyReady)return;
  if(window.GTA_DONE){if(phase!=='start')return;phase='end';$('start').hidden=true;try{ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height)}catch(e){}showEnd();return}   // played today: the button opens your results, never a replay
  if(phase!=='start')return;audio();phase='moving';track('game_started',{country:DK()});
  document.documentElement.classList.add('playing');
@@ -1469,9 +1469,20 @@ function applyCountryCopy(){
  else if(country==='uk'){BANDS[0].name='Estate agent'}
 }
 
+// A stale deck is never today's game, including data served from a cached latest.json.
+function dailyMatch(d,day){return !!(d&&d.date===day&&Array.isArray(d.houses)&&d.houses.length>=ROUNDS)}
 function start(data){
- if(data&&Array.isArray(data.houses)&&data.houses.length>=ROUNDS){HOUSES.splice(0,HOUSES.length,...data.houses);GAMENO=data.day||1}
- else{$('lede').textContent=RENT?"Today's rentals are on their way. Try again in a minute.":"Today's houses are on their way. Try again in a minute.";$('knock').hidden=true;$('knocklbl').hidden=true;app.classList.add('ready');return}
+ if(!dailyMatch(data,TODAY_)){
+  dailyReady=false;
+  if(window.GTA_NOCITY){lockedCard();app.classList.add('ready');return}
+  window.GTA_DAILY_UNAVAILABLE=true;
+  $('lede').textContent=RENT?"Today's rentals aren't ready yet. Try another edition or check back later.":"Today's houses aren't ready yet. Try another edition or check back later.";
+  $('knock').disabled=true;$('knock').hidden=true;$('knocklbl').hidden=true;$('hcard').hidden=true;
+  document.querySelectorAll('#plaque .gno').forEach(e=>e.textContent='Not ready');
+  $('today').textContent=new Date(TODAY_+'T12:00:00Z').toLocaleDateString('en-IE',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
+  app.classList.add('ready');return
+ }
+ HOUSES.splice(0,HOUSES.length,...data.houses);GAMENO=data.day||1;dailyReady=true;
  window.GAMENO_=GAMENO;document.querySelectorAll('.gno').forEach(e=>e.textContent='No. '+(window.GTA_NOCITY?1:GAMENO));
  applyCountryCopy();
  $('today').textContent=new Date(gtaDate(ctry())+'T12:00:00Z').toLocaleDateString('en-IE',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
@@ -1490,7 +1501,21 @@ const getJSON=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch((
 const TODAY_=gtaDate(ctry());
 /* today's dated file first (made the day before, so it's ready at midnight), then latest.json */
 const DKEY=DK(),GHK=gtaRaw(DKEY);
-getJSON(GHK+'houses/'+DKEY+'/'+TODAY_+'.json').then(d=>d&&d.date===TODAY_&&d.houses?d:getJSON(GHK+'houses/'+DKEY+'/latest.json?d='+TODAY_)).then(d=>d&&d.houses?(d.houses.forEach(h=>{const fx=u=>u&&!/^(https?:|data:)/.test(u)?GHK+u:u;h.img=fx(h.img);if(h.imgs)h.imgs=[].concat(h.imgs).map(fx);if(h.img&&h.img.length<3&&h.imgs&&h.imgs[0])h.img=h.imgs[0]}),d):getJSON('houses/'+DKEY+'/latest.json')).then(start);
+async function loadDaily(){
+ const path='houses/'+DKEY+'/',candidates=[
+  [GHK+path+TODAY_+'.json',GHK],
+  [GHK+path+'latest.json?d='+TODAY_,GHK],
+  [path+'latest.json','']
+ ];
+ for(const [url,base] of candidates){
+  const d=await getJSON(url);
+  if(!dailyMatch(d,TODAY_))continue;
+  if(base)d.houses.forEach(h=>{const fx=u=>u&&!/^(https?:|data:)/.test(u)?base+u:u;h.img=fx(h.img);if(h.imgs)h.imgs=[].concat(h.imgs).map(fx);if(h.img&&h.img.length<3&&h.imgs&&h.imgs[0])h.img=h.imgs[0]});
+  return d
+ }
+ return null
+}
+loadDaily().then(start);
 })();
 </script>
 <script>
@@ -1562,9 +1587,9 @@ getJSON(GHK+'houses/'+DKEY+'/'+TODAY_+'.json').then(d=>d&&d.date===TODAY_&&d.hou
   if(c==='us'){MD.querySelector('.face.b').innerHTML='For<br>Rent<small>Coming soon</small>'}else MD.querySelector('.face.b').innerHTML='To<br>Let<small>Coming soon</small>';
   MD.addEventListener('click',()=>{soon=!soon;MD.classList.toggle('flip',soon);try{navigator.vibrate&&navigator.vibrate(15)}catch(e){}
    MD.querySelector('.mhint').textContent=soon?'Switch to buy':'Switch to rent';
-   $('app').classList.toggle('soon',soon);$('knock').disabled=soon||!!window.GTA_NOCITY;
+   $('app').classList.toggle('soon',soon);$('knock').disabled=soon||!!window.GTA_NOCITY||!!window.GTA_DAILY_UNAVAILABLE;
    kl.textContent=soon?'\u{1F512} Coming soon':kl0;
-   $('lede').textContent=soon?(`${GTA[c].n==='USA'?'US':GTA[c].n} rentals are coming soon. Flip the sign back for today's houses.`):lede0;
+   $('lede').textContent=soon?(`${GTA[c].n==='USA'?'US':GTA[c].n} rentals are coming soon. Flip the sign back for today's houses.`):window.GTA_DAILY_UNAVAILABLE?"Today's houses aren't ready yet. Try another edition or check back later.":lede0;
    if(soon)try{posthog.capture('rent_soon_tapped',{country:c})}catch(e){}});
   try{if(sessionStorage.getItem('gta-soon')){sessionStorage.removeItem('gta-soon');MD.click()}}catch(e){}
  }
