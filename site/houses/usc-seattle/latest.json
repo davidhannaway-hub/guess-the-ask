@@ -1,204 +1,204 @@
 {
-  "country": "usc-seattle",
-  "date": "2026-12-26",
-  "day": 41,
-  "v": 3,
-  "houses": [
-    {
-      "id": "sea-cp-1srg3f",
-      "img": "img/usc-seattle/2026-12-26-sea-cp-1srg3f-1.jpg",
-      "imgs": [
-        "img/usc-seattle/2026-12-26-sea-cp-1srg3f-1.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1srg3f-2.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1srg3f-3.jpg"
-      ],
-      "propertyType": "condo",
-      "title": "2-bed condo",
-      "area": "Pike-Market, Seattle, WA",
-      "neighborhood": "Pike-Market",
-      "ask": 419000,
-      "facts": [
-        "2 beds",
-        "1 baths",
-        "1,083 sq ft"
-      ],
-      "ber": "",
-      "el": "",
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "url": "https://www.compass.com/homedetails/121-Stewart-St-Unit-505-Seattle-WA-98101/1SRG3F_pid/",
-      "src": "Compass",
-      "blurb": "integrated Bosch appliances, rich walnut cabinetry, and quartz countertops",
-      "tr": "This kitchen has the appliance lineup of a cooking show; the takeout boxes will look very out of place.",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "sea-cp-1ru6r6",
-      "img": "img/usc-seattle/2026-12-26-sea-cp-1ru6r6-1.jpg",
-      "imgs": [
-        "img/usc-seattle/2026-12-26-sea-cp-1ru6r6-1.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1ru6r6-2.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1ru6r6-3.jpg"
-      ],
-      "propertyType": "townhouse",
-      "title": "2-bed townhouse",
-      "area": "Cherry Hill, Seattle, WA",
-      "neighborhood": "Cherry Hill",
-      "ask": 890000,
-      "facts": [
-        "2 beds",
-        "2 baths",
-        "1,248 sq ft"
-      ],
-      "ber": "",
-      "el": "",
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "url": "https://www.compass.com/homedetails/1414-E-Cherry-St-Unit-F-Seattle-WA-98122/1RU6R6_pid/",
-      "src": "Compass",
-      "blurb": "a sun-filled private rooftop deck",
-      "tr": "The rooftop is an invitation to grow herbs that have a better view than most people.",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "sea-cp-1scgkw",
-      "img": "img/usc-seattle/2026-12-26-sea-cp-1scgkw-1.jpg",
-      "imgs": [
-        "img/usc-seattle/2026-12-26-sea-cp-1scgkw-1.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1scgkw-2.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1scgkw-3.jpg"
-      ],
-      "propertyType": "house",
-      "title": "4-bed house",
-      "area": "West Queen Anne, Seattle, WA",
-      "neighborhood": "West Queen Anne",
-      "ask": 1490000,
-      "facts": [
-        "4 beds",
-        "4 baths",
-        "2,980 sq ft"
-      ],
-      "ber": "",
-      "el": "",
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "url": "https://www.compass.com/homedetails/1307-W-Boston-St-Seattle-WA-98119/1SCGKW_pid/",
-      "src": "Compass",
-      "blurb": "all bedrooms on the same level",
-      "tr": "Nobody gets sent to a different floor just because somebody snores.",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "sea-cp-1swxve",
-      "img": "img/usc-seattle/2026-12-26-sea-cp-1swxve-1.jpg",
-      "imgs": [
-        "img/usc-seattle/2026-12-26-sea-cp-1swxve-1.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1swxve-2.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1swxve-3.jpg"
-      ],
-      "propertyType": "condo",
-      "title": "2-bed condo",
-      "area": "Madrona Valley, Seattle, WA",
-      "neighborhood": "Madrona Valley",
-      "ask": 815000,
-      "facts": [
-        "2 beds",
-        "2 baths",
-        "1,128 sq ft"
-      ],
-      "ber": "",
-      "el": "",
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "url": "https://www.compass.com/homedetails/1705-Martin-Luther-King-Jr-Way-Seattle-WA-98122/1SWXVE_pid/",
-      "src": "Compass",
-      "blurb": "vaulted ceilings, skylights & big windows",
-      "tr": "The ceiling is so high that the sunlight gets its own entrance.",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "sea-cp-1s5fet",
-      "img": "img/usc-seattle/2026-12-26-sea-cp-1s5fet-1.jpg",
-      "imgs": [
-        "img/usc-seattle/2026-12-26-sea-cp-1s5fet-1.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1s5fet-2.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1s5fet-3.jpg"
-      ],
-      "propertyType": "house",
-      "title": "4-bed house",
-      "area": "Crown Hill, Seattle, WA",
-      "neighborhood": "Crown Hill",
-      "ask": 1349999,
-      "facts": [
-        "4 beds",
-        "4 baths",
-        "2,452 sq ft"
-      ],
-      "ber": "",
-      "el": "",
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "url": "https://www.compass.com/homedetails/8821-Dibble-Ave-NW-Seattle-WA-98117/1S5FET_pid/",
-      "src": "Compass",
-      "blurb": "an oversized island designed for gathering",
-      "tr": "One giant island, designed for the guests who insist on standing in the kitchen.",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "sea-cp-2lneie",
-      "img": "img/usc-seattle/2026-12-26-sea-cp-2lneie-1.jpg",
-      "imgs": [
-        "img/usc-seattle/2026-12-26-sea-cp-2lneie-1.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-2lneie-2.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-2lneie-3.jpg"
-      ],
-      "propertyType": "townhouse",
-      "title": "3-bed townhouse",
-      "area": "Genesee, Seattle, WA",
-      "neighborhood": "Genesee",
-      "ask": 879000,
-      "facts": [
-        "3 beds",
-        "3 baths",
-        "1,536 sq ft"
-      ],
-      "ber": "",
-      "el": "",
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "url": "https://www.compass.com/homedetails/3819-36th-Ave-SW-Unit-A-Seattle-WA-98126/2LNEIE_pid/",
-      "src": "Compass",
-      "blurb": "real wide-plank white oak hardwood floors",
-      "tr": "The floors are real oak, so now the dog is going to need a nail-care routine.",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "sea-cp-1ryonu",
-      "img": "img/usc-seattle/2026-12-26-sea-cp-1ryonu-1.jpg",
-      "imgs": [
-        "img/usc-seattle/2026-12-26-sea-cp-1ryonu-1.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1ryonu-2.jpg",
-        "img/usc-seattle/2026-12-26-sea-cp-1ryonu-3.jpg"
-      ],
-      "propertyType": "condo",
-      "title": "2-bed condo",
-      "area": "Belltown, Seattle, WA",
-      "neighborhood": "Belltown",
-      "ask": 1325000,
-      "facts": [
-        "2 beds",
-        "2 baths",
-        "1,806 sq ft"
-      ],
-      "ber": "",
-      "el": "",
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "url": "https://www.compass.com/homedetails/2929-1st-Ave-Unit-1200-Seattle-WA-98121/1RYONU_pid/",
-      "src": "Compass",
-      "blurb": "Two secure parking spaces, dedicated storage, pet-friendly living",
-      "tr": "Two parking spaces, a storage unit, and permission for the dog to come too. Finally, all the stuff fits.",
-      "copyStyle": "bespoke-v1"
-    }
-  ]
+ "country": "usc-seattle",
+ "date": "2026-12-28",
+ "day": 43,
+ "v": 3,
+ "houses": [
+  {
+   "id": "sea-cp-1rhhg7",
+   "img": "img/usc-seattle/2026-12-28-sea-cp-1rhhg7-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-28-sea-cp-1rhhg7-1.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1rhhg7-2.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1rhhg7-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed condo",
+   "area": "Adams, Seattle, WA",
+   "neighborhood": "Adams",
+   "ask": 490000,
+   "facts": [
+    "886 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/1756-NW-57th-St-Unit-1-Seattle-WA-98107/1RHHG7_pid/",
+   "src": "Compass",
+   "blurb": "radiant floor heating for extra comfort on chilly mornings",
+   "tr": "The bathroom floor is doing its best to talk you out of slippers.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sea-cp-1sm48x",
+   "img": "img/usc-seattle/2026-12-28-sea-cp-1sm48x-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-28-sea-cp-1sm48x-1.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1sm48x-2.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1sm48x-3.jpg"
+   ],
+   "propertyType": "house",
+   "title": "4-bed house",
+   "area": "West Woodland, Seattle, WA",
+   "neighborhood": "West Woodland",
+   "ask": 1994000,
+   "facts": [
+    "3,421 sq ft",
+    "4 bed",
+    "4 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/5620-6th-Ave-NW-Seattle-WA-98107/1SM48X_pid/",
+   "src": "Compass",
+   "blurb": "covered & heated composite deck with storage",
+   "tr": "A heated deck makes even the drizzle feel like an outdoor dining invitation.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sea-cp-1s47wv",
+   "img": "img/usc-seattle/2026-12-28-sea-cp-1s47wv-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-28-sea-cp-1s47wv-1.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1s47wv-2.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1s47wv-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "1-bed condo",
+   "area": "Capitol Hill, Seattle, WA",
+   "neighborhood": "Capitol Hill",
+   "ask": 325000,
+   "facts": [
+    "677 sq ft",
+    "1 bed",
+    "1 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/735-Federal-Ave-E-Unit-5-Seattle-WA-98102/1S47WV_pid/",
+   "src": "Compass",
+   "blurb": "original arches, 16in. moldings",
+   "tr": "Even the doorways got dressed up for company.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sea-cp-1ruwgl",
+   "img": "img/usc-seattle/2026-12-28-sea-cp-1ruwgl-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-28-sea-cp-1ruwgl-1.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1ruwgl-2.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1ruwgl-3.jpg"
+   ],
+   "propertyType": "house",
+   "title": "3-bed house",
+   "area": "Haller Lake, Seattle, WA",
+   "neighborhood": "Haller Lake",
+   "ask": 850000,
+   "facts": [
+    "1,590 sq ft",
+    "3 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/2157-N-122nd-St-Seattle-WA-98133/1RUWGL_pid/",
+   "src": "Compass",
+   "blurb": "a private lot tucked away from the bustle of the city",
+   "tr": "The driveway is doing the work of a noise-canceling headset.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sea-cp-1se7b4",
+   "img": "img/usc-seattle/2026-12-28-sea-cp-1se7b4-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-28-sea-cp-1se7b4-1.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1se7b4-2.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1se7b4-3.jpg"
+   ],
+   "propertyType": "house",
+   "title": "4-bed house",
+   "area": "Capitol Hill, Seattle, WA",
+   "neighborhood": "Capitol Hill",
+   "ask": 1499000,
+   "facts": [
+    "2,520 sq ft",
+    "4 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/735-20th-Ave-E-Seattle-WA-98112/1SE7B4_pid/",
+   "src": "Compass",
+   "blurb": "Soaring 10-foot ceilings",
+   "tr": "The holiday tree finally has room for a proper star.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sea-cp-1s9lmz",
+   "img": "img/usc-seattle/2026-12-28-sea-cp-1s9lmz-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-28-sea-cp-1s9lmz-1.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1s9lmz-2.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1s9lmz-3.jpg"
+   ],
+   "propertyType": "townhouse",
+   "title": "3-bed townhouse",
+   "area": "North Queen Anne, Seattle, WA",
+   "neighborhood": "North Queen Anne",
+   "ask": 899999,
+   "facts": [
+    "1,482 sq ft",
+    "3 bed",
+    "3 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/116-W-Florentia-St-Unit-A-Seattle-WA-98119/1S9LMZ_pid/",
+   "src": "Compass",
+   "blurb": "a striking floating staircase",
+   "tr": "Even the stairs seem to be showing off.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "sea-cp-1sgheb",
+   "img": "img/usc-seattle/2026-12-28-sea-cp-1sgheb-1.jpg",
+   "imgs": [
+    "img/usc-seattle/2026-12-28-sea-cp-1sgheb-1.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1sgheb-2.jpg",
+    "img/usc-seattle/2026-12-28-sea-cp-1sgheb-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed condo",
+   "area": "Pike-Market, Seattle, WA",
+   "neighborhood": "Pike-Market",
+   "ask": 1995000,
+   "facts": [
+    "1,723 sq ft",
+    "2 bed",
+    "2 bath"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/1521-2nd-Ave-Unit-1404-Seattle-WA-98101/1SGHEB_pid/",
+   "src": "Compass",
+   "blurb": "Walls of floor-to-ceiling glass showcase an ever-changing backdrop of sparkling water, ferries, dramatic sunsets & mountain vistas",
+   "tr": "Good luck concentrating on the TV with that much scenery outside.",
+   "copyStyle": "bespoke-v1"
+  }
+ ]
 }
