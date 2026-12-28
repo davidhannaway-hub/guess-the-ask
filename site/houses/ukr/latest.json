@@ -1,189 +1,189 @@
 {
   "country": "ukr",
-  "date": "2026-12-27",
-  "day": 43,
+  "date": "2026-12-28",
+  "day": 44,
   "v": 3,
   "houses": [
     {
-      "id": "direct-2e7ce2c4eb31cb61",
-      "img": "img/ukr/2026-12-27-direct-2e7ce2c4eb31cb61-gallery-1.jpg",
+      "id": "direct-45eb683f796b8cdc",
+      "img": "img/ukr/2026-12-28-direct-45eb683f796b8cdc-gallery-1.jpg",
       "imgs": [
-        "img/ukr/2026-12-27-direct-2e7ce2c4eb31cb61-gallery-1.jpg",
-        "img/ukr/2026-12-27-direct-2e7ce2c4eb31cb61-gallery-2.jpg",
-        "img/ukr/2026-12-27-direct-2e7ce2c4eb31cb61-gallery-3.jpg"
+        "img/ukr/2026-12-28-direct-45eb683f796b8cdc-gallery-1.jpg",
+        "img/ukr/2026-12-28-direct-45eb683f796b8cdc-gallery-2.jpg",
+        "img/ukr/2026-12-28-direct-45eb683f796b8cdc-gallery-3.jpg"
       ],
-      "title": "2 bed ground-floor flat",
-      "area": "Pontcanna, Cardiff",
+      "title": "2-bed garden flat",
+      "area": "Kensal Green, London",
       "facts": [
-        "2 double bedrooms",
-        "Large rear garden",
-        "Unfurnished"
+        "2 beds",
+        "1 bath",
+        "Private rear garden"
       ],
-      "ber": "D",
+      "ber": "",
       "el": "EPC",
-      "ask": 1350,
+      "ask": 2600,
       "mat": "red",
       "door": "#EFEDE6",
-      "blurb": "living area leading to the large rear garden",
-      "tr": "A living room that extends to the garden, assuming the weather agrees to an extension.",
-      "src": "MGY",
-      "url": "https://mgy.co.uk/properties/2-bedroom-flat-on-kings-road-pontcanna-cardiff-a146581f-8219-4c05-a37d-0f0530a0c650/",
+      "blurb": "featuring both a decked area and lawn",
+      "tr": "One side for pretending you're gardening, the other for actually mowing.",
+      "src": "Winkworth",
+      "url": "https://www.winkworth.co.uk/properties/to-let/bathurst-gardens-london-nw10/KQP170181",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "direct-4951a9dd99ec4a7f",
-      "img": "img/ukr/2026-12-27-direct-4951a9dd99ec4a7f-gallery-1.jpg",
+      "id": "direct-62cd8ab7e1fbdfa6",
+      "img": "img/ukr/2026-12-28-direct-62cd8ab7e1fbdfa6-gallery-1.jpg",
       "imgs": [
-        "img/ukr/2026-12-27-direct-4951a9dd99ec4a7f-gallery-1.jpg",
-        "img/ukr/2026-12-27-direct-4951a9dd99ec4a7f-gallery-2.jpg",
-        "img/ukr/2026-12-27-direct-4951a9dd99ec4a7f-gallery-3.jpg"
+        "img/ukr/2026-12-28-direct-62cd8ab7e1fbdfa6-gallery-1.jpg",
+        "img/ukr/2026-12-28-direct-62cd8ab7e1fbdfa6-gallery-2.jpg",
+        "img/ukr/2026-12-28-direct-62cd8ab7e1fbdfa6-gallery-3.jpg"
       ],
-      "title": "3–4 bed semi-detached house",
-      "area": "Finchley, London",
-      "facts": [
-        "3–4 double bedrooms",
-        "3 tiled bathrooms",
-        "Available mid-January"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 3900,
-      "mat": "newred",
-      "door": "#D4A017",
-      "blurb": "bi-folding doors to an easily maintained south facing garden",
-      "tr": "The garden is low-maintenance. You can spend the sunny afternoon sitting in it rather than apologising for the lawn.",
-      "src": "Winkworth, Finchley",
-      "url": "https://www.winkworth.co.uk/properties/to-let/ashridge-close-london-n3/FIN180024",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-548944f3860fbe36",
-      "img": "img/ukr/2026-12-27-direct-548944f3860fbe36-gallery-1.jpg",
-      "imgs": [
-        "img/ukr/2026-12-27-direct-548944f3860fbe36-gallery-1.jpg",
-        "img/ukr/2026-12-27-direct-548944f3860fbe36-gallery-2.jpg",
-        "img/ukr/2026-12-27-direct-548944f3860fbe36-gallery-3.jpg"
-      ],
-      "title": "1 bed tenement flat",
-      "area": "West End, Edinburgh",
-      "facts": [
-        "1 double bedroom",
-        "Separate WC",
-        "Walk-in wardrobe"
-      ],
-      "ber": "C",
-      "el": "EPC",
-      "ask": 1150,
-      "mat": "mixed",
-      "door": "#1B3A5C",
-      "blurb": "an alcove space which fits a dining table nicely",
-      "tr": "A dining nook that doesn’t have to negotiate with the sofa every time you put the table out.",
-      "src": "Umega",
-      "url": "https://www.umega.co.uk/lettings/upper-grove-place-frd230323",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-805f75ab27974333",
-      "img": "img/ukr/2026-12-27-direct-805f75ab27974333-gallery-1.jpg",
-      "imgs": [
-        "img/ukr/2026-12-27-direct-805f75ab27974333-gallery-1.jpg",
-        "img/ukr/2026-12-27-direct-805f75ab27974333-gallery-2.jpg",
-        "img/ukr/2026-12-27-direct-805f75ab27974333-gallery-3.jpg"
-      ],
-      "title": "2 bed end-terrace house",
-      "area": "New Balderton, Newark",
-      "facts": [
-        "2 double bedrooms",
-        "2 receptions",
-        "Enclosed rear garden"
-      ],
-      "ber": "D",
-      "el": "EPC",
-      "ask": 800,
-      "mat": "red",
-      "door": "#5B3A2E",
-      "blurb": "Two reception rooms",
-      "tr": "Two reception rooms: the person watching the match and the person watching a film can both win.",
-      "src": "Winkworth, Newark",
-      "url": "https://www.winkworth.co.uk/properties/to-let/milton-street-new-balderton-newark-nottinghamshire-ng24/NWK160281",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-6f19e77b76b402cb",
-      "img": "img/ukr/2026-12-27-direct-6f19e77b76b402cb-gallery-1.jpg",
-      "imgs": [
-        "img/ukr/2026-12-27-direct-6f19e77b76b402cb-gallery-1.jpg",
-        "img/ukr/2026-12-27-direct-6f19e77b76b402cb-gallery-2.jpg",
-        "img/ukr/2026-12-27-direct-6f19e77b76b402cb-gallery-3.jpg"
-      ],
-      "title": "3 bed semi-detached bungalow",
-      "area": "Kingsthorpe, Northampton",
-      "facts": [
-        "3 bedrooms",
-        "Off-road parking",
-        "Garages excluded"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 1250,
-      "mat": "cream",
-      "door": "#EFEDE6",
-      "blurb": "garden that wraps around the side",
-      "tr": "The garden goes round the corner, so you can have one side looking presentable and quietly ignore the other.",
-      "src": "Winkworth, Northampton",
-      "url": "https://www.winkworth.co.uk/properties/to-let/canons-walk-northampton-northamptonshire-nn2/NOR260060",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-531f087a9bc15211",
-      "img": "img/ukr/2026-12-27-direct-531f087a9bc15211-gallery-1.jpg",
-      "imgs": [
-        "img/ukr/2026-12-27-direct-531f087a9bc15211-gallery-1.jpg",
-        "img/ukr/2026-12-27-direct-531f087a9bc15211-gallery-2.jpg",
-        "img/ukr/2026-12-27-direct-531f087a9bc15211-gallery-3.jpg"
-      ],
-      "title": "4 bed semi-detached house",
-      "area": "Forest Hill, London",
-      "facts": [
-        "4 bedrooms",
-        "Utility room",
-        "Available January 2027"
-      ],
-      "ber": "",
-      "el": "EPC",
-      "ask": 3750,
-      "mat": "white",
-      "door": "#2E6B4E",
-      "blurb": "a dedicated utility room keeps laundry out of the kitchen",
-      "tr": "A separate utility room: you can make dinner without a basket of socks supervising.",
-      "src": "Winkworth, Forest Hill",
-      "url": "https://www.winkworth.co.uk/properties/to-let/kilmorie-road-london-se23/FHL260286",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "direct-58a76ace78f7229e",
-      "img": "img/ukr/2026-12-27-direct-58a76ace78f7229e-gallery-1.jpg",
-      "imgs": [
-        "img/ukr/2026-12-27-direct-58a76ace78f7229e-gallery-1.jpg",
-        "img/ukr/2026-12-27-direct-58a76ace78f7229e-gallery-2.jpg",
-        "img/ukr/2026-12-27-direct-58a76ace78f7229e-gallery-3.jpg"
-      ],
-      "title": "3 bed extended house",
-      "area": "Gonerby Hill Foot, Grantham",
+      "title": "3-bed property",
+      "area": "Old Town, Edinburgh",
       "facts": [
         "3 beds",
-        "Log burner",
-        "Enclosed garden"
+        "1 bath",
+        "Fully furnished"
+      ],
+      "ber": "D",
+      "el": "EPC",
+      "ask": 1950,
+      "mat": "newred",
+      "door": "#D4A017",
+      "blurb": "an additional lounge area",
+      "tr": "One sitting room for socialising, another for recovering from the socialising.",
+      "src": "Umega",
+      "url": "https://www.umega.co.uk/lettings/spittal-street-frd190215",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-b423f4a653afb069",
+      "img": "img/ukr/2026-12-28-direct-b423f4a653afb069-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-28-direct-b423f4a653afb069-gallery-1.jpg",
+        "img/ukr/2026-12-28-direct-b423f4a653afb069-gallery-2.jpg",
+        "img/ukr/2026-12-28-direct-b423f4a653afb069-gallery-3.jpg"
+      ],
+      "title": "1-bed ground-floor flat",
+      "area": "Grantham, Lincolnshire",
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "Available from 30 Dec"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 625,
+      "mat": "mixed",
+      "door": "#1B3A5C",
+      "blurb": "allocated off street parking",
+      "tr": "A reserved space means the daily game of musical cars has finally been cancelled.",
+      "src": "Winkworth",
+      "url": "https://www.winkworth.co.uk/properties/to-let/bolsover-road-grantham-lincolnshire-ng31/GRA240018",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-38d45c02e0aad953",
+      "img": "img/ukr/2026-12-28-direct-38d45c02e0aad953-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-28-direct-38d45c02e0aad953-gallery-1.jpg",
+        "img/ukr/2026-12-28-direct-38d45c02e0aad953-gallery-2.jpg",
+        "img/ukr/2026-12-28-direct-38d45c02e0aad953-gallery-3.jpg"
+      ],
+      "title": "2-bed townhouse",
+      "area": "City Centre, Cardiff",
+      "facts": [
+        "2 beds",
+        "2 en-suites",
+        "Furnished"
+      ],
+      "ber": "D",
+      "el": "EPC",
+      "ask": 1150,
+      "mat": "red",
+      "door": "#5B3A2E",
+      "blurb": "opposite Cardiff Castle",
+      "tr": "The neighbours have a castle. You've got two en-suites. Fair contest.",
+      "src": "MGY",
+      "url": "https://www.mgy.co.uk/properties/2-bedroom-town-house-on-crown-court-duke-street-cardiff-city-centre-a14656bf-eec7-45a6-aa86-d0c05bbed960/",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-998d9f7c82a5fb68",
+      "img": "img/ukr/2026-12-28-direct-998d9f7c82a5fb68-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-28-direct-998d9f7c82a5fb68-gallery-1.jpg",
+        "img/ukr/2026-12-28-direct-998d9f7c82a5fb68-gallery-2.jpg",
+        "img/ukr/2026-12-28-direct-998d9f7c82a5fb68-gallery-3.jpg"
+      ],
+      "title": "1-bed flat + flex room",
+      "area": "Kensal Rise, London",
+      "facts": [
+        "1 large bedroom",
+        "Smaller office/child's room",
+        "70 m²"
+      ],
+      "ber": "",
+      "el": "EPC",
+      "ask": 2100,
+      "mat": "cream",
+      "door": "#EFEDE6",
+      "blurb": "office, child’s room or walk in wardrobe",
+      "tr": "The spare room is a choose-your-own-adventure: work, kids, or an absurd number of coats.",
+      "src": "Winkworth",
+      "url": "https://www.winkworth.co.uk/properties/to-let/leghorn-road-london-nw10/KQP160046",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-f0326dc6f8289793",
+      "img": "img/ukr/2026-12-28-direct-f0326dc6f8289793-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-28-direct-f0326dc6f8289793-gallery-1.jpg",
+        "img/ukr/2026-12-28-direct-f0326dc6f8289793-gallery-2.jpg",
+        "img/ukr/2026-12-28-direct-f0326dc6f8289793-gallery-3.jpg"
+      ],
+      "title": "3-bed tenement flat",
+      "area": "Morningside, Edinburgh",
+      "facts": [
+        "3 beds",
+        "1 bath",
+        "HMO-licensed"
       ],
       "ber": "C",
       "el": "EPC",
-      "ask": 1150,
+      "ask": 1900,
+      "mat": "white",
+      "door": "#2E6B4E",
+      "blurb": "a dining table in the bay",
+      "tr": "Breakfast comes with a three-sided view; the toast is still your responsibility.",
+      "src": "Umega",
+      "url": "https://www.umega.co.uk/lettings/morningside-drive-frd220108",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "direct-0769e826a936ec8c",
+      "img": "img/ukr/2026-12-28-direct-0769e826a936ec8c-gallery-1.jpg",
+      "imgs": [
+        "img/ukr/2026-12-28-direct-0769e826a936ec8c-gallery-1.jpg",
+        "img/ukr/2026-12-28-direct-0769e826a936ec8c-gallery-2.jpg",
+        "img/ukr/2026-12-28-direct-0769e826a936ec8c-gallery-3.jpg"
+      ],
+      "title": "3-bed flat",
+      "area": "Dalry, Edinburgh",
+      "facts": [
+        "3 beds",
+        "1 bath",
+        "Furnished"
+      ],
+      "ber": "D",
+      "el": "EPC",
+      "ask": 2075,
       "mat": "newred",
       "door": "#2E6B4E",
-      "blurb": "sitting room with log burner",
-      "tr": "A log burner turns fetching wood into a small but surprisingly respectable excuse to leave the room.",
-      "src": "Winkworth, Grantham",
-      "url": "https://www.winkworth.co.uk/properties/to-let/arnold-avenue-gonerby-hill-foot-grantham-lincolnshire-ng31/GRA250003",
+      "blurb": "extensive built-in wardrobes",
+      "tr": "Enough wardrobe space to hide everyone's Christmas jumper until next year.",
+      "src": "Umega",
+      "url": "https://www.umega.co.uk/lettings/dalry-road-frd240308",
       "copyStyle": "bespoke-v1"
     }
   ]
