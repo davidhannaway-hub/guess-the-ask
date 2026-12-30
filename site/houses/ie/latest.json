@@ -1,190 +1,190 @@
 {
  "country": "ie",
- "date": "2026-12-29",
- "day": 51,
+ "date": "2026-12-30",
+ "day": 52,
  "v": 3,
  "houses": [
   {
-   "id": "direct-ee5447185159f9fc",
-   "title": "3 bed end-terrace house",
-   "area": "Frenchpark, Co. Roscommon",
+   "id": "direct-918a9eeb3fc4fb78",
+   "title": "2 bed ground-floor apartment",
+   "area": "Clifden, Co. Galway",
    "facts": [
-    "3 beds",
-    "3 baths",
-    "122 m²"
-   ],
-   "ber": "A",
-   "el": "BER",
-   "ask": 220000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "even the workshop roof helps cut the electricity bill",
-   "tr": "The shed is finally contributing to the household bills.",
-   "src": "Bradley Homes",
-   "url": "https://www.bradleyhomes.ie/property/the-oaks-frenchpark-co-roscommon-f45-x924/",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/ie/2026-12-29/direct-ee5447185159f9fc-1.jpg",
-    "img/ie/2026-12-29/direct-ee5447185159f9fc-2.jpg",
-    "img/ie/2026-12-29/direct-ee5447185159f9fc-3.jpg"
-   ],
-   "img": "img/ie/2026-12-29/direct-ee5447185159f9fc-1.jpg"
-  },
-  {
-   "id": "direct-8e3ae0d7e536a042",
-   "title": "3 bed terraced house",
-   "area": "Dundalk, Co. Louth",
-   "facts": [
-    "3 beds",
+    "2 beds",
     "2 baths",
-    "78 m²"
+    "69 m²"
    ],
-   "ber": "A",
+   "ber": "C2",
    "el": "BER",
-   "ask": 275000,
+   "ask": 195000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "currently being used as a work-from-home space and also as a gym and recreational space",
-   "tr": "Your office, gym and escape from the family are all one garden commute away.",
-   "src": "Michael Lavelle Estate Agents",
-   "url": "https://lavelles.ie/property/7-clos-emer-dundalk-a91-e8rc/",
+   "blurb": "access from the living space to a private balcony",
+   "tr": "The balcony is where you can take the laptop and pretend you’re on holiday.",
+   "src": "Matt O'Sullivan",
+   "url": "https://mattosullivan.com/property/14-connemara-way-westport-road-clifden-co-galway-h71ee97/",
    "copyStyle": "bespoke-v1",
    "imgs": [
-    "img/ie/2026-12-29/direct-8e3ae0d7e536a042-1.jpg",
-    "img/ie/2026-12-29/direct-8e3ae0d7e536a042-2.jpg",
-    "img/ie/2026-12-29/direct-8e3ae0d7e536a042-3.jpg"
+    "img/ie/2026-12-30/direct-918a9eeb3fc4fb78-1.jpg",
+    "img/ie/2026-12-30/direct-918a9eeb3fc4fb78-2.jpg",
+    "img/ie/2026-12-30/direct-918a9eeb3fc4fb78-3.jpg"
    ],
-   "img": "img/ie/2026-12-29/direct-8e3ae0d7e536a042-1.jpg"
+   "img": "img/ie/2026-12-30/direct-918a9eeb3fc4fb78-1.jpg"
   },
   {
-   "id": "direct-669f2c24ba475afb",
-   "title": "3 bed period end-terrace house",
-   "area": "Inchicore, Dublin 8",
+   "id": "direct-fc8b9e514822857c",
+   "title": "4 bed detached house",
+   "area": "Hazelwood, Co. Sligo",
+   "facts": [
+    "4 beds",
+    "4 baths",
+    "300 m²",
+    "5.21 acres"
+   ],
+   "ber": "B3",
+   "el": "BER",
+   "ask": 675000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "four reception rooms",
+   "tr": "Four reception rooms: even the remote control can have a room of its own.",
+   "src": "David Reynolds",
+   "url": "https://davidreynolds.ie/property/kiltycahill-hazelwood-co-sligo-f91-ap26-f91-ap26/",
+   "copyStyle": "bespoke-v1",
+   "imgs": [
+    "img/ie/2026-12-30/direct-fc8b9e514822857c-1.jpg",
+    "img/ie/2026-12-30/direct-fc8b9e514822857c-2.jpg",
+    "img/ie/2026-12-30/direct-fc8b9e514822857c-3.jpg"
+   ],
+   "img": "img/ie/2026-12-30/direct-fc8b9e514822857c-1.jpg"
+  },
+  {
+   "id": "direct-31bba40da1648f18",
+   "title": "3 bed terraced house",
+   "area": "Wexford, Co. Wexford",
+   "facts": [
+    "3 beds",
+    "82 m²"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 215000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "Garden shed/workshop 3.43m x 1.37m",
+   "tr": "A workshop just big enough for a very serious discussion with the lawnmower.",
+   "src": "Kehoe & Associates",
+   "url": "https://kehoeproperty.com/property/84-wolfe-tone-villas-wexford/",
+   "copyStyle": "bespoke-v1",
+   "imgs": [
+    "img/ie/2026-12-30/direct-31bba40da1648f18-1.jpg",
+    "img/ie/2026-12-30/direct-31bba40da1648f18-2.jpg",
+    "img/ie/2026-12-30/direct-31bba40da1648f18-3.jpg"
+   ],
+   "img": "img/ie/2026-12-30/direct-31bba40da1648f18-1.jpg"
+  },
+  {
+   "id": "direct-e49cddbded435ee2",
+   "title": "3 bed semi-detached house",
+   "area": "Navan Road, Dublin 7",
    "facts": [
     "3 beds",
     "3 baths",
-    "120 m²"
+    "95 m²"
    ],
    "ber": "C",
    "el": "BER",
-   "ask": 755000,
+   "ask": 595000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "Two reception rooms, both with wood-burning stoves",
-   "tr": "Two rooms, two stoves. No more arguments about who gets the warm seat.",
-   "src": "Mark Kelly & Associates",
-   "url": "https://mkproperty.ie/property/17-inchicore-terrace-south-inchicore-dublin-8-d08-r58x",
+   "blurb": "all featuring built-in wardrobes",
+   "tr": "Three bedrooms, three wardrobes. The chair in the corner has finally been made redundant.",
+   "src": "Baxter Real Estate",
+   "url": "https://baxter.ie/property/24-ashington-heath-navan-road-dublin-7-d07-h224/",
    "copyStyle": "bespoke-v1",
    "imgs": [
-    "img/ie/2026-12-29/direct-669f2c24ba475afb-1.jpg",
-    "img/ie/2026-12-29/direct-669f2c24ba475afb-2.jpg",
-    "img/ie/2026-12-29/direct-669f2c24ba475afb-3.jpg"
+    "img/ie/2026-12-30/direct-e49cddbded435ee2-1.jpg",
+    "img/ie/2026-12-30/direct-e49cddbded435ee2-2.jpg",
+    "img/ie/2026-12-30/direct-e49cddbded435ee2-3.jpg"
    ],
-   "img": "img/ie/2026-12-29/direct-669f2c24ba475afb-1.jpg"
+   "img": "img/ie/2026-12-30/direct-e49cddbded435ee2-1.jpg"
   },
   {
-   "id": "direct-f057b873b340e066",
-   "title": "3 bed detached house",
-   "area": "Lisselton, Co. Kerry",
-   "facts": [
-    "3 beds",
-    "2 baths",
-    "1.19 acres"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 349000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "an attached paddock offers the ultimate blank canvas for horticultural pursuits or small-scale hobby farming",
-   "tr": "You can tell everyone you have a farm before you’ve successfully grown a single potato.",
-   "src": "Dillon Prendiville Auctioneers",
-   "url": "https://www.dpa.ie/sales/residential-sales/dpa-ref-796-glouria-lisselton-co-kerry-v31x452-796",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/ie/2026-12-29/direct-f057b873b340e066-1.jpg",
-    "img/ie/2026-12-29/direct-f057b873b340e066-2.jpg",
-    "img/ie/2026-12-29/direct-f057b873b340e066-3.jpg"
-   ],
-   "img": "img/ie/2026-12-29/direct-f057b873b340e066-1.jpg"
-  },
-  {
-   "id": "direct-da05b811e525a546",
+   "id": "direct-563b4ade94212165",
    "title": "4 bed detached bungalow",
-   "area": "Skibbereen, Co. Cork",
+   "area": "Ardfinnan, Co. Tipperary",
    "facts": [
     "4 beds",
-    "1 bath",
-    "138 m²"
+    "2 baths",
+    "200 m²"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 450000,
+   "ask": 395000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "two separate vehicular entrances, providing convenient separate entrance and exit",
-   "tr": "The driveway has a traffic management plan. No need to reverse the car again.",
-   "src": "Hodnett Forde Property Services",
-   "url": "https://www.hodnettforde.com/properties/cork-road-skibbereen",
+   "blurb": "a basement with a separate entrance",
+   "tr": "Even the basement has managed to negotiate its own front door.",
+   "src": "O’Brien & Egan",
+   "url": "https://obrienandeganestateagents.com/property/riverview-ardfinnan-co-tipperary/",
    "copyStyle": "bespoke-v1",
    "imgs": [
-    "img/ie/2026-12-29/direct-da05b811e525a546-1.jpg",
-    "img/ie/2026-12-29/direct-da05b811e525a546-2.jpg",
-    "img/ie/2026-12-29/direct-da05b811e525a546-3.jpg"
+    "img/ie/2026-12-30/direct-563b4ade94212165-1.jpg",
+    "img/ie/2026-12-30/direct-563b4ade94212165-2.jpg",
+    "img/ie/2026-12-30/direct-563b4ade94212165-3.jpg"
    ],
-   "img": "img/ie/2026-12-29/direct-da05b811e525a546-1.jpg"
+   "img": "img/ie/2026-12-30/direct-563b4ade94212165-1.jpg"
   },
   {
-   "id": "direct-547d26c67322b422",
-   "title": "5 bed detached house",
-   "area": "Muff, Co. Donegal",
+   "id": "direct-485895e5252ad919",
+   "title": "2 bed terraced house",
+   "area": "Union Hall, Co. Cork",
+   "facts": [
+    "2 beds",
+    "2 baths",
+    "90 m²"
+   ],
+   "ber": "B",
+   "el": "BER",
+   "ask": 330000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "mature South Facing garden featuring manicured lawns and shrubs",
+   "tr": "A south-facing garden. The deckchair has a better chance of seeing the sun than you do at work.",
+   "src": "Hodnett Forde Property Services",
+   "url": "https://www.hodnettforde.com/properties/29-pairc-na-fana/",
+   "copyStyle": "bespoke-v1",
+   "imgs": [
+    "img/ie/2026-12-30/direct-485895e5252ad919-1.jpg",
+    "img/ie/2026-12-30/direct-485895e5252ad919-2.jpg",
+    "img/ie/2026-12-30/direct-485895e5252ad919-3.jpg"
+   ],
+   "img": "img/ie/2026-12-30/direct-485895e5252ad919-1.jpg"
+  },
+  {
+   "id": "direct-dd3001949ea1c8ba",
+   "title": "5 bed dormer bungalow",
+   "area": "Tinahely, Co. Wicklow",
    "facts": [
     "5 beds",
     "3 baths",
-    "280 m²"
+    "186 m²"
    ],
-   "ber": "",
+   "ber": "C",
    "el": "BER",
-   "ask": 490000,
+   "ask": 395000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "The floating sleeper style shelves in the Living room are specifically excluded",
-   "tr": "Five bedrooms and all that space, but the shelves are going with the seller.",
-   "src": "Rainey Estate Agents",
-   "url": "https://raineyproperty.ie/property/a-striking-family-home-in-a-tranquil-setting-near-derry-city/",
+   "blurb": "a versatile office area on the landing",
+   "tr": "Even the landing has been given a desk and a job title.",
+   "src": "Quinn Property",
+   "url": "https://www.quinnproperty.ie/property/no-6-beechwood-park-tinahely-co-wicklow-y14-yr61/",
    "copyStyle": "bespoke-v1",
    "imgs": [
-    "img/ie/2026-12-29/direct-547d26c67322b422-1.jpg",
-    "img/ie/2026-12-29/direct-547d26c67322b422-2.jpg",
-    "img/ie/2026-12-29/direct-547d26c67322b422-3.jpg"
+    "img/ie/2026-12-30/direct-dd3001949ea1c8ba-1.jpg",
+    "img/ie/2026-12-30/direct-dd3001949ea1c8ba-2.jpg",
+    "img/ie/2026-12-30/direct-dd3001949ea1c8ba-3.jpg"
    ],
-   "img": "img/ie/2026-12-29/direct-547d26c67322b422-1.jpg"
-  },
-  {
-   "id": "direct-17ccd892c5ec6065",
-   "title": "4 bed detached dormer house",
-   "area": "Adamstown, Co. Wexford",
-   "facts": [
-    "4 beds",
-    "3 baths",
-    "180 m²"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 450000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "a truly distinctive handmade bespoke kitchen",
-   "tr": "The kitchen has a backstory. Your supermarket pizza has a lot to live up to.",
-   "src": "Kehoe & Associates",
-   "url": "https://kehoeproperty.com/property/tomgarrow-adamstown-co-wexford/",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/ie/2026-12-29/direct-17ccd892c5ec6065-1.jpg",
-    "img/ie/2026-12-29/direct-17ccd892c5ec6065-2.jpg",
-    "img/ie/2026-12-29/direct-17ccd892c5ec6065-3.jpg"
-   ],
-   "img": "img/ie/2026-12-29/direct-17ccd892c5ec6065-1.jpg"
+   "img": "img/ie/2026-12-30/direct-dd3001949ea1c8ba-1.jpg"
   }
  ]
 }

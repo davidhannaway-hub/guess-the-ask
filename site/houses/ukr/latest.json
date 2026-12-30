@@ -1,189 +1,189 @@
 {
  "country": "ukr",
- "date": "2026-12-29",
- "day": 45,
+ "date": "2026-12-30",
+ "day": 46,
  "v": 3,
  "houses": [
   {
-   "id": "direct-7a3014758ad3ad5b",
-   "img": "img/ukr/2026-12-29-direct-7a3014758ad3ad5b-gallery-1.jpg",
+   "id": "direct-feaa59259ed7ba4e",
+   "img": "img/ukr/2026-12-30-direct-feaa59259ed7ba4e-gallery-1.jpg",
    "imgs": [
-    "img/ukr/2026-12-29-direct-7a3014758ad3ad5b-gallery-1.jpg",
-    "img/ukr/2026-12-29-direct-7a3014758ad3ad5b-gallery-2.jpg",
-    "img/ukr/2026-12-29-direct-7a3014758ad3ad5b-gallery-3.jpg"
+    "img/ukr/2026-12-30-direct-feaa59259ed7ba4e-gallery-1.jpg",
+    "img/ukr/2026-12-30-direct-feaa59259ed7ba4e-gallery-2.jpg",
+    "img/ukr/2026-12-30-direct-feaa59259ed7ba4e-gallery-3.jpg"
    ],
-   "title": "1-bed flat",
-   "area": "Northampton, Northamptonshire",
+   "title": "2-bed top-floor apartment",
+   "area": "Lee, London",
+   "facts": [
+    "2 beds",
+    "1 bath",
+    "Available 14 Jan"
+   ],
+   "ber": "D",
+   "el": "EPC",
+   "ask": 1850,
+   "mat": "mixed",
+   "door": "#354951",
+   "blurb": "feature fireplaces",
+   "tr": "Even upstairs in a converted Victorian house, the fireplace gets top billing.",
+   "src": "Winkworth",
+   "url": "https://www.winkworth.co.uk/properties/to-let/lee-high-road-lee-london-se12/BLA120858",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-601f45783b1f36c2",
+   "img": "img/ukr/2026-12-30-direct-601f45783b1f36c2-gallery-1.jpg",
+   "imgs": [
+    "img/ukr/2026-12-30-direct-601f45783b1f36c2-gallery-1.jpg",
+    "img/ukr/2026-12-30-direct-601f45783b1f36c2-gallery-2.jpg",
+    "img/ukr/2026-12-30-direct-601f45783b1f36c2-gallery-3.jpg"
+   ],
+   "title": "1-bed second-floor apartment",
+   "area": "Crystal Palace, London",
    "facts": [
     "1 bed",
     "1 bath",
     "Unfurnished"
    ],
-   "ber": "C",
+   "ber": "",
    "el": "EPC",
-   "ask": 850,
+   "ask": 1450,
    "mat": "mixed",
    "door": "#354951",
-   "blurb": "NO PARKING: A permit can be applied for through West Northamptonshire Council",
-   "tr": "Your front door is central; your car will need its own itinerary.",
+   "blurb": "spacious living room with space to dine",
+   "tr": "Room for a proper table, so your dinner can finally graduate from your lap.",
    "src": "Winkworth",
-   "url": "https://www.winkworth.co.uk/properties/to-let/castilian-street-northampton-northamptonshire-nn1/NOR230031",
+   "url": "https://www.winkworth.co.uk/properties/to-let/westow-hill-london-se19/CRY210280",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-c91130b3d76651ea",
-   "img": "img/ukr/2026-12-29-direct-c91130b3d76651ea-gallery-1.jpg",
+   "id": "direct-a7d31b42c912e9b6",
+   "img": "img/ukr/2026-12-30-direct-a7d31b42c912e9b6-gallery-1.jpg",
    "imgs": [
-    "img/ukr/2026-12-29-direct-c91130b3d76651ea-gallery-1.jpg",
-    "img/ukr/2026-12-29-direct-c91130b3d76651ea-gallery-2.jpg",
-    "img/ukr/2026-12-29-direct-c91130b3d76651ea-gallery-3.jpg"
+    "img/ukr/2026-12-30-direct-a7d31b42c912e9b6-gallery-1.jpg",
+    "img/ukr/2026-12-30-direct-a7d31b42c912e9b6-gallery-2.jpg",
+    "img/ukr/2026-12-30-direct-a7d31b42c912e9b6-gallery-3.jpg"
    ],
-   "title": "3-bed period apartment",
-   "area": "Forest Hill, London",
+   "title": "3-bed semi-detached house",
+   "area": "Sleaford, Lincolnshire",
    "facts": [
     "3 beds",
-    "2 baths",
-    "Furnished"
-   ],
-   "ber": "C",
-   "el": "EPC",
-   "ask": 2800,
-   "mat": "mixed",
-   "door": "#354951",
-   "blurb": "naturally light bay fronted reception dining room",
-   "tr": "The bay window makes even a leftover takeaway feel like dinner with a view.",
-   "src": "Winkworth",
-   "url": "https://www.winkworth.co.uk/properties/to-let/manor-mount-london-se23/NEW250559",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-248abd9d8fefda3c",
-   "img": "img/ukr/2026-12-29-direct-248abd9d8fefda3c-gallery-1.jpg",
-   "imgs": [
-    "img/ukr/2026-12-29-direct-248abd9d8fefda3c-gallery-1.jpg",
-    "img/ukr/2026-12-29-direct-248abd9d8fefda3c-gallery-2.jpg",
-    "img/ukr/2026-12-29-direct-248abd9d8fefda3c-gallery-3.jpg"
-   ],
-   "title": "3-bed terraced house",
-   "area": "Gracemount, Edinburgh",
-   "facts": [
-    "3 beds",
-    "2 baths",
-    "Private garden"
-   ],
-   "ber": "B",
-   "el": "EPC",
-   "ask": 1580,
-   "mat": "mixed",
-   "door": "#354951",
-   "blurb": "a large under-stairs cupboard",
-   "tr": "Finally, a place for all the things you’ll get around to sorting out next weekend.",
-   "src": "Umega",
-   "url": "https://www.umega.co.uk/lettings/greenwell-wynd-frd200050",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-6f90a780698fe0b4",
-   "img": "img/ukr/2026-12-29-direct-6f90a780698fe0b4-gallery-1.jpg",
-   "imgs": [
-    "img/ukr/2026-12-29-direct-6f90a780698fe0b4-gallery-1.jpg",
-    "img/ukr/2026-12-29-direct-6f90a780698fe0b4-gallery-2.jpg",
-    "img/ukr/2026-12-29-direct-6f90a780698fe0b4-gallery-3.jpg"
-   ],
-   "title": "2-bed apartment",
-   "area": "Cardiff City Centre, Wales",
-   "facts": [
-    "2 beds",
-    "1 bath",
-    "Balcony"
-   ],
-   "ber": "C",
-   "el": "EPC",
-   "ask": 1300,
-   "mat": "mixed",
-   "door": "#354951",
-   "blurb": "an allocated, undercroft car parking space",
-   "tr": "Your car gets a downstairs address of its very own.",
-   "src": "MGY",
-   "url": "https://www.mgy.co.uk/properties/2-bedroom-apartment-on-edward-england-wharf-lloyd-george-avenue-cardiff-8e80027c-8fb6-45ac-955c-a36fb4904b48/",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "direct-50eee4947be87823",
-   "img": "img/ukr/2026-12-29-direct-50eee4947be87823-gallery-1.jpg",
-   "imgs": [
-    "img/ukr/2026-12-29-direct-50eee4947be87823-gallery-1.jpg",
-    "img/ukr/2026-12-29-direct-50eee4947be87823-gallery-2.jpg",
-    "img/ukr/2026-12-29-direct-50eee4947be87823-gallery-3.jpg"
-   ],
-   "title": "Refurbished house",
-   "area": "Kennington, London",
-   "facts": [
-    "3 bathrooms",
-    "Private garden",
-    "Gated parking"
+    "Garden",
+    "Off-street parking"
    ],
    "ber": "",
    "el": "EPC",
-   "ask": 5500,
+   "ask": 1150,
    "mat": "mixed",
    "door": "#354951",
-   "blurb": "top of the range Miele and Qooker appliances",
-   "tr": "The kitchen gadgets have a more impressive CV than most of us.",
+   "blurb": "garden to the rear with a full river view",
+   "tr": "A garden where the river can provide the background noise instead of a playlist.",
    "src": "Winkworth",
-   "url": "https://www.winkworth.co.uk/properties/to-let/monkton-street-london-se11/KEN260159",
+   "url": "https://www.winkworth.co.uk/properties/to-let/electric-station-road-sleaford-lincolnshire-ng34/SLE260535",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-7dc6caa7d13bb57f",
-   "img": "img/ukr/2026-12-29-direct-7dc6caa7d13bb57f-gallery-1.jpg",
+   "id": "direct-7010130e38417b95",
+   "img": "img/ukr/2026-12-30-direct-7010130e38417b95-gallery-1.jpg",
    "imgs": [
-    "img/ukr/2026-12-29-direct-7dc6caa7d13bb57f-gallery-1.jpg",
-    "img/ukr/2026-12-29-direct-7dc6caa7d13bb57f-gallery-2.jpg",
-    "img/ukr/2026-12-29-direct-7dc6caa7d13bb57f-gallery-3.jpg"
+    "img/ukr/2026-12-30-direct-7010130e38417b95-gallery-1.jpg",
+    "img/ukr/2026-12-30-direct-7010130e38417b95-gallery-2.jpg",
+    "img/ukr/2026-12-30-direct-7010130e38417b95-gallery-3.jpg"
    ],
-   "title": "3-bed house",
-   "area": "Rosewell, Midlothian",
+   "title": "2-bed end-terraced house",
+   "area": "Pontcanna, Cardiff",
    "facts": [
-    "3 beds",
-    "2 baths",
-    "Conservatory"
+    "2 beds",
+    "12 month contract",
+    "Rear garden"
    ],
-   "ber": "D",
+   "ber": "E",
    "el": "EPC",
-   "ask": 1350,
+   "ask": 1250,
    "mat": "mixed",
    "door": "#354951",
-   "blurb": "Please note the TV is not included.",
-   "tr": "The house comes with plenty of space, but you still have to bring your own Netflix screen.",
-   "src": "Umega",
-   "url": "https://www.umega.co.uk/lettings/pentland-crescent-lol260142",
+   "blurb": "kitchen with pantry",
+   "tr": "A whole pantry: finally a legitimate spot for the emergency biscuit supply.",
+   "src": "MGY",
+   "url": "https://www.mgy.co.uk/properties/2-bedroom-house-on-springfield-place-cardiff-cf11-a1465707-be1b-421a-95a9-555e4958d50c/",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-d40bf2c682df5eaf",
-   "img": "img/ukr/2026-12-29-direct-d40bf2c682df5eaf-gallery-1.jpg",
+   "id": "direct-2004f8ce4061493e",
+   "img": "img/ukr/2026-12-30-direct-2004f8ce4061493e-gallery-1.jpg",
    "imgs": [
-    "img/ukr/2026-12-29-direct-d40bf2c682df5eaf-gallery-1.jpg",
-    "img/ukr/2026-12-29-direct-d40bf2c682df5eaf-gallery-2.jpg",
-    "img/ukr/2026-12-29-direct-d40bf2c682df5eaf-gallery-3.jpg"
+    "img/ukr/2026-12-30-direct-2004f8ce4061493e-gallery-1.jpg",
+    "img/ukr/2026-12-30-direct-2004f8ce4061493e-gallery-2.jpg",
+    "img/ukr/2026-12-30-direct-2004f8ce4061493e-gallery-3.jpg"
    ],
-   "title": "4-bed house",
-   "area": "Ratho, Scotland",
+   "title": "2-bed apartment",
+   "area": "Canonmills, Edinburgh",
    "facts": [
-    "4 beds",
+    "2 beds",
     "2 baths",
-    "Unfurnished"
+    "Available now"
    ],
-   "ber": "D",
+   "ber": "B",
    "el": "EPC",
-   "ask": 1750,
+   "ask": 1700,
    "mat": "mixed",
    "door": "#354951",
-   "blurb": "a handy family room, perfect for keeping the kids entertained while their toys and activities stay in one place.",
-   "tr": "The dream: a room where the Lego stays instead of migrating under your feet.",
+   "blurb": "complete with a shower over bath and huge mirror",
+   "tr": "The bathroom mirror is so generous it practically doubles as a dressing room.",
    "src": "Umega",
-   "url": "https://www.umega.co.uk/lettings/ratho-park-road-frd190069",
+   "url": "https://www.umega.co.uk/lettings/wintermill-square-frd250384",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-51c7c3f608d91766",
+   "img": "img/ukr/2026-12-30-direct-51c7c3f608d91766-gallery-1.jpg",
+   "imgs": [
+    "img/ukr/2026-12-30-direct-51c7c3f608d91766-gallery-1.jpg",
+    "img/ukr/2026-12-30-direct-51c7c3f608d91766-gallery-2.jpg",
+    "img/ukr/2026-12-30-direct-51c7c3f608d91766-gallery-3.jpg"
+   ],
+   "title": "2-bed apartment",
+   "area": "Lincoln, Lincolnshire",
+   "facts": [
+    "2 beds",
+    "1 bath",
+    "No allocated parking"
+   ],
+   "ber": "C",
+   "el": "EPC",
+   "ask": 750,
+   "mat": "mixed",
+   "door": "#354951",
+   "blurb": "does not have any allocated or off-road parking",
+   "tr": "The lift goes to your floor, but the car is left to fend for itself.",
+   "src": "Winkworth",
+   "url": "https://www.winkworth.co.uk/properties/to-let/grantavon-house-brayford-wharf-east-lincoln-lincolnshire-ln5/SLE230107",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-5e49db74b48beaa6",
+   "img": "img/ukr/2026-12-30-direct-5e49db74b48beaa6-gallery-1.jpg",
+   "imgs": [
+    "img/ukr/2026-12-30-direct-5e49db74b48beaa6-gallery-1.jpg",
+    "img/ukr/2026-12-30-direct-5e49db74b48beaa6-gallery-2.jpg",
+    "img/ukr/2026-12-30-direct-5e49db74b48beaa6-gallery-3.jpg"
+   ],
+   "title": "2-bed converted coaching inn apartment",
+   "area": "Folkingham, Lincolnshire",
+   "facts": [
+    "2 beds",
+    "WiFi included",
+    "Allocated parking"
+   ],
+   "ber": "Exempt",
+   "el": "EPC",
+   "ask": 800,
+   "mat": "mixed",
+   "door": "#354951",
+   "blurb": "Grade II Listed former coaching inn",
+   "tr": "Formerly a spot for stagecoaches; now your evening entertainment arrives by WiFi.",
+   "src": "Winkworth",
+   "url": "https://www.winkworth.co.uk/properties/to-let/the-greyhound-market-place-folkingham-lincolnshire-ng34/SLE130723",
    "copyStyle": "bespoke-v1"
   }
  ]
