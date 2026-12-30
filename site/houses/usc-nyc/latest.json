@@ -1,202 +1,203 @@
 {
  "country": "usc-nyc",
- "date": "2026-12-27",
- "day": 42,
+ "date": "2026-12-30",
+ "day": 45,
  "v": 3,
  "houses": [
   {
-   "id": "nyc-cp-19c2oz",
-   "img": "img/usc-nyc/2026-12-27-nyc-cp-19c2oz-1.jpg",
+   "id": "nyc-cp-2klj3z",
+   "img": "img/usc-nyc/2026-12-30-nyc-cp-2klj3z-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-27-nyc-cp-19c2oz-1.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-19c2oz-2.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-19c2oz-3.jpg"
-   ],
-   "propertyType": "co-op",
-   "title": "Studio co-op",
-   "area": "Lenox Hill, Manhattan, NY",
-   "neighborhood": "Lenox Hill",
-   "ask": 398000,
-   "facts": [
-    "Studio",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/321-E-71st-St-Unit-5E-Manhattan-NY-10021/19C2OZ_pid/",
-   "src": "Compass",
-   "blurb": "tastefully refreshed skylit bathroom",
-   "tr": "Your bathroom gets a skylight. Your commute still gets the subway.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "nyc-cp-2798bv",
-   "img": "img/usc-nyc/2026-12-27-nyc-cp-2798bv-1.jpg",
-   "imgs": [
-    "img/usc-nyc/2026-12-27-nyc-cp-2798bv-1.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-2798bv-2.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-2798bv-3.jpg"
-   ],
-   "propertyType": "co-op",
-   "title": "1-bed co-op",
-   "area": "Hamilton Heights, Manhattan, NY",
-   "neighborhood": "Hamilton Heights",
-   "ask": 439000,
-   "facts": [
-    "690 sq ft",
-    "1 bed",
-    "1 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/502-W-141st-St-Unit-2A-Manhattan-NY-10031/2798BV_pid/",
-   "src": "Compass",
-   "blurb": "in-unit washer and dryer",
-   "tr": "Laundry day no longer includes a trip down the stairs.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "nyc-cp-20bi7r",
-   "img": "img/usc-nyc/2026-12-27-nyc-cp-20bi7r-1.jpg",
-   "imgs": [
-    "img/usc-nyc/2026-12-27-nyc-cp-20bi7r-1.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-20bi7r-2.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-20bi7r-3.jpg"
-   ],
-   "propertyType": "house",
-   "title": "4-bed house",
-   "area": "Concord, Staten Island, NY",
-   "neighborhood": "Concord",
-   "ask": 1250000,
-   "facts": [
-    "1,932 sq ft",
-    "4 bed",
-    "4 bath"
-   ],
-   "ber": "",
-   "el": "",
-   "mat": "sidingWhite",
-   "door": "#354951",
-   "url": "https://www.compass.com/homedetails/79-Sparkill-Ave-Staten-Island-NY-10304/20BI7R_pid/",
-   "src": "Compass",
-   "blurb": "fully paid solar panels",
-   "tr": "The roof is already doing its bit for your electric bill.",
-   "copyStyle": "bespoke-v1"
-  },
-  {
-   "id": "nyc-cp-2geto6",
-   "img": "img/usc-nyc/2026-12-27-nyc-cp-2geto6-1.jpg",
-   "imgs": [
-    "img/usc-nyc/2026-12-27-nyc-cp-2geto6-1.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-2geto6-2.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-2geto6-3.jpg"
+    "img/usc-nyc/2026-12-30-nyc-cp-2klj3z-1.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-2klj3z-2.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-2klj3z-3.jpg"
    ],
    "propertyType": "co-op",
    "title": "2-bed co-op",
-   "area": "Forest Hills, Queens, NY",
-   "neighborhood": "Forest Hills",
-   "ask": 415000,
+   "area": "Astoria, New York, NY",
+   "neighborhood": "Astoria",
+   "ask": 535000,
    "facts": [
-    "1,062 sq ft",
-    "2 bed",
-    "1 bath"
+    "2 beds",
+    "1 bath",
+    "875 sq ft"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
    "door": "#354951",
-   "url": "https://www.compass.com/homedetails/68-61-Yellowstone-Blvd-Unit-518-Queens-NY-11375/2GETO6_pid/",
+   "url": "https://www.compass.com/homedetails/33-64-21st-St-Unit-9A-Queens-NY-11106/2KLJ3Z_pid/",
    "src": "Compass",
-   "blurb": "newly re-finished matte-stained hardwood floors",
-   "tr": "Fresh hardwoods: your first housewarming gift should be felt pads.",
+   "blurb": "parking available by lottery",
+   "tr": "Your car gets its own lottery ticket. No scratch-offs required.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "nyc-cp-20jmhp",
-   "img": "img/usc-nyc/2026-12-27-nyc-cp-20jmhp-1.jpg",
+   "id": "nyc-cp-2131gz",
+   "img": "img/usc-nyc/2026-12-30-nyc-cp-2131gz-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-27-nyc-cp-20jmhp-1.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-20jmhp-2.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-20jmhp-3.jpg"
+    "img/usc-nyc/2026-12-30-nyc-cp-2131gz-1.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-2131gz-2.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-2131gz-3.jpg"
    ],
    "propertyType": "house",
-   "title": "4-bed house",
-   "area": "Jamaica Estates, Queens, NY",
-   "neighborhood": "Jamaica Estates",
-   "ask": 1299000,
+   "title": "3-bed attached single-family house",
+   "area": "Rego Park, New York, NY",
+   "neighborhood": "Rego Park",
+   "ask": 858000,
    "facts": [
-    "1,738 sq ft",
-    "4 bed",
-    "3 bath"
+    "3 beds",
+    "2 baths",
+    "1,788 sq ft"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
    "door": "#354951",
-   "url": "https://www.compass.com/homedetails/181-32-Henley-Rd-Queens-NY-11432/20JMHP_pid/",
+   "url": "https://www.compass.com/homedetails/85-05-67th-Dr-Queens-NY-11374/2131GZ_pid/",
    "src": "Compass",
-   "blurb": "newly renovated kitchen with breakfast nook",
-   "tr": "A breakfast nook means your coffee has its very own address.",
+   "blurb": "A brand-new roof was installed in 2026 with a five-year warranty.",
+   "tr": "The roof is the one thing you won’t have to budget for before you unpack.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "nyc-cp-1zzdqw",
-   "img": "img/usc-nyc/2026-12-27-nyc-cp-1zzdqw-1.jpg",
+   "id": "nyc-cp-20q9od",
+   "img": "img/usc-nyc/2026-12-30-nyc-cp-20q9od-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-27-nyc-cp-1zzdqw-1.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-1zzdqw-2.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-1zzdqw-3.jpg"
+    "img/usc-nyc/2026-12-30-nyc-cp-20q9od-1.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-20q9od-2.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-20q9od-3.jpg"
    ],
-   "propertyType": "multi-family",
-   "title": "5-bed two-family home",
-   "area": "Bushwick, Brooklyn, NY",
-   "neighborhood": "Bushwick",
-   "ask": 2099000,
+   "propertyType": "house",
+   "title": "3-bed stucco colonial",
+   "area": "Queens Village, New York, NY",
+   "neighborhood": "Queens Village",
+   "ask": 1050000,
    "facts": [
-    "3,190 sq ft",
-    "5 bed",
-    "5 bath"
+    "3 beds",
+    "2.5 baths",
+    "2,100 sq ft"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
    "door": "#354951",
-   "url": "https://www.compass.com/homedetails/125-Schaefer-St-Brooklyn-NY-11207/1ZZDQW_pid/",
+   "url": "https://www.compass.com/homedetails/89-71-214th-St-Queens-NY-11427/20Q9OD_pid/",
    "src": "Compass",
-   "blurb": "five-burner gas range",
-   "tr": "A burner for every dish and still one left for the forgotten gravy.",
+   "blurb": "fresh coat of paint and brand new flooring",
+   "tr": "Your first weekend can be for pizza instead of paint rollers.",
    "copyStyle": "bespoke-v1"
   },
   {
-   "id": "nyc-cp-19drjr",
-   "img": "img/usc-nyc/2026-12-27-nyc-cp-19drjr-1.jpg",
+   "id": "nyc-cp-1oye26",
+   "img": "img/usc-nyc/2026-12-30-nyc-cp-1oye26-1.jpg",
    "imgs": [
-    "img/usc-nyc/2026-12-27-nyc-cp-19drjr-1.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-19drjr-2.jpg",
-    "img/usc-nyc/2026-12-27-nyc-cp-19drjr-3.jpg"
+    "img/usc-nyc/2026-12-30-nyc-cp-1oye26-1.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-1oye26-2.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-1oye26-3.jpg"
    ],
    "propertyType": "multi-family",
-   "title": "7-bed three-family home",
-   "area": "Bedford-Stuyvesant, Brooklyn, NY",
-   "neighborhood": "Bedford-Stuyvesant",
-   "ask": 2395000,
+   "title": "5-bed detached multi-family",
+   "area": "Rochdale, New York, NY",
+   "neighborhood": "Rochdale",
+   "ask": 1450000,
    "facts": [
-    "3,775 sq ft",
-    "7 bed",
-    "7 bath"
+    "5 beds",
+    "3 baths",
+    "3,744 sq ft"
    ],
    "ber": "",
    "el": "",
    "mat": "sidingWhite",
    "door": "#354951",
-   "url": "https://www.compass.com/homedetails/495-Bainbridge-St-Brooklyn-NY-11233/19DRJR_pid/",
+   "url": "https://www.compass.com/homedetails/142-16-180th-St-Queens-NY-11434/1OYE26_pid/",
    "src": "Compass",
-   "blurb": "three separate residences",
-   "tr": "Three households, three kitchens, and no need to negotiate fridge shelves.",
+   "blurb": "currently configured as a double duplex",
+   "tr": "Two kitchens. Finally, a way to resolve the eternal fight over the oven temperature.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-20znt8",
+   "img": "img/usc-nyc/2026-12-30-nyc-cp-20znt8-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-30-nyc-cp-20znt8-1.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-20znt8-2.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-20znt8-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "3-bed condo",
+   "area": "Williamsburg, New York, NY",
+   "neighborhood": "Williamsburg",
+   "ask": 2975000,
+   "facts": [
+    "3 beds",
+    "3 baths",
+    "1,388 sq ft"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/280-Metropolitan-Ave-Unit-2D-Brooklyn-NY-11211/20ZNT8_pid/",
+   "src": "Compass",
+   "blurb": "a dedicated gas line for a barbecue",
+   "tr": "The grill gets its own gas line. The burgers have better infrastructure than some apartments.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-2090bw",
+   "img": "img/usc-nyc/2026-12-30-nyc-cp-2090bw-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-30-nyc-cp-2090bw-1.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-2090bw-2.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-2090bw-3.jpg"
+   ],
+   "propertyType": "townhouse",
+   "title": "4-bed townhouse",
+   "area": "Red Hook, New York, NY",
+   "neighborhood": "Red Hook",
+   "ask": 2995000,
+   "facts": [
+    "4 beds",
+    "4 baths",
+    "2,382 sq ft"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/100-King-St-Brooklyn-NY-11231/2090BW_pid/",
+   "src": "Compass",
+   "blurb": "wood-burning brick fireplace and lime-wash walls",
+   "tr": "The fireplace does the heavy lifting for your cozy winter aesthetic.",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "nyc-cp-20qvav",
+   "img": "img/usc-nyc/2026-12-30-nyc-cp-20qvav-1.jpg",
+   "imgs": [
+    "img/usc-nyc/2026-12-30-nyc-cp-20qvav-1.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-20qvav-2.jpg",
+    "img/usc-nyc/2026-12-30-nyc-cp-20qvav-3.jpg"
+   ],
+   "propertyType": "condo",
+   "title": "2-bed condo with convertible third bedroom",
+   "area": "Midtown Central, New York, NY",
+   "neighborhood": "Midtown Central",
+   "ask": 3795000,
+   "facts": [
+    "2 beds (currently)",
+    "2.5 baths",
+    "2,090 sq ft"
+   ],
+   "ber": "",
+   "el": "",
+   "mat": "sidingWhite",
+   "door": "#354951",
+   "url": "https://www.compass.com/homedetails/146-W-57th-St-Unit-74A-Manhattan-NY-10019/20QVAV_pid/",
+   "src": "Compass",
+   "blurb": "complimentary breakfast",
+   "tr": "Breakfast comes with the building. Nobody said the coffee needed to be made in your own kitchen.",
    "copyStyle": "bespoke-v1"
   }
  ]
