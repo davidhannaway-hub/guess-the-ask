@@ -902,7 +902,7 @@ function sizeCanvas(){const r=app.getBoundingClientRect(),dpr=Math.min(2,window.
 
 /* run a transition: optional wall build, door open, zoom through */
 function transition(o){
- const s=sizeCanvas(),m=M[o.mat];
+ const s=sizeCanvas(),m=M[o.mat]||M.red;
  const wall=o.wall||buildWall(s.W,s.H,m,850,s.dpr),g=geom(s.W,s.H);
  const E=wall.end,start=o.wall?E:0;
  const T=o.nodoor?{a0:1e9,a1:2e9,o0:1e9,o1:2e9,z0:E+160,z1:E+620}:{a0:E+40,a1:E+220,o0:E+320,o1:E+660,z0:E+520,z1:E+1120};
@@ -928,7 +928,7 @@ function transition(o){
 /* ---------- start screen: the brick wall with today's first house taped to it ---------- */
 function drawStart(){
  const s=sizeCanvas(),h=deck[Math.min(round,ROUNDS-1)];
- startWall=buildWall(s.W,s.H,M[h.mat],850,s.dpr);
+ startWall=buildWall(s.W,s.H,M[h.mat]||M.red,850,s.dpr);
  startWall.bands.forEach(b=>b.played=true);
  ctx.setTransform(s.dpr,0,0,s.dpr,0,0);ctx.clearRect(0,0,s.W,s.H);
  drawWall(startWall,1e9);
