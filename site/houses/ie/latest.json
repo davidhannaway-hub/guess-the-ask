@@ -1,190 +1,190 @@
 {
  "country": "ie",
- "date": "2026-12-31",
- "day": 53,
+ "date": "2027-01-01",
+ "day": 54,
  "v": 3,
  "houses": [
   {
-   "id": "direct-d946a08f91e321b6",
-   "title": "4-bed detached cottage",
-   "area": "Clonea Power, Co. Waterford",
+   "id": "direct-e2c5f29cb57d9430",
+   "title": "3-bed detached bungalow",
+   "area": "Lavally, Co. Galway",
    "facts": [
-    "4 beds",
-    "2 baths",
-    "0.27 acres"
+    "3 beds",
+    "1 bath",
+    "84.55 m²"
    ],
-   "ber": "G",
+   "ber": "D2",
+   "el": "BER",
+   "ask": 205000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "It`s rural but not remote.",
+   "tr": "Enough countryside to hear the birds, not so much that getting a pint of milk becomes an expedition.",
+   "src": "Bradley Homes",
+   "url": "https://www.bradleyhomes.ie/property/fortbrown-lavally-tuam-co-galway/",
+   "copyStyle": "bespoke-v1",
+   "imgs": [
+    "img/ie/2027-01-01/direct-e2c5f29cb57d9430-1.jpg",
+    "img/ie/2027-01-01/direct-e2c5f29cb57d9430-2.jpg",
+    "img/ie/2027-01-01/direct-e2c5f29cb57d9430-3.jpg"
+   ],
+   "img": "img/ie/2027-01-01/direct-e2c5f29cb57d9430-1.jpg"
+  },
+  {
+   "id": "direct-204f06673ced0d44",
+   "title": "2-bed apartment",
+   "area": "Tralee, Co. Kerry",
+   "facts": [
+    "2 beds",
+    "2 baths",
+    "Third floor"
+   ],
+   "ber": "C",
    "el": "BER",
    "ask": 250000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "the property enjoys breathtaking views over the surrounding countryside",
-   "tr": "A view like that is a fairly convincing argument for leaving the telly off.",
-   "src": "Brophy Cusack",
-   "url": "https://brophycusack.ie/property/killerguile-clonea-power-clonea-waterford/",
+   "blurb": "The apartment also benefits from elevator access",
+   "tr": "Third-floor living, with no requirement to turn the weekly shop into leg day.",
+   "src": "Gary O’Driscoll & Co. Limited",
+   "url": "https://odriscollpropertykerry.com/properties/44-the-anchorage-the-marina-tralee-co-kerry",
    "copyStyle": "bespoke-v1",
    "imgs": [
-    "img/ie/2026-12-31/direct-d946a08f91e321b6-1.jpg",
-    "img/ie/2026-12-31/direct-d946a08f91e321b6-2.jpg",
-    "img/ie/2026-12-31/direct-d946a08f91e321b6-3.jpg"
+    "img/ie/2027-01-01/direct-204f06673ced0d44-1.jpg",
+    "img/ie/2027-01-01/direct-204f06673ced0d44-2.jpg",
+    "img/ie/2027-01-01/direct-204f06673ced0d44-3.jpg"
    ],
-   "img": "img/ie/2026-12-31/direct-d946a08f91e321b6-1.jpg"
+   "img": "img/ie/2027-01-01/direct-204f06673ced0d44-1.jpg"
   },
   {
-   "id": "direct-2a3de5f8e66214f6",
+   "id": "direct-937b8a147fbe27f7",
+   "title": "4-bed detached house with attached apartment",
+   "area": "Williamstown, Co. Galway",
+   "facts": [
+    "4 beds advertised",
+    "3 baths",
+    "Separate self-contained apartment"
+   ],
+   "ber": "B",
+   "el": "BER",
+   "ask": 350000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "This house is bright and spacious with a self-contained apartment which has a separate access.",
+   "tr": "The visiting relatives can have a key without getting a vote on the thermostat.",
+   "src": "Gerry Coffey Auctioneer & Valuer",
+   "url": "https://www.gerrycoffey.ie/listing/no-3-findale-williamstown-co-galwayf45vk72-house-for-sale/",
+   "copyStyle": "bespoke-v1",
+   "imgs": [
+    "img/ie/2027-01-01/direct-937b8a147fbe27f7-1.jpg",
+    "img/ie/2027-01-01/direct-937b8a147fbe27f7-2.jpg",
+    "img/ie/2027-01-01/direct-937b8a147fbe27f7-3.jpg"
+   ],
+   "img": "img/ie/2027-01-01/direct-937b8a147fbe27f7-1.jpg"
+  },
+  {
+   "id": "direct-096ce5526ec3e26c",
+   "title": "3-bed terraced house",
+   "area": "Naas, Co. Kildare",
+   "facts": [
+    "3 beds",
+    "A-rated",
+    "2 car spaces"
+   ],
+   "ber": "A2",
+   "el": "BER",
+   "ask": 450000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "attractive chevron flooring, wall panelling, plush carpeting and stylish Plantation Shutters.",
+   "tr": "The floor has a more sophisticated pattern than most of our good shirts.",
+   "src": "CME Estate Agents",
+   "url": "https://cmeestateagents.ie/Residential-Property/11-Whitethorn-Crescent-Naas-Naas-Kildare-W91KV6R/3580",
+   "copyStyle": "bespoke-v1",
+   "imgs": [
+    "img/ie/2027-01-01/direct-096ce5526ec3e26c-1.jpg",
+    "img/ie/2027-01-01/direct-096ce5526ec3e26c-2.jpg",
+    "img/ie/2027-01-01/direct-096ce5526ec3e26c-3.jpg"
+   ],
+   "img": "img/ie/2027-01-01/direct-096ce5526ec3e26c-1.jpg"
+  },
+  {
+   "id": "direct-b07d00ce0a82d09a",
+   "title": "3-bed semi-detached house",
+   "area": "Sallynoggin, Co. Dublin",
+   "facts": [
+    "3 beds",
+    "1 bath",
+    "90 m²"
+   ],
+   "ber": "",
+   "el": "BER",
+   "ask": 574950,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "two storage sheds one of which offers exciting potential for conversion into a home office, studio, workshop, gym or children’s den.",
+   "tr": "It’s quite a shortlist for a shed currently full of lawnmowers and mysterious extension leads.",
+   "src": "Churches Estate Agents",
+   "url": "https://www.churches.ie/property/58-orourke-park-sallynoggin-co-dublin/",
+   "copyStyle": "bespoke-v1",
+   "imgs": [
+    "img/ie/2027-01-01/direct-b07d00ce0a82d09a-1.jpg",
+    "img/ie/2027-01-01/direct-b07d00ce0a82d09a-2.jpg",
+    "img/ie/2027-01-01/direct-b07d00ce0a82d09a-3.jpg"
+   ],
+   "img": "img/ie/2027-01-01/direct-b07d00ce0a82d09a-1.jpg"
+  },
+  {
+   "id": "direct-8f6edeab03c1a7e7",
    "title": "4-bed detached house",
-   "area": "Monivea, Co. Galway",
+   "area": "Oylegate, Co. Wexford",
+   "facts": [
+    "4 beds",
+    "275.48 m²",
+    "0.79 acres"
+   ],
+   "ber": "A",
+   "el": "BER",
+   "ask": 650000,
+   "mat": "cream",
+   "door": "#1F2A2E",
+   "blurb": "the dining area boasts impressive double-height glazing",
+   "tr": "The dining room has windows big enough for a weather forecast of its own.",
+   "src": "Paula Treacy Estates",
+   "url": "https://www.paulatreacy.ie/property/featherbed-lane-millands-oylegate-enniscorthy-co-wexford-y21-ch7w/",
+   "copyStyle": "bespoke-v1",
+   "imgs": [
+    "img/ie/2027-01-01/direct-8f6edeab03c1a7e7-1.jpg",
+    "img/ie/2027-01-01/direct-8f6edeab03c1a7e7-2.jpg",
+    "img/ie/2027-01-01/direct-8f6edeab03c1a7e7-3.jpg"
+   ],
+   "img": "img/ie/2027-01-01/direct-8f6edeab03c1a7e7-1.jpg"
+  },
+  {
+   "id": "direct-7bbac5e90699bef1",
+   "title": "4-bed detached house",
+   "area": "Crosshaven, Co. Cork",
    "facts": [
     "4 beds",
     "3 baths",
-    "180 m²"
-   ],
-   "ber": "C",
-   "el": "BER",
-   "ask": 580000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "A separate living room with open fireplace provides an additional comfortable reception space.",
-   "tr": "Two reception rooms, each with a fire. No household negotiations over who gets the warm seat.",
-   "src": "Pat Callanan Property Sales",
-   "url": "https://www.patcallanan.ie/property/chapel-road-monivea-athenry-co-galway-h65w954/",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/ie/2026-12-31/direct-2a3de5f8e66214f6-1.jpg",
-    "img/ie/2026-12-31/direct-2a3de5f8e66214f6-2.jpg",
-    "img/ie/2026-12-31/direct-2a3de5f8e66214f6-3.jpg"
-   ],
-   "img": "img/ie/2026-12-31/direct-2a3de5f8e66214f6-1.jpg"
-  },
-  {
-   "id": "direct-a9f82f966e3628d4",
-   "title": "2-bed redbrick terrace",
-   "area": "Donnybrook, Dublin 4",
-   "facts": [
-    "2 beds",
-    "1 bath",
-    "58 m²"
-   ],
-   "ber": "B3",
-   "el": "BER",
-   "ask": 630000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "Fold-out desks in both bedrooms.",
-   "tr": "Even the office has learned how to put itself away after work.",
-   "src": "Owen Reilly",
-   "url": "https://www.owenreilly.ie/property/25-pembroke-cottages-donnybrook-d04-a6p5/",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/ie/2026-12-31/direct-a9f82f966e3628d4-1.jpg",
-    "img/ie/2026-12-31/direct-a9f82f966e3628d4-2.jpg",
-    "img/ie/2026-12-31/direct-a9f82f966e3628d4-3.jpg"
-   ],
-   "img": "img/ie/2026-12-31/direct-a9f82f966e3628d4-1.jpg"
-  },
-  {
-   "id": "direct-d111b9165decdf46",
-   "title": "3-bed mid-terrace",
-   "area": "Navan, Co. Meath",
-   "facts": [
-    "3 beds",
-    "1 bath",
-    "103 m²"
-   ],
-   "ber": "G",
-   "el": "BER",
-   "ask": 270000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "a substantial workshop, offering excellent potential for storage, hobbies or a variety of uses.",
-   "tr": "A dedicated workshop for all those projects you definitely started and will definitely finish.",
-   "src": "Smith Harrington",
-   "url": "https://www.smithharrington.ie/residential/1005-2-saint-brigid-s-villas-navan-navan-co-meath-c15n7d6",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/ie/2026-12-31/direct-d111b9165decdf46-1.jpg",
-    "img/ie/2026-12-31/direct-d111b9165decdf46-2.jpg",
-    "img/ie/2026-12-31/direct-d111b9165decdf46-3.jpg"
-   ],
-   "img": "img/ie/2026-12-31/direct-d111b9165decdf46-1.jpg"
-  },
-  {
-   "id": "direct-0d273b52e77bab7a",
-   "title": "4-bed detached bungalow",
-   "area": "Irish Grange, Co. Louth",
-   "facts": [
-    "4 beds",
-    "2 baths",
-    "0.91 acres"
+    "204 m²"
    ],
    "ber": "",
    "el": "BER",
-   "ask": 520000,
+   "ask": 880000,
    "mat": "cream",
    "door": "#1F2A2E",
-   "blurb": "A home office, which presents possibly the most divine place from which to do your work every day, looking out over that view",
-   "tr": "The home office comes with a better screensaver than anything Microsoft has managed.",
-   "src": "Lavelle Estate Agents",
-   "url": "https://lavelles.ie/property/irish-grange-carlingford/",
+   "blurb": "Home Gym/Office.",
+   "tr": "A dedicated room for the two things we keep promising to do before breakfast.",
+   "src": "Dennehy Auctioneers",
+   "url": "https://dennehyauctioneers.ie/properties/121-brightwater-crosshaven-co-cork-p43fd37/",
    "copyStyle": "bespoke-v1",
    "imgs": [
-    "img/ie/2026-12-31/direct-0d273b52e77bab7a-1.jpg",
-    "img/ie/2026-12-31/direct-0d273b52e77bab7a-2.jpg",
-    "img/ie/2026-12-31/direct-0d273b52e77bab7a-3.jpg"
+    "img/ie/2027-01-01/direct-7bbac5e90699bef1-1.jpg",
+    "img/ie/2027-01-01/direct-7bbac5e90699bef1-2.jpg",
+    "img/ie/2027-01-01/direct-7bbac5e90699bef1-3.jpg"
    ],
-   "img": "img/ie/2026-12-31/direct-0d273b52e77bab7a-1.jpg"
-  },
-  {
-   "id": "direct-98cea72dc9c574c2",
-   "title": "4-bed detached dormer bungalow",
-   "area": "Asdee, Co. Kerry",
-   "facts": [
-    "4 beds",
-    "1 en-suite",
-    "170 m²"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 349000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "a separate detached utility building versatile enough for various uses",
-   "tr": "An extra building for the home gym, the office or the hobby that got completely out of hand.",
-   "src": "Dillon Prendiville Auctioneers",
-   "url": "https://www.dpa.ie/sales/residential-sales/dpa-ref-724-gullane-east-asdee-ballybunion-co-kerry-v31fn82-724",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/ie/2026-12-31/direct-98cea72dc9c574c2-1.jpg",
-    "img/ie/2026-12-31/direct-98cea72dc9c574c2-2.jpg",
-    "img/ie/2026-12-31/direct-98cea72dc9c574c2-3.jpg"
-   ],
-   "img": "img/ie/2026-12-31/direct-98cea72dc9c574c2-1.jpg"
-  },
-  {
-   "id": "direct-8f276e9826c92287",
-   "title": "3-bed dormer bungalow",
-   "area": "Cahir, Co. Tipperary",
-   "facts": [
-    "3 beds",
-    "2 baths",
-    "5 acres"
-   ],
-   "ber": "",
-   "el": "BER",
-   "ask": 570000,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "the property spans 5 acres and includes stables, workshops, and mature gardens",
-   "tr": "Even the horse gets its own accommodation.",
-   "src": "O’Brien & Egan Estate Agents",
-   "url": "https://obrienandeganestateagents.com/property/for-sale-spacious-3-bedroom-dormer-bungalow-on-5-acres-just-2km-from-cahir-town/",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/ie/2026-12-31/direct-8f276e9826c92287-1.jpg",
-    "img/ie/2026-12-31/direct-8f276e9826c92287-2.jpg",
-    "img/ie/2026-12-31/direct-8f276e9826c92287-3.jpg"
-   ],
-   "img": "img/ie/2026-12-31/direct-8f276e9826c92287-1.jpg"
+   "img": "img/ie/2027-01-01/direct-7bbac5e90699bef1-1.jpg"
   }
  ]
 }
