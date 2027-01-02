@@ -1,190 +1,190 @@
 {
  "country": "uk",
- "date": "2027-01-01",
- "day": 54,
+ "date": "2027-01-02",
+ "day": 55,
  "v": 3,
  "houses": [
   {
-   "id": "direct-38bc501b8b5cbe0c",
-   "title": "1 bed town-centre flat",
-   "area": "Newbury, Berkshire",
-   "facts": [
-    "1 bed",
-    "Separate kitchen/diner",
-    "No parking"
-   ],
-   "ber": "D",
-   "el": "EPC",
-   "ask": 155000,
-   "mat": "red",
-   "door": "#1F2A2E",
-   "blurb": "No parking",
-   "tr": "Your flat is in the centre of town. Your car is on its own.",
-   "src": "Winkworth Newbury",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/northbrook-street-newbury-berkshire-rg14/NEB260239",
-   "copyStyle": "bespoke-v1",
+   "id": "direct-296b7f8576c50876",
+   "img": "img/uk/2027-01-02-direct-296b7f8576c50876-gallery-1.jpg",
    "imgs": [
-    "img/uk/2027-01-01-direct-38bc501b8b5cbe0c-gallery-1.jpg",
-    "img/uk/2027-01-01-direct-38bc501b8b5cbe0c-gallery-2.jpg",
-    "img/uk/2027-01-01-direct-38bc501b8b5cbe0c-gallery-3.jpg"
+    "img/uk/2027-01-02-direct-296b7f8576c50876-gallery-1.jpg",
+    "img/uk/2027-01-02-direct-296b7f8576c50876-gallery-2.jpg",
+    "img/uk/2027-01-02-direct-296b7f8576c50876-gallery-3.jpg"
    ],
-   "img": "img/uk/2027-01-01-direct-38bc501b8b5cbe0c-gallery-1.jpg"
-  },
-  {
-   "id": "direct-5ebce2de2831a652",
-   "title": "2 bed terraced house",
-   "area": "Duddingston, Edinburgh",
+   "title": "2-bed second-floor flat",
+   "area": "Exeter, Devon",
    "facts": [
     "2 beds",
-    "Driveway",
-    "Rear garden"
+    "1 bath",
+    "Allocated parking"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 175000,
+   "mat": "mixed",
+   "door": "#354951",
+   "blurb": "allocated off-road parking",
+   "tr": "The car has its own guaranteed spot. In a city centre, that feels almost as luxurious as the flat.",
+   "src": "Winkworth Exeter",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/powhay-mills-tudor-street-exeter-ex4/EXE240125",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-4fe56815f5f5574b",
+   "img": "img/uk/2027-01-02-direct-4fe56815f5f5574b-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2027-01-02-direct-4fe56815f5f5574b-gallery-1.jpg",
+    "img/uk/2027-01-02-direct-4fe56815f5f5574b-gallery-2.jpg",
+    "img/uk/2027-01-02-direct-4fe56815f5f5574b-gallery-3.jpg"
+   ],
+   "title": "2-bed first-floor flat",
+   "area": "Trinity, Edinburgh",
+   "facts": [
+    "2 beds",
+    "1 bath",
+    "Shared rear garden"
    ],
    "ber": "C",
    "el": "EPC",
-   "ask": 210000,
-   "mat": "newred",
-   "door": "#1F2A2E",
-   "blurb": "double built-in mirrored wardrobes",
-   "tr": "You can check that outfit twice before deciding against it.",
+   "ask": 190000,
+   "mat": "mixed",
+   "door": "#354951",
+   "blurb": "communal drying green",
+   "tr": "Your tumble dryer has been replaced by a large patch of grass and the Scottish weather.",
    "src": "Warners",
-   "url": "https://www.warnersllp.com/homes-for-sale/property-details/5-vexhim-park-duddingston-edinburgh-eh15-3sb/291094/",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/uk/2027-01-01-direct-5ebce2de2831a652-gallery-1.jpg",
-    "img/uk/2027-01-01-direct-5ebce2de2831a652-gallery-2.jpg",
-    "img/uk/2027-01-01-direct-5ebce2de2831a652-gallery-3.jpg"
-   ],
-   "img": "img/uk/2027-01-01-direct-5ebce2de2831a652-gallery-1.jpg"
+   "url": "https://www.warnersllp.com/homes-for-sale/property-details/154-grierson-gardens-trinity-edinburgh-eh5-2as/291679/",
+   "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-17f75024bddcbbb9",
-   "title": "2 bed Victorian terrace",
-   "area": "Brislington, Bristol",
+   "id": "direct-3a9e2f2d6c789291",
+   "img": "img/uk/2027-01-02-direct-3a9e2f2d6c789291-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2027-01-02-direct-3a9e2f2d6c789291-gallery-1.jpg",
+    "img/uk/2027-01-02-direct-3a9e2f2d6c789291-gallery-2.jpg",
+    "img/uk/2027-01-02-direct-3a9e2f2d6c789291-gallery-3.jpg"
+   ],
+   "title": "4-bed Victorian terraced house",
+   "area": "Abington, Northampton",
    "facts": [
-    "2 beds",
-    "Separate office",
-    "Courtyard garden"
+    "4 beds",
+    "2 baths",
+    "Converted lower ground floor"
+   ],
+   "ber": "",
+   "el": "EPC",
+   "ask": 285000,
+   "mat": "mixed",
+   "door": "#354951",
+   "blurb": "brand new carpets throughout the ground and first floors",
+   "tr": "The first person to spill a cup of tea is going to be very unpopular.",
+   "src": "Winkworth Northampton",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/lutterworth-road-northampton-northamptonshire-nn1/NOR260056",
+   "copyStyle": "bespoke-v1"
+  },
+  {
+   "id": "direct-e7c93542734c4068",
+   "img": "img/uk/2027-01-02-direct-e7c93542734c4068-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2027-01-02-direct-e7c93542734c4068-gallery-1.jpg",
+    "img/uk/2027-01-02-direct-e7c93542734c4068-gallery-2.jpg",
+    "img/uk/2027-01-02-direct-e7c93542734c4068-gallery-3.jpg"
+   ],
+   "title": "3-bed terraced house",
+   "area": "Ashley Down, Bristol",
+   "facts": [
+    "3 beds",
+    "1 bath",
+    "Conservatory"
    ],
    "ber": "D",
    "el": "EPC",
-   "ask": 375000,
+   "ask": 400000,
    "mat": "mixed",
-   "door": "#1F2A2E",
-   "blurb": "a separate office",
-   "tr": "Finally, a place for the work laptop that is not the end of the dining table.",
-   "src": "Ocean Estate Agents",
-   "url": "https://www.oceanhome.co.uk/properties/sales/1049569/",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/uk/2027-01-01-direct-17f75024bddcbbb9-gallery-1.jpg",
-    "img/uk/2027-01-01-direct-17f75024bddcbbb9-gallery-2.jpg",
-    "img/uk/2027-01-01-direct-17f75024bddcbbb9-gallery-3.jpg"
-   ],
-   "img": "img/uk/2027-01-01-direct-17f75024bddcbbb9-gallery-1.jpg"
+   "door": "#354951",
+   "blurb": "One owner from new",
+   "tr": "The house has had fewer owners than most of us have had mobile phones.",
+   "src": "Ocean Bishopston",
+   "url": "https://www.oceanhome.co.uk/properties/sales/961425/",
+   "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-f80363069a81afe7",
-   "title": "3 bed terraced house",
-   "area": "Palmers Green, London",
+   "id": "direct-dbda6b108ec405b7",
+   "img": "img/uk/2027-01-02-direct-dbda6b108ec405b7-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2027-01-02-direct-dbda6b108ec405b7-gallery-1.jpg",
+    "img/uk/2027-01-02-direct-dbda6b108ec405b7-gallery-2.jpg",
+    "img/uk/2027-01-02-direct-dbda6b108ec405b7-gallery-3.jpg"
+   ],
+   "title": "3-bed bungalow",
+   "area": "Radyr, Cardiff",
    "facts": [
     "3 beds",
-    "46 ft rear garden",
-    "Chain-free"
+    "1 shower room",
+    "Long driveway"
    ],
-   "ber": "",
+   "ber": "C",
    "el": "EPC",
-   "ask": 580000,
-   "mat": "red",
-   "door": "#1F2A2E",
-   "blurb": "full rewiring in 2022",
-   "tr": "All the wiring has been done. You may now argue about paint colours instead.",
-   "src": "Winkworth Palmers Green",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/ash-grove-london-n13/PGN260237",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/uk/2027-01-01-direct-f80363069a81afe7-gallery-1.jpg",
-    "img/uk/2027-01-01-direct-f80363069a81afe7-gallery-2.jpg",
-    "img/uk/2027-01-01-direct-f80363069a81afe7-gallery-3.jpg"
-   ],
-   "img": "img/uk/2027-01-01-direct-f80363069a81afe7-gallery-1.jpg"
+   "ask": 450000,
+   "mat": "mixed",
+   "door": "#354951",
+   "blurb": "Sitting Room/ Bedroom Three",
+   "tr": "You can have a second sitting room or a third bedroom. Just decide before the in-laws arrive.",
+   "src": "MGY",
+   "url": "https://www.mgy.co.uk/properties/3-bedroom-bungalow-on-bryn-rhosyn-radyr-cardiff-cf15-8rn-a14659d8-998a-4937-b339-babed17e8e8c/",
+   "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-2fd9d57f410eff7d",
-   "title": "2 bed waterfront penthouse",
-   "area": "Cardiff Bay, Wales",
+   "id": "direct-2bdfda6a4c86c398",
+   "img": "img/uk/2027-01-02-direct-2bdfda6a4c86c398-gallery-1.jpg",
+   "imgs": [
+    "img/uk/2027-01-02-direct-2bdfda6a4c86c398-gallery-1.jpg",
+    "img/uk/2027-01-02-direct-2bdfda6a4c86c398-gallery-2.jpg",
+    "img/uk/2027-01-02-direct-2bdfda6a4c86c398-gallery-3.jpg"
+   ],
+   "title": "2-bed first-floor flat",
+   "area": "Brook Green, London",
    "facts": [
     "2 beds",
-    "2 baths",
-    "Large private terrace"
+    "1 bath",
+    "719 sq ft"
    ],
-   "ber": "",
+   "ber": "D",
    "el": "EPC",
-   "ask": 399950,
-   "mat": "cream",
-   "door": "#1F2A2E",
-   "blurb": "24 hr concierge and leisure facilities",
-   "tr": "Someone else gets to deal with the midnight delivery driver.",
-   "src": "MGY",
-   "url": "https://www.mgy.co.uk/properties/2-bedroom-penthouse-on-malaga-house-penstone-court-century-wharf-cardiff-cf10-5nn-0b3f2618-7dd9-431d-96dc-67220f515e62/",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/uk/2027-01-01-direct-2fd9d57f410eff7d-gallery-1.jpg",
-    "img/uk/2027-01-01-direct-2fd9d57f410eff7d-gallery-2.jpg",
-    "img/uk/2027-01-01-direct-2fd9d57f410eff7d-gallery-3.jpg"
-   ],
-   "img": "img/uk/2027-01-01-direct-2fd9d57f410eff7d-gallery-1.jpg"
+   "ask": 675000,
+   "mat": "mixed",
+   "door": "#354951",
+   "blurb": "beautiful high ceilings and a feature fire place",
+   "tr": "Finally, a ceiling high enough for the ludicrously tall Christmas tree you bought in the sales.",
+   "src": "Winkworth Hammersmith",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/sinclair-road-brook-green-london-w14/HAM220129",
+   "copyStyle": "bespoke-v1"
   },
   {
-   "id": "direct-02b1233fd8179d5b",
-   "title": "1 bed apartment with balcony",
-   "area": "Newbury, Berkshire",
-   "facts": [
-    "1 bed",
-    "Large balcony",
-    "Allocated parking"
-   ],
-   "ber": "B",
-   "el": "EPC",
-   "ask": 210000,
-   "mat": "white",
-   "door": "#1F2A2E",
-   "blurb": "The owner has also added a breakfast bar to enjoy the beautiful views",
-   "tr": "Breakfast with a view, even when your only culinary achievement is toast.",
-   "src": "Winkworth Newbury",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/kingman-way-newbury-berkshire-rg14/REA260917",
-   "copyStyle": "bespoke-v1",
+   "id": "direct-aac80e482944e649",
+   "img": "img/uk/2027-01-02-direct-aac80e482944e649-gallery-1.jpg",
    "imgs": [
-    "img/uk/2027-01-01-direct-02b1233fd8179d5b-gallery-1.jpg",
-    "img/uk/2027-01-01-direct-02b1233fd8179d5b-gallery-2.jpg",
-    "img/uk/2027-01-01-direct-02b1233fd8179d5b-gallery-3.jpg"
+    "img/uk/2027-01-02-direct-aac80e482944e649-gallery-1.jpg",
+    "img/uk/2027-01-02-direct-aac80e482944e649-gallery-2.jpg",
+    "img/uk/2027-01-02-direct-aac80e482944e649-gallery-3.jpg"
    ],
-   "img": "img/uk/2027-01-01-direct-02b1233fd8179d5b-gallery-1.jpg"
-  },
-  {
-   "id": "direct-77a1da6f73e61c41",
-   "title": "4 bed Victorian end terrace",
-   "area": "Greenwich, London",
+   "title": "4-bed Victorian terraced house",
+   "area": "Kennington, London",
    "facts": [
     "4 beds",
-    "4 floors",
-    "Private rear garden"
+    "2 baths",
+    "1,620 sq ft"
    ],
-   "ber": "",
+   "ber": "D",
    "el": "EPC",
-   "ask": 1600000,
-   "mat": "newred",
-   "door": "#1F2A2E",
-   "blurb": "extensive eaves storage",
-   "tr": "At last, a dedicated hiding place for the Christmas decorations you swear you will sort out next year.",
-   "src": "Winkworth Greenwich",
-   "url": "https://www.winkworth.co.uk/properties/for-sale/devonshire-drive-greenwich-london-se10/GRE260280",
-   "copyStyle": "bespoke-v1",
-   "imgs": [
-    "img/uk/2027-01-01-direct-77a1da6f73e61c41-gallery-1.jpg",
-    "img/uk/2027-01-01-direct-77a1da6f73e61c41-gallery-2.jpg",
-    "img/uk/2027-01-01-direct-77a1da6f73e61c41-gallery-3.jpg"
-   ],
-   "img": "img/uk/2027-01-01-direct-77a1da6f73e61c41-gallery-1.jpg"
+   "ask": 1350000,
+   "mat": "mixed",
+   "door": "#354951",
+   "blurb": "very generous double reception with a bay window",
+   "tr": "Two reception spaces: one for guests and one for escaping the guests.",
+   "src": "Winkworth Kennington",
+   "url": "https://www.winkworth.co.uk/properties/for-sale/sharsted-street-london-se17/KEN240217",
+   "copyStyle": "bespoke-v1"
   }
  ]
 }
