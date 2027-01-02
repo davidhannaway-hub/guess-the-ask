@@ -1,204 +1,204 @@
 {
   "country": "usc-boston",
-  "date": "2027-01-01",
-  "day": 47,
+  "date": "2027-01-02",
+  "day": 48,
   "v": 3,
   "houses": [
     {
-      "id": "bos-cp-1z9m53",
-      "img": "img/usc-boston/2027-01-01-bos-cp-1z9m53-1.jpg",
+      "id": "bos-cp-1zdkjn",
+      "img": "img/usc-boston/2027-01-02-bos-cp-1zdkjn-1.jpg",
       "imgs": [
-        "img/usc-boston/2027-01-01-bos-cp-1z9m53-1.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-1z9m53-2.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-1z9m53-3.jpg"
+        "img/usc-boston/2027-01-02-bos-cp-1zdkjn-1.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1zdkjn-2.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1zdkjn-3.jpg"
       ],
-      "title": "1 bed condo",
       "propertyType": "condo",
-      "neighborhood": "Eagle Hill",
-      "area": "Eagle Hill, East Boston, Boston, MA",
+      "title": "1-bed condo",
+      "area": "Back Bay, Boston, MA",
+      "neighborhood": "Back Bay",
+      "ask": 624900,
       "facts": [
-        "726 sq ft",
         "1 bed",
         "1 bath",
-        "Private balcony"
+        "510 sq ft"
       ],
       "ber": "",
       "el": "",
-      "ask": 479000,
       "mat": "sidingWhite",
-      "door": "#1F2A2E",
-      "blurb": "a private balcony extends the living space outdoors",
-      "tr": "The privacy screen means you can have your morning coffee without a neighborhood meeting.",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/119-Marlborough-St-Unit-10-Boston-MA-02116/1ZDKJN_pid/",
       "src": "Compass",
-      "url": "https://www.compass.com/homedetails/47-Condor-St-Unit-202-Boston-MA-02128/1Z9M53_pid/",
+      "blurb": "coveted roof rights",
+      "tr": "You get roof rights. Boston finally lets you own a little piece of the sky.",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "bos-cp-1y744p",
-      "img": "img/usc-boston/2027-01-01-bos-cp-1y744p-1.jpg",
+      "id": "bos-cp-1ypy8x",
+      "img": "img/usc-boston/2027-01-02-bos-cp-1ypy8x-1.jpg",
       "imgs": [
-        "img/usc-boston/2027-01-01-bos-cp-1y744p-1.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-1y744p-2.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-1y744p-3.jpg"
+        "img/usc-boston/2027-01-02-bos-cp-1ypy8x-1.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1ypy8x-2.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1ypy8x-3.jpg"
       ],
-      "title": "1 bed condo",
       "propertyType": "condo",
-      "neighborhood": "Waterfront",
-      "area": "Waterfront, Boston, MA",
+      "title": "Studio condo",
+      "area": "Seaport, Boston, MA",
+      "neighborhood": "Seaport",
+      "ask": 899000,
       "facts": [
-        "1,237 sq ft",
-        "1 bed",
-        "2 bath"
+        "Studio",
+        "1 bath",
+        "508 sq ft"
       ],
       "ber": "",
       "el": "",
-      "ask": 969000,
       "mat": "sidingWhite",
-      "door": "#1F2A2E",
-      "blurb": "33rd floor of Harbor Towers",
-      "tr": "At the 33rd floor, even your morning coffee comes with a skyline.",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/22-Liberty-Dr-Unit-4L-Boston-MA-02210/1YPY8X_pid/",
       "src": "Compass",
-      "url": "https://www.compass.com/homedetails/85-E-India-Row-Unit-33G-Boston-MA-02110/1Y744P_pid/",
+      "blurb": "seamlessly integrated Murphy bed",
+      "tr": "Your living room clocks out at bedtime and becomes your bedroom.",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "bos-cp-196f7g",
-      "img": "img/usc-boston/2027-01-01-bos-cp-196f7g-1.jpg",
+      "id": "bos-cp-2judjt",
+      "img": "img/usc-boston/2027-01-02-bos-cp-2judjt-1.jpg",
       "imgs": [
-        "img/usc-boston/2027-01-01-bos-cp-196f7g-1.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-196f7g-2.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-196f7g-3.jpg"
+        "img/usc-boston/2027-01-02-bos-cp-2judjt-1.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-2judjt-2.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-2judjt-3.jpg"
       ],
-      "title": "2 bed condo",
       "propertyType": "condo",
-      "neighborhood": "Union Park",
-      "area": "Union Park, South End, Boston, MA",
+      "title": "2-bed condo",
+      "area": "East Boston, Boston, MA",
+      "neighborhood": "East Boston",
+      "ask": 925000,
       "facts": [
-        "814 sq ft",
-        "2 bed",
-        "2 bath"
+        "2 beds",
+        "2.5 baths",
+        "1,679 sq ft"
       ],
       "ber": "",
       "el": "",
-      "ask": 1099000,
       "mat": "sidingWhite",
-      "door": "#1F2A2E",
-      "blurb": "secure package delivery",
-      "tr": "Your online shopping now has better security than your laptop.",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/4-Haynes-St-Unit-4-Boston-MA-02128/2JUDJT_pid/",
       "src": "Compass",
-      "url": "https://www.compass.com/homedetails/1395-Washington-St-Unit-506-Boston-MA-02118/196F7G_pid/",
+      "blurb": "radiant heated floors",
+      "tr": "Those bathroom tiles are ready for a New England winter before you are.",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "bos-cp-1hr5zp",
-      "img": "img/usc-boston/2027-01-01-bos-cp-1hr5zp-1.jpg",
+      "id": "bos-cp-1zhnuz",
+      "img": "img/usc-boston/2027-01-02-bos-cp-1zhnuz-1.jpg",
       "imgs": [
-        "img/usc-boston/2027-01-01-bos-cp-1hr5zp-1.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-1hr5zp-2.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-1hr5zp-3.jpg"
+        "img/usc-boston/2027-01-02-bos-cp-1zhnuz-1.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1zhnuz-2.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1zhnuz-3.jpg"
       ],
-      "title": "2 bed condo",
       "propertyType": "condo",
-      "neighborhood": "Hyde Square",
-      "area": "Hyde Square, Jamaica Plain, Boston, MA",
+      "title": "2-bed condo",
+      "area": "Chinatown, Boston, MA",
+      "neighborhood": "Chinatown",
+      "ask": 1150000,
       "facts": [
-        "1,409 sq ft",
-        "2 bed",
-        "2.5 bath"
+        "2 beds",
+        "2 baths",
+        "1,043 sq ft",
+        "Optional 2-year seller leaseback"
       ],
       "ber": "",
       "el": "",
-      "ask": 1100000,
       "mat": "sidingWhite",
-      "door": "#1F2A2E",
-      "blurb": "A 12-month builder's warranty",
-      "tr": "Twelve months of warranty: a year where that weird noise is somebody else’s problem.",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/55-Lagrange-St-Unit-304-Boston-MA-02111/1ZHNUZ_pid/",
       "src": "Compass",
-      "url": "https://www.compass.com/homedetails/79-Sheridan-St-Unit-2-Boston-MA-02130/1HR5ZP_pid/",
+      "blurb": "curved wall of floor-to-ceiling windows",
+      "tr": "Your windows curve around the city view. Good luck finding curtains.",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "bos-cp-1ynif0",
-      "img": "img/usc-boston/2027-01-01-bos-cp-1ynif0-1.jpg",
+      "id": "bos-cp-1z8uas",
+      "img": "img/usc-boston/2027-01-02-bos-cp-1z8uas-1.jpg",
       "imgs": [
-        "img/usc-boston/2027-01-01-bos-cp-1ynif0-1.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-1ynif0-2.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-1ynif0-3.jpg"
+        "img/usc-boston/2027-01-02-bos-cp-1z8uas-1.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1z8uas-2.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1z8uas-3.jpg"
       ],
-      "title": "2 bed condo",
       "propertyType": "condo",
-      "neighborhood": "Seaport District",
-      "area": "Seaport District, South Boston Waterfront, Boston, MA",
-      "facts": [
-        "1,064 sq ft",
-        "2 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "ask": 1849900,
-      "mat": "sidingWhite",
-      "door": "#1F2A2E",
-      "blurb": "Two valet parking spaces add exceptional convenience.",
-      "tr": "Two valet spaces. Your cars have a better chance of getting a good night’s sleep than you do.",
-      "src": "Compass",
-      "url": "https://www.compass.com/homedetails/133-Seaport-Blvd-Unit-1602-Boston-MA-02210/1YNIF0_pid/",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "bos-cp-2g4yq8",
-      "img": "img/usc-boston/2027-01-01-bos-cp-2g4yq8-1.jpg",
-      "imgs": [
-        "img/usc-boston/2027-01-01-bos-cp-2g4yq8-1.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-2g4yq8-2.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-2g4yq8-3.jpg"
-      ],
-      "title": "2 bed condo",
-      "propertyType": "condo",
-      "neighborhood": "Fort Point",
+      "title": "2-bed duplex condo",
       "area": "Fort Point, Boston, MA",
+      "neighborhood": "Fort Point",
+      "ask": 1695000,
       "facts": [
-        "1,438 sq ft",
-        "2 bed",
-        "2 bath"
+        "2 beds",
+        "2.5 baths",
+        "2,351 sq ft"
       ],
       "ber": "",
       "el": "",
-      "ask": 2700000,
       "mat": "sidingWhite",
-      "door": "#1F2A2E",
-      "blurb": "800+ sq/ft wraparound outdoor space",
-      "tr": "That terrace is bigger than plenty of apartments. You could charge your patio furniture rent.",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/25-Channel-Center-St-Unit-610-Boston-MA-02210/1Z8UAS_pid/",
       "src": "Compass",
-      "url": "https://www.compass.com/homedetails/346-Congress-St-Unit-PH-701-Boston-MA-02210/2G4YQ8_pid/",
+      "blurb": "dramatic two-story living room",
+      "tr": "The living room is so tall your houseplants might start demanding a second floor.",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "bos-cp-1z5hnd",
-      "img": "img/usc-boston/2027-01-01-bos-cp-1z5hnd-1.jpg",
+      "id": "bos-cp-1ylyb7",
+      "img": "img/usc-boston/2027-01-02-bos-cp-1ylyb7-1.jpg",
       "imgs": [
-        "img/usc-boston/2027-01-01-bos-cp-1z5hnd-1.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-1z5hnd-2.jpg",
-        "img/usc-boston/2027-01-01-bos-cp-1z5hnd-3.jpg"
+        "img/usc-boston/2027-01-02-bos-cp-1ylyb7-1.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1ylyb7-2.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1ylyb7-3.jpg"
       ],
-      "title": "3 bed condo",
       "propertyType": "condo",
-      "neighborhood": "Downtown Boston",
-      "area": "Downtown Boston, Boston, MA",
+      "title": "3-bed condo",
+      "area": "Fort Point, Boston, MA",
+      "neighborhood": "Fort Point",
+      "ask": 1895000,
       "facts": [
-        "2,196 sq ft",
-        "3 bed",
-        "4 bath"
+        "3 beds",
+        "2 baths",
+        "2,081 sq ft"
       ],
       "ber": "",
       "el": "",
-      "ask": 3550000,
       "mat": "sidingWhite",
-      "door": "#1F2A2E",
-      "blurb": "soaring 11-foot ceilings",
-      "tr": "Eleven-foot ceilings: at last, somewhere to let the Christmas tree finish growing.",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/25-Channel-Center-St-Unit-1002-Boston-MA-02210/1YLYB7_pid/",
       "src": "Compass",
-      "url": "https://www.compass.com/homedetails/1-Franklin-St-Unit-5105-Boston-MA-02110/1Z5HND_pid/",
+      "blurb": "two-zone wine fridge",
+      "tr": "Red and white each get their own climate control. Your guests can fight over the thermostat.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "bos-cp-1a7gjq",
+      "img": "img/usc-boston/2027-01-02-bos-cp-1a7gjq-1.jpg",
+      "imgs": [
+        "img/usc-boston/2027-01-02-bos-cp-1a7gjq-1.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1a7gjq-2.jpg",
+        "img/usc-boston/2027-01-02-bos-cp-1a7gjq-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "3-bed penthouse condo",
+      "area": "South End, Boston, MA",
+      "neighborhood": "South End",
+      "ask": 2799000,
+      "facts": [
+        "3 beds",
+        "2.5 baths",
+        "1,553 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/380-Harrison-Ave-Unit-PH1H-Boston-MA-02118/1A7GJQ_pid/",
+      "src": "Compass",
+      "blurb": "sleek gas fireplace",
+      "tr": "A fireplace with an on switch: all the cozy, none of the firewood workout.",
       "copyStyle": "bespoke-v1"
     }
   ]
