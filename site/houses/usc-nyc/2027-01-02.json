@@ -1,0 +1,204 @@
+{
+  "country": "usc-nyc",
+  "date": "2027-01-02",
+  "day": 48,
+  "v": 3,
+  "houses": [
+    {
+      "id": "nyc-cp-21koey",
+      "img": "img/usc-nyc/2027-01-02-nyc-cp-21koey-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2027-01-02-nyc-cp-21koey-1.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-21koey-2.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-21koey-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "1-bed co-op",
+      "area": "Brighton Beach, New York, NY",
+      "neighborhood": "Brighton Beach",
+      "ask": 250000,
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "Five closets"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/2727-Ocean-Pkwy-Unit-E-22-Brooklyn-NY-11235/21KOEY_pid/",
+      "src": "Compass",
+      "blurb": "Five Closets",
+      "tr": "Five closets: finally, your winter coats can have a room of their own.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20nwzg",
+      "img": "img/usc-nyc/2027-01-02-nyc-cp-20nwzg-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2027-01-02-nyc-cp-20nwzg-1.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-20nwzg-2.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-20nwzg-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "2-bed co-op",
+      "area": "Midwood, New York, NY",
+      "neighborhood": "Midwood",
+      "ask": 305000,
+      "facts": [
+        "2 beds",
+        "1 bath",
+        "700 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/909-E-29th-St-Unit-6G-Brooklyn-NY-11210/20NWZG_pid/",
+      "src": "Compass",
+      "blurb": "custom fitted library shelving",
+      "tr": "A built-in library is a very classy way to hide how many books you have not read.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20571u",
+      "img": "img/usc-nyc/2027-01-02-nyc-cp-20571u-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2027-01-02-nyc-cp-20571u-1.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-20571u-2.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-20571u-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "1-bed condo",
+      "area": "Downtown Brooklyn, New York, NY",
+      "neighborhood": "Downtown Brooklyn",
+      "ask": 699000,
+      "facts": [
+        "1 bed",
+        "1 bath",
+        "512 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/189-Schermerhorn-St-Unit-22G-Brooklyn-NY-11201/20571U_pid/",
+      "src": "Compass",
+      "blurb": "Spectacular Manhattan skyline views",
+      "tr": "The skyline is the screensaver, and it comes with no monthly subscription.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-20zr9g",
+      "img": "img/usc-nyc/2027-01-02-nyc-cp-20zr9g-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2027-01-02-nyc-cp-20zr9g-1.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-20zr9g-2.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-20zr9g-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "2-bed co-op",
+      "area": "Sutton Place, New York, NY",
+      "neighborhood": "Sutton Place",
+      "ask": 997000,
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "Private greenhouse"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/411-E-57th-St-Unit-2D-Manhattan-NY-10022/20ZR9G_pid/",
+      "src": "Compass",
+      "blurb": "Private Indoor-Outdoor Greenhouse",
+      "tr": "Finally, a place where your houseplants can complain about the rent too.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-1m7wtp",
+      "img": "img/usc-nyc/2027-01-02-nyc-cp-1m7wtp-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2027-01-02-nyc-cp-1m7wtp-1.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-1m7wtp-2.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-1m7wtp-3.jpg"
+      ],
+      "propertyType": "co-op",
+      "title": "3-bed prewar co-op",
+      "area": "Morningside Heights, New York, NY",
+      "neighborhood": "Morningside Heights",
+      "ask": 1450000,
+      "facts": [
+        "3 beds",
+        "1.5 baths",
+        "Prewar building"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/532-W-111th-St-Unit-26-Manhattan-NY-10025/1M7WTP_pid/",
+      "src": "Compass",
+      "blurb": "75 linear feet of wall space",
+      "tr": "At last, enough wall space to hang all the art you bought before measuring.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-2lptml",
+      "img": "img/usc-nyc/2027-01-02-nyc-cp-2lptml-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2027-01-02-nyc-cp-2lptml-1.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-2lptml-2.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-2lptml-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Williamsburg, New York, NY",
+      "neighborhood": "Williamsburg",
+      "ask": 1825000,
+      "facts": [
+        "2 beds",
+        "2 baths",
+        "990 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/185-Skillman-Ave-Unit-4R-Brooklyn-NY-11211/2LPTML_pid/",
+      "src": "Compass",
+      "blurb": "private covered terrace",
+      "tr": "Your outdoor dinner party has a Plan B for the weather built right in.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "nyc-cp-210vyy",
+      "img": "img/usc-nyc/2027-01-02-nyc-cp-210vyy-1.jpg",
+      "imgs": [
+        "img/usc-nyc/2027-01-02-nyc-cp-210vyy-1.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-210vyy-2.jpg",
+        "img/usc-nyc/2027-01-02-nyc-cp-210vyy-3.jpg"
+      ],
+      "propertyType": "townhouse",
+      "title": "5-bed two-family townhouse",
+      "area": "Gowanus, New York, NY",
+      "neighborhood": "Gowanus",
+      "ask": 2795000,
+      "facts": [
+        "5 beds",
+        "3 baths",
+        "2,920 sq ft"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.compass.com/homedetails/478-President-St-Brooklyn-NY-11215/210VYY_pid/",
+      "src": "Compass",
+      "blurb": "currently utilized as a two-family residence",
+      "tr": "A house with a built-in solution for when the in-laws say they are just visiting.",
+      "copyStyle": "bespoke-v1"
+    }
+  ]
+}

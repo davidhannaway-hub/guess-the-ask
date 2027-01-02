@@ -1,201 +1,205 @@
 {
   "country": "usc-chicago",
-  "date": "2027-01-01",
-  "day": 47,
+  "date": "2027-01-02",
+  "day": 48,
   "v": 3,
   "houses": [
     {
-      "id": "chi-dt-12825091",
-      "img": "img/usc-chicago/2027-01-01-chi-dt-12825091-gallery-1.jpg",
+      "id": "chi-dt-12802221",
+      "img": "img/usc-chicago/2027-01-02-chi-dt-12802221-gallery-1.jpg",
       "imgs": [
-        "img/usc-chicago/2027-01-01-chi-dt-12825091-gallery-1.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12825091-gallery-2.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12825091-gallery-3.jpg"
+        "img/usc-chicago/2027-01-02-chi-dt-12802221-gallery-1.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12802221-gallery-2.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12802221-gallery-3.jpg"
       ],
-      "propertyType": "house",
-      "title": "4-bed house",
-      "area": "Park Manor, Chicago, IL",
-      "neighborhood": "Park Manor",
-      "ask": 245000,
+      "propertyType": "condo",
+      "title": "1-bed condo",
+      "area": "River North, Chicago, IL",
+      "neighborhood": "River North",
+      "ask": 295000,
       "facts": [
-        "4 bed",
-        "2 bath"
+        "1 bed + den",
+        "1 bath",
+        "Garage parking included"
       ],
       "ber": "",
       "el": "",
       "mat": "sidingWhite",
       "door": "#354951",
-      "url": "https://www.dreamtown.com/properties/12825091/7653-s-saint-lawrence-avenue",
+      "url": "https://www.dreamtown.com/properties/12802221/653-n-kingsbury-avenue-2308",
       "src": "Dream Town Real Estate",
-      "blurb": "brand-new appliances",
-      "tr": "The fridge has a better chance of being under warranty than your car.",
+      "blurb": "a private balcony with beautiful park and river views",
+      "tr": "Your morning coffee gets a better seat than most people at the ballpark.",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "chi-dt-12825935",
-      "img": "img/usc-chicago/2027-01-01-chi-dt-12825935-gallery-1.jpg",
+      "id": "chi-dt-12791468",
+      "img": "img/usc-chicago/2027-01-02-chi-dt-12791468-gallery-1.jpg",
       "imgs": [
-        "img/usc-chicago/2027-01-01-chi-dt-12825935-gallery-1.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12825935-gallery-2.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12825935-gallery-3.jpg"
+        "img/usc-chicago/2027-01-02-chi-dt-12791468-gallery-1.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12791468-gallery-2.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12791468-gallery-3.jpg"
       ],
       "propertyType": "house",
       "title": "3-bed house",
-      "area": "South Shore, Chicago, IL",
-      "neighborhood": "South Shore",
-      "ask": 369000,
+      "area": "South Deering, Chicago, IL",
+      "neighborhood": "South Deering",
+      "ask": 264900,
       "facts": [
         "3 bed",
+        "1.5 bath",
+        "2 parking spaces"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.dreamtown.com/properties/12791468/10100-s-bensley-avenue",
+      "src": "Dream Town Real Estate",
+      "blurb": "a new roof, windows, plumbing, electrical systems, and mechanicals",
+      "tr": "The only thing left for your toolbox to do is collect dust.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-dt-12793456",
+      "img": "img/usc-chicago/2027-01-02-chi-dt-12793456-gallery-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2027-01-02-chi-dt-12793456-gallery-1.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12793456-gallery-2.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12793456-gallery-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Streeterville, Chicago, IL",
+      "neighborhood": "Streeterville",
+      "ask": 599500,
+      "facts": [
+        "2 bed",
         "2 bath",
-        "Finished basement"
+        "44th-floor indoor pool"
       ],
       "ber": "",
       "el": "",
       "mat": "sidingWhite",
       "door": "#354951",
-      "url": "https://www.dreamtown.com/properties/12825935/7617-s-crandon-avenue",
+      "url": "https://www.dreamtown.com/properties/12793456/175-e-delaware-place-7107",
       "src": "Dream Town Real Estate",
-      "blurb": "40-foot family room downstairs",
-      "tr": "Finally a basement long enough to lose the remote at the other end.",
+      "blurb": "the 44th-floor indoor pool",
+      "tr": "Even your pool laps come with a skyline subscription.",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "chi-dt-12811698",
-      "img": "img/usc-chicago/2027-01-01-chi-dt-12811698-gallery-1.jpg",
+      "id": "chi-dt-12805592",
+      "img": "img/usc-chicago/2027-01-02-chi-dt-12805592-gallery-1.jpg",
       "imgs": [
-        "img/usc-chicago/2027-01-01-chi-dt-12811698-gallery-1.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12811698-gallery-2.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12811698-gallery-3.jpg"
+        "img/usc-chicago/2027-01-02-chi-dt-12805592-gallery-1.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12805592-gallery-2.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12805592-gallery-3.jpg"
       ],
       "propertyType": "condo",
-      "title": "2-bed condo",
-      "area": "Uptown, Chicago, IL",
-      "neighborhood": "Uptown",
-      "ask": 460000,
+      "title": "2-bed loft condo",
+      "area": "Edgewater, Chicago, IL",
+      "neighborhood": "Edgewater",
+      "ask": 349000,
       "facts": [
-        "1,300 sq ft",
         "2 bed",
-        "2 bath"
+        "2 bath",
+        "Heated garage parking included"
       ],
       "ber": "",
       "el": "",
       "mat": "sidingWhite",
       "door": "#354951",
-      "url": "https://www.dreamtown.com/properties/12811698/4536-n-sheridan-road-303",
+      "url": "https://www.dreamtown.com/properties/12805592/1122-w-catalpa-avenue-606",
       "src": "Dream Town Real Estate",
-      "blurb": "Vintage built-in bookcases surround a tiled gas fireplace",
-      "tr": "A place to store all the books you bought before you discovered audiobooks.",
+      "blurb": "10' ceilings, a gas fireplace, and in-unit washer and dryer",
+      "tr": "A loft tall enough for your holiday tree, with laundry you can do in your pajamas.",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "chi-dt-12830734",
-      "img": "img/usc-chicago/2027-01-01-chi-dt-12830734-gallery-1.jpg",
+      "id": "chi-dt-12797254",
+      "img": "img/usc-chicago/2027-01-02-chi-dt-12797254-gallery-1.jpg",
       "imgs": [
-        "img/usc-chicago/2027-01-01-chi-dt-12830734-gallery-1.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12830734-gallery-2.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12830734-gallery-3.jpg"
-      ],
-      "propertyType": "condo",
-      "title": "2-bed condo",
-      "area": "West Loop, Chicago, IL",
-      "neighborhood": "West Loop",
-      "ask": 524999,
-      "facts": [
-        "2 bed",
-        "2 bath"
-      ],
-      "ber": "",
-      "el": "",
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "url": "https://www.dreamtown.com/properties/12830734/728-w-jackson-boulevard-712",
-      "src": "Dream Town Real Estate",
-      "blurb": "TANDEM PARKING SPACES INCLUDED IN PRICE",
-      "tr": "The only catch is figuring out whose car gets to be the getaway vehicle.",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "chi-dt-12805045",
-      "img": "img/usc-chicago/2027-01-01-chi-dt-12805045-gallery-1.jpg",
-      "imgs": [
-        "img/usc-chicago/2027-01-01-chi-dt-12805045-gallery-1.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12805045-gallery-2.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12805045-gallery-3.jpg"
+        "img/usc-chicago/2027-01-02-chi-dt-12797254-gallery-1.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12797254-gallery-2.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12797254-gallery-3.jpg"
       ],
       "propertyType": "house",
-      "title": "4-bed house",
-      "area": "North Park, Chicago, IL",
-      "neighborhood": "North Park",
-      "ask": 599950,
+      "title": "3-bed house",
+      "area": "West Ridge, Chicago, IL",
+      "neighborhood": "West Ridge",
+      "ask": 775000,
       "facts": [
-        "4 beds",
-        "2 full + 1 half bath"
+        "2,522 sq ft",
+        "3 bed + lower-level room",
+        "3.5 bath"
       ],
       "ber": "",
       "el": "",
       "mat": "sidingWhite",
       "door": "#354951",
-      "url": "https://www.dreamtown.com/properties/12805045/6118-n-kimball-avenue",
+      "url": "https://www.dreamtown.com/properties/12797254/2155-w-touhy-avenue",
       "src": "Dream Town Real Estate",
-      "blurb": "oversized garage",
-      "tr": "Finally the snow shovel and the car can share a roof without fighting.",
+      "blurb": "oversized 35x176 Chicago lot",
+      "tr": "A backyard long enough to make mowing the lawn count as a workout.",
       "copyStyle": "bespoke-v1"
     },
     {
-      "id": "chi-dt-12817099",
-      "img": "img/usc-chicago/2027-01-01-chi-dt-12817099-gallery-1.jpg",
+      "id": "chi-dt-12779173",
+      "img": "img/usc-chicago/2027-01-02-chi-dt-12779173-gallery-1.jpg",
       "imgs": [
-        "img/usc-chicago/2027-01-01-chi-dt-12817099-gallery-1.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12817099-gallery-2.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12817099-gallery-3.jpg"
+        "img/usc-chicago/2027-01-02-chi-dt-12779173-gallery-1.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12779173-gallery-2.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12779173-gallery-3.jpg"
+      ],
+      "propertyType": "condo",
+      "title": "2-bed condo",
+      "area": "Lakeview East, Chicago, IL",
+      "neighborhood": "Lakeview East",
+      "ask": 275000,
+      "facts": [
+        "2 bed",
+        "2 bath",
+        "Valet parking available for lease"
+      ],
+      "ber": "",
+      "el": "",
+      "mat": "sidingWhite",
+      "door": "#354951",
+      "url": "https://www.dreamtown.com/properties/12779173/2909-n-sheridan-road-1702",
+      "src": "Dream Town Real Estate",
+      "blurb": "desirable split-bedroom layout",
+      "tr": "Finally, a guest can snore without becoming your alarm clock.",
+      "copyStyle": "bespoke-v1"
+    },
+    {
+      "id": "chi-dt-12775260",
+      "img": "img/usc-chicago/2027-01-02-chi-dt-12775260-gallery-1.jpg",
+      "imgs": [
+        "img/usc-chicago/2027-01-02-chi-dt-12775260-gallery-1.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12775260-gallery-2.jpg",
+        "img/usc-chicago/2027-01-02-chi-dt-12775260-gallery-3.jpg"
       ],
       "propertyType": "condo",
       "title": "3-bed condo",
-      "area": "Edgewater, Chicago, IL",
-      "neighborhood": "Edgewater",
-      "ask": 1099000,
+      "area": "South Loop, Chicago, IL",
+      "neighborhood": "South Loop",
+      "ask": 649000,
       "facts": [
         "3 bed",
-        "2 bath"
+        "2 bath",
+        "Garage space sold separately"
       ],
       "ber": "",
       "el": "",
       "mat": "sidingWhite",
       "door": "#354951",
-      "url": "https://www.dreamtown.com/properties/12817099/1548-w-ardmore-avenue-4a",
+      "url": "https://www.dreamtown.com/properties/12775260/1629-s-prairie-avenue-805",
       "src": "Dream Town Real Estate",
-      "blurb": "rooftop terrace equipped with water, gas, and electric",
-      "tr": "Your summer barbecue can have its own utilities bill.",
-      "copyStyle": "bespoke-v1"
-    },
-    {
-      "id": "chi-dt-12817569",
-      "img": "img/usc-chicago/2027-01-01-chi-dt-12817569-gallery-1.jpg",
-      "imgs": [
-        "img/usc-chicago/2027-01-01-chi-dt-12817569-gallery-1.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12817569-gallery-2.jpg",
-        "img/usc-chicago/2027-01-01-chi-dt-12817569-gallery-3.jpg"
-      ],
-      "propertyType": "house",
-      "title": "4-bed converted live-work house",
-      "area": "Logan Square, Chicago, IL",
-      "neighborhood": "Logan Square",
-      "ask": 2599000,
-      "facts": [
-        "4 beds",
-        "3 full + 1 half bath",
-        "7,000+ sq ft",
-        "Live-work zoning"
-      ],
-      "ber": "",
-      "el": "",
-      "mat": "sidingWhite",
-      "door": "#354951",
-      "url": "https://www.dreamtown.com/properties/12817569/2733-n-pulaski-road",
-      "src": "Dream Town Real Estate",
-      "blurb": "TWO full-size wine fridges",
-      "tr": "One for dinner and one for the friends who stay until midnight.",
+      "blurb": "Floor-to-ceiling windows in every room",
+      "tr": "Hope you like natural light. Even your houseplants are going to need sunglasses.",
       "copyStyle": "bespoke-v1"
     }
-  ]
+  ],
+  "editorialRelease": "reviewed-us-city-v1"
 }
